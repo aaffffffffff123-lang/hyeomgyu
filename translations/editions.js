@@ -2669,5 +2669,203 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 500.0, "width": 403, "size": 23, "en": "100 won each from 10,000 people\nmakes a million. Split it 10,000 ways\nand you get just 100 won.", "ja": "１万人が100ウォンずつ出せば100万ウォン。\nでも100万ウォンを１万人で分ければ、\nたったの100ウォン。", "zh-Hans": "一万人每人凑一百韩元，就有一百万。\n可一百万韩元分给一万人，\n每人也就一百韩元。", "zh-Hant": "一萬人每人湊一百韓元，就有一百萬。\n可一百萬韓元分給一萬人，\n每人也就一百韓元。"},
       {"x": 465.33, "y": 501.0, "width": 403, "size": 24, "en": "Hours that will quietly disappear.", "ja": "ただ静かに消えていく時間。", "zh-Hans": "就这样悄悄消失的时光。", "zh-Hant": "就這樣悄悄消失的時光。"}
     ]
+  },
+  "0102": {
+    height: 900.0,
+    mask: "masks/0102.png",
+    original: "누가 나에게 괜찮다고 한마디만 해 줬으면 좋겠어 괜찮아... 뿌직 으앙~ 탓탓탓",
+    lines: [
+      {"x": 27.0, "y": 176.62, "width": 403, "size": 24, "en": "I just wish someone would tell me\nit’s okay.", "ja": "誰かにひと言でいいから\n「大丈夫」って言ってほしい。", "zh-Hans": "真希望有人能跟我说一句\n“没事的”。", "zh-Hant": "真希望有人能跟我說一句\n「沒事的」。"},
+      {"x": 833.75, "y": 269.62, "width": 178, "size": 25, "align": "end", "en": "It’s… okay…", "ja": "だい…じょうぶ…", "zh-Hans": "没……事的……", "zh-Hant": "沒……事的……"},
+      {"x": 160.0, "y": 614.25, "width": 102, "size": 24, "align": "end", "en": "SQUELCH", "ja": "ぐしゃっ", "zh-Hans": "噗叽", "zh-Hant": "噗嘰"},
+      {"x": 854.75, "y": 504.25, "width": 125, "size": 26, "align": "end", "en": "Waaah～", "ja": "うわーん", "zh-Hans": "呜哇～", "zh-Hant": "嗚哇～"},
+      {"x": 761.75, "y": 700.25, "width": 130, "size": 22, "align": "middle", "en": "pat pat pat", "ja": "タタタッ", "zh-Hans": "哒哒哒", "zh-Hant": "噠噠噠"}
+    ]
+  },
+  "0111": {
+    height: 900.0,
+    mask: "masks/0111.png",
+    original: "자존감이 낮은 아이, 이런 특징이 있어요. (1) 짜증나요. 자존감이 낮은 아이는 짜증나요. 자존감이 낮기 때문이에요. 저리 가",
+    lines: [
+      {"x": 231.62, "y": 210.0, "width": 368, "size": 31, "align": "middle", "weight": 700, "en": "Signs a child has\nlow self-esteem", "ja": "自己肯定感の低い子には\nこんな特徴があります。", "zh-Hans": "自卑的孩子\n有这些特点。", "zh-Hant": "自卑的孩子\n有這些特點。"},
+      {"x": 480.75, "y": 198.0, "width": 283, "size": 29, "weight": 700, "en": "(1) Irritability.", "ja": "（1）イライラします。", "zh-Hans": "（1）烦。", "zh-Hant": "（1）煩。"},
+      {"x": 27.62, "y": 481.62, "width": 403, "size": 24, "en": "Kids with low self-esteem irritate me.", "ja": "自己肯定感の低い子にはイライラします。", "zh-Hans": "自卑的孩子让人烦。", "zh-Hant": "自卑的孩子讓人煩。"},
+      {"x": 465.75, "y": 481.62, "width": 403, "size": 24, "en": "Because they have low self-esteem.", "ja": "自己肯定感が低いからです。", "zh-Hans": "因为他们自卑。", "zh-Hant": "因為他們自卑。"},
+      {"x": 785.75, "y": 630.62, "width": 132, "size": 23, "align": "end", "en": "Go away.", "ja": "あっち行って", "zh-Hans": "走开。", "zh-Hant": "走開。"}
+    ]
+  },
+  "0123": {
+    height: 900.0,
+    mask: "masks/0123.png",
+    original: "난 내향인이라 사람들이랑 있으면 금방 에너지가 고갈돼. 그래서 자주 혼자 시간을 보내면서 에너지를 충전해야 돼 그러다보니 저절로 혼자 있는 시간이 많아지고 사람들과 있는 걸 피하게 되더라구 고마워",
+    lines: [
+      {"x": 27.0, "y": 176.0, "width": 403, "size": 23, "en": "I’m an introvert. Being around people\ndrains me pretty fast, so I need\nto spend time alone pretty often\nto recharge.", "ja": "内向的だから、人といると\nすぐに電池が切れるんだ。\nだから、こまめにひとりになって\n充電しないと。", "zh-Hans": "我性格内向，跟人待在一起\n很快就没电了。\n所以我得常常一个人待着，\n给自己充充电。", "zh-Hant": "我個性內向，跟人待在一起\n很快就沒電了。\n所以我得常常一個人待著，\n給自己充充電。"},
+      {"x": 465.75, "y": 177.0, "width": 403, "size": 24, "en": "So I’ve ended up spending more time\non my own and avoiding\nother people.", "ja": "そうしてるうちに、ひとりの時間が増えて、\n人といるのを避けるようになったんだ。", "zh-Hans": "这么一来，独处的时间越来越多，\n我也渐渐开始躲着人了。", "zh-Hant": "這麼一來，獨處的時間越來越多，\n我也漸漸開始躲著人了。"},
+      {"x": 436.0, "y": 486.62, "width": 128, "size": 24, "align": "end", "en": "Thanks.", "ja": "ありがと。", "zh-Hans": "谢了。", "zh-Hant": "謝了。"}
+    ]
+  },
+  "0139": {
+    height: 900.0,
+    mask: "masks/0139.png",
+    original: "정신과에는 정작 진짜 치료 받아야 할 사람들은 안 오고 그 사람들에게 상처 받은 사람들만 찾아온다잖아 그건 진짜 필요한 사람은 어케 되든 자기만 치료 받겠다는 인간의 이기심 때문인 거야? 어",
+    lines: [
+      {"x": 27.62, "y": 177.0, "width": 403, "size": 24, "en": "They say the ones who really need\na psychiatrist never go. Only the\npeople they hurt show up.", "ja": "本当に治療が必要な人は精神科に来なくて、\nその人たちに傷つけられた人ばかりが\n来るっていうじゃん。", "zh-Hans": "听说真正需要治疗的人不去看精神科，\n去的都是\n被他们伤害的人。", "zh-Hant": "聽說真正需要治療的人不去看精神科，\n去的都是\n被他們傷害的人。"},
+      {"x": 465.75, "y": 177.0, "width": 403, "size": 24, "en": "Is that human selfishness? Getting\nhelp for yourself, to hell with whoever\nreally needs it?", "ja": "それって、本当に必要な人がどうなろうと\n自分だけ治療してもらおうっていう、\n人間のエゴなの？", "zh-Hans": "这是因为人都自私，只顾自己去治疗，\n根本不管真正需要治疗的人\n会怎么样吗？", "zh-Hant": "這是因為人都自私，只顧自己去治療，\n根本不管真正需要治療的人\n會怎樣嗎？"},
+      {"x": 465.75, "y": 486.62, "width": 83, "size": 24, "en": "Yep.", "ja": "うん。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"}
+    ]
+  },
+  "0153": {
+    height: 668.75,
+    mask: "masks/0153.png",
+    original: "왜 그렇게 매사에 부정적이세요? 혼자 인생 다 산 것처럼? 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다...",
+    lines: [
+      {"x": 27.62, "y": 58.5, "width": 403, "size": 24, "en": "Why are you so negative about everything?\nThink you’ve seen it all or something?", "ja": "なんで何にでもそんなに否定的なんですか。\n自分だけ人生を知り尽くしたみたいに。", "zh-Hans": "你怎么什么事都往坏处想？\n就你一个人看透人生了？", "zh-Hant": "你怎麼什麼事都往壞處想？\n就你一個人看透人生了？"},
+      {"x": 572.75, "y": 105.5, "width": 181, "size": 23, "en": "I’m sorry…", "ja": "すみません…", "zh-Hans": "对不起……", "zh-Hant": "對不起……"},
+      {"x": 679.75, "y": 139.5, "width": 175, "size": 23, "en": "I’m sorry…", "ja": "すみません…", "zh-Hans": "对不起……", "zh-Hant": "對不起……"},
+      {"x": 78.62, "y": 514.12, "width": 148, "size": 23, "en": "I’m sorry…", "ja": "すみません…", "zh-Hans": "对不起……", "zh-Hant": "對不起……"},
+      {"x": 249.62, "y": 514.12, "width": 151, "size": 23, "en": "I’m sorry…", "ja": "すみません…", "zh-Hans": "对不起……", "zh-Hant": "對不起……"},
+      {"x": 636.75, "y": 588.12, "width": 150, "size": 22, "align": "end", "en": "I’m sorry…", "ja": "すみません…", "zh-Hans": "对不起……", "zh-Hant": "對不起……"},
+      {"x": 633.75, "y": 623.12, "width": 148, "size": 22, "align": "end", "en": "I’m sorry…", "ja": "すみません…", "zh-Hans": "对不起……", "zh-Hant": "對不起……"}
+    ]
+  },
+  "0221": {
+    height: 900.0,
+    mask: "masks/0221.png",
+    original: "연민에 기대 살아가기 진열해놓은 불쌍함을 자꾸 닦아내고 광내기 연민에 기대 살아가기 팅팅 연민에 기대 살아가기",
+    lines: [
+      {"x": 27.0, "y": 178.88, "width": 403, "size": 27, "en": "Living off pity", "ja": "哀れみを頼りに生きる", "zh-Hans": "靠别人的怜悯过活", "zh-Hant": "靠別人的憐憫過活"},
+      {"x": 465.75, "y": 179.88, "width": 403, "size": 26, "en": "Dusting off the misery on display,\npolishing it to a shine", "ja": "並べた自分の哀れさを何度も拭いて、\nぴかぴかに磨く", "zh-Hans": "把摆出来的那点可怜相擦了又擦，\n擦得锃亮", "zh-Hant": "把擺出來的那點可憐相擦了又擦，\n擦得發亮"},
+      {"x": 27.0, "y": 490.12, "width": 403, "size": 27, "en": "Living off pity", "ja": "哀れみを頼りに生きる", "zh-Hans": "靠别人的怜悯过活", "zh-Hant": "靠別人的憐憫過活"},
+      {"x": 116.0, "y": 585.12, "width": 85, "size": 19, "en": "ting ting", "ja": "チン チン", "zh-Hans": "叮叮", "zh-Hant": "叮叮"},
+      {"x": 465.75, "y": 490.12, "width": 403, "size": 27, "en": "Living off pity", "ja": "哀れみを頼りに生きる", "zh-Hans": "靠别人的怜悯过活", "zh-Hant": "靠別人的憐憫過活"}
+    ]
+  },
+  "0230": {
+    height: 681.25,
+    mask: "masks/0230.png",
+    original: "너희는 지금 웃고 즐기느라 모르겠지 인생은 아무 의미도 없다는걸 ㅋㅋ 귀여운 것들 나한테만이었습니다",
+    lines: [
+      {"x": 28.0, "y": 286.12, "width": 401, "size": 22, "en": "You’re all too busy laughing and having fun\nto realize life is meaningless.", "ja": "お前らは今、笑って楽しむのに夢中で、\n人生に何の意味もないって知らないんだろ。", "zh-Hans": "你们光顾着笑，光顾着玩，\n还不知道人生根本没有意义吧。", "zh-Hant": "你們光顧著笑，光顧著玩，\n還不知道人生根本沒有意義吧。"},
+      {"x": 840.75, "y": 122.12, "width": 233, "size": 24, "align": "end", "en": "Heh. Aren’t they cute.", "ja": "ふふ、かわいい奴ら。", "zh-Hans": "呵呵，真可爱。", "zh-Hant": "呵呵，真可愛。"},
+      {"x": 874.75, "y": 630.38, "width": 265, "size": 23, "align": "end", "en": "Turns out it’s just my life.", "ja": "私の人生だけでした。", "zh-Hans": "原来只有我的人生没意义。", "zh-Hant": "原來只有我的人生沒意義。"}
+    ]
+  },
+  "0236": {
+    height: 900.0,
+    mask: "masks/0236.png",
+    original: "가다가 앉을 곳이 없길래 간이의자를 주워서 들고다녔다 가끔 앉아서 그치만 어쩌겠니",
+    lines: [
+      {"x": 27.62, "y": 175.62, "width": 403, "size": 23, "en": "Nowhere to sit, so I picked up a stool\nand took it with me.", "ja": "道に座る場所がなくて簡易椅子を拾い、\n持ち歩いた。", "zh-Hans": "路上没地方坐，我就捡了个小凳子\n随身带着。", "zh-Hant": "路上沒地方坐，我就撿了張小凳子\n隨身帶著。"},
+      {"x": 465.75, "y": 176.62, "width": 403, "size": 24, "en": "Sometimes I’d sit and…", "ja": "時々、座って……", "zh-Hans": "偶尔坐下来……", "zh-Hant": "偶爾坐下來……"},
+      {"x": 465.75, "y": 487.25, "width": 403, "size": 24, "en": "But what can you do?", "ja": "でも、しょうがないよね。", "zh-Hans": "可是又能怎样呢。", "zh-Hant": "可是又能怎樣呢。"}
+    ]
+  },
+  "0241": {
+    height: 900.0,
+    mask: "masks/0241.png",
+    original: "난 추억이 없다 과거는 혐오스러울 뿐 그 모든 감정들 사람들 내가 벗어버린 허물",
+    lines: [
+      {"x": 27.0, "y": 188.88, "width": 403, "size": 27, "en": "No fond memories for me.\nThe past just disgusts me.", "ja": "懐かしい思い出なんてない。\n過去には嫌悪感しかない。", "zh-Hans": "我没有值得回味的往事。\n过去只让我厌恶。", "zh-Hant": "我沒有值得回味的往事。\n過去只讓我厭惡。"},
+      {"x": 465.75, "y": 187.88, "width": 403, "size": 27, "en": "All those feelings.", "ja": "あの感情のすべて。", "zh-Hans": "那些种种感情。", "zh-Hant": "那些種種感情。"},
+      {"x": 27.0, "y": 498.5, "width": 403, "size": 27, "en": "Those people.", "ja": "あの人たち。", "zh-Hans": "那些人。", "zh-Hant": "那些人。"},
+      {"x": 465.75, "y": 497.5, "width": 403, "size": 26, "en": "The skin I shed.", "ja": "私が脱ぎ捨てた抜け殻。", "zh-Hans": "我蜕下的皮。", "zh-Hant": "我蛻下的皮。"}
+    ]
+  },
+  "0290": {
+    height: 773.425,
+    mask: "masks/0290.png",
+    original: "출처를 알 수 없는 분노 그건 사실 밑에 파묻어놓은 좆같은 기억들이 썩어서 올라오는 냄새였지 배출구는 없다 시간이 지나서 더 깊이 파묻히길 기다리거나 냄새 안 맡게 나에게 집중하지 않으면 됨 흑흑",
+    lines: [
+      {"x": 23.44, "y": 101.68, "width": 403, "size": 27, "en": "An anger I couldn’t place.", "ja": "出どころのわからない怒り。", "zh-Hans": "一股不知从哪儿来的怒火。", "zh-Hant": "一股不知從哪裡來的怒火。"},
+      {"x": 464.81, "y": 96.68, "width": 403, "size": 24, "en": "Turns out it was the stench of shitty\nmemories rotting where I’d buried them.", "ja": "底に埋めたクソみたいな記憶が腐って、\nその臭いが上がってきてたんだ。", "zh-Hans": "原来是埋在底下的操蛋回忆烂掉了，\n臭味从下面泛了上来。", "zh-Hant": "原來是埋在底下的狗屁回憶爛掉了，\n臭味從底下冒了上來。"},
+      {"x": 23.44, "y": 409.84, "width": 403, "size": 23, "en": "There’s no vent. Wait for time to bury\nthem deeper, or quit paying attention\nto myself so I won’t smell it.", "ja": "はけ口はない。時が経ってもっと深く\n埋まるのを待つか、臭いに気づかないように\n自分に意識を向けずにいればいい。", "zh-Hans": "没有排气口。要么等时间把它们埋得更深，\n要么别老留意自己，\n就闻不见了。", "zh-Hant": "沒有排氣口。要嘛等時間把它們埋得更深，\n要嘛別老留意自己，\n就聞不到了。"},
+      {"x": 557.81, "y": 563.84, "width": 98, "size": 25, "align": "end", "en": "sob sob", "ja": "ぐすっ", "zh-Hans": "呜呜", "zh-Hant": "嗚嗚"}
+    ]
+  },
+  "0494": {
+    height: 900.0,
+    mask: "masks/0494.png",
+    original: "부모란? 자식을 매개로 한 구조적 폭력의 희생자 왜 그랬어!! 부모의 역할이란? 개체를 사회에 종속시키기 위한 가장 효과적인 수단",
+    lines: [
+      {"x": 27.0, "y": 185.17, "width": 403, "size": 24, "en": "What is a parent?", "ja": "親とは？", "zh-Hans": "什么是父母？", "zh-Hant": "什麼是父母？"},
+      {"x": 465.33, "y": 185.17, "width": 403, "size": 24, "en": "A victim of structural violence\nmediated through their child.", "ja": "子を介した構造的暴力の被害者。", "zh-Hans": "以孩子为媒介的结构性暴力的受害者。", "zh-Hant": "以孩子為媒介的結構性暴力的受害者。"},
+      {"x": 784.33, "y": 289.17, "width": 77, "size": 18, "align": "middle", "en": "Why’d you\ndo that?!", "ja": "なんで\nあんなこと\nしたの！", "zh-Hans": "你为什么\n那么做？！", "zh-Hant": "你為什麼\n那樣做？！"},
+      {"x": 27.0, "y": 496.0, "width": 403, "size": 24, "en": "What is a parent’s role?", "ja": "親の役割とは？", "zh-Hans": "父母的作用是什么？", "zh-Hant": "父母的作用是什麼？"},
+      {"x": 465.33, "y": 496.0, "width": 403, "size": 24, "en": "The most effective means of making\nthe individual subordinate to society.", "ja": "個体を社会に従属させるための\n最も効果的な手段。", "zh-Hans": "使个体从属于社会的\n最有效的手段。", "zh-Hant": "使個體從屬於社會的\n最有效的手段。"}
+    ]
+  },
+  "0552": {
+    height: 900.0,
+    mask: "masks/0552.png",
+    original: "전 그냥 관심종자라서 작업을 하는 거예요 솔직히ㅋㅋ 다들 그러지 않나? 뭐라 꾸며대면서 변명들 하지만 사실 궁극적으로~ 그럼 사람들이 작품 보고 좋아하면 막 흐뭇하고 그래요? 노출 많이 될수록 뿌듯하고? 네 웩",
+    lines: [
+      {"x": 27.0, "y": 174.33, "width": 403, "size": 23, "en": "Honestly, I make art because I want\nattention. Haha. Doesn’t everyone?\nPeople dress it up with excuses,\nbut ultimately～", "ja": "正直、かまってほしくて作ってるんです。\nみんなそうじゃない？（笑）\nもっともらしい言い訳はするけど、\n結局はね～", "zh-Hans": "说实话，我搞创作就是为了博关注，\n哈哈。大家不都这样吗？\n嘴上找些好听的借口，\n其实说到底嘛～", "zh-Hant": "說實話，我搞創作就是為了博關注，\n哈哈。大家不都這樣嗎？\n嘴上找些好聽的藉口，\n其實說到底嘛～"},
+      {"x": 465.33, "y": 175.33, "width": 403, "size": 24, "en": "So it feels good when people see it\nand like it? The more exposure,\nthe prouder you feel?", "ja": "じゃあ作品を見た人が喜ぶとご満悦？\n人目に触れれば触れるほど\n誇らしくなるの？", "zh-Hans": "所以别人看到作品、说喜欢，\n你就特满足？\n曝光越多，你就越得意？", "zh-Hant": "所以別人看到作品、說喜歡，\n你就特滿足？\n曝光越多，你就越得意？"},
+      {"x": 27.0, "y": 485.17, "width": 78, "size": 24, "en": "Yep.", "ja": "はい。", "zh-Hans": "对。", "zh-Hant": "對。"},
+      {"x": 436.0, "y": 486.17, "width": 90, "size": 25, "align": "end", "en": "Blech.", "ja": "おえっ。", "zh-Hans": "呕。", "zh-Hant": "嘔。"}
+    ]
+  },
+  "0622": {
+    height: 900.0,
+    mask: "masks/0622.png",
+    original: "넌 왜 맨날 어두운 작업만 하는 거야? 사람들을 위로하고 싶어... 사람들이 좆구린 작업을 보면 위로가 된대? 어 @모든 창작자를 응원합니다@",
+    lines: [
+      {"x": 27.62, "y": 168.5, "width": 403, "size": 24, "en": "Why do you only ever make dark stuff?", "ja": "なんでいつも暗い作品ばかり作るの？", "zh-Hans": "你怎么老做这么阴暗的作品？", "zh-Hant": "你怎麼老做這麼陰暗的作品？"},
+      {"x": 465.75, "y": 168.5, "width": 403, "size": 24, "en": "I want to comfort people…", "ja": "人を慰めたくて……", "zh-Hans": "我想给人一点安慰……", "zh-Hant": "我想給人一點安慰……"},
+      {"x": 27.62, "y": 479.12, "width": 403, "size": 24, "en": "People feel better when they see\nreally shitty work?", "ja": "クソみたいな作品を見ると\n人って慰められるの？", "zh-Hans": "看了烂得要死的作品，\n大家就能得到安慰？", "zh-Hant": "看了爛得要死的作品，\n大家就能得到安慰？"},
+      {"x": 481.75, "y": 486.12, "width": 80, "size": 26, "en": "Yep.", "ja": "うん。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"},
+      {"x": 669.75, "y": 732.12, "width": 400, "size": 23, "align": "middle", "en": "@ Rooting for all creators @", "ja": "＠すべての創作者を応援しています＠", "zh-Hans": "＠支持每一位创作者＠", "zh-Hant": "＠支持每一位創作者＠"}
+    ]
+  },
+  "0776": {
+    height: 601.77,
+    mask: "masks/0776.png",
+    original: "행복은 내부에서 시작된대 언제?",
+    lines: [
+      {"x": 33.55, "y": 31.31, "width": 403, "size": 24, "en": "They say happiness starts within.", "ja": "幸せは自分の中から始まるんだって。", "zh-Hans": "听说幸福是从内心开始的。", "zh-Hant": "聽說幸福是從內心開始的。"},
+      {"x": 272.55, "y": 271.31, "width": 98, "size": 22, "align": "middle", "en": "When?", "ja": "いつ？", "zh-Hans": "什么时候？", "zh-Hant": "什麼時候？"}
+    ]
+  },
+  "0851": {
+    height: 599.706,
+    mask: "masks/0851.png",
+    original: "예술",
+    lines: [
+      {"x": 228.42, "y": 346.1, "width": 75, "size": 26, "align": "middle", "en": "Art", "ja": "芸術", "zh-Hans": "艺术", "zh-Hant": "藝術"}
+    ]
+  },
+  "1042": {
+    height: 601.765,
+    mask: "masks/1042.png",
+    original: "예술쟁이들이 뭉치는 것만큼 끔찍한 것이 또 있을까 익 꾸직 익 꾸직 익 꾸직",
+    lines: [
+      {"x": 33.47, "y": 31.29, "width": 403, "size": 24, "en": "Is anything more horrifying\nthan a bunch of artists getting together?", "ja": "芸術家どもがつるむことほど\n恐ろしいことがあるだろうか。", "zh-Hans": "还有什么比一群搞艺术的\n凑在一起更可怕的吗？", "zh-Hant": "還有什麼比一群搞藝術的\n湊在一起更可怕的嗎？"},
+      {"x": 464.06, "y": 31.29, "width": 403, "size": 24, "en": "Ngh.", "ja": "んっ", "zh-Hans": "唔", "zh-Hant": "唔"},
+      {"x": 530.06, "y": 102.29, "width": 82, "size": 22, "en": "SQUISH", "ja": "ぐにっ", "zh-Hans": "噗叽", "zh-Hant": "噗嘰"},
+      {"x": 33.47, "y": 336.59, "width": 403, "size": 24, "en": "Ngh.", "ja": "んっ", "zh-Hans": "唔", "zh-Hant": "唔"},
+      {"x": 227.47, "y": 400.59, "width": 78, "size": 21, "en": "SQUISH", "ja": "ぐにっ", "zh-Hans": "噗叽", "zh-Hant": "噗嘰"},
+      {"x": 464.06, "y": 336.59, "width": 403, "size": 24, "en": "Ngh.", "ja": "んっ", "zh-Hans": "唔", "zh-Hant": "唔"},
+      {"x": 733.06, "y": 400.59, "width": 78, "size": 21, "en": "SQUISH", "ja": "ぐにっ", "zh-Hans": "噗叽", "zh-Hant": "噗嘰"}
+    ]
+  },
+  "1078": {
+    height: 900.0,
+    mask: "masks/1078.png",
+    original: "니가 외로운 건 개인주의 때문이래 사람들이 이기적이라서?ㅠ 아니 자기 영역에 들어올 사람을 선택할 자유가 있어서",
+    lines: [
+      {"x": 27.0, "y": 174.12, "width": 403, "size": 24, "en": "Apparently, individualism is why you’re lonely.", "ja": "君が孤独なのは個人主義のせいだって。", "zh-Hans": "听说你这么孤独是因为个人主义。", "zh-Hant": "聽說你這麼孤獨是因為個人主義。"},
+      {"x": 874.75, "y": 173.12, "width": 280, "size": 23, "align": "end", "en": "People are selfish? Sob.", "ja": "みんな自分勝手だから？（泣）", "zh-Hans": "因为大家都自私？呜。", "zh-Hant": "因為大家都自私？嗚。"},
+      {"x": 27.0, "y": 485.38, "width": 403, "size": 24, "en": "No. Because people are free to choose\nwho they let into their space.", "ja": "いや、自分の領域に入れる相手を\n選ぶ自由があるから。", "zh-Hans": "不是，是因为人们有自由选择，\n让谁进入自己的地盘。", "zh-Hant": "不是，是因為人們有自由選擇，\n讓誰進入自己的地盤。"}
+    ]
+  },
+  "1129": {
+    height: 900.0,
+    mask: "masks/1129.png",
+    original: "나 자신부터 사랑할 수 있어야 남을 사랑할 수 있는 거야 아 그럼 너는 상대는 원래 개좆창놈인데 억지로 사랑해왔다 뭐 이런 말이냐? 큭... 들켜버렸군?",
+    lines: [
+      {"x": 27.0, "y": 182.67, "width": 403, "size": 24, "en": "You have to be able to love yourself\nbefore you can love someone else.", "ja": "自分を愛せて初めて、\n人を愛せるんだよ。", "zh-Hans": "先得能爱自己，\n才能爱别人。", "zh-Hant": "先得能愛自己，\n才能愛別人。"},
+      {"x": 465.33, "y": 182.67, "width": 403, "size": 23, "en": "Oh, so the other person was a total\npiece of shit and you had to force\nyourself to love them? That it?", "ja": "じゃあ相手はもともととんでもないクズで、\nお前は無理して愛してきたって、\nそういう話？", "zh-Hans": "哦，所以对方本来就是个大烂人，\n你是硬逼着自己去爱的？\n你是这意思？", "zh-Hant": "喔，所以對方本來就是個大爛人，\n你是硬逼著自己去愛的？\n你是這意思？"},
+      {"x": 465.33, "y": 493.5, "width": 403, "size": 24, "en": "Heh… You got me.", "ja": "くっ……バレたか。", "zh-Hans": "呵……被你发现了。", "zh-Hant": "呵……被你發現了。"}
+    ]
   }
 });
