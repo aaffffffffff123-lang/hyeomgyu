@@ -265,5 +265,281 @@ Object.assign(comicPages, {
       {"x": 24.88, "y": 421.51, "width": 409.64, "size": 62.56, "weight": 700, "en": "Yep.", "ja": "ええ。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"},
       {"x": 467.45, "y": 415.46, "width": 407.62, "size": 60.54, "weight": 700, "en": "You are.", "ja": "その通りです。", "zh-Hans": "你确实是一个人。", "zh-Hant": "你確實是一個人。"}
     ]
+  },
+  "0160": {
+    height: 900.0,
+    mask: "masks/0160.png",
+    original: "행복하자 도태되기 싫으면 감사하자 그냥 아무 이유없이 꾸준히 덮자 건강하게 희망을 잃지 말자 살아온 시간이 아까우면",
+    lines: [
+      {"x": 27.62, "y": 171.88, "width": 403, "size": 26, "en": "Be happy if you don’t want\nto get left behind.", "ja": "取り残されたくなければ幸せになろう", "zh-Hans": "不想被淘汰，就要开心", "zh-Hant": "不想被淘汰，就要開心"},
+      {"x": 465.75, "y": 171.88, "width": 403, "size": 26, "en": "Be grateful. No reason needed.", "ja": "理由なんかなくても感謝しよう", "zh-Hans": "要感恩，不为什么", "zh-Hant": "要感恩，不為什麼"},
+      {"x": 27.62, "y": 482.5, "width": 403, "size": 26, "en": "Keep covering it up.\nIt’s healthy.", "ja": "こまめに覆い隠そう。健やかに", "zh-Hans": "坚持把事情掩盖起来。要健康", "zh-Hant": "持續把事情掩蓋起來。要健康"},
+      {"x": 465.75, "y": 482.5, "width": 403, "size": 26, "en": "Don’t lose hope. Think of all\nthe years you’d waste.", "ja": "ここまで生きた時間が惜しいなら\n希望は捨てないでおこう", "zh-Hans": "不想白活这么多年，就别放弃希望", "zh-Hant": "不想白活這麼多年，就別放棄希望"}
+    ]
+  },
+  "0163": {
+    height: 900.0,
+    mask: "masks/0163.png",
+    original: "떠나고 싶다 어디 구석탱이로 거기 처박혀서 울고 싶다",
+    lines: [
+      {"x": 27.62, "y": 180.0, "width": 403, "size": 26, "en": "I want to leave.", "ja": "どこかへ行きたい", "zh-Hans": "我想离开这里", "zh-Hant": "我想離開這裡"},
+      {"x": 465.75, "y": 180.0, "width": 225, "size": 26, "en": "Find some corner.", "ja": "どこかの隅っこへ", "zh-Hans": "找个角落", "zh-Hant": "找個角落"},
+      {"x": 27.62, "y": 490.62, "width": 314, "size": 26, "en": "Hole up there and cry.", "ja": "そこにこもって泣きたい", "zh-Hans": "窝在那里哭一场", "zh-Hant": "窩在那裡哭一場"}
+    ]
+  },
+  "0164": {
+    height: 831.781,
+    mask: "masks/0164.png",
+    original: "아 존나 힘들다 나 잘하고 있는 거 맞나 나 너무 못하는 거 같다... 야 너는 거기서 버티고 있는 것만으로도 엄청 대단한 거야... 정말? 응 그러니까 걍 다른 거 해. 겨우 버티는 수준인데 잘하겠냐",
+    lines: [
+      {"x": 23.44, "y": 142.6, "width": 403, "size": 23, "en": "I’m so fucking tired. Am I doing\nokay? I think I suck at this…", "ja": "くっそしんどい。ちゃんとやれてる？\n自分じゃ全然だめな気がして…", "zh-Hans": "我他妈累死了。我做得还行吗？\n我觉得自己烂透了……", "zh-Hant": "我他媽累死了。我做得還行嗎？\n我覺得自己爛透了……"},
+      {"x": 464.81, "y": 142.6, "width": 403, "size": 23, "en": "Hey, just hanging in there\nis amazing in itself…", "ja": "お前、そこで踏ん張ってるだけで\nめちゃくちゃすごいよ…", "zh-Hans": "哎，你光是能在那里撑下去\n就已经很了不起了……", "zh-Hant": "欸，你光是能在那裡撐下去\n就已經很了不起了……"},
+      {"x": 23.44, "y": 463.75, "width": 112, "size": 34, "en": "Really?", "ja": "ほんと？", "zh-Hans": "真的？", "zh-Hant": "真的？"},
+      {"x": 464.81, "y": 455.75, "width": 403, "size": 25, "en": "Yeah. So do something else.", "ja": "うん。だから他のことしな。", "zh-Hans": "对啊，所以换个事做吧。", "zh-Hant": "對啊，所以換件事做吧。"},
+      {"x": 871.81, "y": 706.75, "width": 389, "size": 22, "align": "end", "en": "Barely hanging on. How good can you be?", "ja": "耐えるのがやっとで、うまいわけないじゃん。", "zh-Hans": "你也就勉强撑着，能做得多好？", "zh-Hant": "你也就勉強撐著，能做得多好？"}
+    ]
+  },
+  "0165": {
+    height: 900.0,
+    mask: "masks/0165.png",
+    original: "알았다 좆도 아닌 감정을 징그럽게 증폭시키는 거 그거야 넌 예민한 게 아니었어 그냥 존나 쓸데없이 시끄러운거야 알겠냐?",
+    lines: [
+      {"x": 401.0, "y": 175.5, "width": 280, "size": 26, "align": "end", "en": "I get it.", "ja": "わかった", "zh-Hans": "我懂了", "zh-Hant": "我懂了"},
+      {"x": 465.75, "y": 172.5, "width": 403, "size": 26, "en": "You take a pissy little feeling\nand crank it way the fuck up.", "ja": "クソほどでもない感情を\n気色悪いほど増幅させる。", "zh-Hans": "屁大点情绪，你都能放大到\n让人起鸡皮疙瘩。", "zh-Hant": "屁大點情緒，你都能放大到\n讓人起雞皮疙瘩。"},
+      {"x": 27.0, "y": 483.75, "width": 403, "size": 25, "en": "That’s it. You’re not sensitive.\nJust fucking loud for no reason.", "ja": "それだ。繊細なわけじゃない。\n無駄にクソうるさいだけだ。", "zh-Hans": "就是这个。你不是敏感，\n你就是他妈瞎嚷嚷。", "zh-Hant": "就是這個。你不是敏感，\n你就是他媽瞎嚷嚷。"},
+      {"x": 877.75, "y": 482.75, "width": 200, "size": 26, "align": "end", "en": "Got it?", "ja": "わかったか？", "zh-Hans": "懂了吗？", "zh-Hant": "懂了嗎？"}
+    ]
+  },
+  "0166": {
+    height: 900.0,
+    mask: "masks/0166.png",
+    original: "나이를 먹을수록 소중한 것들이 무거워져 하나씩 버린다 미안",
+    lines: [
+      {"x": 27.62, "y": 170.62, "width": 403, "size": 26, "en": "The older I get, the heavier\nthe things I love grow.", "ja": "歳を取るほど、\n大切なものが重くなる", "zh-Hans": "年纪越大，珍惜的东西\n就越沉", "zh-Hant": "年紀越大，珍惜的東西\n就越沉"},
+      {"x": 465.75, "y": 170.62, "width": 403, "size": 26, "en": "I let them go, one by one.", "ja": "ひとつずつ捨てていく", "zh-Hans": "我一件一件地扔掉", "zh-Hant": "我一件一件地丟掉"},
+      {"x": 465.75, "y": 481.25, "width": 403, "size": 26, "en": "Sorry.", "ja": "ごめん", "zh-Hans": "对不起", "zh-Hant": "對不起"}
+    ]
+  },
+  "0169": {
+    height: 900.0,
+    mask: "masks/0169.png",
+    original: "씨발 망하면 어때! 망하면 어떤지는 고개를 쫌만 들어보면 알 수 있어 씨발 망하면 좆돼...!",
+    lines: [
+      {"x": 27.0, "y": 179.33, "width": 300, "size": 25, "en": "So fucking what if I fail!", "ja": "クソ、失敗がなんだ！", "zh-Hans": "操，搞砸了又怎样！", "zh-Hant": "幹，搞砸了又怎樣！"},
+      {"x": 465.33, "y": 180.33, "width": 403, "size": 25, "en": "Lift your head a little\nand you’ll see what happens.", "ja": "ちょっと顔を上げれば\n失敗したらどうなるかわかるよ", "zh-Hans": "稍微抬头看看，\n就知道搞砸了会怎样。", "zh-Hant": "稍微抬頭看看，\n就知道搞砸了會怎樣。"},
+      {"x": 465.33, "y": 490.17, "width": 403, "size": 24, "en": "“Fuck. I’m fucked if I fail…!”", "ja": "「クソ、失敗したら終わりだ…！」", "zh-Hans": "「操，搞砸了就他妈完了……！」", "zh-Hant": "「幹，搞砸了就他媽完了……！」"}
+    ]
+  },
+  "0170": {
+    height: 692.055,
+    mask: "masks/0170.png",
+    original: "나는 고물 라디오다 개꾸진 안테나에 볼륨 조절은 안 돼서 별 의미도 없는 잡음만 존나 크게 머릿속을 울리는데",
+    lines: [
+      {"x": 23.44, "y": 66.16, "width": 403, "size": 26, "en": "I’m a busted old radio.", "ja": "私はポンコツのラジオだ", "zh-Hans": "我是一台破收音机", "zh-Hant": "我是一台破收音機"},
+      {"x": 464.81, "y": 66.16, "width": 403, "size": 26, "en": "Shit antenna. Stuck volume knob.", "ja": "アンテナはクソ、音量も変えられない", "zh-Hans": "天线烂得要死，音量也调不了", "zh-Hant": "天線爛得要死，音量也調不了"},
+      {"x": 23.44, "y": 379.32, "width": 403, "size": 26, "en": "Just pointless fucking static\nblaring in my head.", "ja": "どうでもいい雑音ばかりが\n頭の中でクソでかく鳴り響く", "zh-Hans": "尽是些屁用没有的杂音，\n在我脑子里震天响", "zh-Hant": "盡是些屁用沒有的雜音，\n在我腦子裡震天響"}
+    ]
+  },
+  "0171": {
+    height: 900.0,
+    mask: "masks/0171.png",
+    original: "어릴 적 박수 몇 번 받은 걸로 이 길에 들어서서 아직도 그 기억으로 꿈을 잃지 않고 열심히 달리고 있다니 존나 한심",
+    lines: [
+      {"x": 27.0, "y": 173.12, "width": 403, "size": 25, "en": "I took this path because people\nclapped a few times when I was a kid.", "ja": "子どもの頃、何度か拍手された。\nそれだけでこの道に入った。", "zh-Hans": "小时候有人给我鼓过几次掌，\n我就走上了这条路。", "zh-Hant": "小時候有人替我鼓過幾次掌，\n我就走上了這條路。"},
+      {"x": 465.75, "y": 173.12, "width": 403, "size": 25, "en": "Still chasing that dream,\nall on the strength of that memory.", "ja": "いまだにその思い出だけで\n夢を諦めず走り続けてるなんて", "zh-Hans": "到现在还靠着那点回忆，\n拼命追着那个梦。", "zh-Hant": "到現在還靠著那點回憶，\n拚命追著那個夢。"},
+      {"x": 465.75, "y": 484.38, "width": 247, "size": 27, "en": "Fucking pathetic.", "ja": "クソ情けない", "zh-Hans": "真他妈没出息", "zh-Hant": "真他媽沒出息"}
+    ]
+  },
+  "0174": {
+    height: 900.0,
+    mask: "masks/0174.png",
+    original: "씨발 달려온 지난 날들 후회는 없다 그 공백만큼의 존나 좌절이 있을 뿐 왜 나를 이렇게 낳으셨어요",
+    lines: [
+      {"x": 27.62, "y": 182.5, "width": 403, "size": 26, "en": "Fuck, all those days I ran.", "ja": "くそ、ひた走ってきた日々", "zh-Hans": "操，一路拼命跑过来的那些日子", "zh-Hant": "幹，一路拚命跑過來的那些日子"},
+      {"x": 465.75, "y": 182.5, "width": 403, "size": 26, "en": "No regrets.", "ja": "後悔はない", "zh-Hans": "我不后悔", "zh-Hant": "我不後悔"},
+      {"x": 27.62, "y": 489.12, "width": 406, "size": 23, "en": "Just enough fucking frustration\nto fill the void.", "ja": "その空白を埋めるほどの挫折があるだけ", "zh-Hans": "空出来多少，就有他妈多少挫败感", "zh-Hant": "空出來多少，就有他媽多少挫敗感"},
+      {"x": 869.75, "y": 493.12, "width": 389, "size": 26, "align": "end", "en": "Why did you make me like this?", "ja": "なんでこんなふうに産んだんですか", "zh-Hans": "为什么把我生成这样？", "zh-Hant": "為什麼把我生成這樣？"}
+    ]
+  },
+  "0179": {
+    height: 900.0,
+    mask: "masks/0179.png",
+    original: "결국 넘어지고서야 여기 주저앉은 곳이 내 자리 맞구나 하며 느끼는 게 진짜 안정감",
+    lines: [
+      {"x": 27.62, "y": 190.0, "width": 403, "size": 26, "en": "Only once I finally fall", "ja": "とうとう転んで初めて", "zh-Hans": "直到最后跌倒了", "zh-Hant": "直到最後跌倒了"},
+      {"x": 465.75, "y": 190.0, "width": 403, "size": 26, "en": "and think, “I belong right here\nwhere I landed,”", "ja": "「へたり込んだここが居場所か」と", "zh-Hans": "才觉得：「原来我跌坐的地方\n就是我的位置。」", "zh-Hant": "才覺得：「原來我跌坐的地方\n就是我的位置。」"},
+      {"x": 27.62, "y": 500.62, "width": 403, "size": 26, "en": "do I feel it.", "ja": "そう思ったときに感じるのが", "zh-Hans": "那一刻感受到的", "zh-Hant": "那一刻感受到的"},
+      {"x": 465.75, "y": 500.62, "width": 221, "size": 26, "en": "Real stability.", "ja": "本当の安定感", "zh-Hans": "才是真正的安稳", "zh-Hant": "才是真正的安穩"}
+    ]
+  },
+  "0183": {
+    height: 900.0,
+    mask: "masks/0183.png",
+    original: "도망쳐도 괜찮아 숨어도 괜찮아 술래는 없어 친구들도 다 집에 갔어 니 인생",
+    lines: [
+      {"x": 27.0, "y": 178.33, "width": 403, "size": 26, "en": "You can run. You can hide.", "ja": "逃げてもいい。隠れてもいい。", "zh-Hans": "逃也行，躲起来也行。", "zh-Hant": "逃也行，躲起來也行。"},
+      {"x": 465.33, "y": 178.33, "width": 290, "size": 26, "en": "Nobody’s “it.”", "ja": "鬼はいないよ。", "zh-Hans": "没人当鬼。", "zh-Hant": "沒人當鬼。"},
+      {"x": 27.0, "y": 489.17, "width": 403, "size": 26, "en": "Your friends all went home.", "ja": "友達もみんな帰ったよ。", "zh-Hans": "朋友也都回家了。", "zh-Hant": "朋友也都回家了。"},
+      {"x": 465.33, "y": 489.17, "width": 403, "size": 26, "en": "Your life.", "ja": "お前の人生。", "zh-Hans": "你的人生。", "zh-Hant": "你的人生。"}
+    ]
+  },
+  "0185": {
+    height: 900.0,
+    mask: "masks/0185.png",
+    original: "부족한 열정은 열등감으로 채우면 된다 내면의 어둠을 믿어라 애초에 열정은 소수를 위한 것 적게 성취하고 많이 도망가라",
+    lines: [
+      {"x": 27.0, "y": 174.75, "width": 403, "size": 25, "en": "Low on passion? Top it up\nwith your inferiority complex.", "ja": "足りない情熱は劣等感で埋めればいい", "zh-Hans": "热情不够，就拿自卑来凑。", "zh-Hant": "熱情不夠，就拿自卑來湊。"},
+      {"x": 465.75, "y": 178.75, "width": 403, "size": 26, "en": "Trust the darkness inside you.", "ja": "内なる闇を信じろ", "zh-Hans": "相信你内心的阴暗。", "zh-Hant": "相信你內心的陰暗。"},
+      {"x": 27.0, "y": 489.38, "width": 403, "size": 25, "en": "Passion was always for the few.", "ja": "情熱なんて、もともと一握りの人のものだ", "zh-Hans": "热情本来就是少数人的东西。", "zh-Hant": "熱情本來就是少數人的東西。"},
+      {"x": 465.75, "y": 489.38, "width": 403, "size": 25, "en": "Achieve less. Run away more.", "ja": "成し遂げるのは少しでいい。もっと逃げろ", "zh-Hans": "少成就一点，多逃跑几次。", "zh-Hant": "少成就一點，多逃跑幾次。"}
+    ]
+  },
+  "0186": {
+    height: 900.0,
+    mask: "masks/0186.png",
+    original: "강 전망 바다 전망 하지만 난 고속도로 뷰가 좋다 각자 자기 목적지를 향해 열심히 달리는 수많은 차들과 그냥 구경만 하는 나",
+    lines: [
+      {"x": 27.0, "y": 175.0, "width": 403, "size": 26, "en": "River views, ocean views…", "ja": "川が見える、海が見える。けど", "zh-Hans": "河景、海景，可是", "zh-Hant": "河景、海景，可是"},
+      {"x": 465.75, "y": 175.0, "width": 403, "size": 26, "en": "I like a highway view.", "ja": "私は高速道路が見えるほうが好きだ", "zh-Hans": "我喜欢能看见高速公路的地方", "zh-Hant": "我喜歡能看見高速公路的地方"},
+      {"x": 27.0, "y": 483.25, "width": 403, "size": 25, "en": "All those cars, racing\nto their own destinations.", "ja": "それぞれの目的地へ\n一生懸命走るたくさんの車と", "zh-Hans": "那么多车，各自拼命\n驶向自己的目的地", "zh-Hant": "那麼多車，各自拚命\n駛向自己的目的地"},
+      {"x": 465.75, "y": 482.25, "width": 243, "size": 24, "en": "And me, just watching.", "ja": "ただ眺めているだけの私", "zh-Hans": "而我只是看着", "zh-Hant": "而我只是看著"}
+    ]
+  },
+  "0188": {
+    height: 900.0,
+    mask: "masks/0188.png",
+    original: "실패하면 좀 어때 그럼 뭐 어떻게 될 줄 알았는데 새끼야",
+    lines: [
+      {"x": 27.0, "y": 188.33, "width": 403, "size": 26, "en": "So what if you fail?", "ja": "失敗したっていいじゃん", "zh-Hans": "失败了又怎样？", "zh-Hant": "失敗了又怎樣？"},
+      {"x": 465.33, "y": 188.33, "width": 403, "size": 26, "en": "What’d you think would happen?", "ja": "じゃあどうなると思ってたんだよ", "zh-Hans": "不然你以为会怎样？", "zh-Hant": "不然你以為會怎樣？"},
+      {"x": 27.0, "y": 497.17, "width": 120, "size": 25, "en": "Asshole.", "ja": "クソ野郎。", "zh-Hans": "傻逼。", "zh-Hant": "混蛋。"}
+    ]
+  },
+  "0190": {
+    height: 900.0,
+    mask: "masks/0190.png",
+    original: "고기는 그냥 사서 구워먹기만 하면 되는데 인생 손질하느라 시간 다 버리네 먹을 건 좆도 없고 냄새나",
+    lines: [
+      {"x": 27.0, "y": 169.75, "width": 403, "size": 25, "en": "Meat, you just buy it,\ngrill it and eat it.", "ja": "肉は買って焼いて\n食べるだけなのに", "zh-Hans": "肉买回来，烤烤\n就能吃了。", "zh-Hant": "肉買回來，烤一烤\n就能吃了。"},
+      {"x": 465.75, "y": 169.75, "width": 403, "size": 24, "en": "I waste all my time trimming my life.", "ja": "人生の下ごしらえで時間を全部食う", "zh-Hans": "光是给人生剔筋去皮，就耗光了时间。", "zh-Hant": "光是替人生剔筋去皮，就耗光了時間。"},
+      {"x": 27.0, "y": 480.38, "width": 280, "size": 25, "en": "Fuck all on it to eat.", "ja": "食えるとこなんてねえ", "zh-Hans": "连口能吃的都他妈没有。", "zh-Hant": "連口能吃的都他媽沒有。"},
+      {"x": 465.75, "y": 479.38, "width": 118, "size": 24, "en": "It stinks.", "ja": "臭い。", "zh-Hans": "还臭。", "zh-Hant": "還臭。"}
+    ]
+  },
+  "0191": {
+    height: 900.0,
+    mask: "masks/0191.png",
+    original: "기댈 곳이 없다면 휘청거릴 때 걸리적거릴 것도 없어야지 난 친구가 거의 없다는 게 가끔 위안이 된다 날 지켜본 사람이 없다는 것 그래서 아는 척할 사람도 없다는 것",
+    lines: [
+      {"x": 27.62, "y": 179.38, "width": 403, "size": 24, "en": "Nothing to lean on? Then when I stumble,\nthere should be nothing to trip over either.", "ja": "支えがないなら、よろけたときに\n引っかかるものもないはずだろ", "zh-Hans": "既然没东西可依靠，踉跄的时候\n也该没东西绊脚才是。", "zh-Hant": "既然沒東西可依靠，踉蹌的時候\n也該沒東西絆腳才是。"},
+      {"x": 465.75, "y": 179.38, "width": 403, "size": 26, "en": "Sometimes it comforts me\nthat I hardly have any friends.", "ja": "友達がほとんどいないことに\nときどきほっとする", "zh-Hans": "我有时候会庆幸，\n自己几乎没朋友。", "zh-Hant": "我有時候會慶幸，\n自己幾乎沒朋友。"},
+      {"x": 27.62, "y": 490.0, "width": 403, "size": 26, "en": "No one was there to see me.", "ja": "私を見てきた人がいないこと。", "zh-Hans": "没人一路看着我走过来。", "zh-Hant": "沒人一路看著我走過來。"},
+      {"x": 465.75, "y": 490.0, "width": 403, "size": 24, "en": "So no one gets to act like they know me.", "ja": "だから知った顔をする人もいないこと。", "zh-Hans": "所以也没人能装作了解我。", "zh-Hant": "所以也沒人能裝作了解我。"}
+    ]
+  },
+  "0195": {
+    height: 900.0,
+    mask: "masks/0195.png",
+    original: "자존감이 낮은 사람은 상대의 호의에 내가 이런 걸 받을 가치가 있나 의심하느라고 자주 경계를 하는데요 맞아요 그럴 가치가 있었다면 이미 그런 호의에 익숙해서 의심 같은 걸 할 이유가 없겠죠? 와우 대단해요 자신의 낮은 자존감을 아주 잘 이용하고 있습니다",
+    lines: [
+      {"x": 27.0, "y": 180.0, "width": 403, "size": 25, "en": "People with low self-esteem\noften get wary of kindness.\n“Do I really deserve this?”", "ja": "自己肯定感が低い人は、\n「こんな親切を受ける価値があるのか」\nと疑って、よく身構えます。", "zh-Hans": "自尊心低的人常常对别人的善意\n心生戒备，忍不住怀疑：\n「我配得上吗？」", "zh-Hant": "自尊心低的人常常對別人的善意\n心生戒備，忍不住懷疑：\n「我配得上嗎？」"},
+      {"x": 465.75, "y": 180.0, "width": 403, "size": 24, "en": "Right. If I deserved it,\nI’d be used to it by now.\nWhy would I ever doubt it?", "ja": "そうですよ。価値があるなら\nもう親切にも慣れていて、\n疑う理由なんかないでしょ？", "zh-Hans": "对啊。我要是配得上，\n早就习惯别人对我好了，\n还有什么可怀疑的？", "zh-Hant": "對啊。我要是配得上，\n早就習慣別人對我好了，\n還有什麼好懷疑的？"},
+      {"x": 27.0, "y": 491.25, "width": 403, "size": 24, "en": "Wow. You really know how to put\nyour low self-esteem to work.", "ja": "いやあ、お見事。その低い自己肯定感を\n実にうまく活用していますね。", "zh-Hans": "哇，厉害。你还真懂得\n怎么利用自己的低自尊。", "zh-Hant": "哇，厲害。你還真懂得\n怎麼運用自己的低自尊。"}
+    ]
+  },
+  "0205": {
+    height: 900.0,
+    mask: "masks/0205.png",
+    original: "아직, 불행하지 않습니다 훽 훽",
+    lines: [
+      {"x": 27.0, "y": 182.75, "width": 403, "size": 31, "en": "I’m not unhappy. Yet.", "ja": "まだ、不幸ではありません。", "zh-Hans": "我还没有不幸。", "zh-Hant": "我還沒有不幸。"},
+      {"x": 777.75, "y": 288.75, "width": 83, "size": 23, "weight": 700, "en": "FWIP", "ja": "バッ", "zh-Hans": "唰", "zh-Hant": "唰"},
+      {"x": 795.75, "y": 582.38, "width": 80, "size": 23, "weight": 700, "en": "FWIP", "ja": "バッ", "zh-Hans": "唰", "zh-Hant": "唰"}
+    ]
+  },
+  "0210": {
+    height: 900.0,
+    mask: "masks/0210.png",
+    original: "포기하고 열심히 살자 아무 기대하지 말고 열심히 흘러가자 아삭",
+    lines: [
+      {"x": 27.0, "y": 175.75, "width": 403, "size": 28, "en": "Let’s give up and do our best.", "ja": "諦めて、一生懸命生きよう", "zh-Hans": "放弃吧，然后努力活着。", "zh-Hant": "放棄吧，然後努力活著。"},
+      {"x": 465.75, "y": 175.75, "width": 403, "size": 28, "en": "Expect nothing.", "ja": "何も期待しないで", "zh-Hans": "什么也别期待。", "zh-Hant": "什麼也別期待。"},
+      {"x": 27.0, "y": 486.38, "width": 403, "size": 28, "en": "Go with the flow. Give it our all.", "ja": "一生懸命、流されよう", "zh-Hans": "努力随波逐流吧。", "zh-Hant": "努力隨波逐流吧。"},
+      {"x": 659.75, "y": 607.38, "width": 64, "size": 21, "en": "crunch", "ja": "サクッ", "zh-Hans": "咔嚓", "zh-Hant": "喀嚓"}
+    ]
+  },
+  "0211": {
+    height: 691.875,
+    mask: "masks/0211.png",
+    original: "후후 지금의 이 시련도 곧 지나가고 결국엔 추억이 되겠지... 언젠간 지금이 그리워질 날도 올거야ㅎㅎ 오지 않았다.",
+    lines: [
+      {"x": 27.0, "y": 70.0, "width": 403, "size": 25, "en": "Heh. This too shall pass.\nOne day it’ll be just a memory…", "ja": "ふふ、この試練もじきに過ぎて\n思い出になるんだろうな…", "zh-Hans": "呵呵，这道难关很快就会过去，\n最后也会变成回忆吧……", "zh-Hant": "呵呵，這道難關很快就會過去，\n最後也會變成回憶吧……"},
+      {"x": 465.75, "y": 70.0, "width": 403, "size": 25, "en": "Someday I’ll even miss this. Hehe.", "ja": "いつか今が恋しくなる日も\n来るよね。ふふ", "zh-Hans": "总有一天我还会怀念现在的，嘿嘿。", "zh-Hant": "總有一天我還會懷念現在的，嘿嘿。"},
+      {"x": 465.75, "y": 380.62, "width": 403, "size": 26, "en": "That day never came.", "ja": "来なかった。", "zh-Hans": "那天没来。", "zh-Hant": "那天沒來。"}
+    ]
+  },
+  "0212": {
+    height: 900.0,
+    mask: "masks/0212.png",
+    original: "아무도 들어주지 않는 앓는 소리는 곧 줄어들고 그냥 걸어가 아무도 봐주지 않는 꼿꼿함으로",
+    lines: [
+      {"x": 27.62, "y": 175.62, "width": 403, "size": 25, "en": "Groans no one listens to\nsoon grow quieter.", "ja": "誰も聞いてくれないうめき声は\nじきに減っていく", "zh-Hans": "呻吟声没人听，\n渐渐也就少了。", "zh-Hant": "呻吟聲沒人聽，\n漸漸也就少了。"},
+      {"x": 27.62, "y": 488.25, "width": 403, "size": 27, "en": "Just keep walking.", "ja": "ただ歩いていく", "zh-Hans": "就这么走下去", "zh-Hant": "就這麼走下去"},
+      {"x": 465.75, "y": 486.25, "width": 403, "size": 26, "en": "With a straight back no one sees.", "ja": "誰も見てないのに、背筋を伸ばして", "zh-Hans": "挺直腰板，也没人看。", "zh-Hant": "挺直腰桿，也沒人看。"}
+    ]
+  },
+  "0217": {
+    height: 692.5,
+    mask: "masks/0217.png",
+    original: "존나 불안하다 이유 없음 아니 있긴 한데 실체화되면 진짜 불안해지니까 그냥 없는 걸로 합시다 불안하다 이유 없음",
+    lines: [
+      {"x": 27.62, "y": 79.5, "width": 403, "size": 31, "en": "So fucking anxious.", "ja": "クソ不安だ", "zh-Hans": "我他妈焦虑死了", "zh-Hant": "我他媽焦慮死了"},
+      {"x": 465.75, "y": 79.5, "width": 403, "size": 30, "en": "No reason.", "ja": "理由はない", "zh-Hans": "没理由", "zh-Hant": "沒理由"},
+      {"x": 27.62, "y": 383.12, "width": 403, "size": 26, "en": "Well, there is one. But if it becomes\nreal, then I’ll REALLY be anxious.", "ja": "いや、あるにはあるけど、\n現実になったら本当に不安になるから", "zh-Hans": "不，也不是没有。可要是成了真，\n我就真要焦虑了。", "zh-Hant": "不，也不是沒有。可要是成了真，\n我就真的要焦慮了。"},
+      {"x": 873.75, "y": 388.12, "width": 403, "size": 27, "align": "end", "en": "So let’s say there isn’t one.", "ja": "ないってことにしよう", "zh-Hans": "就当没有吧", "zh-Hant": "就當沒有吧"},
+      {"x": 668.75, "y": 522.12, "width": 417, "size": 99, "align": "middle", "weight": 700, "en": "ANXIOUS", "ja": "不安だ", "zh-Hans": "焦虑", "zh-Hant": "焦慮"},
+      {"x": 668.75, "y": 628.12, "width": 417, "size": 91, "align": "middle", "weight": 700, "en": "NO REASON", "ja": "理由なし", "zh-Hans": "没理由", "zh-Hant": "沒理由"}
+    ]
+  },
+  "0291": {
+    height: 900.0,
+    mask: "masks/0291.png",
+    original: "항상 더 나은 사람이 되세요 사람들은 항상 더 너를 싫어하기 때문에 — 늘 쫓기며 사세요 잠들 때까지 불안에 시달리세요",
+    lines: [
+      {"x": 27.0, "y": 174.25, "width": 403, "size": 28, "en": "Always be a better person.", "ja": "いつも、もっといい人になりましょう", "zh-Hans": "请不断成为更好的人。", "zh-Hant": "請不斷成為更好的人。"},
+      {"x": 465.75, "y": 175.25, "width": 403, "size": 27, "en": "People keep hating you\nmore and more, after all—", "ja": "だってみんな、あなたを\nますます嫌いになるから——", "zh-Hans": "毕竟别人总会\n越来越讨厌你——", "zh-Hant": "畢竟別人總會\n越來越討厭你——"},
+      {"x": 27.0, "y": 486.5, "width": 403, "size": 28, "en": "Live like you’re being chased.", "ja": "ずっと追われて生きてください", "zh-Hans": "请一直过着被追赶的生活。", "zh-Hant": "請一直過著被追趕的生活。"},
+      {"x": 465.75, "y": 484.5, "width": 403, "size": 26, "en": "Let anxiety hound you till you fall asleep.", "ja": "眠るまで不安に苛まれてください", "zh-Hans": "让焦虑折磨你，直到睡着。", "zh-Hant": "讓焦慮折磨你，直到睡著。"}
+    ]
+  },
+  "0294": {
+    height: 900.0,
+    mask: "masks/0294.png",
+    original: "나를 바깥 세상으로부터 고립시키고 다시 나에게서 도망치기",
+    lines: [
+      {"x": 27.0, "y": 183.88, "width": 403, "size": 28, "en": "I shut myself", "ja": "自分を", "zh-Hans": "把自己", "zh-Hant": "把自己"},
+      {"x": 465.75, "y": 181.88, "width": 403, "size": 26, "en": "away from the outside world,", "ja": "外の世界から切り離して", "zh-Hans": "跟外面的世界隔开，", "zh-Hant": "和外面的世界隔開，"},
+      {"x": 465.75, "y": 492.5, "width": 403, "size": 26, "en": "then run away from myself.", "ja": "また自分から逃げる", "zh-Hans": "然后再逃离自己。", "zh-Hant": "然後再逃離自己。"}
+    ]
+  },
+  "0310": {
+    height: 900.0,
+    mask: "masks/0310.png",
+    original: "내 인생이 너무 익숙해져서 이제 손 떼고 운전하는 수준에 이르렀다",
+    lines: [
+      {"x": 27.62, "y": 178.88, "width": 403, "size": 26, "en": "I know my life so well by now,", "ja": "自分の人生にすっかり慣れて", "zh-Hans": "我对自己的人生太熟悉了，", "zh-Hant": "我對自己的人生太熟悉了，"},
+      {"x": 465.75, "y": 177.88, "width": 403, "size": 26, "en": "I can drive it with my hands\noff the wheel.", "ja": "とうとうハンドルから手を離して\n運転できるようになった", "zh-Hans": "现在双手离开方向盘\n也能开了。", "zh-Hant": "現在雙手離開方向盤\n也能開了。"}
+    ]
+  },
+  "0312": {
+    height: 900.0,
+    mask: "masks/0312.png",
+    original: "네 인생을 살아라 깝치지 말고 스스로 처리해라 아무데나 버리지 말고",
+    lines: [
+      {"x": 27.0, "y": 181.75, "width": 403, "size": 27, "en": "Live your own life.", "ja": "自分の人生を生きろ", "zh-Hans": "过你自己的人生。", "zh-Hant": "過你自己的人生。"},
+      {"x": 465.75, "y": 181.75, "width": 403, "size": 27, "en": "Quit acting hot shit.", "ja": "調子に乗るな", "zh-Hans": "少在那儿嘚瑟。", "zh-Hant": "少在那裡囂張。"},
+      {"x": 27.0, "y": 492.38, "width": 403, "size": 27, "en": "Clean it up yourself.", "ja": "自分で始末しろ", "zh-Hans": "自己收拾干净。", "zh-Hant": "自己收拾乾淨。"},
+      {"x": 465.75, "y": 491.38, "width": 403, "size": 26, "en": "Don’t just dump it anywhere.", "ja": "そこらに捨てるな", "zh-Hans": "别到处乱扔。", "zh-Hant": "別到處亂丟。"}
+    ]
   }
 });
