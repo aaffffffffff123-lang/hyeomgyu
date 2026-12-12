@@ -20,6 +20,7 @@ select{padding:6px;min-height:40px;max-width:48vw;cursor:pointer}
 main{margin:auto 0;display:grid;justify-items:center;padding:7px 9px 13px 5px}
 #page{display:block;width:min(100%, max(320px, calc((100svh - 160px) * var(--ratio,1))));max-width:960px;height:auto;background:white;border:2px solid var(--ink);box-shadow:5px 5px var(--ink)}
 #lettering{font-family:Arial,"Helvetica Neue",sans-serif;fill:#090909;font-kerning:normal}
+#lettering.masked-edition text{paint-order:stroke fill;stroke:#fff;stroke-width:2.2;stroke-linejoin:round}
 #lettering:lang(ja){font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans CJK JP",sans-serif}
 #lettering:lang(zh-Hans){font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
 #lettering:lang(zh-Hant){font-family:"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
@@ -29,6 +30,7 @@ footer{justify-content:center;padding-bottom:max(14px,env(safe-area-inset-bottom
 #position{font-weight:650;font-variant-numeric:tabular-nums;min-width:48px;text-align:center}
 </style>
 <script src="comics.js" defer></script>
+<script src="editions.js" defer></script>
 <script src="reader.js" defer></script>
 </head>
 <body>

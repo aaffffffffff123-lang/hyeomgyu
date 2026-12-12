@@ -57,7 +57,8 @@ function render() {
   const lang = initialLanguage();
   const requested = location.hash.slice(1);
   const id = Object.hasOwn(comicPages, requested) ? requested : pageIds[0];
-  const {height, masks, lines} = comicPages[id];
+  const edition = comicPages[id];
+  const {height, lines} = edition;
   const [name, previous, next, choose] = labels[lang];
   const index = pageIds.indexOf(id);
   document.documentElement.lang = language.value = lang;
@@ -66,7 +67,7 @@ function render() {
   document.getElementById('archive').href = '../#' + id;
   document.getElementById('archiveLabel').textContent = name;
   document.getElementById('comicTitle').textContent = document.title;
-  document.getElementById('comicScript').textContent = lang === 'ko' ? originals[id] : lines.map(line => line[lang]).join(' ');
+  document.getElementById('comicScript').textContent = lang === 'ko' ? (edition.original || originals[id]) : lines.map(line => line[lang]).join(' ');
   document.getElementById('position').textContent = (index + 1) + ' / ' + pageIds.length;
   const before = document.getElementById('prev');
   const after = document.getElementById('next');
@@ -81,15 +82,30 @@ function render() {
   original.setAttribute('height', height);
   original.setAttribute('href', '../img/' + id + '.png');
   lettering.replaceChildren();
+  lettering.style.visibility = '';
+  lettering.classList.toggle('masked-edition', Boolean(edition.mask));
   if (lang === 'ko') return;
-  lettering.append(svgElement('path', {d:masks.join(' '), fill:'#fff'}));
+  if (edition.mask) {
+    lettering.style.visibility = 'hidden';
+    const mask = svgElement('image', {x:0, y:0, width:900, height});
+    mask.addEventListener('load', () => {
+      if (lettering.contains(mask)) lettering.style.visibility = '';
+    }, {once:true});
+    lettering.append(mask);
+    mask.setAttribute('href', edition.mask);
+  } else {
+    lettering.append(svgElement('path', {d:edition.masks.join(' '), fill:'#fff'}));
+  }
   for (const line of lines) {
-    const text = svgElement('text', {x:line.x, y:line.y, 'font-size':line.size,
-      'font-weight':line.weight || 400, 'text-anchor':line.align || 'start',
-      'lengthAdjust':'spacingAndGlyphs', 'data-max-width':line.width});
-    if (line.angle) text.setAttribute('transform', 'rotate(' + line.angle + ' ' + line.x + ' ' + line.y + ')');
-    text.textContent = line[lang];
-    lettering.append(text);
+    line[lang].split('\n').forEach((part, index) => {
+      const y = line.y + index * line.size * 1.18;
+      const text = svgElement('text', {x:line.x, y, 'font-size':line.size,
+        'font-weight':line.weight || 400, 'text-anchor':line.align || 'start',
+        lengthAdjust:'spacingAndGlyphs', 'data-max-width':line.width});
+      if (line.angle) text.setAttribute('transform', 'rotate(' + line.angle + ' ' + line.x + ' ' + line.y + ')');
+      text.textContent = part;
+      lettering.append(text);
+    });
   }
   fitLines();
 }
