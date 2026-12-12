@@ -371,11 +371,13 @@ async function load(){
   const rows=parseCSV(await r.text());
   const h=rows[0].map(s=>s.trim());
   const ix={id:h.indexOf('id'),hidden:h.indexOf('hidden'),kw:h.indexOf('keywords'),text:h.indexOf('text'),ep:h.indexOf('episode'),pg:h.indexOf('page')};
+  const statusIndex=h.indexOf('review_status'), noteIndex=h.indexOf('review_note');
   const pages=[];
   for(const row of rows.slice(1)){
     const id=(row[ix.id]||'').trim(); if(!id) continue;
     if(ix.hidden>=0 && (row[ix.hidden]||'').trim()) continue;
-    pages.push({id,kws:(row[ix.kw]||'').split(/[\s,]+/).filter(Boolean),text:row[ix.text]||'',ep:ix.ep>=0?(row[ix.ep]||'').trim():'',pg:ix.pg>=0?parseInt(row[ix.pg]||'0',10)||0:0});
+    const reviewed=noteIndex>=0 && (row[statusIndex]||'').trim()==='done' && !(row[noteIndex]||'').trim();
+    pages.push({id,reviewed,kws:(row[ix.kw]||'').split(/[\s,]+/).filter(Boolean),text:row[ix.text]||'',ep:ix.ep>=0?(row[ix.ep]||'').trim():'',pg:ix.pg>=0?parseInt(row[ix.pg]||'0',10)||0:0});
   }
   // 여러 장짜리 만화: episode 칸이 같은 줄들을 한 편으로 묶는다 (episode 값 = 첫 장 번호)
   const groups=new Map();
@@ -384,7 +386,7 @@ async function load(){
     ps.sort((a,b)=>(a.pg-b.pg)||(a.id<b.id?-1:1));
     const first=byIdPage(ps,key);
     const kws=[...new Set(ps.flatMap(p=>p.kws))];
-    const c={id:first.id,pages:ps.map(p=>p.id),kw:new Set(kws),kwn:kws.map(norm),norm:ps.map(p=>norm(p.text)).join('|')+'|'+kws.map(norm).join('|')};
+    const c={id:first.id,pages:ps.map(p=>p.id),reviewed:ps.every(p=>p.reviewed),kw:new Set(kws),kwn:kws.map(norm),norm:ps.map(p=>norm(p.text)).join('|')+'|'+kws.map(norm).join('|')};
     if(byId.has(c.id)) continue;
     comics.push(c);byId.set(c.id,c);
     for(const p of ps) pageOf.set(p.id,c);
@@ -399,13 +401,14 @@ function seeded(seed){let a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;let
 function shuffle(arr,r){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 let nextPick=null, discovery=[];
 function readable(c){
-  return ArchiveLanguage.current==='ko'||c.pages.every(id=>ComicLettering.has(id,ArchiveLanguage.current));
+  return ArchiveLanguage.current==='ko'||(c.reviewed && c.pages.every(id=>ComicLettering.has(id,ArchiveLanguage.current)));
 }
 function refreshDiscovery(){
   discovery=comics.filter(readable);
   nextPick=null;
 }
 function pickRandom(exclude){
+  if(!discovery.length) return {c:comics[Math.floor(Math.random()*comics.length)],allDone:false};
   let pool=discovery.filter(c=>!seen.has(c.id)&&c.id!==exclude);
   let allDone=false;
   if(!pool.length){allDone=true;pool=discovery.filter(c=>c.id!==exclude);}
@@ -619,7 +622,7 @@ function search(q){
   const terms=q.trim().split(/\s+/).map(norm).filter(Boolean);
   const kwHit=[],txtHit=[];
   for(const c of comics){
-    const translated=ArchiveLanguage.current==='ko'?'':c.pages.map(id=>norm(ComicLettering.transcript(id,ArchiveLanguage.current))).join('|');
+    const translated=ArchiveLanguage.current==='ko'||!readable(c)?'':c.pages.map(id=>norm(ComicLettering.transcript(id,ArchiveLanguage.current))).join('|');
     if(terms.every(t=>c.norm.includes(t)||translated.includes(t))) (terms.some(t=>c.kwn.some(k=>k.includes(t)))?kwHit:txtHit).push(c.id);
   }
   return kwHit.concat(txtHit);

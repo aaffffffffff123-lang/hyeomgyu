@@ -541,5 +541,267 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 492.38, "width": 403, "size": 27, "en": "Clean it up yourself.", "ja": "自分で始末しろ", "zh-Hans": "自己收拾干净。", "zh-Hant": "自己收拾乾淨。"},
       {"x": 465.75, "y": 491.38, "width": 403, "size": 26, "en": "Don’t just dump it anywhere.", "ja": "そこらに捨てるな", "zh-Hans": "别到处乱扔。", "zh-Hant": "別到處亂丟。"}
     ]
+  },
+  "0216": {
+    height: 724.375,
+    mask: "masks/0216.png",
+    original: "멀리 보자 멀리 보면 난 이미 죽어서 없으니까 어차피 의미 없으니까 내 앞에 떨어진 부스러기나 줍자",
+    lines: [
+      {"x": 27.62, "y": 96.25, "width": 403, "size": 26, "en": "Take the long view.", "ja": "遠くを見よう", "zh-Hans": "眼光放长远点", "zh-Hant": "眼光放長遠點"},
+      {"x": 465.75, "y": 96.25, "width": 403, "size": 24, "en": "Far enough ahead, I’m already\ndead and gone.", "ja": "ずっと先を見れば、\n私はとっくに死んで、この世にいないから", "zh-Hans": "看得够远，我早就死了，\n人都没了。", "zh-Hant": "看得夠遠，我早就死了，\n人都沒了。"},
+      {"x": 27.62, "y": 406.88, "width": 403, "size": 26, "en": "It’s all meaningless anyway.\nMight as well pick up these crumbs.", "ja": "どうせ意味はないし、目の前に落ちた\nパンくずでも拾おう", "zh-Hans": "反正也没什么意义，\n还是捡捡掉在眼前的碎屑吧。", "zh-Hant": "反正也沒什麼意義，\n還是撿撿掉在眼前的碎屑吧。"}
+    ]
+  },
+  "0220": {
+    height: 900.0,
+    mask: "masks/0220.png",
+    original: "검사 결과 자존감이 많이 낮은 것으로 나왔습니다",
+    lines: [
+      {"x": 27.0, "y": 189.17, "width": 403, "size": 26, "en": "Your test results show that your\nself-esteem is very low.", "ja": "検査の結果、自己肯定感が\nかなり低いことがわかりました。", "zh-Hans": "检查结果显示，\n您的自尊水平很低。", "zh-Hant": "檢查結果顯示，\n您的自尊程度很低。"}
+    ]
+  },
+  "0225": {
+    height: 900.0,
+    mask: "masks/0225.png",
+    original: "머릿속에서 모든 게 뒤섞인 가운데 각자의 인력으로 뭉쳐 하나의 형태를 지니게 된 생각들도 존재의 고통을 가지고 있을까 우리가 어쩔 수 없이 새끼를 쳐 고통을 증식시키는 것처럼 그것들도 울면서 다른 머릿속에 새끼를 치고",
+    lines: [
+      {"x": 27.0, "y": 186.25, "width": 403, "size": 24, "en": "Everything in my head gets jumbled up.", "ja": "頭の中ですべてが混ざり合う中で", "zh-Hans": "脑子里的一切混作一团。", "zh-Hant": "腦子裡的一切混成一團。"},
+      {"x": 465.75, "y": 181.25, "width": 403, "size": 24, "en": "When thoughts pull together\nunder their own gravity and take shape,\ndoes it hurt them to exist, too?", "ja": "それぞれの引力で集まり、\nひとつの形になった考えにも、\n存在する苦しみがあるのかな", "zh-Hans": "那些靠各自的引力聚在一起、\n有了形状的念头，也会为\n自己的存在而痛苦吗？", "zh-Hant": "那些靠各自的引力聚在一起、\n有了形狀的念頭，也會為\n自己的存在而痛苦嗎？"},
+      {"x": 27.0, "y": 496.88, "width": 403, "size": 24, "en": "Like us, who can’t help breeding\nand multiplying the pain,", "ja": "私たちがどうしようもなく子を産んで\n苦しみを増やすように", "zh-Hans": "就像我们忍不住繁衍，\n让痛苦也跟着繁衍，", "zh-Hant": "就像我們忍不住繁衍，\n讓痛苦也跟著繁衍，"},
+      {"x": 465.75, "y": 496.88, "width": 403, "size": 24, "en": "they breed in other heads,\ncrying all the while.", "ja": "そいつらも泣きながら\nほかの頭の中で子を産んで", "zh-Hans": "它们也一边哭，\n一边在别人的脑子里繁殖。", "zh-Hant": "它們也一邊哭，\n一邊在別人的腦子裡繁殖。"}
+    ]
+  },
+  "0237": {
+    height: 900.0,
+    mask: "masks/0237.png",
+    original: "너 지금 니가 뭔가 하고 있다고 생각하는 거야?",
+    lines: [
+      {"x": 27.62, "y": 189.88, "width": 403, "size": 31, "en": "Do you think", "ja": "お前、今", "zh-Hans": "你现在", "zh-Hant": "你現在"},
+      {"x": 465.75, "y": 189.88, "width": 403, "size": 31, "en": "you’re actually", "ja": "何か", "zh-Hans": "真觉得", "zh-Hant": "真覺得"},
+      {"x": 27.62, "y": 496.5, "width": 403, "size": 29, "en": "doing something right now?", "ja": "やってるつもりなの？", "zh-Hans": "自己在干什么正事吗？", "zh-Hant": "自己在做什麼正事嗎？"}
+    ]
+  },
+  "0239": {
+    height: 900.0,
+    mask: "masks/0239.png",
+    original: "지금 내가 가는 길에 회의감이 들 때면 눈을 감고 내가 왜 이 길을 선택했었는지를 처음 이 길로 들어섰던 그때의 꿈 많고 순수했던 나를 떠올려봐 그리고 존나 패 이 씹새끼",
+    lines: [
+      {"x": 27.62, "y": 172.5, "width": 403, "size": 26, "en": "When you doubt the path you’re on,", "ja": "今歩いてる道に疑問を感じたら", "zh-Hans": "当你开始怀疑自己走的这条路，", "zh-Hant": "當你開始懷疑自己走的這條路，"},
+      {"x": 465.75, "y": 172.5, "width": 403, "size": 25, "en": "close your eyes. Remember\nwhy you chose it.", "ja": "目を閉じて、どうして\nこの道を選んだのか思い出して", "zh-Hans": "闭上眼，想想当初\n为什么选了这条路。", "zh-Hant": "閉上眼，想想當初\n為什麼選了這條路。"},
+      {"x": 27.62, "y": 483.12, "width": 403, "size": 26, "en": "Picture yourself starting out,\nso innocent, so full of dreams.", "ja": "初めてこの道に踏み出した頃の、\n夢いっぱいで純粋だった自分を思い出して", "zh-Hans": "再想想刚走上这条路时的自己，\n多么天真，满怀梦想。", "zh-Hant": "再想想剛走上這條路時的自己，\n多麼天真，滿懷夢想。"},
+      {"x": 465.75, "y": 483.12, "width": 403, "size": 26, "en": "Then beat the shit out of that fucker.", "ja": "そのクソ野郎をボコボコにしろ。", "zh-Hans": "然后往死里揍那个狗东西。", "zh-Hant": "然後狠狠痛揍那個王八蛋。"}
+    ]
+  },
+  "0242": {
+    height: 900.0,
+    mask: "masks/0242.png",
+    original: "행복은 내부에서 시작된대 언제?",
+    lines: [
+      {"x": 27.62, "y": 171.25, "width": 403, "size": 26, "en": "They say happiness starts within.", "ja": "幸せは内側から始まるんだって。", "zh-Hans": "听说幸福从内心开始。", "zh-Hant": "聽說幸福從內心開始。"},
+      {"x": 270.62, "y": 417.25, "width": 84, "size": 20, "align": "middle", "en": "When?", "ja": "いつ？", "zh-Hans": "什么时候？", "zh-Hant": "什麼時候？"}
+    ]
+  },
+  "0247": {
+    height: 736.25,
+    mask: "masks/0247.png",
+    original: "니가 정말 원치 않는다면 이걸 하지 않아도 돼 그치만 다른 선택지가 없잖아 그래 이제 알겠니?",
+    lines: [
+      {"x": 436.62, "y": 86.62, "width": 398, "size": 26, "align": "end", "en": "If you really don’t want to,\nyou don’t have to do this.", "ja": "本当に嫌なら、\nやらなくてもいいんだよ。", "zh-Hans": "你要是真不想做，\n就可以不做。", "zh-Hant": "你要是真的不想做，\n就可以不做。"},
+      {"x": 465.75, "y": 85.62, "width": 403, "size": 26, "en": "But I don’t have another choice.", "ja": "でも、ほかに選択肢がないじゃん。", "zh-Hans": "可我没有别的选择啊。", "zh-Hant": "可是我沒有別的選擇啊。"},
+      {"x": 435.62, "y": 399.25, "width": 220, "size": 29, "align": "end", "en": "Right.", "ja": "そう。", "zh-Hans": "对。", "zh-Hant": "對。"},
+      {"x": 874.75, "y": 398.25, "width": 318, "size": 28, "align": "end", "en": "Get it now?", "ja": "もうわかった？", "zh-Hans": "现在懂了？", "zh-Hant": "現在懂了？"}
+    ]
+  },
+  "0249": {
+    height: 900.0,
+    mask: "masks/0249.png",
+    original: "곧 볼 텐데 가끔 영영 보지 못할 거 같은 기분에 울고 싶어진다 나 혼자 여기 버려진 기분 내가 원래 살아야 되는 곳에 언제 벗어났던 적도 없는 것처럼",
+    lines: [
+      {"x": 27.0, "y": 175.62, "width": 403, "size": 26, "en": "I’ll see you soon, but sometimes\nI could cry, as if I never will again.", "ja": "もうすぐ会えるのに、時々もう二度と\n会えない気がして泣きたくなる。", "zh-Hans": "明明很快就会再见，有时却觉得\n再也见不到了，想哭。", "zh-Hant": "明明很快就會再見，有時卻覺得\n再也見不到了，好想哭。"},
+      {"x": 465.75, "y": 175.62, "width": 403, "size": 26, "en": "Feels like I’ve been left here alone.", "ja": "ここに一人だけ置いていかれた気分。", "zh-Hans": "像是只把我一个人丢在了这里。", "zh-Hant": "像是只把我一個人丟在了這裡。"},
+      {"x": 27.0, "y": 486.25, "width": 403, "size": 26, "en": "In the place I was always meant to live.", "ja": "もともと私が生きるはずだった場所に。", "zh-Hans": "丢在我本来就该生活的地方。", "zh-Hant": "丟在我本來就該生活的地方。"},
+      {"x": 465.75, "y": 486.25, "width": 403, "size": 26, "en": "As if I’d never once gotten out.", "ja": "一度も抜け出せずにいたみたいに。", "zh-Hans": "好像我从来就没离开过。", "zh-Hant": "好像我從來就沒離開過。"}
+    ]
+  },
+  "0252": {
+    height: 900.0,
+    mask: "masks/0252.png",
+    original: "삶이 지치고 힘들어 고통스러울 때면 몇 년 뒤의 나를 상상해봐 현재를 이겨내고 결국 고통에 익숙해져 꾸역꾸역 걸어가고 있을",
+    lines: [
+      {"x": 27.0, "y": 173.75, "width": 403, "size": 26, "en": "When life wears you down\nand everything hurts,", "ja": "生きるのに疲れて、\nしんどくて苦しい時は", "zh-Hans": "活得又累又苦、\n浑身都疼的时候，", "zh-Hant": "活得又累又苦、\n渾身都痛的時候，"},
+      {"x": 465.75, "y": 173.75, "width": 403, "size": 26, "en": "picture yourself a few years from now.", "ja": "何年か先の自分を想像してみて。", "zh-Hans": "想想几年后的自己。", "zh-Hant": "想想幾年後的自己。"},
+      {"x": 27.0, "y": 485.0, "width": 403, "size": 26, "en": "You’ll have made it through today,", "ja": "今を乗り越えて、", "zh-Hans": "熬过了眼下这一关，", "zh-Hant": "熬過了眼下這一關，"},
+      {"x": 465.75, "y": 485.0, "width": 403, "size": 26, "en": "and finally gotten used to the pain,\nstill dragging yourself along.", "ja": "とうとう苦しみに慣れて、\nどうにかこうにか歩き続けてる自分を。", "zh-Hans": "终于习惯了痛苦，\n还在硬撑着往前走。", "zh-Hant": "終於習慣了痛苦，\n還在硬撐著往前走。"}
+    ]
+  },
+  "0253": {
+    height: 900.0,
+    mask: "masks/0253.png",
+    original: "수챗구멍으로 빠져나가려는 것들 조각조각 나간 게 뭐든 여기에 남겨진 나",
+    lines: [
+      {"x": 27.0, "y": 184.17, "width": 403, "size": 26, "en": "Things trying to slip down the drain.", "ja": "排水口から流れ出そうとするものたち。", "zh-Hans": "那些想从下水口溜走的东西。", "zh-Hant": "那些想從排水口溜走的東西。"},
+      {"x": 465.33, "y": 184.17, "width": 403, "size": 26, "en": "Piece by piece.", "ja": "ひとかけらずつ。", "zh-Hans": "一片一片。", "zh-Hant": "一片一片。"},
+      {"x": 465.33, "y": 492.0, "width": 403, "size": 25, "en": "Whatever went down, I’m still here.", "ja": "何が流れても、ここに残された私。", "zh-Hans": "不管流走了什么，我被留在了这里。", "zh-Hant": "不管流走了什麼，我被留在了這裡。"}
+    ]
+  },
+  "0257": {
+    height: 900.0,
+    mask: "masks/0257.png",
+    original: "눈 가리고 아웅하기 언 발에 오줌 누기 아랫돌 빼서 윗돌 괴기 스스로를 사랑하기",
+    lines: [
+      {"x": 27.0, "y": 189.17, "width": 403, "size": 26, "en": "Cover your eyes and go “meow.”", "ja": "目を覆って「にゃあ」と鳴く。", "zh-Hans": "蒙住眼睛学猫叫。", "zh-Hant": "蒙住眼睛學貓叫。"},
+      {"x": 465.33, "y": 189.17, "width": 403, "size": 26, "en": "Pee on your frozen foot.", "ja": "凍えた足におしっこをかける。", "zh-Hans": "往冻僵的脚上撒尿。", "zh-Hant": "往凍僵的腳上撒尿。"},
+      {"x": 27.0, "y": 500.0, "width": 403, "size": 25, "en": "Take the bottom stone to prop up the top.", "ja": "下の石を抜いて、上の石の支えにする。", "zh-Hans": "抽走底下的石头，垫在上头。", "zh-Hant": "抽走底下的石頭，墊在上頭。"},
+      {"x": 465.33, "y": 500.0, "width": 403, "size": 26, "en": "Love yourself.", "ja": "自分を愛する。", "zh-Hans": "爱自己。", "zh-Hant": "愛自己。"}
+    ]
+  },
+  "0258": {
+    height: 900.0,
+    mask: "masks/0258.png",
+    original: "지나고보면 모두 추억이 됩니다 후... 그래도 그때... 구라치지 마 씨발아!! 그래서 추억은 다 가짜",
+    lines: [
+      {"x": 27.62, "y": 181.25, "width": 403, "size": 27, "en": "Someday these will all be memories.", "ja": "過ぎればすべて思い出になります。", "zh-Hans": "等一切过去，都会成为回忆。", "zh-Hant": "等一切過去，都會成為回憶。"},
+      {"x": 465.75, "y": 181.25, "width": 403, "size": 27, "en": "Sigh… Still, back then…", "ja": "はぁ…でも、あの頃は…", "zh-Hans": "唉……不过，那时候……", "zh-Hant": "唉……不過，那時候……"},
+      {"x": 27.62, "y": 491.88, "width": 403, "size": 28, "en": "Quit lying, you fucker!!", "ja": "嘘ついてんじゃねえ、クソ野郎！！", "zh-Hans": "别他妈瞎编了，混蛋！！", "zh-Hant": "少他媽瞎掰了，混蛋！！"},
+      {"x": 465.75, "y": 491.88, "width": 403, "size": 27, "en": "So all memories are fake.", "ja": "だから思い出は全部ニセモノ。", "zh-Hans": "所以回忆全是假的。", "zh-Hant": "所以回憶全是假的。"}
+    ]
+  },
+  "0267": {
+    height: 900.0,
+    mask: "masks/0267.png",
+    original: "오늘을 산다 목적없이 도망만 다니는 삶 임기응변의 테트리스 인생 3칸만 있는 4칸만화",
+    lines: [
+      {"x": 27.0, "y": 179.62, "width": 403, "size": 28, "en": "Live for today.", "ja": "今日を生きる。", "zh-Hans": "活在今天。", "zh-Hant": "活在今天。"},
+      {"x": 465.75, "y": 179.62, "width": 403, "size": 28, "en": "A life spent running away aimlessly.", "ja": "あてもなく逃げ回るだけの人生。", "zh-Hans": "毫无目的，只顾逃跑的人生。", "zh-Hant": "漫無目的，只顧逃跑的人生。"},
+      {"x": 27.0, "y": 490.88, "width": 403, "size": 27, "en": "A game of Tetris, making it up as I go.", "ja": "その場しのぎのテトリス人生。", "zh-Hans": "临时拼凑的俄罗斯方块人生。", "zh-Hant": "臨時拼湊的俄羅斯方塊人生。"},
+      {"x": 465.75, "y": 490.88, "width": 403, "size": 27, "en": "A four-panel comic with only three panels.", "ja": "3コマしかない4コマ漫画。", "zh-Hans": "只有三格的四格漫画。", "zh-Hant": "只有三格的四格漫畫。"}
+    ]
+  },
+  "0275": {
+    height: 900.0,
+    mask: "masks/0275.png",
+    original: "내 몸을 떠나고 싶은 나는 이미 오래 전에 떠났고 난 남겨진 몸이다 나에게서 버림받은 나",
+    lines: [
+      {"x": 27.0, "y": 181.67, "width": 403, "size": 25, "en": "The me who wanted out of this body\nleft long ago.", "ja": "この体を離れたかった私は、\nとっくの昔に出ていった。", "zh-Hans": "想离开这副身体的那个我，\n早就走了。", "zh-Hant": "想離開這副身體的那個我，\n早就走了。"},
+      {"x": 465.33, "y": 181.67, "width": 403, "size": 26, "en": "I’m the body left behind.", "ja": "私は残された体だ。", "zh-Hans": "我是被留下的身体。", "zh-Hant": "我是被留下的身體。"},
+      {"x": 27.0, "y": 492.5, "width": 403, "size": 26, "en": "The me I abandoned.", "ja": "自分に見捨てられた私。", "zh-Hans": "被我自己抛弃的我。", "zh-Hant": "被我自己拋棄的我。"}
+    ]
+  },
+  "0279": {
+    height: 900.0,
+    mask: "masks/0279.png",
+    original: "당연했던 것들이 어느 날 갑자기 낯설게 느껴진다면? 곧 다시 익숙해진다",
+    lines: [
+      {"x": 27.62, "y": 181.88, "width": 403, "size": 25, "en": "What if the things you take for granted", "ja": "当たり前だったものが", "zh-Hans": "那些原本习以为常的事物，", "zh-Hant": "那些原本習以為常的事物，"},
+      {"x": 465.75, "y": 181.88, "width": 403, "size": 26, "en": "one day, out of nowhere,", "ja": "ある日突然", "zh-Hans": "如果有一天，突然", "zh-Hant": "如果有一天，突然"},
+      {"x": 27.62, "y": 492.5, "width": 403, "size": 26, "en": "start to feel strange?", "ja": "見慣れないものに思えたら？", "zh-Hans": "变得陌生了呢？", "zh-Hant": "變得陌生了呢？"},
+      {"x": 465.75, "y": 492.5, "width": 403, "size": 25, "en": "You get used to them again soon enough.", "ja": "じきにまた慣れる。", "zh-Hans": "很快就又习惯了。", "zh-Hant": "很快就又習慣了。"}
+    ]
+  },
+  "0282": {
+    height: 900.0,
+    mask: "masks/0282.png",
+    original: "자기연민이 온 사방으로 전염됐으면 좋겠다 그래서 다들 자기가 불쌍해서 무기력하게 주저앉아있을 때 그때 나 혼자 열심히 살고 싶다",
+    lines: [
+      {"x": 27.62, "y": 181.38, "width": 403, "size": 27, "en": "I wish self-pity would spread\nlike a disease.", "ja": "自己憐憫があちこちに\nうつればいいのに。", "zh-Hans": "真希望自怜能传染得到处都是。", "zh-Hant": "真希望自憐會傳染，傳得到處都是。"},
+      {"x": 465.75, "y": 181.38, "width": 403, "size": 26, "en": "Then, when everyone feels too sorry\nfor themselves to get up,", "ja": "それでみんな、自分がかわいそうで\nへたり込んで動けなくなったら、", "zh-Hans": "等到大家都觉得自己可怜，\n瘫坐在地上没力气起来时，", "zh-Hant": "等到大家都覺得自己可憐，\n癱坐在地上沒力氣起來時，"},
+      {"x": 27.62, "y": 490.0, "width": 403, "size": 26, "en": "I want to be the only one out there trying.", "ja": "その時だけは、私ひとり頑張って生きたい。", "zh-Hans": "我想趁那时，一个人好好努力。", "zh-Hant": "我想趁那時候，一個人好好努力。"}
+    ]
+  },
+  "0289": {
+    height: 900.0,
+    mask: "masks/0289.png",
+    original: "사람은 언제 어른이 될까? 그런 생각을 처 안 할 때. 룰루..",
+    lines: [
+      {"x": 27.0, "y": 186.75, "width": 403, "size": 25, "en": "When do you become an adult?", "ja": "人はいつ大人になるんだろう？", "zh-Hans": "人什么时候才算长大？", "zh-Hant": "人什麼時候才算長大？"},
+      {"x": 875.75, "y": 186.75, "width": 394, "size": 24, "align": "end", "en": "When you quit fucking thinking about it.", "ja": "そんなこと考えてねえ時だよ。", "zh-Hans": "等你他妈不再琢磨这个的时候。", "zh-Hant": "等你他媽不再想這種事的時候。"},
+      {"x": 488.75, "y": 508.38, "width": 145, "size": 23, "en": "La la…", "ja": "るんるん…", "zh-Hans": "啦啦……", "zh-Hant": "啦啦……"}
+    ]
+  },
+  "0315": {
+    height: 900.0,
+    mask: "masks/0315.png",
+    original: "실패는 성공의 어머니야 그럼 저의 실패들도 성공을 낳을까요? 아니 그건 그냥 니 자리에서 못 벗어난거라 실패라기보단 현상유지라고 해야지 이 바-보얌",
+    lines: [
+      {"x": 27.0, "y": 175.5, "width": 403, "size": 28, "en": "Failure is the mother of success.", "ja": "失敗は成功の母だよ。", "zh-Hans": "失败是成功之母。", "zh-Hant": "失敗為成功之母。"},
+      {"x": 465.75, "y": 175.5, "width": 403, "size": 27, "en": "Then will my failures\ngive birth to success, too?", "ja": "じゃあ、僕の失敗も\n成功を産んでくれますか？", "zh-Hans": "那我的这些失败\n也会生出成功来吗？", "zh-Hant": "那我的這些失敗\n也會生出成功來嗎？"},
+      {"x": 27.0, "y": 484.75, "width": 403, "size": 26, "en": "No, you just haven’t budged.\nThat’s less a failure than\nkeeping things exactly as they are.", "ja": "いや、お前はそこから動いてないだけ。\n失敗というより\n現状維持ってやつだよ。", "zh-Hans": "不，你只是还在原地而已。\n与其叫失败，\n不如叫维持现状。", "zh-Hant": "不，你只是還在原地而已。\n與其叫失敗，\n不如叫維持現狀。"},
+      {"x": 465.75, "y": 488.75, "width": 260, "size": 29, "en": "Silly billy.", "ja": "おばかさーん。", "zh-Hans": "小傻～瓜。", "zh-Hant": "小傻～瓜。"}
+    ]
+  },
+  "0316": {
+    height: 900.0,
+    mask: "masks/0316.png",
+    original: "상대적 박탈감이란 사람은 보여주기 전까지는 자신이 뭘 원하는지 모른다는 뜻인가 그리고 계속 모르는 게 낫다는 뜻이고 난 몰라",
+    lines: [
+      {"x": 27.62, "y": 170.75, "width": 403, "size": 25, "en": "Relative deprivation.", "ja": "相対的剥奪感って、", "zh-Hans": "所谓相对剥夺感，", "zh-Hant": "所謂相對剝奪感，"},
+      {"x": 465.75, "y": 169.75, "width": 403, "size": 24, "en": "Does it mean you don’t know what you want\nuntil someone shows it to you?", "ja": "人は見せられるまで、自分が何を\n欲しいのかわからないってことか。", "zh-Hans": "是说在别人展示给你看之前，\n你根本不知道自己想要什么吗？", "zh-Hant": "是說在別人展示給你看之前，\n你根本不知道自己想要什麼嗎？"},
+      {"x": 27.62, "y": 481.38, "width": 403, "size": 24, "en": "And you’d be better off never finding out.", "ja": "で、そのまま知らないほうがいいってことか。", "zh-Hans": "还意味着你最好一直不知道。", "zh-Hant": "也意味著你最好一直不知道。"},
+      {"x": 465.75, "y": 482.38, "width": 403, "size": 25, "en": "I don’t know.", "ja": "知らない。", "zh-Hans": "我不知道。", "zh-Hant": "我不知道。"}
+    ]
+  },
+  "0320": {
+    height: 900.0,
+    mask: "masks/0320.png",
+    original: "사회생활에 재능이 없다는 생각이 들지? 응.. 그럼 다른 재능 있는 것을 해봐",
+    lines: [
+      {"x": 27.0, "y": 178.5, "width": 403, "size": 24, "en": "Feel like you’ve got no talent\nfor dealing with people?", "ja": "人付き合いの才能がない気がするだろ？", "zh-Hans": "觉得自己不擅长跟人打交道吧？", "zh-Hant": "覺得自己不擅長跟人打交道吧？"},
+      {"x": 296.0, "y": 383.5, "width": 50, "size": 18, "en": "Mm…", "ja": "うん…", "zh-Hans": "嗯…", "zh-Hant": "嗯…"},
+      {"x": 465.75, "y": 179.5, "width": 403, "size": 24, "en": "Then try something you do have a talent for.", "ja": "じゃあ、ほかに才能のあることをやってみな。", "zh-Hans": "那就做点别的，挑你擅长的。", "zh-Hant": "那就做點別的，挑你擅長的。"}
+    ]
+  },
+  "0340": {
+    height: 900.0,
+    mask: "masks/0340.png",
+    original: "부족한 점이 많은 것이 아니라 좋아질 점이 많은 것입니다 가난한 것이 아니라 벌어야 할 돈이 많은 것입니다 우울한 게 아니라 행복할 점이 많은 것입니다 변명이 많은 게 아니라 인생에 이야기가 많은 것입니다",
+    lines: [
+      {"x": 27.62, "y": 176.12, "width": 403, "size": 26, "en": "You don’t have a lot of flaws.\nYou have lots of room to improve.", "ja": "欠点が多いのではありません。\n伸びしろが多いのです。", "zh-Hans": "你缺点不多，\n只是可以进步的地方多。", "zh-Hant": "你缺點不多，\n只是可以進步的地方多。"},
+      {"x": 465.75, "y": 176.12, "width": 403, "size": 26, "en": "You’re not poor.\nYou have lots of money left to earn.", "ja": "貧しいのではありません。\nこれから稼ぐべきお金が多いのです。", "zh-Hans": "你不穷，\n只是要赚的钱多。", "zh-Hant": "你不窮，\n只是要賺的錢多。"},
+      {"x": 27.62, "y": 486.75, "width": 403, "size": 26, "en": "You’re not depressed.\nYou have lots of things to be happy about.", "ja": "憂うつなのではありません。\n幸せになれるところが多いのです。", "zh-Hans": "你不抑郁，\n只是能变得开心的地方多。", "zh-Hant": "你不憂鬱，\n只是能變得開心的地方多。"},
+      {"x": 465.75, "y": 486.75, "width": 403, "size": 26, "en": "You don’t have a lot of excuses.\nYour life has a lot of stories.", "ja": "言い訳が多いのではありません。\n人生に物語が多いのです。", "zh-Hans": "你不是借口多，\n而是人生故事多。", "zh-Hant": "你不是藉口多，\n而是人生故事多。"}
+    ]
+  },
+  "0344": {
+    height: 690.0,
+    mask: "masks/0344.png",
+    original: "우리 역할은 처음부터 비참함이었다 신이 흰종이에 검정칠 해서 빛을 창조했을 때 그 검정칠 된 부분이 우리. 씨발아",
+    lines: [
+      {"x": 27.62, "y": 80.62, "width": 403, "size": 26, "en": "Misery was our role from the start.", "ja": "最初から、私たちの役目は惨めさだった。", "zh-Hans": "打从一开始，我们的角色就是悲惨。", "zh-Hant": "打從一開始，我們的角色就是悲慘。"},
+      {"x": 465.75, "y": 78.62, "width": 403, "size": 26, "en": "When God made light\nby coloring white paper black,", "ja": "神様が白い紙を黒く塗って\n光を創ったとき、", "zh-Hans": "当神在白纸上涂黑，\n创造出光时，", "zh-Hant": "當神把白紙塗黑，\n創造出光時，"},
+      {"x": 27.62, "y": 386.25, "width": 403, "size": 26, "en": "we were the part he colored in.", "ja": "黒く塗られた部分が私たち。", "zh-Hans": "涂黑的那块就是我们。", "zh-Hant": "塗黑的那塊就是我們。"},
+      {"x": 471.75, "y": 404.25, "width": 403, "size": 39, "en": "You fucker.", "ja": "クソ野郎。", "zh-Hans": "你他妈的。", "zh-Hant": "你他媽的。"}
+    ]
+  },
+  "0346": {
+    height: 696.25,
+    mask: "masks/0346.png",
+    original: "연민도 결국은 동물로서의 본능일 뿐이라고 생각할 거고요 저는 감정을 음미하는 데에만 쓸 것입니다 아주 불쌍하네요... 넘 불쌍해... 넵 좋은 연민이었습니다 안녕히 가세요",
+    lines: [
+      {"x": 27.0, "y": 76.25, "width": 403, "size": 25, "en": "I’ll consider pity just another\nanimal instinct.", "ja": "憐れみも結局は動物としての\n本能にすぎないと考えることにします。", "zh-Hans": "我就把怜悯看成一种\n动物本能。", "zh-Hant": "我就把憐憫看成一種\n動物本能。"},
+      {"x": 465.75, "y": 76.25, "width": 403, "size": 25, "en": "I’ll use it purely to savor\nthe feeling.", "ja": "私は感情を味わうためだけに\nそれを使います。", "zh-Hans": "我只用它来细细品味\n这种感情。", "zh-Hant": "我只用它來細細品味\n這種感情。"},
+      {"x": 432.0, "y": 390.5, "width": 395, "size": 25, "align": "end", "en": "Oh, how pitiful… So pitiful…", "ja": "ほんとお気の毒に… ああ、かわいそう…", "zh-Hans": "真可怜啊……太可怜了……", "zh-Hant": "真可憐啊……太可憐了……"},
+      {"x": 465.75, "y": 387.5, "width": 403, "size": 25, "en": "Yep, that was some fine pity. Goodbye.", "ja": "はい、いい憐れみでした。ではさようなら。", "zh-Hans": "嗯，这份怜悯品得不错。再见。", "zh-Hant": "嗯，這份憐憫品起來不錯。再見。"}
+    ]
+  },
+  "0353": {
+    height: 900.0,
+    mask: "masks/0353.png",
+    original: "내일은 오늘 이 태양이 또 뜬다 먼저 핀 꽃은 먼저 지고 늦게 핀 꽃은 철이 지났다 어리석은 자는 멀리서 행복을 찾고, 현명한 자는 그냥 안 찾는다 모든 인생은 실험이다. 더 많이 실험할수록 더 많이 늦었다.",
+    lines: [
+      {"x": 27.62, "y": 171.88, "width": 403, "size": 25, "en": "Tomorrow, this same sun comes up again.", "ja": "明日も今日と同じ太陽が昇る。", "zh-Hans": "明天升起的还是今天这颗太阳。", "zh-Hant": "明天升起的還是今天這顆太陽。"},
+      {"x": 465.75, "y": 171.88, "width": 403, "size": 25, "en": "Early blooms fade first.\nLate blooms are out of season.", "ja": "先に咲く花は先に散り、\n遅く咲く花はもう季節外れだ。", "zh-Hans": "早开的花先谢，\n晚开的花已经过季。", "zh-Hant": "早開的花先謝，\n晚開的花已經過季。"},
+      {"x": 27.62, "y": 482.5, "width": 403, "size": 25, "en": "Fools seek happiness far away.\nThe wise just don’t look.", "ja": "愚者は遠くに幸せを探し、\n賢者はそもそも探さない。", "zh-Hans": "愚者到远处寻找幸福，\n智者干脆不找。", "zh-Hant": "愚者到遠處尋找幸福，\n智者乾脆不找。"},
+      {"x": 465.75, "y": 482.5, "width": 403, "size": 25, "en": "All life is an experiment. The more\nyou experiment, the later you are.", "ja": "人生はすべて実験だ。\n実験を重ねるほど、ますます手遅れだ。", "zh-Hans": "人生都是实验。\n实验做得越多，就越迟了。", "zh-Hant": "人生都是實驗。\n實驗做得越多，就越遲了。"}
+    ]
+  },
+  "0357": {
+    height: 900.0,
+    mask: "masks/0357.png",
+    original: "씨바 난 길들지 않아 영원히 서툴지~ 룰루...",
+    lines: [
+      {"x": 27.62, "y": 176.38, "width": 403, "size": 27, "en": "Fuck that. I won’t be tamed.", "ja": "クソ、飼いならされてたまるか。", "zh-Hans": "操，我才不会被驯服。", "zh-Hant": "幹，我才不會被馴服。"},
+      {"x": 465.75, "y": 176.38, "width": 403, "size": 27, "en": "I’ll stay clumsy forever♪", "ja": "ずーっと不器用なままさ〜", "zh-Hans": "我会永远这么笨拙～", "zh-Hant": "我會永遠這麼笨拙～"},
+      {"x": 30.62, "y": 487.0, "width": 403, "size": 26, "en": "La la la…", "ja": "るんるん…", "zh-Hans": "啦啦啦……", "zh-Hant": "啦啦啦……"}
+    ]
   }
 });
