@@ -2,60 +2,14 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="only light">
-<title>혐규만화 · Translations</title>
-<style>
-:root{color-scheme:only light;--paper:#ecebe6;--ink:#151515;font-family:system-ui,sans-serif;color:var(--ink);background:var(--paper)}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-header,footer{display:flex;align-items:center;gap:12px;padding:10px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left))}
-header{padding-top:max(10px,env(safe-area-inset-top));justify-content:space-between}
-a{color:inherit;text-decoration:none}
-a:focus-visible,select:focus-visible{outline:3px solid #735b00;outline-offset:3px}
-.archive{display:inline-flex;align-items:center;gap:6px;font-size:16px;font-weight:750;min-height:40px}
-.archive span:first-child{font-size:21px}
-select,.step{background:#fff;border:2px solid var(--ink);border-radius:0;box-shadow:3px 3px var(--ink);font:inherit;font-weight:650;color:inherit}
-select{padding:6px;min-height:40px;max-width:48vw;cursor:pointer}
-main{margin:auto 0;display:grid;justify-items:center;padding:7px 9px 13px 5px}
-#page{display:block;width:min(100%, max(320px, calc((100svh - 160px) * var(--ratio,1))));max-width:960px;height:auto;background:white;border:2px solid var(--ink);box-shadow:5px 5px var(--ink)}
-#lettering{font-family:Arial,"Helvetica Neue",sans-serif;fill:#090909;font-kerning:normal}
-#lettering.masked-edition text{paint-order:stroke fill;stroke:#fff;stroke-width:2.2;stroke-linejoin:round}
-#lettering:lang(ja){font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans CJK JP",sans-serif}
-#lettering:lang(zh-Hans){font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-#lettering:lang(zh-Hant){font-family:"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
-footer{justify-content:center;padding-bottom:max(14px,env(safe-area-inset-bottom))}
-.step{min-width:46px;min-height:42px;display:grid;place-items:center;font-size:24px;line-height:1}
-.step:active{transform:translate(2px,2px);box-shadow:1px 1px var(--ink)}
-#position{font-weight:650;font-variant-numeric:tabular-nums;min-width:48px;text-align:center}
-</style>
-<script src="comics.js" defer></script>
-<script src="editions.js" defer></script>
-<script src="reader.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>혐규만화</title>
+<script>
+  const archive = new URL('../', location.href);
+  archive.search = location.search;
+  archive.hash = location.hash;
+  location.replace(archive.href);
+</script>
 </head>
-<body>
-<header>
-  <a class="archive" id="archive" href="../"><span aria-hidden="true">←</span><span id="archiveLabel">혐규만화</span></a>
-  <select aria-label="언어 / Language" id="language">
-    <option value="ko" lang="ko">한국어</option>
-    <option value="en" lang="en">English</option>
-    <option value="ja" lang="ja">日本語</option>
-    <option value="zh-Hans" lang="zh-Hans">简体中文</option>
-    <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
-  </select>
-</header>
-<main>
-  <svg id="page" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="comicTitle comicScript">
-    <title id="comicTitle">혐규만화</title>
-    <desc id="comicScript"></desc>
-    <image id="original" x="0" y="0" width="900" height="900"></image>
-    <g id="lettering" aria-hidden="true"></g>
-  </svg>
-</main>
-<footer>
-  <a id="prev" class="step" href="#" aria-label="이전">←</a>
-  <span id="position" aria-live="polite"></span>
-  <a id="next" class="step" href="#" aria-label="다음">→</a>
-</footer>
-</body>
+<body><a href="../">혐규만화 · Hyeomgyu Comics</a></body>
 </html>

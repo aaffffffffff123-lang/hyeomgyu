@@ -1,0 +1,99 @@
+const ComicLettering = (() => {
+  const ns = 'http://www.w3.org/2000/svg';
+  function element(tag, attrs) {
+    const node = document.createElementNS(ns, tag);
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+    return node;
+  }
+  function edition(id) {
+    return typeof comicPages === 'undefined' ? undefined : comicPages[id];
+  }
+  function has(id, lang) {
+    const lines = edition(id)?.lines;
+    return !!lines?.length && lines.every(line => typeof line[lang] === 'string' && line[lang].trim());
+  }
+  function transcript(id, lang) {
+    return (edition(id)?.lines || []).map(line => line[lang] || '').join(' ');
+  }
+  function fit(svg) {
+    for (const text of svg.querySelectorAll('text')) {
+      text.removeAttribute('textLength');
+      const width = Number(text.dataset.maxWidth);
+      if (text.getComputedTextLength() > width) text.setAttribute('textLength', width);
+    }
+  }
+  function paint(container, id, lang, onError) {
+    container.querySelector('.lettering')?.remove();
+    if (lang === 'ko' || !has(id, lang)) return;
+    const data = edition(id);
+    const svg = element('svg', {viewBox:'0 0 900 ' + data.height, class:'lettering', 'aria-hidden':'true', lang});
+    if (data.mask) {
+      svg.classList.add('masked-edition');
+      svg.style.visibility = 'hidden';
+      const mask = element('image', {x:0, y:0, width:900, height:data.height});
+      mask.addEventListener('load', () => { svg.style.visibility = ''; }, {once:true});
+      mask.addEventListener('error', () => {
+        if (!svg.isConnected) return;
+        svg.remove();
+        if (onError) onError();
+      }, {once:true});
+      mask.setAttribute('href', 'translations/' + data.mask);
+      svg.append(mask);
+    } else {
+      svg.append(element('path', {d:data.masks.join(' '), fill:'#fff'}));
+    }
+    for (const line of data.lines) {
+      line[lang].split('\n').forEach((part, index) => {
+        const y = line.y + index * line.size * 1.18;
+        const text = element('text', {x:line.x, y, 'font-size':line.size,
+          'font-weight':line.weight || 400, 'text-anchor':line.align || 'start',
+          lengthAdjust:'spacingAndGlyphs', 'data-max-width':line.width});
+        if (line.angle) text.setAttribute('transform', 'rotate(' + line.angle + ' ' + line.x + ' ' + line.y + ')');
+        text.textContent = part;
+        svg.append(text);
+      });
+    }
+    container.append(svg);
+    fit(svg);
+  }
+  async function image(url) {
+    const img = new Image();
+    img.src = url;
+    await img.decode();
+    return img;
+  }
+  async function png(container, id) {
+    const overlay = container.querySelector('.lettering');
+    if (!overlay) throw new Error('Missing lettering');
+    const svg = overlay.cloneNode(true);
+    const font = getComputedStyle(overlay).fontFamily;
+    svg.style.visibility = 'visible';
+    svg.style.fontFamily = font;
+    svg.style.fill = '#090909';
+    svg.removeAttribute('class');
+    const mask = svg.querySelector('image');
+    const maskURL = mask?.getAttribute('href');
+    mask?.remove();
+    if (maskURL) for (const text of svg.querySelectorAll('text')) {
+      text.setAttribute('paint-order','stroke fill');
+      text.setAttribute('stroke','#fff');
+      text.setAttribute('stroke-width','2.2');
+      text.setAttribute('stroke-linejoin','round');
+    }
+    const [original, backgroundMask] = await Promise.all([image('img/'+id+'.png'), maskURL ? image(maskURL) : null]);
+    const canvas = document.createElement('canvas');
+    canvas.width = original.naturalWidth;
+    canvas.height = original.naturalHeight;
+    svg.setAttribute('width',canvas.width);
+    svg.setAttribute('height',canvas.height);
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(original,0,0);
+    if (backgroundMask) ctx.drawImage(backgroundMask,0,0,canvas.width,canvas.height);
+    const url = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(svg)], {type:'image/svg+xml;charset=utf-8'}));
+    try {
+      ctx.drawImage(await image(url),0,0);
+      return await new Promise((resolve,reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('PNG encoding failed')), 'image/png'));
+    } finally { URL.revokeObjectURL(url); }
+  }
+  return {edition, has, transcript, paint, fit, png};
+})();
