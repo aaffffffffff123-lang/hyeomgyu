@@ -803,5 +803,288 @@ Object.assign(comicPages, {
       {"x": 465.75, "y": 176.38, "width": 403, "size": 27, "en": "I’ll stay clumsy forever♪", "ja": "ずーっと不器用なままさ〜", "zh-Hans": "我会永远这么笨拙～", "zh-Hant": "我會永遠這麼笨拙～"},
       {"x": 30.62, "y": 487.0, "width": 403, "size": 26, "en": "La la la…", "ja": "るんるん…", "zh-Hans": "啦啦啦……", "zh-Hant": "啦啦啦……"}
     ]
+  },
+  "0364": {
+    height: 900.0,
+    mask: "masks/0364.png",
+    original: "많은 사람들이 꿈도 없이 헤매다 아무 곳에나 정착할 때 자신이 진정 걷고 싶은 길을 선택해 묵묵히 걸어간 당신 보이시나요? 이제 그 대가를 치를 차례입니다",
+    lines: [
+      {"x": 27.0, "y": 175.0, "width": 403, "size": 26, "en": "While so many drifted without a dream\nand settled wherever they landed,", "ja": "多くの人が夢もなくさまよい、\n行き着いた先に落ち着く中、", "zh-Hans": "许多人漫无目标地漂泊，\n随便找个地方就安顿了下来。", "zh-Hant": "許多人漫無目標地漂泊，\n隨便找個地方就安頓了下來。"},
+      {"x": 465.75, "y": 175.0, "width": 403, "size": 26, "en": "you chose the path you really wanted\nand quietly kept walking.", "ja": "あなたは本当に歩きたい道を選び、\n黙々と歩いてきました。", "zh-Hans": "你却选了自己真正想走的路，\n默默地走了下去。", "zh-Hant": "你卻選了自己真正想走的路，\n默默地走了下去。"},
+      {"x": 27.0, "y": 485.62, "width": 403, "size": 28, "en": "Can you see it?", "ja": "見えますか？", "zh-Hans": "看见了吗？", "zh-Hant": "看見了嗎？"},
+      {"x": 465.75, "y": 485.62, "width": 403, "size": 26, "en": "Now it’s time to pay the price.", "ja": "さあ、その代償を払う番です。", "zh-Hans": "现在，该付出代价了。", "zh-Hant": "現在，該付出代價了。"}
+    ]
+  },
+  "0368": {
+    height: 900.0,
+    mask: "masks/0368.png",
+    original: "삶에 제일 비관적인 사람들은, 그냥 묵묵하게 열심히 사는 사람들 아닐까 사실 궁시렁대는 것조차 너무 희망적이니까 어쩌면 작은 신음도 지금 당장은 최선을 다해 발버둥치는 것 말고는 아무것도 소용없다고 그냥",
+    lines: [
+      {"x": 27.62, "y": 173.62, "width": 403, "size": 22, "en": "Maybe the real pessimists are the ones\nwho just quietly get on with life.", "ja": "いちばん悲観的なのは、ただ黙々と\n懸命に生きてる人たちかも。", "zh-Hans": "最悲观的人，也许就是那些\n只管埋头认真过日子的人。", "zh-Hant": "最悲觀的人，也許就是那些\n只管埋頭認真過日子的人。"},
+      {"x": 465.75, "y": 173.62, "width": 403, "size": 23, "en": "Even grumbling takes too much hope.", "ja": "愚痴さえ、まだ希望に満ちすぎてる。", "zh-Hans": "毕竟连发牢骚都嫌太乐观。", "zh-Hant": "畢竟連發牢騷都嫌太樂觀。"},
+      {"x": 27.62, "y": 485.25, "width": 403, "size": 24, "en": "Maybe even a little groan.", "ja": "小さなうめき声さえ、ひょっとして。", "zh-Hans": "也许连轻轻哼一声都是。", "zh-Hant": "也許連輕輕哼一聲都是。"},
+      {"x": 465.75, "y": 485.25, "width": 403, "size": 23, "en": "Right now all you can do is struggle\nwith everything you’ve got. Just…", "ja": "今はもう、必死にもがくほか\n何をしたって無駄だって、ただ。", "zh-Hans": "眼下除了拼命挣扎，\n做什么都没用，就只是……", "zh-Hant": "眼下除了拚命掙扎，\n做什麼都沒用，就只是……"}
+    ]
+  },
+  "0370": {
+    height: 735.625,
+    mask: "masks/0370.png",
+    original: "최고가 아닌 최선 은 필요없습니다 쉬세요",
+    lines: [
+      {"x": 27.0, "y": 96.38, "width": 403, "size": 28, "en": "Your best effort, if it’s not the best…", "ja": "最高に届かない最善は", "zh-Hans": "尽了全力，却没做到最好……", "zh-Hant": "盡了全力，卻沒做到最好……"},
+      {"x": 465.75, "y": 96.38, "width": 403, "size": 28, "en": "…is of no use to us.", "ja": "必要ありません。", "zh-Hans": "那我们不需要。", "zh-Hant": "那我們不需要。"},
+      {"x": 27.0, "y": 408.0, "width": 403, "size": 30, "en": "Take a break.", "ja": "お休みください。", "zh-Hans": "歇着吧。", "zh-Hant": "歇著吧。"}
+    ]
+  },
+  "0377": {
+    height: 900.0,
+    mask: "masks/0377.png",
+    original: "영원한 건 필요없다 난 죽으니까 재료로서의 삶과 박제로서의 죽음 그리고 나머지 완충재들",
+    lines: [
+      {"x": 27.0, "y": 176.25, "width": 403, "size": 26, "en": "I don’t need anything eternal.", "ja": "永遠のものはいらない。", "zh-Hans": "我不需要永恒的东西。", "zh-Hant": "我不需要永恆的東西。"},
+      {"x": 465.75, "y": 176.25, "width": 403, "size": 26, "en": "I’m going to die.", "ja": "私は死ぬから。", "zh-Hans": "因为我会死。", "zh-Hant": "因為我會死。"},
+      {"x": 27.0, "y": 486.88, "width": 403, "size": 25, "en": "Life as raw material. Death as taxidermy.", "ja": "材料としての生と、剥製としての死。", "zh-Hans": "生是原料，死是标本。", "zh-Hant": "生是原料，死是標本。"},
+      {"x": 465.75, "y": 486.88, "width": 403, "size": 26, "en": "And the rest is packing material.", "ja": "あとは全部、緩衝材。", "zh-Hans": "剩下的都是缓冲填料。", "zh-Hant": "剩下的都是緩衝填料。"}
+    ]
+  },
+  "0379": {
+    height: 900.0,
+    mask: "masks/0379.png",
+    original: "자아정체성이 '남들과 다르다는 것'에 있는데 그것이 너무나 보편적인 인간의 욕망이라서 남들과 하나도 안 다르게 되어버려 정체성이 사라진 사람들 결국 \"평범한 것이 힙하다.\"",
+    lines: [
+      {"x": 27.0, "y": 179.0, "width": 403, "size": 25, "en": "Some people’s whole identity\nis being different from everyone else.", "ja": "「人と違う」ことが\n自分のアイデンティティなのに、", "zh-Hans": "有些人之所以是自己，\n全靠那点「与众不同」。", "zh-Hant": "有些人之所以是自己，\n全靠那點「與眾不同」。"},
+      {"x": 465.75, "y": 180.0, "width": 403, "size": 26, "en": "But wanting that is so universal", "ja": "でもそれはあまりにも\nありふれた人間の欲望で、", "zh-Hans": "偏偏这个愿望\n人人都有，", "zh-Hant": "偏偏這個願望\n人人都有，"},
+      {"x": 27.0, "y": 489.62, "width": 403, "size": 25, "en": "they end up just like everyone else.\nThere goes their identity.", "ja": "結局みんなと同じになって、\n自分を見失った人たち。", "zh-Hans": "结果他们跟别人一模一样，\n连自己是谁都没了。", "zh-Hant": "結果他們跟別人一模一樣，\n連自己是誰都沒了。"},
+      {"x": 465.75, "y": 490.62, "width": 403, "size": 26, "en": "In the end, “ordinary is hip.”", "ja": "結局「普通がいちばんヒップ」。", "zh-Hans": "到头来，「平凡才潮」。", "zh-Hant": "到頭來，「平凡才潮」。"}
+    ]
+  },
+  "0385": {
+    height: 900.0,
+    mask: "masks/0385.png",
+    original: "내 발이 젖지 않게 해주는 많은 사람들 인간은 누구나 다 소중하다 없으면 내가 불편해지니까 진짜 인간은 누구나 다 소중하다 몇 명 정도는 괜찮지만",
+    lines: [
+      {"x": 27.0, "y": 173.0, "width": 403, "size": 25, "en": "All those people who keep my feet dry.", "ja": "私の足をぬらさずにいてくれる\n人たち。", "zh-Hans": "这么多人，让我不用湿脚。", "zh-Hant": "這麼多人，讓我不用濕腳。"},
+      {"x": 465.75, "y": 175.0, "width": 403, "size": 26, "en": "Every human being matters.", "ja": "人は誰だって大切だ。", "zh-Hans": "每个人都很重要。", "zh-Hant": "每個人都很重要。"},
+      {"x": 27.0, "y": 485.62, "width": 403, "size": 26, "en": "I’d be inconvenienced without them.", "ja": "いないと私が困るから。", "zh-Hans": "少了他们，我就不方便了。", "zh-Hant": "少了他們，我就不方便了。"},
+      {"x": 465.75, "y": 485.62, "width": 403, "size": 26, "en": "Really, everyone matters.\nI could spare a few, though.", "ja": "本当に、誰だって大切だ。\nまあ、何人かならいなくても。", "zh-Hans": "真的，每个人都很重要。\n不过少几个也没关系。", "zh-Hant": "真的，每個人都很重要。\n不過少幾個也沒關係。"}
+    ]
+  },
+  "0389": {
+    height: 900.0,
+    mask: "masks/0389.png",
+    original: "그냥 남들처럼 물살에 휩쓸린 것뿐이면서 열심히 산 척하지 말기 근데 그런 것도 방법이긴 하겠다 추진력이 없다면 그냥 굴러떨어지기 ㅋㅋ여기 어디지",
+    lines: [
+      {"x": 27.0, "y": 177.5, "width": 403, "size": 25, "en": "Don’t call it hard work if the current\njust swept you along with everyone else.", "ja": "みんなと同じように流されただけで、\n頑張って生きたふりはしないこと。", "zh-Hans": "跟大家一样被水流冲着走，\n就别装作自己多努力。", "zh-Hant": "跟大家一樣被水流沖著走，\n就別裝作自己多努力。"},
+      {"x": 465.75, "y": 177.5, "width": 403, "size": 24, "en": "Still, I guess that’s one way to do it.", "ja": "まあ、それも手ではあるか。", "zh-Hans": "不过，这倒也算个办法。", "zh-Hant": "不過，這倒也算個辦法。"},
+      {"x": 27.0, "y": 488.12, "width": 403, "size": 26, "en": "No drive? Just let yourself\nroll downhill.", "ja": "勢いがないなら、\nそのまま転げ落ちればいい。", "zh-Hans": "没动力？\n那就顺坡滚下去。", "zh-Hant": "沒動力？\n那就順坡滾下去。"},
+      {"x": 874.75, "y": 489.12, "width": 403, "size": 27, "align": "end", "en": "lol where am I", "ja": "笑　ここどこ", "zh-Hans": "哈哈，这是哪儿？", "zh-Hant": "哈哈，這是哪裡？"}
+    ]
+  },
+  "0396": {
+    height: 753.125,
+    mask: "masks/0396.png",
+    original: "가난한 자는 복이 있나니 그럼 부자는 복이 없나요? 네 복이 없습니다 부자라서 필요없대요",
+    lines: [
+      {"x": 27.0, "y": 99.0, "width": 403, "size": 30, "en": "Blessed are the poor.", "ja": "貧しい者は幸いである。", "zh-Hans": "穷人有福了。", "zh-Hant": "窮人有福了。"},
+      {"x": 874.75, "y": 96.0, "width": 403, "size": 27, "align": "end", "en": "So the rich aren’t blessed?", "ja": "じゃあ、お金持ちには福がないの？", "zh-Hans": "那富人就没福吗？", "zh-Hant": "那富人就沒福嗎？"},
+      {"x": 27.0, "y": 409.25, "width": 403, "size": 29, "en": "No, they’re not.", "ja": "はい。福はありません。", "zh-Hans": "对，他们没福。", "zh-Hant": "對，他們沒福。"},
+      {"x": 874.75, "y": 407.25, "width": 403, "size": 27, "align": "end", "en": "They say they’re rich enough without it.", "ja": "お金持ちだから要らないそうです。", "zh-Hans": "人家说了，有钱就用不着了。", "zh-Hant": "人家說了，有錢就用不著了。"}
+    ]
+  },
+  "0405": {
+    height: 900.0,
+    mask: "masks/0405.png",
+    original: "몸이 아프지 않은 것이 건강이고 마음이 아프지 않은 것 행복이래 난 몰랐네 그저 살인충동만 들지 않으면 행복이었음을...",
+    lines: [
+      {"x": 27.0, "y": 174.33, "width": 403, "size": 24, "en": "They say a body that doesn’t hurt is healthy.\nA heart that doesn’t hurt is happy.", "ja": "体が痛まなければ健康で、\n心が痛まなければ幸せなんだって。", "zh-Hans": "听说身体不疼就是健康，\n心里不疼就是幸福。", "zh-Hant": "聽說身體不痛就是健康，\n心裡不痛就是幸福。"},
+      {"x": 27.0, "y": 488.17, "width": 403, "size": 26, "en": "I had no idea.", "ja": "知らなかったな。", "zh-Hans": "我以前都不知道。", "zh-Hant": "我以前都不知道。"},
+      {"x": 465.33, "y": 485.17, "width": 403, "size": 24, "en": "I was happy whenever I didn’t feel\nthe urge to kill someone…", "ja": "殺意が湧かないだけで\n幸せだったなんて…。", "zh-Hans": "原来没起杀心的时候，\n我就已经很幸福了……", "zh-Hant": "原來沒起殺心的時候，\n我就已經很幸福了……"}
+    ]
+  },
+  "0408": {
+    height: 900.0,
+    mask: "masks/0408.png",
+    original: "무고한 그런 짓을 당해야 할 이유가 없는 그러나 남들보다 특별히 더 지켜주어야 할 이유도 없는 그런 아무 이유 없는 사람들",
+    lines: [
+      {"x": 27.0, "y": 171.12, "width": 403, "size": 31, "en": "Innocent.", "ja": "無実の人。", "zh-Hans": "无辜的人。", "zh-Hant": "無辜的人。"},
+      {"x": 465.75, "y": 168.12, "width": 403, "size": 25, "en": "No reason they deserved any of that.", "ja": "あんな目に遭う理由なんてない。", "zh-Hans": "他们没理由遭那种罪。", "zh-Hant": "他們沒理由遭那種罪。"},
+      {"x": 27.0, "y": 479.38, "width": 403, "size": 25, "en": "But no particular reason to protect them\nany more than anyone else, either.", "ja": "けれど、ほかの誰かよりも特別に\n守ってあげる理由もない。", "zh-Hans": "可也没有什么特别的理由，\n要比保护别人更护着他们。", "zh-Hant": "可也沒有什麼特別的理由，\n要比保護別人更護著他們。"},
+      {"x": 465.75, "y": 479.38, "width": 403, "size": 26, "en": "People with no reason either way.", "ja": "そんな、何の理由もない人たち。", "zh-Hans": "就是这样，哪头都没理由的人。", "zh-Hant": "就是這樣，哪頭都沒理由的人。"}
+    ]
+  },
+  "0411": {
+    height: 900.0,
+    mask: "masks/0411.png",
+    original: "아무도 사실 벗어난 적이 없다고 생각해봐 죽음은 탈출이 아니라 무감각일 뿐이고 더 이상의 발버둥을 멈추고 그 자리에 그냥 눌러앉는 것이라는 걸 차라리 몽상이라도 할 수 있을",
+    lines: [
+      {"x": 27.0, "y": 184.5, "width": 403, "size": 24, "en": "Imagine nobody’s ever actually\ngotten out.", "ja": "本当は誰も抜け出したことが\nないんだって考えてみて。", "zh-Hans": "想象一下，其实从来\n就没有人逃出去过。", "zh-Hant": "想像一下，其實從來\n就沒有人逃出去過。"},
+      {"x": 466.17, "y": 184.5, "width": 403, "size": 24, "en": "Death isn’t escape. You just go numb.", "ja": "死は脱出じゃなくて、\n何も感じなくなるだけ。", "zh-Hans": "死不是逃脱，只是麻木了。", "zh-Hant": "死不是逃脫，只是麻木了。"},
+      {"x": 27.0, "y": 495.33, "width": 403, "size": 24, "en": "You stop struggling\nand settle in right where you are.", "ja": "もうもがくのをやめて、\nその場に居着くだけなんだって。", "zh-Hans": "你不再挣扎，\n就在原地住下了。", "zh-Hant": "你不再掙扎，\n就在原地住下了。"},
+      {"x": 466.17, "y": 496.33, "width": 403, "size": 25, "en": "If only you could at least daydream…", "ja": "せめて空想ぐらいはできるような…", "zh-Hans": "倒不如至少还能做做白日梦……", "zh-Hant": "倒不如至少還能做做白日夢……"}
+    ]
+  },
+  "0412": {
+    height: 900.0,
+    mask: "masks/0412.png",
+    original: "스스로에게서 벗어나고 싶으신 분들! 제가 좋은 소식을 가져왔습니다 개인이라는 건 환상이라네요 벗어날 나 자신이라는 건 처음부터 없었습니다 짜잔",
+    lines: [
+      {"x": 27.0, "y": 187.83, "width": 403, "size": 24, "en": "Want to get away from yourself?\nI’ve got good news!", "ja": "自分から逃れたい皆さん！\nいいお知らせです。", "zh-Hans": "想要逃离自己吗？\n我带来了好消息！", "zh-Hant": "想要逃離自己嗎？\n我帶來了好消息！"},
+      {"x": 465.33, "y": 189.83, "width": 403, "size": 26, "en": "Apparently the individual is an illusion.", "ja": "個人なんて幻想だそうです。", "zh-Hans": "听说个体只是一种幻觉。", "zh-Hant": "聽說個體只是一種幻覺。"},
+      {"x": 27.0, "y": 497.67, "width": 403, "size": 24, "en": "There was never a self to escape from.\nTa-da!", "ja": "逃れたい「自分」は初めからいません。\nジャーン！", "zh-Hans": "你想逃离的那个自己，从来就不存在。\n锵锵！", "zh-Hant": "你想逃離的那個自己，從來就不存在。\n鏘鏘！"}
+    ]
+  },
+  "0415": {
+    height: 900.0,
+    mask: "masks/0415.png",
+    original: "와 물이 반이나 남았네! 어 미안",
+    lines: [
+      {"x": 27.62, "y": 194.5, "width": 403, "size": 30, "en": "Wow, it’s still half full!", "ja": "わあ、まだ半分も残ってる！", "zh-Hans": "哇，水还剩半杯呢！", "zh-Hant": "哇，水還剩半杯呢！"},
+      {"x": 874.75, "y": 193.5, "width": 403, "size": 29, "align": "end", "en": "Oh, sorry.", "ja": "あ、ごめん。", "zh-Hans": "哦，对不起。", "zh-Hant": "喔，對不起。"}
+    ]
+  },
+  "0418": {
+    height: 658.125,
+    mask: "masks/0418.png",
+    original: "실패가 두려우신가요? 제 눈으로 봤을 땐 이미 실패하셨어요 짠- 당신의 두려움은 극복되었습니다.",
+    lines: [
+      {"x": 27.0, "y": 56.88, "width": 403, "size": 27, "en": "Afraid of failing?", "ja": "失敗するのが怖いですか？", "zh-Hans": "害怕失败吗？", "zh-Hant": "害怕失敗嗎？"},
+      {"x": 465.75, "y": 56.88, "width": 403, "size": 25, "en": "Looks to me like you already have.", "ja": "私から見れば、もう失敗してますよ。", "zh-Hans": "在我看来，你已经失败了。", "zh-Hant": "在我看來，你已經失敗了。"},
+      {"x": 27.0, "y": 365.5, "width": 403, "size": 25, "en": "Ta-da! You’ve conquered your fear.", "ja": "ジャーン！ これで恐怖は克服できました。", "zh-Hans": "锵！你已经克服恐惧了。", "zh-Hant": "鏘！你已經克服恐懼了。"}
+    ]
+  },
+  "0423": {
+    height: 900.0,
+    mask: "masks/0423.png",
+    original: "우리의 타고난 수동성은 사실 신의 존재에 대한 결정적인 증거가 아닐까 무기력 속에서 허우적대는 사람들이야말로 진정한 저호바의 증인이 아닐까",
+    lines: [
+      {"x": 27.0, "y": 189.33, "width": 403, "size": 24, "en": "What if our inborn passivity", "ja": "私たちの生まれつきの受け身な性質は、", "zh-Hans": "我们与生俱来的被动，", "zh-Hant": "我們與生俱來的被動，"},
+      {"x": 465.33, "y": 190.33, "width": 403, "size": 24, "en": "is actually conclusive proof\nthat God exists?", "ja": "実は神の存在の\n決定的な証拠じゃないだろうか。", "zh-Hans": "会不会正是\n上帝存在的铁证？", "zh-Hant": "會不會正是\n上帝存在的鐵證？"},
+      {"x": 27.0, "y": 501.17, "width": 403, "size": 24, "en": "What if the people floundering\nin their own helplessness", "ja": "無気力の中でもがく人たちこそ、", "zh-Hans": "那些在无力感中挣扎的人，", "zh-Hant": "那些在無力感中掙扎的人，"},
+      {"x": 465.33, "y": 502.17, "width": 403, "size": 24, "en": "are the true Jehovah’s Witnesses?", "ja": "真のエホバの証人じゃないだろうか。", "zh-Hans": "才是真正的耶和华见证人吧？", "zh-Hant": "才是真正的耶和華見證人吧？"}
+    ]
+  },
+  "0430": {
+    height: 686.875,
+    mask: "masks/0430.png",
+    original: "'삶의 의미'란 죽고 싶다 라는 말의 완곡한 표현입니다. 태어나지 않는 것도 실력이고 우린 2억분의1의 확률로 패배했습니다.",
+    lines: [
+      {"x": 27.62, "y": 63.5, "width": 403, "size": 24, "en": "“The meaning of life”", "ja": "「生きる意味」とは", "zh-Hans": "「人生的意义」", "zh-Hant": "「人生的意義」"},
+      {"x": 465.75, "y": 63.5, "width": 403, "size": 23, "en": "is a polite way to say “I want to die.”", "ja": "「死にたい」の遠回しな言い方です。", "zh-Hans": "是「我想死」的委婉说法。", "zh-Hant": "是「我想死」的委婉說法。"},
+      {"x": 27.62, "y": 375.12, "width": 403, "size": 25, "en": "It takes skill not to be born, too.", "ja": "生まれないのも実力のうち。", "zh-Hans": "不出生，也是一种本事。", "zh-Hant": "不出生，也是一種本事。"},
+      {"x": 465.75, "y": 375.12, "width": 403, "size": 24, "en": "We lost. A one-in-200-million chance.", "ja": "私たちは二億分の一の確率で負けました。", "zh-Hans": "我们以两亿分之一的概率输了。", "zh-Hant": "我們以兩億分之一的機率輸了。"}
+    ]
+  },
+  "0435": {
+    height: 900.0,
+    mask: "masks/0435.png",
+    original: "신이 죽은 것은 그것이 인간이 기생하던 중간숙주였기 때문이다 오늘 인간은 모두 평등한 것처럼",
+    lines: [
+      {"x": 27.0, "y": 183.17, "width": 403, "size": 25, "en": "God died because we were parasites\nand God was our intermediate host.", "ja": "神が死んだのは、人間が寄生していた\n中間宿主だったからだ。", "zh-Hans": "神死了，因为神是人类\n曾经寄生的中间宿主。", "zh-Hant": "神死了，因為神是人類\n曾經寄生的中間宿主。"},
+      {"x": 27.0, "y": 494.0, "width": 403, "size": 26, "en": "Just as all people are equal today.", "ja": "今日、人間はみな平等であるように。", "zh-Hans": "就像今天人人平等一样。", "zh-Hant": "就像今天人人平等一樣。"}
+    ]
+  },
+  "0447": {
+    height: 900.0,
+    mask: "masks/0447.png",
+    original: "남들의 앓는 소리가 인간을 숨쉬게 합니다 천국도 내려다볼 지옥이 있어야만 존재하니까요 사실 울타리 유지보수입니다 약하고 힘든 사람들을 도와주려는 본능도 자살을 죄악시하는 것도",
+    lines: [
+      {"x": 27.0, "y": 175.0, "width": 403, "size": 25, "en": "Hearing other people groan in pain\nlets us breathe.", "ja": "他人のうめき声があるから、\n人は息ができるのです。", "zh-Hans": "听着别人的呻吟，\n人才能喘口气。", "zh-Hant": "聽著別人的呻吟，\n人才能喘口氣。"},
+      {"x": 465.75, "y": 175.0, "width": 403, "size": 25, "en": "Even heaven needs a hell\nit can look down on.", "ja": "天国だって、見下ろせる地獄が\nあってこそですから。", "zh-Hans": "天堂也要有个地狱能往下看，\n才成得了天堂。", "zh-Hant": "天堂也要有個地獄能往下看，\n才成得了天堂。"},
+      {"x": 27.0, "y": 485.62, "width": 403, "size": 26, "en": "Really, it’s just fence maintenance.", "ja": "実はただの柵の補修です。", "zh-Hans": "其实都不过是在修护围栏。", "zh-Hant": "其實都不過是在維修圍籬。"},
+      {"x": 465.75, "y": 485.62, "width": 403, "size": 25, "en": "The instinct to help the weak and suffering.\nTreating suicide as a sin, too.", "ja": "弱って苦しむ人を助けたくなる本能も、\n自殺を罪だとみなすことも。", "zh-Hans": "想帮弱者和受苦者的本能也好，\n把自杀当成罪过也好。", "zh-Hant": "想幫弱者和受苦者的本能也好，\n把自殺當成罪過也好。"}
+    ]
+  },
+  "0455": {
+    height: 705.0,
+    mask: "masks/0455.png",
+    original: "열 명이 이만큼을 나눠먹는데 양이 두 배가 되면 열 명이 두배를 먹을 수 있을까요? 아뇨 다른 열 명이 더 와서 먹습니다 있던 자리마저 뺏기지 않기를",
+    lines: [
+      {"x": 27.0, "y": 85.0, "width": 403, "size": 26, "en": "Ten people share this much food.", "ja": "十人でこれだけを分けて食べます。", "zh-Hans": "十个人分这么多吃的。", "zh-Hant": "十個人分這麼多吃的。"},
+      {"x": 465.75, "y": 85.0, "width": 403, "size": 25, "en": "If there’s twice as much,\nwill the ten get to eat twice as much?", "ja": "量が倍になれば、その十人は\n倍食べられるでしょうか？", "zh-Hans": "要是食物多了一倍，\n这十个人就能吃到两倍吗？", "zh-Hant": "要是食物多了一倍，\n這十個人就能吃到兩倍嗎？"},
+      {"x": 27.0, "y": 394.62, "width": 403, "size": 24, "en": "No. Ten more people come to eat.", "ja": "いいえ。別の十人が食べに来ます。", "zh-Hans": "不会。还会再来十个人吃。", "zh-Hant": "不會。還會再來十個人吃。"},
+      {"x": 465.75, "y": 393.62, "width": 403, "size": 25, "en": "Let’s hope you can keep your place.", "ja": "今いる場所まで奪われませんように。", "zh-Hans": "但愿你原来的位置还能保住。", "zh-Hant": "但願你原來的位置還能保住。"}
+    ]
+  },
+  "0456": {
+    height: 900.0,
+    mask: "masks/0456.png",
+    original: "니가 재능이 없다고 곧 무가치하다는 뜻이 아냐 그냥 재능 있는 사람한테 더 관심이 갈 뿐이지 니가 가진 소소한 다른 많은 면들을 보여줘봐 그걸 다 볼 때까지 참고 기다려줄 만큼 외로운 사람들에게",
+    lines: [
+      {"x": 27.0, "y": 175.38, "width": 403, "size": 23, "en": "Having no talent doesn’t mean\nyou’re worthless.", "ja": "才能がないからって、\n無価値ってわけじゃない。", "zh-Hans": "你没有才华，\n不代表你一文不值。", "zh-Hant": "你沒有才華，\n不代表你一文不值。"},
+      {"x": 465.75, "y": 174.38, "width": 403, "size": 23, "en": "Talented people just get more\nof my attention.", "ja": "ただ、才能のある人のほうに\n興味がいくってだけ。", "zh-Hans": "只是有才华的人\n更能吸引我罢了。", "zh-Hant": "只是有才華的人\n更能吸引我罷了。"},
+      {"x": 27.0, "y": 485.0, "width": 403, "size": 23, "en": "Show someone all those other little\nthings that make you who you are.", "ja": "君のほかのささやかでいろんな一面を\n見せてあげなよ。", "zh-Hans": "把你那些不起眼的、\n不一样的地方都展现出来吧。", "zh-Hant": "把你那些不起眼的、\n不一樣的地方都展現出來吧。"},
+      {"x": 465.75, "y": 485.0, "width": 403, "size": 23, "en": "Someone lonely enough to wait around\nlong enough to see them all.", "ja": "全部見るまで辛抱強く待ってくれるほど\n寂しい人たちに。", "zh-Hans": "给那些寂寞到愿意耐着性子，\n等着看完的人。", "zh-Hant": "給那些寂寞到願意耐著性子，\n等著看完的人。"}
+    ]
+  },
+  "0462": {
+    height: 900.0,
+    mask: "masks/0462.png",
+    original: "부정의 힘으로 제도에 금을 내고 그 틈으로 기어들어갈거야",
+    lines: [
+      {"x": 27.0, "y": 188.33, "width": 403, "size": 26, "en": "I’ll crack the system by saying no.", "ja": "否定の力で制度にひびを入れて、", "zh-Hans": "我要用否定的力量，让制度裂开一道缝。", "zh-Hant": "我要用否定的力量，讓制度裂開一道縫。"},
+      {"x": 27.0, "y": 497.17, "width": 403, "size": 25, "en": "Then I’ll crawl in through the crack.", "ja": "その隙間から中に入り込む。", "zh-Hans": "再从那道缝里爬进去。", "zh-Hant": "再從那道縫裡爬進去。"}
+    ]
+  },
+  "0463": {
+    height: 900.0,
+    mask: "masks/0463.png",
+    original: "칭찬은 고래도 춤추게 합니다 칭찬을 멈춰주세요",
+    lines: [
+      {"x": 465.75, "y": 184.88, "width": 403, "size": 28, "en": "Even a whale will dance if you praise it.", "ja": "褒めればクジラだって踊ります。", "zh-Hans": "赞美能让鲸鱼都跳起舞来。", "zh-Hant": "讚美能讓鯨魚都跳起舞來。"},
+      {"x": 465.75, "y": 496.5, "width": 403, "size": 29, "en": "Please stop praising me.", "ja": "褒めるのをやめてください。", "zh-Hans": "请别再夸我了。", "zh-Hant": "請別再誇我了。"}
+    ]
+  },
+  "0464": {
+    height: 900.0,
+    mask: "masks/0464.png",
+    original: "인생엔 의미가 없다고 아무리 위로해도 고통에 너무 의미가 있어서 삶에 충실할 수밖에 없다 도망치면 의미가 생긴다",
+    lines: [
+      {"x": 27.0, "y": 178.12, "width": 403, "size": 26, "en": "However often I tell myself\nthat life has no meaning,", "ja": "人生に意味なんてないって、\nいくら自分を慰めても、", "zh-Hans": "不管我怎么安慰自己，\n说人生没有意义，", "zh-Hant": "不管我怎麼安慰自己，\n說人生沒有意義，"},
+      {"x": 465.75, "y": 178.12, "width": 403, "size": 26, "en": "pain means so much\nI have to take life seriously.", "ja": "痛みには意味がありすぎて、\n生きることに本気になるしかない。", "zh-Hans": "痛苦却太有意义，\n让我只能认真活着。", "zh-Hant": "痛苦卻太有意義，\n讓我只能認真活著。"},
+      {"x": 27.0, "y": 492.75, "width": 403, "size": 28, "en": "Run away and it takes on meaning.", "ja": "逃げれば、意味が生まれる。", "zh-Hans": "一逃，意义就有了。", "zh-Hant": "一逃，意義就有了。"}
+    ]
+  },
+  "0465": {
+    height: 900.0,
+    mask: "masks/0465.png",
+    original: "사실 방향도 없는 길을 걷는 모두가 대단한 거야 아직 그 길을 걷고 있을 때까지는. 그 위태로움이 멋진 거야 떨어져 깨지기 전의 아슬아슬함까지가.",
+    lines: [
+      {"x": 27.62, "y": 177.5, "width": 403, "size": 25, "en": "Everyone walking a path that leads\nin no particular direction is amazing.", "ja": "行くあてもない道を歩く人は、\n本当はみんなすごいんだ。", "zh-Hans": "走在没有方向的路上的每个人，\n其实都很了不起。", "zh-Hant": "走在沒有方向的路上的每個人，\n其實都很了不起。"},
+      {"x": 465.75, "y": 177.5, "width": 403, "size": 26, "en": "As long as they’re still on it.", "ja": "まだその道を歩いているうちは。", "zh-Hans": "只要他们还走在那条路上。", "zh-Hant": "只要他們還走在那條路上。"},
+      {"x": 27.62, "y": 488.12, "width": 403, "size": 27, "en": "It’s the precariousness that’s beautiful.", "ja": "その危うさがかっこいいんだ。", "zh-Hans": "那份摇摇欲坠才迷人。", "zh-Hant": "那份搖搖欲墜才迷人。"},
+      {"x": 465.75, "y": 485.12, "width": 403, "size": 25, "en": "Only the suspense before they fall\nand shatter.", "ja": "落ちて砕ける前の、\nその危うさまでが。", "zh-Hans": "只到摔下去粉碎之前，\n那悬着的一刻为止。", "zh-Hant": "只到摔下去粉碎之前，\n那懸著的一刻為止。"}
+    ]
+  },
+  "0497": {
+    height: 900.0,
+    mask: "masks/0497.png",
+    original: "스스로 죽음을 선택하는 건 잘못이다 왜냐면 인간의 감정에는 의미가 없기 때문에 거짓말입니다 사실 치료를 받아야 될 만큼은 있다",
+    lines: [
+      {"x": 27.0, "y": 179.5, "width": 403, "size": 25, "en": "It’s wrong to choose your own death.", "ja": "自分で死を選ぶのはいけない。", "zh-Hans": "自己选择死亡是错的。", "zh-Hant": "自己選擇死亡是錯的。"},
+      {"x": 465.75, "y": 177.5, "width": 403, "size": 24, "en": "Because human feelings\nhave no meaning.", "ja": "なぜなら人間の感情には\n意味がないから。", "zh-Hans": "因为人的感情\n没有意义。", "zh-Hant": "因為人的感情\n沒有意義。"},
+      {"x": 27.0, "y": 490.12, "width": 403, "size": 25, "en": "That was a lie.", "ja": "嘘です。", "zh-Hans": "我说谎了。", "zh-Hant": "我說謊了。"},
+      {"x": 465.75, "y": 490.12, "width": 403, "size": 24, "en": "They mean enough to need treatment.", "ja": "本当は、治療が要るくらいの意味はある。", "zh-Hans": "其实意义还是有的，够你去接受治疗了。", "zh-Hant": "其實意義還是有的，夠你去接受治療了。"}
+    ]
+  },
+  "0502": {
+    height: 900.0,
+    mask: "masks/0502.png",
+    original: "니가 불행한 삶을 살아온 만큼 누군가는 행복하게 살아왔겠지 그게 세상에서 네게 주어진 역할이라고 생각해봐 그런 예쁜 삶들의 형태를 만들고 유지하는 울타리 의 철사 한 가닥",
+    lines: [
+      {"x": 27.0, "y": 176.0, "width": 403, "size": 24, "en": "For every bit of misery you’ve lived through,\nsomeone’s had just as much happiness.", "ja": "君が不幸に生きてきた分だけ、\n誰かは幸せに生きてきたんだろう。", "zh-Hans": "你这些年有多不幸，\n就有个人过得有多幸福。", "zh-Hant": "你這些年有多不幸，\n就有個人過得有多幸福。"},
+      {"x": 465.75, "y": 176.0, "width": 403, "size": 24, "en": "Think of that as the role\nthe world gave you.", "ja": "それがこの世で君に与えられた\n役目だと思ってみて。", "zh-Hans": "就当这是这个世界\n分给你的角色吧。", "zh-Hant": "就當這是這個世界\n分給你的角色吧。"},
+      {"x": 27.0, "y": 486.62, "width": 403, "size": 24, "en": "There’s a fence that gives those lovely\nlives their shape and holds it.", "ja": "そんなきれいな人生を形づくり、\n支えている柵。", "zh-Hans": "有一道围栏，让那些美好的人生\n成形，维持原样。", "zh-Hant": "有一道圍籬，讓那些美好的人生\n成形，維持原樣。"},
+      {"x": 465.75, "y": 486.62, "width": 403, "size": 25, "en": "You’re one strand of its wire.", "ja": "その、針金一本。", "zh-Hans": "你就是其中的一根铁丝。", "zh-Hant": "你就是其中的一根鐵絲。"}
+    ]
+  },
+  "0520": {
+    height: 900.0,
+    mask: "masks/0520.png",
+    original: "예전엔 누가 전시한다고 하면 엄청 대단해보였다 원래 잘 모를 땐 똥만 싸도 대단해보이니까 근데 요즘은 그래도 멋지다 화이팅!!",
+    lines: [
+      {"x": 27.62, "y": 174.88, "width": 403, "size": 24, "en": "Someone putting on a show used to\nimpress me. When you know nothing,\neven taking a dump looks impressive.", "ja": "昔は誰かが展示をやるって聞くだけで\nすごいと思った。よく知らないうちは、\nうんこしただけでもすごく見えるから。", "zh-Hans": "以前听谁说要办展，我就觉得真厉害。\n本来嘛，啥也不懂的时候，\n看人拉个屎都觉得厉害。", "zh-Hant": "以前聽誰說要辦展，我就覺得真厲害。\n本來嘛，什麼都不懂的時候，\n看人拉個屎都覺得厲害。"},
+      {"x": 465.75, "y": 177.88, "width": 403, "size": 27, "en": "But these days…", "ja": "でも最近は…", "zh-Hans": "不过现在嘛……", "zh-Hant": "不過現在嘛……"},
+      {"x": 465.75, "y": 487.5, "width": 403, "size": 26, "en": "Still cool. Go for it!!", "ja": "やっぱりかっこいい。頑張れ！！", "zh-Hans": "还是很酷。加油！！", "zh-Hant": "還是很酷。加油！！"}
+    ]
   }
 });
