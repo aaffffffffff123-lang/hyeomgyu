@@ -2475,5 +2475,199 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 477.62, "width": 403, "size": 24, "en": "Wow, you've thought\nthis far into it…", "ja": "わあ、そこまで\n考えてるんだね…", "zh-Hans": "哇，你都\n想到这一步了……", "zh-Hant": "哇，你都\n想到這一步了……"},
       {"x": 465.75, "y": 480.62, "width": 403, "size": 26, "en": "Only this far…", "ja": "たった、ここまで…", "zh-Hans": "才这点……", "zh-Hant": "才這點……"}
     ]
+  },
+  "0603": {
+    height: 900.0,
+    mask: "masks/0603.png",
+    original: "예술쟁이들이 뭉치는 것만큼 끔찍한 것이 또 있을까 익 꾸직 익 꾸직 익 꾸직",
+    lines: [
+      {"x": 27.0, "y": 170.38, "width": 403, "size": 24, "en": "Is anything more horrifying\nthan a bunch of artists getting together?", "ja": "芸術家どもがつるむことほど\n恐ろしいことがあるだろうか。", "zh-Hans": "还有什么比一群搞艺术的\n凑在一起更可怕的吗？", "zh-Hant": "還有什麼比一群搞藝術的\n湊在一起更可怕的嗎？"},
+      {"x": 465.75, "y": 170.38, "width": 403, "size": 24, "en": "Ngh.", "ja": "んっ", "zh-Hans": "唔", "zh-Hant": "唔"},
+      {"x": 532.75, "y": 241.38, "width": 82, "size": 22, "en": "SQUISH", "ja": "ぐにっ", "zh-Hans": "噗叽", "zh-Hant": "噗嘰"},
+      {"x": 27.0, "y": 481.0, "width": 403, "size": 24, "en": "Ngh.", "ja": "んっ", "zh-Hans": "唔", "zh-Hant": "唔"},
+      {"x": 225.0, "y": 544.0, "width": 82, "size": 21, "en": "SQUISH", "ja": "ぐにっ", "zh-Hans": "噗叽", "zh-Hant": "噗嘰"},
+      {"x": 465.75, "y": 481.0, "width": 403, "size": 24, "en": "Ngh.", "ja": "んっ", "zh-Hans": "唔", "zh-Hant": "唔"},
+      {"x": 736.75, "y": 543.0, "width": 82, "size": 21, "en": "SQUISH", "ja": "ぐにっ", "zh-Hans": "噗叽", "zh-Hant": "噗嘰"}
+    ]
+  },
+  "0616": {
+    height: 900.0,
+    mask: "masks/0616.png",
+    original: "잠깐, 당신의 그 작업. 자신에게 부끄럽지 않을 정도로 최선을 다하고 충분한 시간을 들인 결과물인가요? \"네.\"",
+    lines: [
+      {"x": 26.62, "y": 187.38, "width": 90, "size": 30, "weight": 700, "en": "Wait.", "ja": "待って", "zh-Hans": "等等。", "zh-Hant": "等等。"},
+      {"x": 121.62, "y": 174.38, "width": 309, "size": 21, "en": "That piece of yours. Did you give it\nyour best and enough of your time", "ja": "その作品、時間をかけて、\n精いっぱいやったって、", "zh-Hans": "你这件作品，真的尽了全力，\n也花了足够的时间，", "zh-Hant": "你這件作品，真的盡了全力，\n也花了足夠的時間，"},
+      {"x": 28.62, "y": 237.38, "width": 406, "size": 23, "en": "to look yourself in the eye?", "ja": "胸を張って言えますか？", "zh-Hans": "能说自己问心无愧吗？", "zh-Hant": "能說自己問心無愧嗎？"},
+      {"x": 465.75, "y": 180.38, "width": 121, "size": 31, "weight": 700, "en": "“Yes.”", "ja": "「はい。」", "zh-Hans": "“是。”", "zh-Hant": "「是。」"}
+    ]
+  },
+  "0662": {
+    height: 761.096,
+    mask: "masks/0662.png",
+    original: "행복하기에도 짧은 인생 왜 누군가를 증오하며 고통 받는 것에 인생을 낭비하시나요? 그냥 죽어 용서 어쩌구 하기엔 인생은 너무나 짧습니다 인생, 너무 어렵게 살지 말자",
+    lines: [
+      {"x": 23.44, "y": 103.26, "width": 403, "size": 24, "en": "Life’s too short even for happiness.", "ja": "幸せに生きるだけでも人生は短い。", "zh-Hans": "人生苦短，连拿来快乐都嫌短。", "zh-Hant": "人生苦短，連拿來快樂都嫌短。"},
+      {"x": 464.81, "y": 103.26, "width": 403, "size": 24, "en": "Why waste it hating someone\nand making yourself miserable?", "ja": "なぜ誰かを憎んで苦しむことに\n人生を費やすのですか？", "zh-Hans": "为什么要把人生浪费在\n对别人的怨恨和自己的痛苦上呢？", "zh-Hant": "為什麼要把人生浪費在\n對別人的怨恨和自己的痛苦上呢？"},
+      {"x": 27.44, "y": 463.41, "width": 302, "size": 64, "en": "Just die.", "ja": "死ね。", "zh-Hans": "去死吧。", "zh-Hant": "去死吧。"},
+      {"x": 464.81, "y": 416.41, "width": 403, "size": 24, "en": "Life’s way too short for all that\ntalk about forgiveness.", "ja": "許すだの何だの言ってるほど\n人生は長くありません。", "zh-Hans": "人生实在太短，\n哪有空谈什么原谅。", "zh-Hant": "人生實在太短，\n哪有空談什麼原諒。"},
+      {"x": 879.0, "y": 722.59, "width": 503, "size": 22, "align": "end", "en": "Let’s not make life so hard.", "ja": "人生、そう難しく考えずにいこう。", "zh-Hans": "日子嘛，别过得那么累。", "zh-Hant": "日子嘛，別過得那麼累。"}
+    ]
+  },
+  "0682": {
+    height: 720.625,
+    mask: "masks/0682.png",
+    original: "자세히 보아야 예쁘다 오래 보아야 사랑스럽다 좀만 쉴게",
+    lines: [
+      {"x": 27.62, "y": 79.75, "width": 403, "size": 27, "en": "Look closely and you’ll see beauty.", "ja": "よく見てこそ、美しい。", "zh-Hans": "要细看，才见其美。", "zh-Hant": "要細看，才見其美。"},
+      {"x": 465.75, "y": 79.75, "width": 403, "size": 27, "en": "Look long enough and you’ll feel love.", "ja": "長く見てこそ、愛おしい。", "zh-Hans": "要久看，才觉可爱。", "zh-Hant": "要久看，才覺可愛。"},
+      {"x": 465.75, "y": 390.38, "width": 403, "size": 27, "en": "Gimme a minute.", "ja": "ちょっと休むね。", "zh-Hans": "我先歇会儿。", "zh-Hant": "我先歇會兒。"}
+    ]
+  },
+  "0685": {
+    height: 900.0,
+    mask: "masks/0685.png",
+    original: "전 자존감이 높아요 스스로를 사랑하거든요 어우... 존나 징그러 하항-! 농-담이에요!",
+    lines: [
+      {"x": 27.62, "y": 188.25, "width": 403, "size": 28, "en": "I have great self-esteem.", "ja": "私、自己肯定感が高いんです。", "zh-Hans": "我自我评价挺高的。", "zh-Hant": "我對自己的評價挺高的。"},
+      {"x": 465.75, "y": 188.25, "width": 403, "size": 28, "en": "I love myself, you see.", "ja": "自分のことが大好きなので。", "zh-Hans": "因为我很爱自己。", "zh-Hant": "因為我很愛自己。"},
+      {"x": 436.62, "y": 495.88, "width": 291, "size": 25, "align": "end", "en": "Ew… That’s fucking gross.", "ja": "うわ…クッソきも。", "zh-Hans": "呃……真他妈恶心。", "zh-Hant": "呃……真他媽噁心。"},
+      {"x": 875.75, "y": 671.88, "width": 95, "size": 22, "align": "end", "en": "Ha-ha!\nKiiidding!", "ja": "あはっ！\nじょ、冗談\nですよ！", "zh-Hans": "哈、哈！\n开——玩笑\n的啦！", "zh-Hant": "哈、哈！\n開——玩笑\n的啦！"}
+    ]
+  },
+  "0686": {
+    height: 723.125,
+    mask: "masks/0686.png",
+    original: "오래 봐야 드러나는 장점이 있다. 그래서 그냥 안 본다 귀찮아가지고ㅎ 꼬우면 앞으로 빨리 드러내라 씹새야ㅋ ㅋㅋ탈락!",
+    lines: [
+      {"x": 27.0, "y": 84.75, "width": 403, "size": 24, "en": "Some good qualities take time to show.", "ja": "長く見て初めてわかる長所がある。", "zh-Hans": "有些优点，相处久了才看得出来。", "zh-Hant": "有些優點，相處久了才看得出來。"},
+      {"x": 465.75, "y": 84.75, "width": 403, "size": 24, "en": "So I don’t look. Too much trouble, haha.", "ja": "だから見ない。めんどくさいし（笑）", "zh-Hans": "所以我干脆不看，嫌麻烦嘛，哈。", "zh-Hant": "所以我乾脆不看，嫌麻煩嘛，哈。"},
+      {"x": 27.0, "y": 395.38, "width": 403, "size": 24, "en": "Got a problem with that? Show ’em\nsooner next time, asshole. LOL", "ja": "文句あんなら次はさっさと見せろよ、\nクソ野郎（笑）", "zh-Hans": "不爽？下次早点亮出来啊，\n傻逼，哈哈。", "zh-Hant": "不爽？下次早點亮出來啊，\n混蛋，哈哈。"},
+      {"x": 874.75, "y": 406.38, "width": 225, "size": 33, "align": "end", "en": "Ha! You’re out!", "ja": "はい、失格～！笑", "zh-Hans": "哈哈，淘汰！", "zh-Hant": "哈哈，淘汰！"}
+    ]
+  },
+  "0695": {
+    height: 900.0,
+    mask: "masks/0695.png",
+    original: "울지 마 난 항상 너에게 넌 혼자가 아니라는 말을 해주고 싶었어 왜냐면 넌 혼자니까ㅠㅠ 혼자인 사람에게 하는 말~ 넌 혼자가 아냐~ ♪",
+    lines: [
+      {"x": 436.0, "y": 171.12, "width": 175, "size": 25, "align": "end", "en": "Don’t cry.", "ja": "泣かないで。", "zh-Hans": "别哭。", "zh-Hant": "別哭。"},
+      {"x": 465.75, "y": 169.12, "width": 403, "size": 24, "en": "I’ve always wanted to tell you\nyou’re not alone.", "ja": "ずっと君に言ってあげたかった。\nひとりじゃないよって。", "zh-Hans": "我一直想告诉你，\n你不是一个人。", "zh-Hant": "我一直想告訴你，\n你不是一個人。"},
+      {"x": 436.0, "y": 479.38, "width": 277, "size": 24, "align": "end", "en": "Because you are alone. Sob.", "ja": "だって君、ひとりだから（泣）", "zh-Hans": "因为你就是一个人嘛呜呜。", "zh-Hant": "因為你就是一個人嘛嗚嗚。"},
+      {"x": 874.75, "y": 481.38, "width": 313, "size": 23, "align": "end", "en": "What we sing to the lonely～\nYou’re not alone～ ♪", "ja": "ひとりの人にかける言葉～\n君はひとりじゃない～ ♪", "zh-Hans": "唱给孤单的人的话～\n你不是一个人～ ♪", "zh-Hant": "唱給孤單的人的話～\n你不是一個人～ ♪"}
+    ]
+  },
+  "1177": {
+    height: 900.0,
+    mask: "masks/1177.png",
+    original: "팩폭, 팩트폭력이란 말 진짜 너무너무 싫어했는데 이제 그냥 내 만화의 정체성으로 받아들이기로 했다 앞으로는 캐릭터도 팩트폭행하는 쪽은 주먹 개크게 그리고 맞는 쪽은 얼굴을 개크게 그릴 거다 팩트로 때리는 말 맞을 준비",
+    lines: [
+      {"x": 27.0, "y": 178.67, "width": 403, "size": 24, "en": "I hated the phrase “getting hit with\nfacts.” Really hated it. Now I’ve\ndecided that’s what my comics are.", "ja": "「事実で殴る」って言葉が本当に大嫌い\nだったけど、もう自分の漫画の持ち味\nとして受け入れることにした。", "zh-Hans": "我以前特别特别讨厌“事实暴击”这个词，\n现在决定接受了：\n这就是我漫画的特色。", "zh-Hant": "我以前特別特別討厭「事實暴擊」這個詞，\n現在決定接受了：\n這就是我漫畫的特色。"},
+      {"x": 465.33, "y": 177.67, "width": 403, "size": 24, "en": "From now on, whoever hits you with facts\ngets really fucking huge fists.", "ja": "これからは事実で殴る側のキャラは\n拳をクソでかく描いて、", "zh-Hans": "今后，负责用事实揍人的角色，\n我会把拳头画得贼大，", "zh-Hant": "以後，負責用事實揍人的角色，\n我會把拳頭畫得超他媽大，"},
+      {"x": 27.0, "y": 488.5, "width": 403, "size": 24, "en": "Whoever gets hit gets a huge fucking face.", "ja": "殴られる側は顔をクソでかく描く。", "zh-Hans": "挨揍的呢，脸画得贼大。", "zh-Hant": "挨揍的呢，臉畫得超他媽大。"},
+      {"x": 465.33, "y": 490.5, "width": 209, "size": 21, "en": "(words that hit with facts)", "ja": "（事実で殴るひと言）", "zh-Hans": "（用事实揍人的话）", "zh-Hant": "（用事實揍人的話）"},
+      {"x": 864.33, "y": 681.5, "width": 156, "size": 20, "align": "end", "en": "(ready to get hit)", "ja": "（殴られる準備）", "zh-Hans": "（准备挨揍）", "zh-Hant": "（準備挨揍）"}
+    ]
+  },
+  "1187": {
+    height: 900.0,
+    mask: "masks/1187.png",
+    original: "라이온킹을 통해서 디즈니가 사회에 던지는 메시지 기득권은 세습되는 것이 자연의 섭리(circle of life)다 만약 그것이 방해 받으면 구성원들은 제도적 차원에서 화를 입을 것이다 하지만 지배계급과 피지배계급은 친구다 평등은 환상이 아니다 계급이 환상이다",
+    lines: [
+      {"x": 27.0, "y": 176.0, "width": 403, "size": 24, "en": "Disney’s message to society\nin The Lion King:", "ja": "『ライオン・キング』を通して\nディズニーが社会に伝えること。", "zh-Hans": "迪士尼通过《狮子王》\n向社会传达的信息：", "zh-Hant": "迪士尼透過《獅子王》\n向社會傳達的訊息："},
+      {"x": 465.33, "y": 176.0, "width": 403, "size": 24, "en": "Passing privilege down is nature’s way.\nThe circle of life.", "ja": "特権の世襲は自然の摂理。\nサークル・オブ・ライフだ。", "zh-Hans": "特权世袭是自然规律，\n即生命的循环。", "zh-Hant": "特權世襲是自然法則，\n即生命的循環。"},
+      {"x": 27.0, "y": 486.83, "width": 403, "size": 24, "en": "Interfere with that and the whole\nsystem makes its members suffer.", "ja": "それを妨げれば、社会の仕組みそのものが\n人々に災いをもたらす。", "zh-Hans": "要是干扰了这个过程，社会成员\n就会在制度层面遭殃。", "zh-Hant": "要是干擾了這個過程，社會成員\n就會在制度層面遭殃。"},
+      {"x": 465.33, "y": 484.83, "width": 403, "size": 22, "en": "But rulers and ruled are friends.\nEquality isn’t the illusion.\nClass is.", "ja": "でも支配階級と被支配階級は友達だ。\n平等が幻想なのではない。\n階級こそが幻想だ。", "zh-Hans": "但统治阶级和被统治阶级是朋友。\n平等不是幻觉，\n阶级才是。", "zh-Hant": "但統治階級和被統治階級是朋友。\n平等不是幻覺，\n階級才是。"}
+    ]
+  },
+  "1191": {
+    height: 900.0,
+    mask: "masks/1191.png",
+    original: "난 예술가고 넌 아니지 난 예술가고? 넌 아니지~",
+    lines: [
+      {"x": 27.0, "y": 187.33, "width": 403, "size": 27, "en": "I’m an artist…", "ja": "私は芸術家で、", "zh-Hans": "我是艺术家，", "zh-Hant": "我是藝術家，"},
+      {"x": 465.33, "y": 187.33, "width": 403, "size": 27, "en": "and you’re not.", "ja": "君は違う。", "zh-Hans": "你不是。", "zh-Hant": "你不是。"},
+      {"x": 27.0, "y": 498.17, "width": 403, "size": 27, "en": "I’m an artist…?", "ja": "私は芸術家で？", "zh-Hans": "我是艺术家？", "zh-Hant": "我是藝術家？"},
+      {"x": 465.33, "y": 496.17, "width": 403, "size": 26, "en": "And you’re nooot～", "ja": "君は違う～", "zh-Hans": "你不是呀～", "zh-Hant": "你不是呀～"}
+    ]
+  },
+  "1197": {
+    height: 900.0,
+    mask: "masks/1197.png",
+    original: "예술이란, 안전한 길을 거부하고 헤매며 자신의 길을 만드는 사람이 바로 그 연약함 가운데 하는 것입니다 안전한 길에 서본 적도 없는 사람은 그냥 그게 삶이라 아무 의미도 없고요 민정시찰 같은 거죠 나왔습니다",
+    lines: [
+      {"x": 27.0, "y": 175.17, "width": 403, "size": 24, "en": "Art is what you make when you reject\nthe safe road and wander to find your own,", "ja": "芸術とは、安全な道を拒み、\n迷いながら自分の道を切り開く人が、", "zh-Hans": "艺术，是那些拒绝走安稳路、\n一路摸索着走出自己的路的人，", "zh-Hant": "藝術，是那些拒絕走安穩路、\n一路摸索著走出自己的路的人，"},
+      {"x": 465.33, "y": 175.17, "width": 403, "size": 24, "en": "in that very state of vulnerability.", "ja": "まさにその心細さの中でするものです。", "zh-Hans": "恰恰是在那份脆弱之中做出来的。", "zh-Hant": "恰恰是在那份脆弱之中做出來的。"},
+      {"x": 27.0, "y": 486.0, "width": 403, "size": 23, "en": "If you’ve never had a safe road to take,\nthat’s just your life.\nIt doesn’t mean a thing.", "ja": "一度も安全な道に立てなかった人は、\nそれがただの日常なので、\n何の意味もありません。", "zh-Hans": "从没走过安稳路的人，\n那不过是他们的日子，\n没什么意义。", "zh-Hant": "從沒走過安穩路的人，\n那不過是他們的日子，\n沒什麼意義。"},
+      {"x": 465.33, "y": 486.0, "width": 403, "size": 24, "en": "Like an official out visiting the people.", "ja": "お偉いさんの民情視察みたいなものです。", "zh-Hans": "就像官员下基层体察民情。", "zh-Hant": "就像官員下鄉體察民情。"},
+      {"x": 652.33, "y": 719.0, "width": 211, "size": 21, "en": "Here I am.", "ja": "視察に来ました。", "zh-Hans": "我来视察了。", "zh-Hant": "我來視察了。"}
+    ]
+  },
+  "1198": {
+    height: 900.0,
+    mask: "masks/1198.png",
+    original: "우리가 역사를 배워야 하는 이유 민족의식을 고취시킴으로써 민족주의를 강화하고 계급 간 충돌이 아닌 문명 간 충돌 분위기를 조성하여 전세계적으로는 계급재생산을 지속해나가는 세계체제(world-system)의 안정을 위해",
+    lines: [
+      {"x": 27.0, "y": 179.33, "width": 403, "size": 24, "en": "Why we need to study history", "ja": "なぜ歴史を学ぶ必要があるのか。", "zh-Hans": "我们为什么要学历史", "zh-Hant": "我們為什麼要學歷史"},
+      {"x": 465.33, "y": 179.33, "width": 403, "size": 24, "en": "To stir up national consciousness\nand strengthen nationalism,", "ja": "民族意識を高揚させて\nナショナリズムを強め、", "zh-Hans": "为了唤起民族意识，\n强化民族主义，", "zh-Hant": "為了喚起民族意識，\n強化民族主義，"},
+      {"x": 27.0, "y": 490.17, "width": 403, "size": 24, "en": "to set the scene for a clash\nof civilizations instead of classes,", "ja": "階級間の衝突ではなく、\n文明間の衝突の気運をつくり、", "zh-Hans": "把冲突的矛头从阶级转向文明，\n营造文明对抗的氛围，", "zh-Hant": "把衝突的矛頭從階級轉向文明，\n營造文明對抗的氛圍，"},
+      {"x": 465.33, "y": 489.17, "width": 403, "size": 23, "en": "and so keep stable the world-system\nthat reproduces class divisions\nacross the globe.", "ja": "世界規模で階級を再生産し続ける\n世界システムを\n安定させるため。", "zh-Hans": "以维持世界体系的稳定，\n让它在全球不断\n再生产阶级关系。", "zh-Hant": "以維持世界體系的穩定，\n讓它在全球不斷\n再生產階級關係。"}
+    ]
+  },
+  "1201": {
+    height: 900.0,
+    mask: "masks/1201.png",
+    original: "이렇게 멀리 떨어져서 보면 심지어 지구조차도 특별해 보이지 않습니다 사람들이 당신을 특별하게 보지 않는 것도 이와 마찬가지죠 그냥 그렇게 보입니다 이게 그들 탓인가요?",
+    lines: [
+      {"x": 27.0, "y": 191.0, "width": 403, "size": 24, "en": "From this far away,\neven Earth looks unremarkable.", "ja": "これだけ遠くから見ると、\n地球でさえ特別には見えません。", "zh-Hans": "从这么远的地方看，\n连地球都显得平平无奇。", "zh-Hant": "從這麼遠的地方看，\n連地球都顯得平平無奇。"},
+      {"x": 465.33, "y": 191.0, "width": 403, "size": 24, "en": "It’s the same when people see nothing\nspecial about you.", "ja": "人があなたを特別だと思わないのも\nこれと同じです。", "zh-Hans": "人们看不出你有什么特别的，\n也是一样的道理。", "zh-Hant": "人們看不出你有什麼特別的，\n也是一樣的道理。"},
+      {"x": 27.0, "y": 501.83, "width": 403, "size": 24, "en": "That’s just how it looks.", "ja": "ただ、そう見えるんです。", "zh-Hans": "看起来就是这样。", "zh-Hant": "看起來就是這樣。"},
+      {"x": 465.33, "y": 501.83, "width": 403, "size": 24, "en": "Is that their fault?", "ja": "それはあの人たちのせいですか？", "zh-Hans": "这是他们的错吗？", "zh-Hant": "這是他們的錯嗎？"}
+    ]
+  },
+  "1203": {
+    height: 900.0,
+    mask: "masks/1203.png",
+    original: "다른 사람들이 궁금하던 시절이 있었다 아주 깊은 곳에서는 모두 연결되어있을 것만 같았다 지금은 그냥 무섭다 왜 이제 궁금하지 않을까 나이를 먹어서 그런가 이런 안 궁금함이 세상을 병들게 하는 거일 텐데 인간은 다 똑같다는 생각",
+    lines: [
+      {"x": 27.0, "y": 180.33, "width": 403, "size": 24, "en": "I used to be curious about people.\nSomewhere deep down, I thought\nwe must all be connected.", "ja": "人に興味があった頃がある。\nずっと深いところでは、みんな\nつながっている気がしていた。", "zh-Hans": "我也有过对别人好奇的时候。\n总觉得在很深很深的地方，\n大家都是相连的。", "zh-Hant": "我也有過對別人好奇的時候。\n總覺得在很深很深的地方，\n大家都是相連的。"},
+      {"x": 466.17, "y": 179.33, "width": 403, "size": 24, "en": "Now people just scare me.\nWhy am I not curious anymore?", "ja": "今はただ怖い。\nどうしてもう知りたくないんだろう。", "zh-Hans": "现在我只觉得害怕。\n我怎么就不好奇了呢？", "zh-Hant": "現在我只覺得害怕。\n我怎麼就不好奇了呢？"},
+      {"x": 27.0, "y": 490.17, "width": 403, "size": 24, "en": "Is it age? This lack of curiosity\nmust be what’s making the world sick.", "ja": "歳のせいかな。こういう無関心が\n世界を病ませていくんだろうに。", "zh-Hans": "是因为年纪大了吗？这种冷漠，\n恐怕就是让世界生病的原因吧。", "zh-Hant": "是因為年紀大了嗎？這種冷漠，\n恐怕就是讓世界生病的原因吧。"},
+      {"x": 466.17, "y": 490.17, "width": 403, "size": 24, "en": "The idea that people are all the same.", "ja": "人間なんてみんな同じだという考え。", "zh-Hans": "觉得人都一样的那种想法。", "zh-Hant": "覺得人都一樣的那種想法。"}
+    ]
+  },
+  "1204": {
+    height: 900.0,
+    mask: "masks/1204.png",
+    original: "사람은 존재 자체로 사랑 받을 수 있다. 정확히 무슨 뜻인가요 여기 당신의 몫으로 1억이 있습니다 뭐야 빨리 줘요 없는데요 이제 당신은 평생 분노와 박탈감 속에서 내 1억을 찾아 헤매야 되는 것입니다",
+    lines: [
+      {"x": 27.0, "y": 182.67, "width": 403, "size": 24, "en": "“People can be loved just for existing.”\nWhat exactly does that mean?", "ja": "「人は存在するだけで愛されうる」\nって、具体的にどういう意味ですか？", "zh-Hans": "“人光凭存在本身就可以被爱。”\n这到底是什么意思？", "zh-Hant": "「人光憑存在本身就可以被愛。」\n這到底是什麼意思？"},
+      {"x": 465.33, "y": 182.67, "width": 403, "size": 24, "en": "There’s 100 million won here for you.", "ja": "あなたに１億ウォン用意してあります。", "zh-Hans": "这里有一亿韩元，是你的。", "zh-Hant": "這裡有一億韓元，是你的。"},
+      {"x": 874.33, "y": 441.67, "width": 210, "size": 22, "align": "end", "en": "What? Hand it over!", "ja": "えっ、早くくださいよ。", "zh-Hans": "啥？快给我呀！", "zh-Hant": "啥？快給我啊！"},
+      {"x": 27.0, "y": 493.5, "width": 403, "size": 24, "en": "There’s no money.", "ja": "ないですけど。", "zh-Hans": "没有啊。", "zh-Hant": "沒有啊。"},
+      {"x": 465.33, "y": 491.5, "width": 403, "size": 22, "en": "Now you’ll spend your whole life\nfurious and feeling cheated,\nlooking for “my 100 million won.”", "ja": "これであなたは一生、怒りと喪失感を\n抱えながら「自分の１億ウォン」を\n探し回ることになるんです。", "zh-Hans": "现在你就得一辈子怀着愤怒和被剥夺感，\n到处寻找\n“我的一亿韩元”了。", "zh-Hant": "現在你就得一輩子懷著憤怒和被剝奪感，\n到處尋找\n「我的一億韓元」了。"}
+    ]
+  },
+  "1207": {
+    height: 900.0,
+    mask: "masks/1207.png",
+    original: "사람들이 뒤상의 삶에 환호하는 이유는 마치 자신도 이 기성사회라는 맥락에서 빠져나온다면 막 예술적 가치를 부여받을 수 있을 거 같은 그런 환상을 심어주기 때문입니다 즉, 그것은 위로의 예술이기 때문입니다 넌 특별해 (누군지 구별은 안 가도)",
+    lines: [
+      {"x": 27.0, "y": 180.17, "width": 403, "size": 24, "en": "Why do people cheer\nfor the life Duchamp led?", "ja": "なぜ人々はデュシャンの生き方に\n喝采を送るのか。", "zh-Hans": "人们为什么会为杜尚的活法喝彩？", "zh-Hant": "人們為什麼會為杜象的活法喝采？"},
+      {"x": 465.33, "y": 180.17, "width": 403, "size": 24, "en": "Because it lets them imagine\nthat if they, too, left the context", "ja": "自分もこの既成の社会という文脈から\n抜け出せば、", "zh-Hans": "因为这让人幻想，\n仿佛自己只要脱离现有的社会语境，", "zh-Hant": "因為這讓人幻想，\n彷彿自己只要脫離現有的社會脈絡，"},
+      {"x": 27.0, "y": 489.0, "width": 403, "size": 22, "en": "of established society, they might\nsuddenly acquire artistic value.", "ja": "たちまち芸術的な価値を与えて\nもらえそうだと錯覚させてくれるから。", "zh-Hans": "就也能一下子被赋予\n艺术价值。", "zh-Hant": "就也能一下子被賦予\n藝術價值。"},
+      {"x": 465.33, "y": 491.0, "width": 403, "size": 23, "en": "In other words, it’s art that comforts.", "ja": "つまり、慰めの芸術だからです。", "zh-Hans": "也就是说，因为这是一种给人安慰的艺术。", "zh-Hant": "也就是說，因為這是一種給人安慰的藝術。"},
+      {"x": 752.33, "y": 639.0, "width": 118, "size": 20, "en": "You’re\nspecial\n(can’t tell\nwhich one\nyou are)", "ja": "君は特別だ\n（どれが\n君かは\nわからない\nけど）", "zh-Hans": "你很特别\n（虽然分\n不清哪个\n是你）", "zh-Hant": "你很特別\n（雖然分\n不清哪個\n是你）"}
+    ]
+  },
+  "1208": {
+    height: 900.0,
+    mask: "masks/1208.png",
+    original: "가끔씩은 예술 작품을 통해 잠시 현실에서 도피해도 된단다 현실에 짓눌려 꼼짝도 못 하는 사람들을 외면하고서 말이야 만 명이 백 원씩만 모으면 백만 원이나 되지만 백만 원을 만 명이서 나누면 백 원뿐인 것처럼 그냥 조용히 사라질 시간들",
+    lines: [
+      {"x": 27.0, "y": 190.17, "width": 403, "size": 24, "en": "Sometimes it’s OK to escape reality\nfor a bit through a work of art.", "ja": "たまには芸術作品を通して、\n少しの間、現実から逃げてもいいんだよ。", "zh-Hans": "偶尔也可以借一件艺术作品，\n暂时逃离现实。", "zh-Hant": "偶爾也可以藉一件藝術作品，\n暫時逃離現實。"},
+      {"x": 465.33, "y": 190.17, "width": 403, "size": 24, "en": "Just look away from those pinned down\nby reality, unable to move.", "ja": "現実に押しつぶされ、身動きも取れない\n人たちから目をそらしてね。", "zh-Hans": "只要别去看那些被现实压得\n动弹不得的人就行了。", "zh-Hant": "只要別去看那些被現實壓得\n動彈不得的人就行了。"},
+      {"x": 27.0, "y": 500.0, "width": 403, "size": 23, "en": "100 won each from 10,000 people\nmakes a million. Split it 10,000 ways\nand you get just 100 won.", "ja": "１万人が100ウォンずつ出せば100万ウォン。\nでも100万ウォンを１万人で分ければ、\nたったの100ウォン。", "zh-Hans": "一万人每人凑一百韩元，就有一百万。\n可一百万韩元分给一万人，\n每人也就一百韩元。", "zh-Hant": "一萬人每人湊一百韓元，就有一百萬。\n可一百萬韓元分給一萬人，\n每人也就一百韓元。"},
+      {"x": 465.33, "y": 501.0, "width": 403, "size": 24, "en": "Hours that will quietly disappear.", "ja": "ただ静かに消えていく時間。", "zh-Hans": "就这样悄悄消失的时光。", "zh-Hant": "就這樣悄悄消失的時光。"}
+    ]
   }
 });
