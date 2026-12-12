@@ -43,6 +43,8 @@ img{display:block;max-width:100%}
 .round.on{background:var(--mark)}
 .round svg{width:20px;height:20px}
 @media(max-width:430px){#topLeft{gap:5px}#logo{width:106px;height:40px}#homeLink{width:38px;height:38px}.round{width:36px;height:36px;margin-left:4px}}
+#top>div:last-child{display:flex;align-items:center}
+@media(max-width:360px){#logo{width:88px}#homeLink{width:32px}.round{margin-left:3px}}
 svg.ic{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 
 /* ---------- stage (single comic) ---------- */
@@ -156,6 +158,7 @@ body.support-on #bar button{min-width:clamp(37px,11.5vw,52px);padding-inline:cla
     </a>
   </div>
   <div>
+    <a class="round" id="translationsLink" href="translations/" aria-label="만화 번역 · Translated comics" title="만화 번역 · Translated comics"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></a>
     <button class="round" id="bSearch" aria-label="검색"><svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
     <button class="round" id="bBrowse" aria-label="열람"><svg class="ic" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7"/><rect x="13.5" y="3.5" width="7" height="7"/><rect x="3.5" y="13.5" width="7" height="7"/><rect x="13.5" y="13.5" width="7" height="7"/></svg></button>
     <button class="round" id="bVideos" aria-label="영상"><svg class="ic" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/></svg></button>
@@ -404,6 +407,7 @@ function setView(v){
 function show(c,opts){
   opts=opts||{};
   cur=c;
+  document.getElementById('translationsLink').href='translations/#'+c.id;
   el.frame.className=c.type==='video'?'video'+(c.portrait?' portrait':''):'';
   el.frame.innerHTML='';
   setView(ctx?'viewer':'home');
@@ -702,3 +706,4 @@ load().then(route).catch(()=>{
 </script>
 </body>
 </html>
+
