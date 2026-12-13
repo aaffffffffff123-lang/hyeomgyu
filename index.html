@@ -274,7 +274,7 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 
 <script src="translations/comics.js"></script>
 <script src="translations/editions.js"></script>
-<script src="translations/site-language.js?v=single-char-search"></script>
+<script src="translations/site-language.js?v=translated-filter"></script>
 <script src="translations/lettering.js"></script>
 <script>
 (function(){
@@ -582,7 +582,17 @@ function listHead(){
   const t=document.createElement('span');t.className='t';t.textContent=c.kind==='bm'&&ArchiveLanguage.current!=='ko'?tr('북마크 목록'):tr(c.title);h.appendChild(t);
   const n=document.createElement('span');n.className='n';n.textContent=c.ids.length?tr(c.kind==='videos'?'{n}개':'{n}편',{n:c.ids.length}):'';h.appendChild(n);
   if(c.kind==='browse'){
-    h.appendChild(chip('안 본 것만',store.get('hg_unseen',false),v=>{store.set('hg_unseen',v);ctx.ids=browseIds();ctx.index=-1;renderList();window.scrollTo(0,0);}));
+    function addFilter(label,key){
+      const button=chip(label,store.get(key,false),v=>{
+        store.set(key,v);
+        ctx.ids=browseIds();ctx.index=-1;
+        renderList();window.scrollTo(0,0);
+      });
+      button.setAttribute('aria-pressed',button.classList.contains('on'));
+      h.appendChild(button);
+    }
+    if(ArchiveLanguage.current!=='ko') addFilter('번역된 것만','hg_translated');
+    addFilter('안 본 것만','hg_unseen');
     h.appendChild(chip('북마크만',false,()=>{location.hash='#bm';}));
   }
   if(c.kind==='videos'){
@@ -613,6 +623,7 @@ function renderList(){
       if(!q) message='대사나 낱말을 넣으면 바로 나와요';
       else message=!canSearch(q)?'두 글자 이상 넣어 주세요':'“{q}”가 들어간 만화가 없어요';
     }else if(ctx.kind==='bm') message='북마크한 만화가 없어요. 만화 아래 ☆를 누르면 여기 모여요';
+    else if(ctx.kind==='browse'&&translatedOnly()&&!discovery.length) message='번역된 만화가 없어요';
     else if(ctx.kind==='browse') message='안 본 만화가 없어요. 다 봤어요';
     el.empty.textContent=tr(message,{q});
   }
@@ -642,11 +653,16 @@ function renderMore(){
 el.more.onclick=renderMore;
 new IntersectionObserver(es=>{if(es[0].isIntersecting&&!el.more.hidden&&view==='list') renderMore();},{rootMargin:'600px'}).observe(el.more);
 
-function browseIds(){
+function translatedOnly(){
+  return ArchiveLanguage.current!=='ko' && store.get('hg_translated',false);
+}
+function browseIds(currentId){
   let seed=sessionStorage.getItem('hg_seed');
   if(!seed){seed=String(Math.floor(Math.random()*1e9));sessionStorage.setItem('hg_seed',seed);}
   let ids=shuffle(comics.map(c=>c.id),seeded(+seed));
-  if(store.get('hg_unseen',false)) ids=ids.filter(id=>!seen.has(id));
+  if(translatedOnly()) ids=ids.filter(id=>readable(byId.get(id)));
+  // Keep the open episode as the navigation anchor when restoring a reader.
+  if(store.get('hg_unseen',false)) ids=ids.filter(id=>id===currentId||!seen.has(id));
   return ids;
 }
 let idf=null;
@@ -718,7 +734,7 @@ function toast(msg){el.toast.textContent=tr(msg);el.toast.classList.add('show');
 function rebuild(sc,id){
   let ids=[], title='';
   switch(sc.kind){
-    case 'browse': ids=browseIds(); title='열람'; break;
+    case 'browse': ids=browseIds(id); title='열람'; break;
     case 'search': ids=search(sc.extra.q||''); title='검색'; break;
     case 'videos': ids=videos.map(v=>v.id); title='영상'; break;
     case 'bm': ids=[...bm]; title='북마크'; break;
@@ -736,7 +752,7 @@ el.bRandom.onclick=goRandom;
 el.bSim.onclick=()=>{ if(cur) location.hash='#sim/'+cur.id; };
 el.bBm.onclick=()=>{ if(!cur||cur.type==='video') return; if(bm.has(cur.id)){bm.delete(cur.id);toast('북마크에서 뺐어요');}else{bm.add(cur.id);toast('북마크했어요');} saveBm(); el.bBm.classList.toggle('on',bm.has(cur.id)); };
 el.bSave.onclick=()=>{ if(cur&&cur.type!=='video') save(cur); };
-el.bList.onclick=()=>{ if(!ctx) return; const keep=ctx; history.pushState({},'',ctxHash()); openList(keep.kind,keep.ids,keep.title,keep.extra,true); if(keep.kind==='search') el.search.classList.add('show'); };
+el.bList.onclick=()=>{ if(!ctx) return; const keep=ctx; history.pushState({},'',ctxHash()); openList(keep.kind,keep.kind==='browse'?browseIds():keep.ids,keep.title,keep.extra,true); if(keep.kind==='search') el.search.classList.add('show'); };
 el.bPrev.onclick=()=>step(-1); el.bNext.onclick=()=>step(1);
 el.edgeL.onclick=()=>step(-1); el.edgeR.onclick=()=>step(1);
 el.bSearch.onclick=()=>{ location.hash='#s'; };
@@ -841,6 +857,8 @@ language.addEventListener('change',()=>{
       const matched=new Set(ids);
       ctx.ids=[...new Set([...ctx.ids.filter(id=>matched.has(id)),...ids])];
     }
+  }else if(ctx?.kind==='browse'){
+    ctx.ids=browseIds(view==='viewer'?cur?.id:undefined);
   }else if(ctx?.kind==='search'){
     clearTimeout(qT);
     if(view==='list'){ctx.extra.q=el.q.value;url.hash='s/'+encodeURIComponent(el.q.value);}
