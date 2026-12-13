@@ -3502,5 +3502,221 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 488.5, "width": 400, "size": 23, "en": "I’m a member of this society, too.", "ja": "自分もこの社会の一員だ。", "zh-Hans": "我也是这社会的一员。", "zh-Hant": "我也是這社會的一員。"},
       {"x": 464.5, "y": 488.5, "width": 402, "size": 21, "en": "I’m just as bad. Just poorer.", "ja": "同じくらいたちが悪くて、ただもっと貧しいだけだ。", "zh-Hans": "我一样坏，只是更穷。", "zh-Hant": "我一樣壞，只是更窮。"}
     ]
+  },
+  "1412": {
+    height: 900.0,
+    mask: "masks/1412.png",
+    original: "우리는 스스로와 서로에게 느끼는 근원적인 혐오감에 원죄라는 이름을 붙였고 더 이상 그 감정은 우리를 두렵게 할 수 없었지 ㅋ 그리고 이 세상을 어차피 죽으면 나와 관계없는 짬통쯤으로 생각하는 역겨운 본능은 천국이라는 개념으로 극복되었지",
+    lines: [
+      {"x": 35.12, "y": 181.0, "width": 400, "size": 22, "en": "We called the deep disgust we feel for\nourselves and each other “original sin,”", "ja": "自分にもお互いにも感じる根深い嫌悪に\n「原罪」って名前をつけたら、", "zh-Hans": "我们把对自己、对彼此打心底生出的厌恶，\n起名叫“原罪”。", "zh-Hant": "我們把對自己、對彼此打心底生出的厭惡，\n取名叫「原罪」。"},
+      {"x": 464.5, "y": 181.0, "width": 400, "size": 23, "en": "and that feeling couldn’t scare us anymore. Ha.", "ja": "もうその感情は怖くなくなったんだよね。笑", "zh-Hans": "这下那种感觉就再也吓不到我们了，哈。", "zh-Hant": "這下那種感覺再也嚇不到我們了，哈。"},
+      {"x": 35.12, "y": 485.38, "width": 401, "size": 21, "en": "And that vile instinct to treat this world\nlike a slop bucket that won’t be my problem\nonce I’m dead?", "ja": "それに、あのおぞましい本能。この世なんて\n死んだら自分に関係ない残飯入れみたいなもんだ、\nって思うやつ。", "zh-Hans": "还有那种恶心的本能：反正我死了，\n这世界就跟我没关系了，\n拿它当泔水桶又怎样？", "zh-Hant": "還有那種噁心的本能：反正我死了，\n這世界就跟我沒關係了，\n拿它當餿水桶又怎樣？"},
+      {"x": 464.5, "y": 484.38, "width": 395, "size": 22, "en": "The idea of heaven took care of that.", "ja": "「天国」って概念で克服できた。", "zh-Hans": "靠“天堂”这个概念就克服了。", "zh-Hant": "靠「天堂」這個概念就克服了。"}
+    ]
+  },
+  "1415": {
+    height: 900.0,
+    mask: "masks/1415.png",
+    original: "바퀴벌레야 만약 니가 어느 날 아침에 눈을 떴는데 바퀴벌레가 됐어 어떡할 거야? 어? 어떡할 거냐고~ 니가~",
+    lines: [
+      {"x": 35.12, "y": 192.88, "width": 400, "size": 23, "en": "Hey, roach.", "ja": "ねえ、ゴキブリ。", "zh-Hans": "喂，蟑螂。", "zh-Hant": "欸，蟑螂。"},
+      {"x": 464.5, "y": 192.88, "width": 400, "size": 23, "en": "Say you woke up one morning and you’d\nturned into a cockroach. What would you do?", "ja": "ある朝目が覚めたらさ、ゴキブリになってたら\nどうする？", "zh-Hans": "假如有天早上你一睁眼，\n发现自己变成了蟑螂，你怎么办？", "zh-Hant": "假如有天早上你一睜眼，\n發現自己變成了蟑螂，你怎麼辦？"},
+      {"x": 35.12, "y": 497.25, "width": 400, "size": 23, "en": "Huh?", "ja": "え？", "zh-Hans": "啊？", "zh-Hant": "蛤？"},
+      {"x": 464.5, "y": 497.25, "width": 400, "size": 23, "en": "What would YOU do, huh? Youuu.", "ja": "どうするの～？ 君がだよ、君が～。", "zh-Hans": "问你呢～你会怎么办～", "zh-Hant": "問你呢～你會怎麼辦～"}
+    ]
+  },
+  "1416": {
+    height: 900.0,
+    mask: "masks/1416.png",
+    original: "잊어버릴까봐 기록한다 그 담에 맘편하게 잊어버림 그러다가 이제 그나마의 연속성도 상실해버리고 자아가 없어짐 어차피 자아는 허구였기 때문에",
+    lines: [
+      {"x": 35.12, "y": 183.5, "width": 400, "size": 23, "en": "I write it down in case I forget.", "ja": "忘れそうだから書き留める。", "zh-Hans": "我怕自己忘了，就记下来。", "zh-Hant": "我怕自己忘了，就記下來。"},
+      {"x": 464.5, "y": 183.5, "width": 400, "size": 23, "en": "Then I can forget it in peace.", "ja": "そしたら安心して忘れる。", "zh-Hans": "然后就能放心地忘了。", "zh-Hant": "然後就能放心地忘了。"},
+      {"x": 35.12, "y": 487.88, "width": 400, "size": 23, "en": "And there goes what little continuity I had.", "ja": "そうやって、わずかに残ってたつながりまで\n失くして、", "zh-Hans": "就这样，连仅剩的一点连续性也没了。", "zh-Hant": "就這樣，連僅剩的一點連續性也沒了。"},
+      {"x": 464.5, "y": 487.88, "width": 400, "size": 23, "en": "And my sense of self is gone. It was fiction anyway.", "ja": "自我が消える。どうせ自我なんて\n作り話だったから。", "zh-Hans": "自我也没了。反正自我本来就是虚构的。", "zh-Hant": "自我也沒了。反正自我本來就是虛構的。"}
+    ]
+  },
+  "1417": {
+    height: 900.0,
+    mask: "masks/1417.png",
+    original: "가짜 배고픔 부조리한 현실을 웃음으로 승화하여 고통과 갈등을 극복하듯이 거스를 수 없는 존재 자체의 부조리를 단순한 생리적 결핍으로 승화 가짜 배고픔은 해학이다",
+    lines: [
+      {"x": 35.12, "y": 178.5, "width": 400, "size": 23, "en": "False hunger", "ja": "偽物の空腹", "zh-Hans": "假性饥饿", "zh-Hant": "假性飢餓"},
+      {"x": 464.5, "y": 178.5, "width": 401, "size": 21, "en": "We turn an absurd reality into laughter\nto get through the pain and conflict.", "ja": "不条理な現実を笑いに昇華して、\n苦しみや葛藤を乗り越えるように、", "zh-Hans": "正如我们把荒诞的现实化为笑声，\n借此熬过痛苦和冲突，", "zh-Hant": "正如我們把荒誕的現實化為笑聲，\n藉此熬過痛苦和衝突，"},
+      {"x": 35.12, "y": 482.88, "width": 402, "size": 21, "en": "Likewise, we turn the inescapable absurdity\nof existence into a simple bodily need.", "ja": "逃れようのない存在そのものの不条理を、\nただの生理的な欠乏に昇華する。", "zh-Hans": "把无法抗拒的、存在本身的荒诞，\n化成一种单纯的生理需求。", "zh-Hant": "把無法抗拒的、存在本身的荒誕，\n化成一種單純的生理需求。"},
+      {"x": 464.5, "y": 482.88, "width": 400, "size": 23, "en": "False hunger is a form of comedy.", "ja": "偽物の空腹はユーモアだ。", "zh-Hans": "假性饥饿是一种幽默。", "zh-Hant": "假性飢餓是一種幽默。"}
+    ]
+  },
+  "1418": {
+    height: 900.0,
+    mask: "masks/1418.png",
+    original: "내 심연 참방",
+    lines: [
+      {"x": 35.12, "y": 184.62, "width": 205, "size": 26, "en": "My abyss", "ja": "僕の深淵", "zh-Hans": "我的深渊", "zh-Hant": "我的深淵"},
+      {"x": 388.12, "y": 720.0, "width": 72, "size": 22, "align": "middle", "en": "splish", "ja": "ちゃぷ", "zh-Hans": "扑通", "zh-Hant": "噗通"}
+    ]
+  },
+  "1419": {
+    height: 900.0,
+    mask: "masks/1419.png",
+    original: "탈상품화 내가 치킨 백 마리를 튀겼는데 맛이 좆도 없어서 한 개도 안 팔림 내 의지로 안 파는 게 아니고 내 작업물이 스스로 그렇게 작용을 하도록 만듦",
+    lines: [
+      {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "Decommodification", "ja": "脱商品化", "zh-Hans": "去商品化", "zh-Hant": "去商品化"},
+      {"x": 464.5, "y": 182.88, "width": 400, "size": 23, "en": "I fried a hundred chickens.", "ja": "鶏を百羽揚げたのに、", "zh-Hans": "我炸了一百只鸡，", "zh-Hant": "我炸了一百隻雞，"},
+      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "They tasted like shit. Didn’t sell a single one.", "ja": "クソまずくて一羽も売れなかった。", "zh-Hans": "难吃得要死，一只也没卖出去。", "zh-Hant": "難吃得要死，一隻也沒賣出去。"},
+      {"x": 464.5, "y": 487.25, "width": 400, "size": 23, "en": "I didn’t decide against selling them.\nI made my work do that all by itself.", "ja": "自分の意思で売らないんじゃなくて、\n作品そのものが勝手にそう働くように作った。", "zh-Hans": "不是我自己决定不卖，是我让作品本身\n就能起到这个效果。", "zh-Hant": "不是我自己決定不賣，是我讓作品本身\n就能起到這個效果。"}
+    ]
+  },
+  "1421": {
+    height: 900.0,
+    mask: "masks/1421.png",
+    original: "문득 이제 출근 준비하는데 죽고 싶은 맘이 안 생김을 깨달음 미래가 조금 밝게 느껴짐 (남아있는 다음 차력쇼 백만 개) 다시 죽고 싶어짐",
+    lines: [
+      {"x": 35.12, "y": 186.88, "width": 402, "size": 21, "en": "Getting ready for work, it suddenly hits me.\nI don’t feel like dying anymore.", "ja": "ふと気づいた。今、出勤の支度をしてて、\n死にたいって気持ちが湧いてこない。", "zh-Hans": "准备上班时突然发现，\n我居然没有冒出想死的念头。", "zh-Hant": "準備上班時突然發現，\n我居然沒有冒出想死的念頭。"},
+      {"x": 464.5, "y": 187.88, "width": 400, "size": 23, "en": "The future looks a little brighter.", "ja": "未来が少し明るく見える。", "zh-Hans": "未来好像亮了一点。", "zh-Hant": "未來好像亮了一點。"},
+      {"x": 35.12, "y": 491.25, "width": 402, "size": 21, "en": "(A million feats of strength still to go)", "ja": "（この先に控える力自慢ショー、あと百万回）", "zh-Hans": "（接下来还有一百万场大力士表演）", "zh-Hant": "（接下來還有一百萬場大力士表演）"},
+      {"x": 464.5, "y": 491.25, "width": 197, "size": 22, "en": "I want to die again.", "ja": "また死にたくなった。", "zh-Hans": "我又想死了。", "zh-Hant": "我又想死了。"}
+    ]
+  },
+  "1422": {
+    height: 900.0,
+    mask: "masks/1422.png",
+    original: "예술 버블 붕괴 예술 창작은 인간의 능력 중 최약체였음이 인공지능에 의해 드러나고 그동안 예술가들에게 속았다는 사실에 분노하는 사회 창작지원금 다시 내놔 이 세금 도둑놈들아",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 23, "en": "The art bubble bursts", "ja": "アートバブル崩壊", "zh-Hans": "艺术泡沫破裂", "zh-Hant": "藝術泡沫破裂"},
+      {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "AI revealed that making art was\nthe weakest of all human abilities.", "ja": "芸術を創る力が人間の能力の中で最弱だったと\n人工知能によって明らかになり、", "zh-Hans": "人工智能揭示了，创造艺术\n原来是人类最弱的一项本领。", "zh-Hant": "人工智慧揭示了，創造藝術\n原來是人類最弱的一項本領。"},
+      {"x": 35.12, "y": 490.38, "width": 400, "size": 23, "en": "Society is furious. All this time,\nartists had us fooled.", "ja": "今まで芸術家にだまされていたと\n社会が怒り出す。", "zh-Hans": "社会怒了：闹了半天，\n一直被艺术家们耍得团团转。", "zh-Hant": "社會怒了：鬧了半天，\n一直被藝術家們耍得團團轉。"},
+      {"x": 464.5, "y": 490.38, "width": 116, "size": 21, "en": "Give back\nthe grants,\nyou tax\nthieves!", "ja": "助成金\n返せ、\nこの税金\n泥棒ども！", "zh-Hans": "把创作补助\n还回来，\n你们这群\n偷税金的贼！", "zh-Hant": "把創作補助\n還回來，\n你們這群\n偷稅金的賊！"}
+    ]
+  },
+  "1424": {
+    height: 900.0,
+    mask: "masks/1424.png",
+    original: "잠깐 얼타고 서있던 동안 먼지 쌓이듯 내려앉은 자아라서 움직이면 사라짐 불안에 떠는 먼지",
+    lines: [
+      {"x": 35.12, "y": 194.75, "width": 400, "size": 23, "en": "While I stood there spacing out a minute,", "ja": "ちょっとぼうっと突っ立ってた間に、", "zh-Hans": "我站在那儿发愣的那一会儿，", "zh-Hant": "我站在那兒發愣的那一會兒，"},
+      {"x": 464.5, "y": 194.75, "width": 400, "size": 23, "en": "my self settled on me like dust.", "ja": "ほこりみたいに降り積もった自我だから、", "zh-Hans": "自我像灰尘一样落在我身上，", "zh-Hant": "自我像灰塵一樣落在我身上，"},
+      {"x": 35.12, "y": 498.5, "width": 400, "size": 23, "en": "It disappears if I move.", "ja": "動くと消える。", "zh-Hans": "一动就散了。", "zh-Hant": "一動就散了。"},
+      {"x": 464.5, "y": 498.5, "width": 400, "size": 23, "en": "Dust trembling with anxiety.", "ja": "不安に震えるほこり。", "zh-Hans": "不安得发抖的灰尘。", "zh-Hant": "不安得發抖的灰塵。"}
+    ]
+  },
+  "1425": {
+    height: 900.0,
+    mask: "masks/1425.png",
+    original: "나 정도는 부자도 아니라고 하는 사람들의 실제 속마음 너 정도면 잘사는 거 아냐? 손사래 오들오들 오들오들 와들와들 와들와들 바들바들 바들바들",
+    lines: [
+      {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "What people who say “I’m hardly rich”\nare really thinking", "ja": "「自分なんて金持ちのうちに入らない」と言う\n人たちの本音", "zh-Hans": "那些说“我这哪算有钱”的人，\n心里真正想的是什么", "zh-Hant": "那些說「我這哪算有錢」的人，\n心裡真正想的是什麼"},
+      {"x": 383.12, "y": 258.88, "width": 90, "size": 19, "align": "middle", "en": "Aren’t you\npretty\nwell off?", "ja": "結構\n裕福な\nほうじゃ？", "zh-Hans": "你过得\n挺阔的\n吧？", "zh-Hant": "你過得\n挺闊的\n吧？"},
+      {"x": 296.12, "y": 425.88, "width": 140, "size": 22, "align": "middle", "en": "waves it off", "ja": "手を振って否定", "zh-Hans": "连连摆手", "zh-Hant": "連連擺手"},
+      {"x": 101.12, "y": 623.25, "width": 80, "size": 18, "align": "middle", "angle": -12, "en": "shiver", "ja": "ぶるぶる", "zh-Hans": "哆哆嗦嗦", "zh-Hant": "哆哆嗦嗦"},
+      {"x": 279.12, "y": 698.25, "width": 80, "size": 18, "align": "middle", "angle": 11, "en": "shiver", "ja": "ぶるぶる", "zh-Hans": "哆哆嗦嗦", "zh-Hant": "哆哆嗦嗦"},
+      {"x": 531.5, "y": 525.25, "width": 132, "size": 30, "align": "middle", "angle": -16, "weight": 900, "en": "SHAKE", "ja": "ガタガタ", "zh-Hans": "瑟瑟发抖", "zh-Hant": "瑟瑟發抖"},
+      {"x": 801.5, "y": 523.25, "width": 135, "size": 30, "align": "middle", "angle": 24, "weight": 900, "en": "SHAKE", "ja": "ガタガタ", "zh-Hans": "瑟瑟发抖", "zh-Hant": "瑟瑟發抖"},
+      {"x": 528.5, "y": 665.25, "width": 135, "size": 29, "align": "middle", "angle": 19, "weight": 900, "en": "TREMBLE", "ja": "ブルブル", "zh-Hans": "浑身直颤", "zh-Hant": "渾身直顫"},
+      {"x": 794.5, "y": 661.25, "width": 133, "size": 29, "align": "middle", "angle": -16, "weight": 900, "en": "TREMBLE", "ja": "ブルブル", "zh-Hans": "浑身直颤", "zh-Hant": "渾身直顫"}
+    ]
+  },
+  "1432": {
+    height: 900.0,
+    mask: "masks/1432.png",
+    original: "팀이 화합하고 동료애가 생기려면 공동의 적이 있어야 하는데 그게 일 못하는 동료직원이 되느니 상사가 그 역할을 맡는 게 맞지 않나 리더로서 겸허히 그 십자가를 짊어져야... 그런 관점에서 착한 상사란 그 짐을 팀의 약자에게 짬시키는 개씨발람 흐흐... 나는 좋은 상사...ㅋ",
+    lines: [
+      {"x": 35.12, "y": 179.12, "width": 400, "size": 23, "en": "A team needs a common enemy to pull together\nand feel like comrades.", "ja": "チームが団結して仲間意識が生まれるには、\n共通の敵が必要だ。", "zh-Hans": "要让团队团结起来、有战友情，\n就得有个共同的敌人。", "zh-Hant": "要讓團隊團結起來、有戰友情，\n就得有個共同的敵人。"},
+      {"x": 464.5, "y": 179.12, "width": 400, "size": 23, "en": "Shouldn’t the boss take that role,\nbefore it falls to the coworker who struggles?", "ja": "仕事ができない同僚がそうなるくらいなら、\n上司がその役を引き受けるべきでは。", "zh-Hans": "与其让干活不行的同事当那个敌人，\n不如由上司来当，对吧？", "zh-Hant": "與其讓做事不行的同事當那個敵人，\n不如由上司來當，對吧？"},
+      {"x": 35.12, "y": 483.5, "width": 400, "size": 23, "en": "A leader ought to humbly bear that cross…", "ja": "リーダーとして謙虚にその十字架を背負って…", "zh-Hans": "身为领导，就该谦卑地背起那个十字架……", "zh-Hant": "身為主管，就該謙卑地背起那個十字架……"},
+      {"x": 464.5, "y": 483.5, "width": 400, "size": 21, "en": "Seen that way, a “nice boss” is a fucking\nasshole who dumps it on the weakest teammate.", "ja": "そう考えると「優しい上司」って、チームの\n弱い立場の人に荷を押しつけるクソ野郎だ。", "zh-Hans": "这么看，“好上司”就是个混账王八蛋，\n把这担子甩给团队里的弱者。", "zh-Hant": "這麼看，「好上司」就是個混帳王八蛋，\n把這擔子甩給團隊裡的弱者。"},
+      {"x": 783.5, "y": 575.5, "width": 160, "size": 18, "align": "middle", "en": "Heh heh… I’m\nsuch a nice boss… heh.", "ja": "ふふ…俺って\nいい上司…ふふ。", "zh-Hans": "嘿嘿……\n我真是个好上司。嘿。", "zh-Hant": "嘿嘿……\n我真是個好上司。嘿。"}
+    ]
+  },
+  "1435": {
+    height: 900.0,
+    mask: "masks/1435.png",
+    original: "모노가미 작가의 하루 작가님 작품 너무 좋아요 허허 저도 사랑합니다 작가님 작품으로 위로를 받아요~ (평소에 존나 구리다고 생각하던 작가) (차단함)",
+    lines: [
+      {"x": 35.12, "y": 180.38, "width": 401, "size": 22, "en": "A day in the life of a monogamous artist", "ja": "モノガミー作家の一日", "zh-Hans": "一个信奉单偶制的艺术家的一天", "zh-Hant": "一個信奉單偶制的藝術家的一天"},
+      {"x": 35.12, "y": 240.38, "width": 172, "size": 23, "en": "I love\nyour work.", "ja": "先生の作品、\n大好きです。", "zh-Hans": "我好喜欢\n您的作品。", "zh-Hant": "我好喜歡\n您的作品。"},
+      {"x": 304.12, "y": 243.38, "width": 131, "size": 21, "en": "Heh heh.\nI love you too.", "ja": "はは、私も\n愛してますよ。", "zh-Hans": "呵呵，我也\n爱你。", "zh-Hant": "呵呵，我也\n愛你。"},
+      {"x": 35.12, "y": 484.75, "width": 400, "size": 23, "en": "Your work brings me comfort!", "ja": "先生の作品に癒やされてます～", "zh-Hans": "您的作品给了我安慰～", "zh-Hant": "您的作品給了我安慰～"},
+      {"x": 296.12, "y": 627.75, "width": 139, "size": 20, "en": "(An artist whose\nwork I’ve always\nthought was shit)", "ja": "（前からクソ\nダサいと思ってた\n作家）", "zh-Hans": "（我一直觉得\n作品烂得要死的\n那个艺术家）", "zh-Hant": "（我一直覺得\n作品爛得要死的\n那個藝術家）"},
+      {"x": 868.5, "y": 734.75, "width": 96, "size": 20, "align": "end", "en": "(blocked)", "ja": "（ブロック）", "zh-Hans": "（已拉黑）", "zh-Hant": "（已封鎖）"}
+    ]
+  },
+  "1445": {
+    height: 900.0,
+    mask: "masks/1445.png",
+    original: "현생인류는 모두 왕따 가해자의 자손??!! 인간이 사회적 동물인 이유가 조상님들이 사회성 없는 애들은 왕따시켰기 때문이라는 사실이 최근 연구로 밝혀졌습니다 사회성 좋은 사람일수록 조상들의 왕따가해 유전자를 많이 물려받은 것입니다 반면 사회성이 모자란 사람은 그저 그 시절 악마들의 후손이기만 한",
+    lines: [
+      {"x": 36.12, "y": 202.25, "width": 398, "size": 37, "align": "start", "weight": 800, "en": "Are we ALL descended\nfrom bullies??!!", "ja": "現代人は全員\nいじめっ子の子孫？？！！", "zh-Hans": "现代人全是\n霸凌者的后代？？！！", "zh-Hant": "現代人全是\n霸凌者的後代？？！！"},
+      {"x": 464.5, "y": 182.25, "width": 400, "size": 23, "en": "A recent study finds that humans are social\nanimals because our ancestors ostracized\nthe kids with no social skills.", "ja": "ヒトが社会的な動物なのは、祖先が\n社交性のない子を仲間外れにしたからだと\n最近の研究でわかりました。", "zh-Hans": "最近一项研究发现，人类之所以是社会性动物，\n是因为我们的祖先把不合群的孩子\n都排挤出去了。", "zh-Hant": "最近一項研究發現，人類之所以是社會性動物，\n是因為我們的祖先把不合群的孩子\n都排擠出去了。"},
+      {"x": 35.12, "y": 486.62, "width": 400, "size": 23, "en": "The better you are with people,\nthe more bully genes you inherited.", "ja": "社交性が高い人ほど、祖先のいじめ遺伝子を\n多く受け継いでいるのです。", "zh-Hans": "你越善于社交，继承自祖先的\n霸凌基因就越多。", "zh-Hant": "你越善於社交，繼承自祖先的\n霸凌基因就越多。"},
+      {"x": 464.5, "y": 486.62, "width": 400, "size": 23, "en": "Those who lack social skills, meanwhile,\nare merely descendants of the demons of old…", "ja": "一方、社交性に欠ける人はといえば、\nただ当時の悪魔たちの子孫であるだけの……", "zh-Hans": "而那些不善社交的人，\n就只是当年那些恶魔的后代而已……", "zh-Hant": "而那些不善社交的人，\n就只是當年那些惡魔的後代而已……"}
+    ]
+  },
+  "1446": {
+    height: 900.0,
+    mask: "masks/1446.png",
+    original: "나만 뒤처지는 거 같나요? 아닌데. 눈치 챙기세요 그거 <개인이 고립된 사회> 때문이에요 내가 제일 힘든 거 같은 거 그걸 모르나?",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 23, "en": "Does it feel like you’re the only one falling behind?", "ja": "自分だけ取り残されてる気がしますか？", "zh-Hans": "觉得只有自己落在后面了吗？", "zh-Hant": "覺得只有自己落在後面了嗎？"},
+      {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "Nope.", "ja": "違うけど。", "zh-Hans": "没有啊。", "zh-Hant": "沒有啊。"},
+      {"x": 35.12, "y": 487.75, "width": 400, "size": 20, "en": "Read the room. That feeling you’ve got it worst?\nThat’s what you get in “a society\nof isolated individuals.”", "ja": "察してください。自分が一番つらい気がするのは\n〈個人が孤立した社会〉のせいですよ。", "zh-Hans": "有点眼力见吧。你觉得自己最难，\n那是因为我们活在一个\n〈人人孤立的社会〉。", "zh-Hant": "有點眼力見吧。你覺得自己最難，\n那是因為我們活在一個\n〈人人孤立的社會〉。"},
+      {"x": 464.5, "y": 489.75, "width": 400, "size": 23, "en": "You didn’t know that?", "ja": "そんなことも知らないの？", "zh-Hans": "这都不知道？", "zh-Hant": "這都不知道？"}
+    ]
+  },
+  "1447": {
+    height: 900.0,
+    mask: "masks/1447.png",
+    original: "막연한 불안은 청춘이다 나중엔 그 선명함에 정신 나갈 거 같으므로 아프니까 청춘인 이유 나중엔 그게 디폴트라 돌아보면 걍 개좆밥새끼들의 엄살이었음",
+    lines: [
+      {"x": 35.12, "y": 184.38, "width": 275, "size": 22, "en": "Vague anxiety is youth.", "ja": "漠然とした不安こそ青春。", "zh-Hans": "模糊的不安就是青春。", "zh-Hant": "模糊的不安就是青春。"},
+      {"x": 464.5, "y": 185.38, "width": 400, "size": 23, "en": "Later it gets so clear you’ll lose your mind.", "ja": "そのうち鮮明すぎて気が狂いそうになるから。", "zh-Hans": "再后来，它清晰得能让你发疯。", "zh-Hant": "再後來，它清晰得能讓你發瘋。"},
+      {"x": 35.12, "y": 488.75, "width": 245, "size": 22, "en": "Why they say youth hurts", "ja": "「痛いから青春だ」と言うわけ", "zh-Hans": "为什么说青春就是会痛", "zh-Hant": "為什麼說青春就是會痛"},
+      {"x": 464.5, "y": 489.75, "width": 400, "size": 23, "en": "Later, pain is the default. Looking back,\nit was just a bunch of fucking amateurs whining.", "ja": "後じゃそれが当たり前。振り返れば、\nクソ雑魚どもが大げさに騒いでただけ。", "zh-Hans": "后来痛成了默认状态。回头看，\n当初就是一帮他妈的菜鸟在瞎嚷嚷。", "zh-Hant": "後來痛成了常態。回頭看，\n當初就是一群他媽的菜鳥在瞎嚷嚷。"}
+    ]
+  },
+  "1448": {
+    height: 900.0,
+    mask: "masks/1448.png",
+    original: "돈이 행복을 보장하진 않지만, 불행은 막아줄 수 있습니다 돈이 정말 중요하군요 네, 돈의 중요성을 간과하지 마세요 근데 그렇게 중요한 걸 왜 너만 많이 가지고 있어 예? 이 씨발라마",
+    lines: [
+      {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "Money can’t guarantee happiness,\nbut it can keep misery at bay.", "ja": "お金で幸せは保証できませんが、\n不幸は防げます。", "zh-Hans": "钱不能保证幸福，\n但能挡住不幸。", "zh-Hant": "錢不能保證幸福，\n但能擋住不幸。"},
+      {"x": 464.5, "y": 181.88, "width": 188, "size": 22, "en": "So money\nreally matters.", "ja": "お金って本当に\n大事なんですね。", "zh-Hans": "原来钱\n这么重要。", "zh-Hant": "原來錢\n這麼重要。"},
+      {"x": 673.5, "y": 181.88, "width": 193, "size": 21, "en": "Yes. Don’t\nunderestimate it.", "ja": "ええ、その大切さを\n見くびらないで。", "zh-Hans": "是的，别低估\n钱的重要性。", "zh-Hant": "是的，別低估\n錢的重要性。"},
+      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "Then if it matters so much, why are YOU\nthe one who’s got so much of it?", "ja": "そんなに大事なものを、なんで\nお前だけがたくさん持ってるんだ。", "zh-Hans": "既然这么重要，凭什么就你\n有那么多？", "zh-Hant": "既然這麼重要，憑什麼就你\n有那麼多？"},
+      {"x": 360.12, "y": 561.25, "width": 87, "size": 21, "align": "middle", "en": "Pardon?", "ja": "え？", "zh-Hans": "啊？", "zh-Hant": "蛤？"},
+      {"x": 464.5, "y": 486.25, "width": 162, "size": 21, "en": "You motherfucker.", "ja": "このクソ野郎。", "zh-Hans": "你他妈个混蛋。", "zh-Hant": "你他媽個混蛋。"}
+    ]
+  },
+  "1452": {
+    height: 900.0,
+    mask: "masks/1452.png",
+    original: "공감도 지능이라는 말 공감능력이 상대적으로 부족한 사람을 지능이 낮다고 표현하게 함으로써 공감 못 하는 것을 공감 못 하는 공감 초무능력을 이끌어내는 관객참여형 언어개념설치함정미술이다",
+    lines: [
+      {"x": 35.12, "y": 174.75, "width": 400, "size": 23, "en": "“Empathy is intelligence, too.”", "ja": "「共感も知性だ」という言葉。", "zh-Hans": "“共情也是一种智力。”", "zh-Hant": "「同理心也是一種智力。」"},
+      {"x": 464.5, "y": 174.75, "width": 400, "size": 23, "en": "It lets you call someone less intelligent\nfor being a little less able to empathize,", "ja": "共感する力が弱い人を「知能が低い」と\n言えるようにして、", "zh-Hans": "这句话让人把共情能力相对弱的人\n说成智力低下，", "zh-Hant": "這句話讓人把同理能力相對弱的人\n說成智力低下，"},
+      {"x": 35.12, "y": 479.12, "width": 400, "size": 23, "en": "drawing out a spectacular failure of empathy:\nyou can’t empathize with someone\nwho can’t empathize.", "ja": "共感できないことに共感できないという\nとんでもない共感無能力を引き出す、", "zh-Hans": "引出一种超级共情无能：\n你无法共情那些无法共情的人。", "zh-Hant": "引出一種超級同理無能：\n你無法同理那些無法同理的人。"},
+      {"x": 464.5, "y": 479.12, "width": 402, "size": 21, "en": "It’s a participatory conceptual art installation.\nThe medium is language. The installation is a trap.", "ja": "観客参加型の言語コンセプチュアルアート。\nインスタレーションそのものが罠だ。", "zh-Hans": "这是一件观众参与式语言观念装置陷阱艺术。", "zh-Hant": "這是一件觀眾參與式語言觀念裝置陷阱藝術。"}
+    ]
+  },
+  "1453": {
+    height: 900.0,
+    mask: "masks/1453.png",
+    original: "번아웃이 찾아오는 건 열심히 일했다는 증거입니다 호곡;; 팀장님 그럼 이걸로 나중에 성과평가 때 근거자료 대체해도 대나여? ㄴ 네 그러새여~ㅋㅋ",
+    lines: [
+      {"x": 35.12, "y": 184.75, "width": 400, "size": 23, "en": "Burnout is proof you’ve been working hard.", "ja": "燃え尽きるのは、頑張って働いた証拠です。", "zh-Hans": "职业倦怠就是你努力工作过的证明。", "zh-Hant": "職業倦怠就是你努力工作過的證明。"},
+      {"x": 464.5, "y": 184.75, "width": 402, "size": 21, "en": "Whoa, boss. Can I use that as evidence\nat my next performance review, then?", "ja": "えっ、じゃあ課長、今度の人事評価は\nそれを証拠資料の代わりにしていいっすか？", "zh-Hans": "哇，主管，那下次绩效考核，\n我能拿这个顶证明材料吗？", "zh-Hant": "哇，主管，那下次績效考核，\n我能拿這個抵證明文件嗎？"},
+      {"x": 464.5, "y": 488.12, "width": 250, "size": 21, "en": "S-sure, go ahead… haha.", "ja": "ど、どうぞぉ～ はは。", "zh-Hans": "行、行啊～哈哈。", "zh-Hant": "行、行啊～哈哈。"}
+    ]
+  },
+  "1454": {
+    height: 900.0,
+    mask: "masks/1454.png",
+    original: "오늘 하루가 의미 없이 지나갈까 하는 개좆밥 불안에 간지럽던 때 지금은 하루가 너무 빨라 의미 없이 지나가도 아무도 몰라 하루가 있나? 하루가 없어 그냥 지나가고 갈려버린 왜 이렇게 너무 많은 세월만 있어",
+    lines: [
+      {"x": 35.12, "y": 180.62, "width": 401, "size": 21, "en": "Back when it tickled, that pissant worry\nthat today might go by without meaning a thing.", "ja": "今日が無意味に過ぎたらどうしよう、なんて\nクソしょぼい不安がくすぐったかった頃。", "zh-Hans": "那时候，怕一天白过的那点屁大不安，\n挠得心里发痒。", "zh-Hant": "那時候，怕一天白過的那點屁大不安，\n撓得心裡發癢。"},
+      {"x": 464.5, "y": 181.62, "width": 402, "size": 21, "en": "Now a day goes by so fast nobody notices\nif it didn’t mean a thing.", "ja": "今は一日が速すぎて、無意味に過ぎても\n誰も気づかない。", "zh-Hans": "现在一天快得，就算白过了\n也没人知道。", "zh-Hant": "現在一天快得，就算白過了\n也沒人知道。"},
+      {"x": 35.12, "y": 486.0, "width": 400, "size": 23, "en": "Is there even such a thing as a day?", "ja": "一日なんてある？", "zh-Hans": "还有所谓的“一天”吗？", "zh-Hant": "還有所謂的「一天」嗎？"},
+      {"x": 464.5, "y": 486.0, "width": 400, "size": 21, "en": "There are no days. Just the years that went by,\nground to bits. Why are there so many?", "ja": "一日なんてない。ただ過ぎ去って、すり潰された\n歳月ばかり。なんでこんなにたくさん。", "zh-Hans": "没有什么一天。只有那些过去了、被碾碎了的岁月。\n怎么会有这么多。", "zh-Hant": "沒有什麼一天。只有那些過去了、被碾碎了的歲月。\n怎麼會有這麼多。"}
+    ]
   }
 });
