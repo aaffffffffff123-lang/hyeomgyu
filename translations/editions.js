@@ -3047,5 +3047,240 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 487.25, "width": 228, "size": 23, "en": "But it’s okay.", "ja": "でも大丈夫です。", "zh-Hans": "不过没关系。", "zh-Hant": "不過沒關係。"},
       {"x": 464.5, "y": 487.25, "width": 125, "size": 23, "en": "Just…", "ja": "ただ…", "zh-Hans": "就是……", "zh-Hant": "就是……"}
     ]
+  },
+  "1279": {
+    height: 900.0,
+    mask: "masks/1279.png",
+    original: "행복은 내 안에 있어",
+    lines: [
+      {"x": 35.12, "y": 182.25, "width": 400, "size": 24, "en": "Happiness is inside me.", "ja": "幸せは僕の中にある。", "zh-Hans": "幸福就在我身体里。", "zh-Hant": "幸福就在我身體裡。"}
+    ]
+  },
+  "1281": {
+    height: 900.0,
+    mask: "masks/1281.png",
+    original: "내가 만화를 그리는 목적은 명료함 과 혼탁함 그 사이의 진동",
+    lines: [
+      {"x": 35.12, "y": 192.25, "width": 400, "size": 23, "en": "What I draw comics for", "ja": "僕が漫画を描く目的は", "zh-Hans": "我画漫画是为了", "zh-Hant": "我畫漫畫是為了"},
+      {"x": 464.5, "y": 192.25, "width": 400, "size": 23, "en": "Clarity", "ja": "明晰さ", "zh-Hans": "清澈", "zh-Hant": "清澈"},
+      {"x": 35.12, "y": 496.62, "width": 400, "size": 23, "en": "and murkiness", "ja": "と、濁り", "zh-Hans": "与混浊", "zh-Hant": "與混濁"},
+      {"x": 464.5, "y": 496.62, "width": 400, "size": 23, "en": "The vibration between the two.", "ja": "そのあいだの振動。", "zh-Hans": "两者之间的振动。", "zh-Hant": "兩者之間的振動。"}
+    ]
+  },
+  "1286": {
+    height: 900.0,
+    mask: "masks/1286.png",
+    original: "시간은 흐르지 않는다 고인다 썩는다 그리고 그냥 사라진다",
+    lines: [
+      {"x": 35.12, "y": 187.88, "width": 400, "size": 24, "en": "Time doesn’t flow.", "ja": "時間は流れない。", "zh-Hans": "时间并不流动。", "zh-Hant": "時間並不流動。"},
+      {"x": 464.5, "y": 187.88, "width": 400, "size": 24, "en": "It pools.", "ja": "淀む。", "zh-Hans": "它积成一潭。", "zh-Hant": "它積成一潭。"},
+      {"x": 35.12, "y": 492.25, "width": 400, "size": 24, "en": "It rots.", "ja": "腐る。", "zh-Hans": "腐烂。", "zh-Hant": "腐爛。"},
+      {"x": 464.5, "y": 492.25, "width": 400, "size": 24, "en": "And then it just disappears.", "ja": "そして、ただ消える。", "zh-Hans": "然后就这么消失了。", "zh-Hant": "然後就這麼消失了。"}
+    ]
+  },
+  "1297": {
+    height: 900.0,
+    mask: "masks/1297.png",
+    original: "우리는 혼자가 아니다 우리는 상호의존적인 존재다 우리는 하나다 열외는 없다",
+    lines: [
+      {"x": 35.12, "y": 189.12, "width": 400, "size": 23, "en": "We are not alone.", "ja": "僕らはひとりじゃない。", "zh-Hans": "我们并不孤单。", "zh-Hant": "我們並不孤單。"},
+      {"x": 464.5, "y": 189.12, "width": 400, "size": 23, "en": "We depend on each other.", "ja": "僕らは互いに依存している。", "zh-Hans": "我们彼此依存。", "zh-Hant": "我們彼此依存。"},
+      {"x": 35.12, "y": 493.5, "width": 177, "size": 23, "en": "We are one.", "ja": "僕らはひとつだ。", "zh-Hans": "我们是一体的。", "zh-Hant": "我們是一體的。"},
+      {"x": 464.5, "y": 493.5, "width": 220, "size": 23, "en": "No one is excused.", "ja": "誰も抜けられない。", "zh-Hans": "谁都不能例外。", "zh-Hant": "誰都不能例外。"}
+    ]
+  },
+  "1302": {
+    height: 900.0,
+    mask: "masks/1302.png",
+    original: "중간을 모르는 사람 균형 잡는 법을 못 배워서 서있을 곳을 아무도 안 알려줘서 양극단을 헐레벌떡 뛰어다니기만 하는 사람",
+    lines: [
+      {"x": 35.12, "y": 181.0, "width": 350, "size": 22, "en": "Someone who knows no middle ground.", "ja": "中間を知らない人。", "zh-Hans": "一个不知何为中间地带的人。", "zh-Hant": "一個不知何為中間地帶的人。"},
+      {"x": 464.5, "y": 181.0, "width": 301, "size": 22, "en": "Who never learned to balance.", "ja": "バランスの取り方を習えなくて。", "zh-Hans": "因为没学会怎么保持平衡。", "zh-Hant": "因為沒學會怎麼保持平衡。"},
+      {"x": 35.12, "y": 485.38, "width": 400, "size": 23, "en": "Who was never told where to stand.", "ja": "立つ場所を誰にも教えてもらえなくて。", "zh-Hans": "因为没人告诉过他该站在哪里。", "zh-Hant": "因為沒人告訴過他該站在哪裡。"},
+      {"x": 464.5, "y": 485.38, "width": 400, "size": 23, "en": "Who can only race from one extreme\nto the other, gasping for breath.", "ja": "両極端のあいだを、息を切らして\n走り回るばかりの人。", "zh-Hans": "只能在两个极端之间跑来跑去，\n跑得上气不接下气。", "zh-Hant": "只能在兩個極端之間跑來跑去，\n跑得上氣不接下氣。"}
+    ]
+  },
+  "1331": {
+    height: 900.0,
+    mask: "masks/1331.png",
+    original: "인생에 끌려가는 이유 다른 아무도 안 끌어줘서 인생아 고마워~",
+    lines: [
+      {"x": 35.12, "y": 181.62, "width": 400, "size": 23, "en": "Why I let life drag me along", "ja": "人生に引きずられていく理由", "zh-Hans": "我为什么任由人生拖着走", "zh-Hant": "我為什麼任由人生拖著走"},
+      {"x": 35.12, "y": 486.0, "width": 400, "size": 23, "en": "Nobody else will drag me.", "ja": "ほかに誰も引っ張ってくれないから。", "zh-Hans": "因为别人都不肯拖我一把。", "zh-Hant": "因為別人都不肯拖我一把。"},
+      {"x": 464.5, "y": 486.0, "width": 400, "size": 23, "en": "Thanks, life!", "ja": "人生、ありがと～", "zh-Hans": "谢谢你呀，人生～", "zh-Hant": "謝謝你呀，人生～"}
+    ]
+  },
+  "1338": {
+    height: 900.0,
+    mask: "masks/1338.png",
+    original: "구석에 내려앉은 먼지가 막 더 나은 미래를 그려 그러다 닦여 온갖 부조리들과 함께",
+    lines: [
+      {"x": 35.12, "y": 181.62, "width": 400, "size": 23, "en": "A speck of dust settles in a corner\nand dreams up a better future.", "ja": "隅に積もったほこりが、\nもっといい未来を思い描く。", "zh-Hans": "落在角落里的一粒灰尘，\n一个劲儿地憧憬着更好的未来。", "zh-Hant": "落在角落裡的一粒灰塵，\n一個勁兒地憧憬著更好的未來。"},
+      {"x": 35.12, "y": 486.0, "width": 194, "size": 21, "en": "Then it’s wiped away.", "ja": "そして拭かれる。", "zh-Hans": "然后就被擦掉了。", "zh-Hant": "然後就被擦掉了。"},
+      {"x": 464.5, "y": 486.0, "width": 400, "size": 23, "en": "Along with all the absurdities.", "ja": "あらゆる不条理と一緒に。", "zh-Hans": "连同种种荒谬，一起。", "zh-Hant": "連同種種荒謬，一起。"}
+    ]
+  },
+  "1340": {
+    height: 900.0,
+    mask: "masks/1340.png",
+    original: "어디로 가야 할지 모르겠나요 바퀴의 꼬리에 있는 털은 공기가 진동하면 진동이 오는 반대방향으로 휘어져 도망가야 할 방향을 알려줍니다 바퀴는 알고 있는 거죠 도망가고 있다는 거",
+    lines: [
+      {"x": 35.12, "y": 187.88, "width": 400, "size": 22, "en": "Don’t know which way to go?", "ja": "どっちへ行けばいいかわかりませんか。", "zh-Hans": "不知道该往哪儿走吗？", "zh-Hant": "不知道該往哪裡走嗎？"},
+      {"x": 464.5, "y": 187.88, "width": 400, "size": 22, "en": "When the air vibrates, the hairs on\na roach’s tail bend away from the source.\nThat tells the roach which way to flee.", "ja": "空気が振動すると、ゴキブリの尾の毛は\n振動が来るのと逆向きに曲がり、\nどちらへ逃げればいいかを教えます。", "zh-Hans": "空气振动时，蟑螂尾部的毛\n会朝振动来源的反方向弯曲，\n告诉它该往哪儿逃。", "zh-Hant": "空氣振動時，蟑螂尾部的毛\n會朝振動來源的反方向彎曲，\n告訴牠該往哪裡逃。"},
+      {"x": 35.12, "y": 492.25, "width": 263, "size": 22, "en": "The roach knows.", "ja": "ゴキブリはわかってるんです。", "zh-Hans": "蟑螂心里清楚。", "zh-Hant": "蟑螂心裡清楚。"},
+      {"x": 464.5, "y": 492.25, "width": 400, "size": 23, "en": "It knows it’s running away.", "ja": "自分が逃げてるってことを。", "zh-Hans": "它是在逃跑。", "zh-Hant": "牠是在逃跑。"}
+    ]
+  },
+  "1342": {
+    height: 900.0,
+    mask: "masks/1342.png",
+    original: "경계에 서있는 사람",
+    lines: [
+      {"x": 35.12, "y": 179.75, "width": 400, "size": 24, "en": "Someone standing on the dividing line.", "ja": "境界線の上に立っている人。", "zh-Hans": "一个站在分界线上的人。", "zh-Hant": "一個站在分界線上的人。"}
+    ]
+  },
+  "1343": {
+    height: 900.0,
+    mask: "masks/1343.png",
+    original: "어떤 사람들은 삶의 대부분을 의미 없는 일을 하며 보내야 하는 희생 제물로 바쳐진다 그래서 그 나머지가 마치 의미 있는 일을 하고 있는 것처럼 느낄 수 있게 그렇게 엉성해도 원래 없는 거라",
+    lines: [
+      {"x": 35.12, "y": 174.12, "width": 400, "size": 23, "en": "Some people are offered up as sacrifices,\nmade to spend most of their lives\ndoing meaningless work.", "ja": "ある人たちは生け贄にされて、\n人生の大半を意味のない仕事に\n費やさなければならない。", "zh-Hans": "有些人被当作祭品献上，\n一生中大半时间都得用来\n做无意义的事。", "zh-Hant": "有些人被當作祭品獻上，\n一生中大半時間都得用來\n做無意義的事。"},
+      {"x": 464.5, "y": 174.12, "width": 400, "size": 23, "en": "So the rest can feel as if\nthey’re doing something meaningful.", "ja": "残りの人たちが、さも意味のあることを\nしている気になれるように。", "zh-Hans": "好让其余的人觉得\n自己做的事好像有意义。", "zh-Hant": "好讓其餘的人覺得\n自己做的事好像有意義。"},
+      {"x": 35.12, "y": 478.5, "width": 191, "size": 21, "en": "Even if it’s that flimsy.", "ja": "そんなにお粗末でも。", "zh-Hans": "哪怕这么粗糙。", "zh-Hant": "哪怕這麼粗糙。"},
+      {"x": 464.5, "y": 478.5, "width": 400, "size": 22, "en": "There was never any meaning to begin with.", "ja": "もともと意味なんてないから。", "zh-Hans": "因为意义原本就没有。", "zh-Hant": "因為意義原本就沒有。"}
+    ]
+  },
+  "1344": {
+    height: 900.0,
+    mask: "masks/1344.png",
+    original: "글은 머리가 아니라 엉덩이로 쓰는 것이다 삶은 의미가 아니라 관성으로 사는 것이다 안 마려워도 일단 변기에 앉아있으면 언젠가는 똥이 나오더라 퐁",
+    lines: [
+      {"x": 35.12, "y": 184.12, "width": 400, "size": 23, "en": "You write with your ass,\nnot your head.", "ja": "文章は頭で書くんじゃない。\n尻で書くんだ。", "zh-Hans": "写作靠的不是脑子，\n是屁股。", "zh-Hant": "寫作靠的不是腦子，\n是屁股。"},
+      {"x": 464.5, "y": 184.12, "width": 400, "size": 23, "en": "You live by inertia,\nnot by meaning.", "ja": "人生は意味で生きるんじゃない。\n惰性で生きるんだ。", "zh-Hans": "活着靠的不是意义，\n是惯性。", "zh-Hant": "活著靠的不是意義，\n是慣性。"},
+      {"x": 35.12, "y": 488.5, "width": 400, "size": 23, "en": "I sat on the toilet even though I didn’t\nhave to go. The shit came out eventually.", "ja": "便意がなくても、とりあえず便座に\n座ってたら、そのうちうんこが出た。", "zh-Hans": "没便意也先在马桶上坐着，\n坐久了，屎还真就出来了。", "zh-Hant": "沒便意也先在馬桶上坐著，\n坐久了，屎還真就出來了。"},
+      {"x": 582.5, "y": 718.5, "width": 21, "size": 12, "align": "middle", "en": "plop", "ja": "ぽと", "zh-Hans": "咚", "zh-Hant": "咚"}
+    ]
+  },
+  "1345": {
+    height: 900.0,
+    mask: "masks/1345.png",
+    original: "지금 보면 확실히 원죄(Sin)는 존재한다 다만 신에 대한 죄가 아니라, 내 주변에 대한. 연민 말고",
+    lines: [
+      {"x": 35.12, "y": 188.5, "width": 400, "size": 21, "en": "It’s clear to me now that original sin exists.", "ja": "今ならはっきりわかる。原罪はある。", "zh-Hans": "现在看来，原罪确实存在。", "zh-Hant": "現在看來，原罪確實存在。"},
+      {"x": 464.5, "y": 188.5, "width": 400, "size": 23, "en": "Only it isn’t a sin against God.", "ja": "ただし、神に対する罪じゃない。", "zh-Hans": "只不过，这罪不是对神犯的，", "zh-Hant": "只不過，這罪不是對神犯的，"},
+      {"x": 35.12, "y": 492.88, "width": 400, "size": 23, "en": "It’s against those around me.", "ja": "僕の周りに対する罪だ。", "zh-Hans": "而是对我周围的一切。", "zh-Hant": "而是對我周圍的一切。"},
+      {"x": 464.5, "y": 492.88, "width": 213, "size": 23, "en": "Sin. Not pity.", "ja": "憐れみじゃなくて。", "zh-Hans": "不是怜悯。", "zh-Hant": "不是憐憫。"}
+    ]
+  },
+  "1347": {
+    height: 900.0,
+    mask: "masks/1347.png",
+    original: "어느 날 신은 문득 왜 인간은 저 아래서 비참하게 살고 나만 여기서 온갖 권리를 다 누리고 있나 하는 의문이 생겼다 세상은 왜 이렇게 불공평한 걸까... 그래서 인간들 사이로 내려갔다 봐 나도 너희와 같은 고통을 겪었어 그러니까 죄책감 느끼게 하지 마 이씨 발람들아",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 22, "en": "One day God wondered why humans\nlived in misery down below while he\nalone enjoyed every right up here.", "ja": "ある日、神はふと思った。\n人間は下で惨めに暮らしているのに、\nなぜここでは自分だけが\nあらゆる権利を享受しているのか。", "zh-Hans": "有一天，神突然纳闷起来。\n为什么人类在下面过得那么惨，\n只有我在这里享尽一切权利？", "zh-Hant": "有一天，神突然納悶起來。\n為什麼人類在下面過得那麼慘，\n只有我在這裡享盡一切權利？"},
+      {"x": 438.12, "y": 415.0, "width": 165, "size": 18, "align": "end", "en": "Why is the world\nso unfair…", "ja": "なぜ世界は\nこうも不公平なんだ…", "zh-Hans": "世界为什么\n这么不公平……", "zh-Hant": "世界為什麼\n這麼不公平……"},
+      {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "So he went down to live among them.", "ja": "それで人間たちのところへ降りていった。", "zh-Hans": "于是他下去，来到人群中。", "zh-Hant": "於是祂下去，來到人群中。"},
+      {"x": 35.12, "y": 490.38, "width": 400, "size": 22, "en": "Look, I’ve suffered just like you.", "ja": "ほら、お前たちと同じ苦しみを味わったぞ。", "zh-Hans": "瞧，你们受的苦，我也受过了。", "zh-Hant": "瞧，你們受的苦，我也受過了。"},
+      {"x": 464.5, "y": 490.38, "width": 400, "size": 22, "en": "So quit making me feel guilty,\nyou fuckers.", "ja": "だから罪悪感を抱かせるなよ、\nこのクソども。", "zh-Hans": "所以别再让我觉得内疚了，\n你们这群混蛋。", "zh-Hant": "所以別再讓我覺得內疚了，\n你們這群混蛋。"}
+    ]
+  },
+  "1348": {
+    height: 900.0,
+    mask: "masks/1348.png",
+    original: "생각이라는 건 살아있을 땐 공간을 많이 차지하지만은 잘 손질해서 널어두면 한 톨",
+    lines: [
+      {"x": 35.12, "y": 192.25, "width": 400, "size": 23, "en": "A thought takes up a lot of space\nwhile it’s alive.", "ja": "考えというのは、生きているうちは\nずいぶん場所を取るけど、", "zh-Hans": "一个念头活着的时候，\n倒是很占地方。", "zh-Hant": "一個念頭活著的時候，\n倒是很占地方。"},
+      {"x": 464.5, "y": 192.25, "width": 400, "size": 22, "en": "Trim it and lay it out to dry. One grain.", "ja": "きちんとさばいて干しておけば、ひと粒。", "zh-Hans": "收拾干净，摊开晾干，就一粒。", "zh-Hant": "收拾乾淨，攤開晾乾，就一粒。"}
+    ]
+  },
+  "1349": {
+    height: 900.0,
+    mask: "masks/1349.png",
+    original: "연기(緣起) 누군가는 그런 삶을 살아야 됨 그 사람도 짬당한 거임 Thank you for your service(당신의 짬처리에 감사드립니다)",
+    lines: [
+      {"x": 35.12, "y": 179.12, "width": 400, "size": 23, "en": "Dependent origination", "ja": "縁起", "zh-Hans": "缘起", "zh-Hant": "緣起"},
+      {"x": 464.5, "y": 179.12, "width": 400, "size": 23, "en": "Somebody has to live that life.", "ja": "誰かがそういう人生を生きなきゃならない。", "zh-Hans": "总得有人过那样的日子。", "zh-Hant": "總得有人過那樣的日子。"},
+      {"x": 35.12, "y": 482.88, "width": 400, "size": 23, "en": "They got stuck with the dirty work too.", "ja": "その人も厄介事を押しつけられたんだ。", "zh-Hans": "那人也是被甩了一手烂活。", "zh-Hant": "那人也是被丟了一手爛差事。"},
+      {"x": 464.5, "y": 482.88, "width": 400, "size": 21, "en": "Thank you for your service\n(Thanks for taking our shit off our hands.)", "ja": "Thank you for your service\n（面倒事を引き受けてくださり感謝します）", "zh-Hans": "Thank you for your service\n（感谢您替我们收拾烂摊子。）", "zh-Hant": "Thank you for your service\n（感謝您替我們收拾爛攤子。）"}
+    ]
+  },
+  "1350": {
+    height: 900.0,
+    mask: "masks/1350.png",
+    original: "인간은 늙으면 죽는다 죽음은 신이 주신 선물입니다 모두 그 사실을 당연하게 받아들여 죽을 때를 기다리고 사는 것은 결국 사회 부조리도 당연하게 받아들여 순응하는 무기력한 개인을 만드는 것입니다 이거 누가 설계했죠?",
+    lines: [
+      {"x": 35.12, "y": 176.0, "width": 400, "size": 23, "en": "People grow old and die.", "ja": "人は老いたら死ぬ。", "zh-Hans": "人老了就会死。", "zh-Hant": "人老了就會死。"},
+      {"x": 351.12, "y": 242.0, "width": 127, "size": 21, "align": "middle", "en": "Death is\na gift\nfrom God.", "ja": "死は\n神様からの\n贈り物です。", "zh-Hans": "死亡是\n神赐予的\n礼物。", "zh-Hant": "死亡是\n神賜予的\n禮物。"},
+      {"x": 464.5, "y": 176.0, "width": 400, "size": 23, "en": "When everyone takes that for granted\nand lives waiting for death,", "ja": "みんながそれを当然のことと受け入れ、\n死ぬ時を待って生きることは、結局、", "zh-Hans": "当所有人都觉得这是理所当然的，\n一辈子等着死，", "zh-Hant": "當所有人都覺得這是理所當然的，\n一輩子等著死，"},
+      {"x": 35.12, "y": 480.38, "width": 400, "size": 21, "en": "you end up with powerless people\nwho take society’s absurdities for granted\nand fall in line.", "ja": "社会の不条理まで当たり前と受け入れ、\nおとなしく従う無力な個人を\nつくることになります。", "zh-Hans": "最终造就的，就是把社会的荒谬\n也视作理所当然、乖乖顺从的\n无力的个人。", "zh-Hant": "最終造就的，就是把社會的荒謬\n也視作理所當然、乖乖順從的\n無力的個人。"},
+      {"x": 464.5, "y": 480.38, "width": 253, "size": 21, "en": "Who designed this?", "ja": "これ、誰が設計したんですか？", "zh-Hans": "这是谁设计的？", "zh-Hant": "這是誰設計的？"}
+    ]
+  },
+  "1351": {
+    height: 900.0,
+    mask: "masks/1351.png",
+    original: "누군가의 행복에 열등감을 느끼기 X 행복할 때 죄책감을 느끼기 O 내 행복을 전시하면 누군가는 박탈감에 괴로워하겠지 배덕감",
+    lines: [
+      {"x": 35.12, "y": 177.25, "width": 400, "size": 21, "en": "Feel inferior when someone else is happy ✕", "ja": "人の幸せに劣等感を抱く　×", "zh-Hans": "看到别人幸福就自卑　×", "zh-Hant": "看到別人幸福就自卑　×"},
+      {"x": 464.5, "y": 177.25, "width": 400, "size": 22, "en": "Feel guilty when I’m happy ✓", "ja": "自分が幸せな時に罪悪感を抱く　○", "zh-Hans": "自己幸福时心怀愧疚　○", "zh-Hant": "自己幸福時心懷愧疚　○"},
+      {"x": 35.12, "y": 481.62, "width": 400, "size": 21, "en": "If I show off my happiness, someone\nwill feel the sting of missing out.", "ja": "幸せを見せびらかせば、誰かが\n自分にないものを思って苦しむだろう。", "zh-Hans": "我把自己的幸福晒出来，\n总有人会因为自己没有而难受吧。", "zh-Hant": "我把自己的幸福曬出來，\n總有人會因為自己沒有而難受吧。"},
+      {"x": 463.5, "y": 478.62, "width": 69, "size": 18, "en": "Guilty\nthrill.", "ja": "背徳感。", "zh-Hans": "背德感。", "zh-Hant": "背德感。"}
+    ]
+  },
+  "1352": {
+    height: 900.0,
+    mask: "masks/1352.png",
+    original: "일기 쓰는 법 일기란, 도려낸 일상들을 몽타주로 구성하는 작업(=편집의 예술) DIY 행동 데이터 수집 패턴 분석 (와비사비)",
+    lines: [
+      {"x": 35.12, "y": 178.5, "width": 400, "size": 23, "en": "How to keep a diary", "ja": "日記の書き方", "zh-Hans": "日记怎么写", "zh-Hant": "日記怎麼寫"},
+      {"x": 464.5, "y": 178.5, "width": 400, "size": 21, "en": "A diary is made by cutting bits out of your day", "ja": "日記とは、日常をくり抜いて、", "zh-Hans": "所谓日记，就是把日常挖出几块，", "zh-Hant": "所謂日記，就是把日常挖出幾塊，"},
+      {"x": 35.12, "y": 482.25, "width": 400, "size": 22, "en": "and arranging them in a montage.\nThe art of editing.", "ja": "モンタージュに組み上げる作業\n（＝編集の芸術）。", "zh-Hans": "再拼成蒙太奇\n（也就是剪辑的艺术）。", "zh-Hant": "再拼成蒙太奇\n（也就是剪輯的藝術）。"},
+      {"x": 464.5, "y": 482.25, "width": 400, "size": 22, "en": "DIY behavior tracking / pattern analysis\n(wabi-sabi)", "ja": "行動データのDIY収集／パターン分析\n（わびさび）", "zh-Hans": "自己收集行为数据／分析规律\n（侘寂）", "zh-Hant": "自己蒐集行為資料／分析規律\n（侘寂）"}
+    ]
+  },
+  "1354": {
+    height: 900.0,
+    mask: "masks/1354.png",
+    original: "옛날에는 사람들이 슬픔을 자주 말하던 시절도 있었어 그렇게 함으로써 슬픔을 견딜 수 있었거든 그리고 그 시절은 금방 끝났지 공유지의 비극",
+    lines: [
+      {"x": 35.12, "y": 172.25, "width": 400, "size": 23, "en": "There was a time when people often\ntalked about their sadness.", "ja": "昔は、みんなよく悲しみを\n口にした時代もあった。", "zh-Hans": "以前也有过那么一阵子，\n人们常常谈起自己的悲伤。", "zh-Hant": "以前也有過那麼一陣子，\n人們常常談起自己的悲傷。"},
+      {"x": 464.5, "y": 172.25, "width": 400, "size": 21, "en": "Talking about it made it bearable.", "ja": "そうすることで、悲しみに耐えられたから。", "zh-Hans": "说出来，就能熬得过去。", "zh-Hant": "說出來，就能熬得過去。"},
+      {"x": 35.12, "y": 476.62, "width": 400, "size": 23, "en": "That time didn’t last long.", "ja": "そして、そんな時代はすぐに終わった。", "zh-Hans": "而那段日子很快就结束了。", "zh-Hant": "而那段日子很快就結束了。"},
+      {"x": 464.5, "y": 476.62, "width": 400, "size": 23, "en": "The tragedy of the commons.", "ja": "共有地の悲劇。", "zh-Hans": "公地悲剧。", "zh-Hant": "公地悲劇。"}
+    ]
+  },
+  "1362": {
+    height: 900.0,
+    mask: "masks/1362.png",
+    original: "노동자가 본인의 생산물을 향유하지 못하고 소외되듯 종교인 등이 자신이 지키는 믿음으로부터 소외되는 것은 당연하다고 볼 수 있을 것 그들은 인간이 공유하는 어떤 가치, 매순간 거품처럼 꺼져가는 허상에 입김을 불어넣어 보글보글하는 노동자이기 때문에",
+    lines: [
+      {"x": 35.12, "y": 180.38, "width": 400, "size": 23, "en": "Workers are cut off from what they make.\nThey never get to enjoy it themselves.", "ja": "労働者が自分の生産物を享受できず、\nそこから疎外されるように、", "zh-Hans": "工人享用不到自己的劳动成果，\n同它相疏离。", "zh-Hant": "工人享用不到自己的勞動成果，\n同它相疏離。"},
+      {"x": 464.5, "y": 180.38, "width": 400, "size": 21, "en": "It’s only natural, then, for the faithful\nto be estranged from the very faith\nthey uphold.", "ja": "信仰を守る人たちが、その信仰から\n疎外されるのも当然と言えるだろう。", "zh-Hans": "那么，信教的人同自己守护的信仰\n相疏离，也可以说是理所当然。", "zh-Hant": "那麼，信教的人同自己守護的信仰\n相疏離，也可以說是理所當然。"},
+      {"x": 35.12, "y": 484.75, "width": 400, "size": 21, "en": "Their job is to take a shared value,", "ja": "彼らも働いている。人間が共有するある価値、", "zh-Hans": "因为他们也是工人。人们共有的某种价值，", "zh-Hant": "因為他們也是工人。人們共有的某種價值，"},
+      {"x": 464.5, "y": 484.75, "width": 400, "size": 21, "en": "an illusion that’s always about to burst,\nand keep blowing bubbles into it.", "ja": "刻々と泡のように消えるその幻に、\n息を吹き込んではぶくぶくと\n泡立てているのだから。", "zh-Hans": "那一刻不停地像泡沫般破灭的幻象，\n正是他们一口口往里吹气，\n才咕嘟咕嘟地冒着泡。", "zh-Hant": "那一刻不停地像泡沫般破滅的幻象，\n正是他們一口口往裡吹氣，\n才咕嘟咕嘟地冒著泡。"}
+    ]
+  },
+  "1366": {
+    height: 900.0,
+    mask: "masks/1366.png",
+    original: "죽지 마! 살아! 하지만 너희는 죽어! 어느 장단에 맞춰야 할지 모르겠어 걍 울고 싶어",
+    lines: [
+      {"x": 35.12, "y": 179.75, "width": 165, "size": 21, "en": "Don’t die! Live!", "ja": "死ぬな！ 生きろ！", "zh-Hans": "别死！活下去！", "zh-Hant": "別死！活下去！"},
+      {"x": 464.5, "y": 179.75, "width": 400, "size": 23, "en": "But you lot, die!", "ja": "でもお前らは死ね！", "zh-Hans": "但你们，去死吧！", "zh-Hant": "但你們，去死吧！"},
+      {"x": 35.12, "y": 484.12, "width": 400, "size": 23, "en": "I don’t know which tune to dance to.", "ja": "どっちの調子に合わせればいいんだろう。", "zh-Hans": "我都不知道该跟着哪个调子走了。", "zh-Hant": "我都不知道該跟著哪個調子走了。"},
+      {"x": 464.5, "y": 484.12, "width": 400, "size": 23, "en": "I just wanna cry.", "ja": "もう泣きたい。", "zh-Hans": "我就想哭。", "zh-Hant": "我就想哭。"}
+    ]
+  },
+  "1368": {
+    height: 900.0,
+    mask: "masks/1368.png",
+    original: "사람은 주변에서 소소한 행복들을 집어먹으며 묵묵하게 삶을 살아내는 것이 미덕이지만 어떤 생명은 그렇게 묵묵하게 살아내면 혐오스러워지는 것처럼 사라져 특정 집단들에게만 허락된 가치 그런 게 바로 허상이다",
+    lines: [
+      {"x": 35.12, "y": 180.38, "width": 400, "size": 22, "en": "For people, it’s a virtue to pick up\nlife’s little joys, nibble on them,\nand quietly carry on.", "ja": "人間なら、身の回りの小さな幸せを\nつまんで食べながら、黙々と生き抜くのは\n美徳とされるけれど、", "zh-Hans": "对于人来说，捡起身边的小确幸，\n一口口吃下去，默默地过日子，\n是一种美德。", "zh-Hant": "對人來說，撿起身邊的小確幸，\n一口口吃下去，默默地過日子，\n是一種美德。"},
+      {"x": 464.5, "y": 180.38, "width": 400, "size": 22, "en": "Some creatures quietly do the very same\nthing and are found repulsive.", "ja": "まったく同じように黙々と生きて、\n気味悪がられる生き物もいる。", "zh-Hans": "可有些生物同样默默地过日子，\n却只会惹人嫌恶。", "zh-Hant": "可有些生物同樣默默地過日子，\n卻只會惹人嫌惡。"},
+      {"x": 711.5, "y": 270.38, "width": 80, "size": 21, "align": "middle", "en": "Get lost.", "ja": "消えろ。", "zh-Hans": "滚开。", "zh-Hant": "滾開。"},
+      {"x": 35.12, "y": 484.75, "width": 400, "size": 21, "en": "A value only certain groups are allowed to have.", "ja": "一部の集団だけに許された価値。", "zh-Hans": "只对某些群体开放的价值。", "zh-Hant": "只對某些群體開放的價值。"},
+      {"x": 464.5, "y": 484.75, "width": 400, "size": 23, "en": "That’s what an illusion is.", "ja": "そういうものこそが幻だ。", "zh-Hans": "这就是幻象。", "zh-Hant": "這就是幻象。"}
+    ]
   }
 });
