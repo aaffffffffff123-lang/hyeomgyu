@@ -20,7 +20,7 @@ sys.path.insert(0, TOOLS)
 
 INBOX, IMG, THUMB, LIST = (os.path.join(ROOT, d) for d in ('inbox', 'img', 'thumb', 'list.csv'))
 PROOF_COLS = ['proof_source', 'proof_en', 'proof_ja', 'proof_zh_hans', 'proof_zh_hant']
-COLS = ['id', 'hidden', 'keywords', 'text', 'episode', 'page', 'review_status', 'review_note'] + PROOF_COLS
+COLS = ['id', 'hidden', 'keywords', 'text', 'episode', 'page', 'review_status', 'review_note'] + PROOF_COLS + ['proof_note']
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.webp')
 
 
@@ -239,7 +239,11 @@ def merge_bundle(folder, rows):
                     if 'text' in supplied_cols and byid[r['id']]['text'] != r['text']:
                         changed_sources.add(r['id'])
                     # An older bundle has no review columns; do not erase a manual review.
-                    byid[r['id']].update({c: r[c] for c in COLS if c in supplied_cols})
+                    updates = {c: r[c] for c in COLS if c in supplied_cols}
+                    # A blank import cell carries no new information about the author's intent.
+                    if not updates.get('proof_note', '').strip():
+                        updates.pop('proof_note', None)
+                    byid[r['id']].update(updates)
                 else:
                     rows.append(r); byid[r['id']] = r
     # The old proof applied to different text or artwork. Recheck every language.
