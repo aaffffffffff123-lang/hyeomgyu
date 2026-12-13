@@ -4347,5 +4347,116 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 484.25, "width": 403, "size": 23, "en": "I have a life of my own.", "ja": "私には私の人生がある。", "zh-Hans": "我有自己的人生。", "zh-Hant": "我有自己的人生。"},
       {"x": 464.5, "y": 484.25, "width": 403, "size": 23, "en": "Way too fucking much of one.", "ja": "クソほどありすぎる。", "zh-Hans": "我他妈有得太多了。", "zh-Hant": "我他媽有得太多了。"}
     ]
+  },
+  "1284": {
+    height: 900.0,
+    mask: "masks/1284.png",
+    original: "이건희 컬렉션이란 자본주의의 최전선에 서있던 한 개인이 자본이라는 맥락을 벗어나려는 예술에 대항하여 벌였던 처절한 싸움의 기록이자 자본주의가 그 자신의 수호자를 기리며 세우는 개선문입니당",
+    lines: [
+      {"x": 35.12, "y": 188.62, "width": 403, "size": 23, "en": "What is the Lee Kun-hee Collection?", "ja": "李健熙（イ・ゴンヒ）コレクションとは", "zh-Hans": "什么是李健熙收藏？", "zh-Hant": "什麼是李健熙收藏？"},
+      {"x": 464.5, "y": 188.62, "width": 403, "size": 23, "en": "One man stood on the front lines\nof capitalism.", "ja": "資本主義の最前線に立っていた一個人が、", "zh-Hans": "曾有个人站在资本主义的最前线。", "zh-Hant": "曾有個人站在資本主義的最前線。"},
+      {"x": 35.12, "y": 492.38, "width": 403, "size": 23, "en": "It’s a record of his desperate fight against\nart that tried to escape the logic of capital.", "ja": "資本の文脈から抜け出そうとする芸術に\n抗って繰り広げた、必死の闘いの記録であり、", "zh-Hans": "它记录了他如何拼死对抗那些\n试图跳出资本逻辑的艺术，", "zh-Hant": "它記錄了他如何拚死對抗那些\n試圖跳出資本邏輯的藝術，"},
+      {"x": 464.5, "y": 492.38, "width": 403, "size": 23, "en": "And it’s the triumphal arch capitalism built\nto honor its very own guardian!", "ja": "資本主義が自らの守護者をたたえて\n建てる凱旋門なのでーす。", "zh-Hans": "也是资本主义为纪念自己的守护者\n而建的凯旋门哟。", "zh-Hant": "也是資本主義為了紀念自己的守護者\n而建的凱旋門唷。"}
+    ]
+  },
+  "1289": {
+    height: 900.0,
+    mask: "masks/1289.png",
+    original: "부질없는 희망들 너무 나약해서 스스로 서지도 못하고 바스러질 반면 누군가가 뜯어내줘야만 하는 희망들 거머리처럼",
+    lines: [
+      {"x": 35.12, "y": 176.12, "width": 403, "size": 23, "en": "Some hopes are futile.", "ja": "むなしい希望たち。", "zh-Hans": "有些希望是徒劳的。", "zh-Hant": "有些希望是徒勞的。"},
+      {"x": 464.5, "y": 176.12, "width": 403, "size": 23, "en": "Too frail even to stand on their own.\nThey’ll crumble.", "ja": "あまりに弱くて自力で立つこともできず、\nぼろぼろに崩れてしまう。", "zh-Hans": "脆弱得连自己都站不住，\n一碰就碎。", "zh-Hant": "脆弱得連自己都站不住，\n一碰就碎。"},
+      {"x": 35.12, "y": 480.5, "width": 403, "size": 23, "en": "Other hopes cling to you until\nsomeone tears them off.", "ja": "かと思えば、誰かに引きはがして\nもらうしかない希望もある。", "zh-Hans": "另一些希望，却非得有人\n帮你把它撕下来。", "zh-Hant": "另一些希望，卻非得有人\n幫你把它撕下來。"},
+      {"x": 464.5, "y": 480.5, "width": 403, "size": 23, "en": "Like leeches.", "ja": "ヒルみたいに。", "zh-Hans": "像蚂蟥一样。", "zh-Hant": "像水蛭一樣。"}
+    ]
+  },
+  "1290": {
+    height: 900.0,
+    mask: "masks/1290.png",
+    original: "골드버그 장치라고 들어보셨나요 간단히 설명하자면 단순한 인정욕을 채우기 위해서 예술가가 되는 것처럼 작동원리는 복잡하고 거창하지만 하는 일은 아주 단순하다는 점에 유머포인트를 가지는, 매우 비효율적인 기계를 말하는데요 생각해보면 하나도 안 재밌고 우울하죠",
+    lines: [
+      {"x": 35.12, "y": 185.5, "width": 403, "size": 23, "en": "Ever heard of a Rube Goldberg machine?\nTo put it simply,", "ja": "ルーブ・ゴールドバーグ・マシンって\n聞いたことありますか？ 簡単に言うと、", "zh-Hans": "听说过鲁布·戈德堡机械吗？简单来说，", "zh-Hant": "聽過魯布・戈德堡機械嗎？簡單來說，"},
+      {"x": 464.5, "y": 185.5, "width": 403, "size": 23, "en": "it’s like becoming an artist\njust because you want approval.", "ja": "ただ認められたい、それだけのために\n芸術家になるみたいに、", "zh-Hans": "就像为了得到一点认可，\n特地去当艺术家。", "zh-Hant": "就像為了得到一點認可，\n特地去當藝術家。"},
+      {"x": 34.12, "y": 487.88, "width": 401, "size": 21, "en": "The whole joke is how elaborate\nand grandiose the contraption is,\nfor such a simple task.\nIt’s wildly inefficient.", "ja": "仕掛けは複雑で大がかりなのに、\nやることはごく単純。その落差が笑いどころの、\nものすごく効率の悪い機械なんです。", "zh-Hans": "好笑就好笑在，装置复杂得煞有介事，\n干的却是件再简单不过的事。\n这机器效率低得离谱。", "zh-Hant": "好笑就好笑在，裝置複雜得煞有介事，\n做的卻是件再簡單不過的事。\n這機器的效率低得離譜。"},
+      {"x": 464.5, "y": 489.88, "width": 403, "size": 23, "en": "Come to think of it, that’s not funny at all.\nIt’s depressing.", "ja": "考えてみると、ちっとも面白くない。\n気が滅入りますね。", "zh-Hans": "仔细一想，一点都不好笑。真让人丧气。", "zh-Hant": "仔細一想，一點都不好笑。真讓人喪氣。"}
+    ]
+  },
+  "1293": {
+    height: 900.0,
+    mask: "masks/1293.png",
+    original: "있잖아.. 넌 운명을 믿어? 응 그럼 왜 그 폭력적인 억압구조에 순응하고 사는 거야? 너 부역자야? 이완용이야?",
+    lines: [
+      {"x": 35.12, "y": 178.0, "width": 295, "size": 23, "en": "Hey… do you believe in fate?", "ja": "ねえ…運命って信じる？", "zh-Hans": "欸……你相信命运吗？", "zh-Hant": "欸……你相信命運嗎？"},
+      {"x": 439.12, "y": 178.0, "width": 92, "size": 23, "align": "end", "en": "Yeah.", "ja": "うん。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"},
+      {"x": 464.5, "y": 178.0, "width": 403, "size": 23, "en": "Then why do you go along\nwith that brutal system of oppression?", "ja": "じゃあなんで、そんな暴力的な\n抑圧の仕組みに従って生きてるの？", "zh-Hans": "那你为什么要顺从\n那套暴力压迫体制？", "zh-Hant": "那你為什麼要順從\n那套暴力壓迫體制？"},
+      {"x": 35.12, "y": 482.38, "width": 403, "size": 23, "en": "Are you a collaborator?", "ja": "お前、権力の手先なの？", "zh-Hans": "你是帮凶吗？", "zh-Hant": "你是幫兇嗎？"},
+      {"x": 464.5, "y": 482.38, "width": 403, "size": 23, "en": "Who are you, Yi Wan-yong the traitor?", "ja": "売国奴の李完用なの？", "zh-Hans": "你是卖国贼李完用吗？", "zh-Hant": "你是賣國賊李完用嗎？"}
+    ]
+  },
+  "1295": {
+    height: 900.0,
+    mask: "masks/1295.png",
+    original: "생각해보니까 억울하네 아니 부자도 안 죽이면서 바퀴벌레는 왜 죽여 그럴 거면 죽인 바퀴벌레 그냥 다 살려내. 어? 부자 안 죽일 거면 바퀴벌레도 죽이지 마!",
+    lines: [
+      {"x": 35.12, "y": 189.25, "width": 403, "size": 23, "en": "Hang on. That’s not fair.", "ja": "考えてみたら、納得いかないな。", "zh-Hans": "等等，越想越不公平啊。", "zh-Hant": "等等，越想越不公平啊。"},
+      {"x": 464.5, "y": 189.25, "width": 403, "size": 23, "en": "You don’t kill rich people,\nso why kill cockroaches?", "ja": "金持ちは殺さないのに、\nなんでゴキブリは殺すんだよ。", "zh-Hans": "你们又不杀有钱人，\n凭什么杀蟑螂？", "zh-Hant": "你們又不殺有錢人，\n憑什麼殺蟑螂？"},
+      {"x": 35.12, "y": 493.62, "width": 403, "size": 23, "en": "In that case, bring back every roach\nyou’ve killed. Well?", "ja": "だったら殺したゴキブリ、\n全部生き返らせろよ。なあ？", "zh-Hans": "那就把你们杀过的蟑螂\n全都复活啊。嗯？", "zh-Hant": "那就把你們殺過的蟑螂\n全都復活啊。嗯？"},
+      {"x": 464.5, "y": 493.62, "width": 403, "size": 23, "en": "If you’re not gonna kill the rich,\ndon’t kill cockroaches either!", "ja": "金持ちを殺さないんなら、\nゴキブリだって殺すな！", "zh-Hans": "不杀有钱人的话，\n也别杀蟑螂！", "zh-Hant": "不殺有錢人的話，\n也別殺蟑螂！"}
+    ]
+  },
+  "1296": {
+    height: 900.0,
+    mask: "masks/1296.png",
+    original: "모든 생명은 소중하다는 말을 들었을 때 할 수 있는 일은 둘 중 하나 자신이 그 셀 수 없이 많은 생명을 없애버린 끔찍한 죄인 괴물임을 인정하고 그 무게를 평생 짊어지고 살아가기 아니면, 모든 것에 의미를 박탈하고 가벼운 어깨로 죽을 때까지 삶의 의미를 가지지 못한 채 살아가기 둘 다 어렵다면 그냥 못 들은 척, 하던 대로 생명에 계급을 부여하고 묵묵히 자신이 선택한 계급-사회를 살아가기",
+    lines: [
+      {"x": 35.12, "y": 182.38, "width": 403, "size": 23, "en": "When someone says “all life is precious,”\nyou can do one of two things.", "ja": "「どんな命も大切」と聞いて\nできることは二つに一つ。", "zh-Hans": "听到“所有生命都很宝贵”，\n你有两个选择。", "zh-Hant": "聽到「所有生命都很寶貴」，\n你有兩個選擇。"},
+      {"x": 464.5, "y": 179.38, "width": 401, "size": 21, "en": "Admit you’re a monster, guilty of wiping out\ncountless lives, and carry that weight\nfor the rest of your life.", "ja": "数えきれない命を奪った恐ろしい罪人、\n怪物なのだと認め、その重みを\n一生背負って生きる。", "zh-Hans": "承认自己是个夺走无数生命的罪人、\n可怕的怪物，背着这份重担过一辈子。", "zh-Hant": "承認自己是個奪走無數生命的罪人、\n可怕的怪物，背著這份重擔過一輩子。"},
+      {"x": 35.12, "y": 483.75, "width": 401, "size": 21, "en": "Or strip everything of meaning and live\nwith that weight off your shoulders,\nyour own life meaningless till you die.", "ja": "あるいは、あらゆるものから意味を奪い、\n肩の荷を下ろして、死ぬまで\n自分の生にも意味を持てずに生きる。", "zh-Hans": "或者剥去一切的意义，从此一身轻松，\n活到死也找不到自己人生的意义。", "zh-Hant": "或者剝去一切的意義，從此一身輕鬆，\n活到死也找不到自己人生的意義。"},
+      {"x": 464.5, "y": 483.75, "width": 401, "size": 21, "en": "If both sound hard, pretend you didn’t hear.\nKeep ranking lives like you always have,\nand quietly live in the class society you chose.", "ja": "どちらも難しければ、聞かなかったふりをして、\nいつもどおり命に階級をつけ、自分で選んだ\n階級社会で黙々と生きる。", "zh-Hans": "要是两个都太难，就假装没听见。\n照旧把生命分个三六九等，在自己选择的\n阶级社会里默默过日子。", "zh-Hant": "要是兩個都太難，就假裝沒聽見。\n照舊把生命分個三六九等，在自己選擇的\n階級社會裡默默過日子。"}
+    ]
+  },
+  "1300": {
+    height: 900.0,
+    mask: "masks/1300.png",
+    original: "생각해보면 산만하다는 건 자신 안의 자아들이 각자 동일한 한 표를 행사하고 있다는 것 소외되는 목소리 없이 모두가 동등하게 의견을 낼 권리를 부여받는 공간으로 조성된 뇌 비록 내가 사는 이 세상은 불평등과 거짓 화합으로 얼룩져있을지라도..",
+    lines: [
+      {"x": 35.12, "y": 196.12, "width": 403, "size": 23, "en": "Come to think of it, being scatterbrained", "ja": "考えてみれば、気が散るっていうのは、", "zh-Hans": "仔细想想，所谓注意力不集中，", "zh-Hant": "仔細想想，所謂注意力不集中，"},
+      {"x": 464.5, "y": 196.12, "width": 403, "size": 23, "en": "means every self inside you\ngets exactly one vote.", "ja": "自分の中にいるいくつもの自分が、\n等しく一票ずつ投じているということ。", "zh-Hans": "就是你内心的每一个自己，\n都平等地投下自己的一票。", "zh-Hant": "就是你內心的每一個自己，\n都平等地投下自己的一票。"},
+      {"x": 35.12, "y": 499.88, "width": 403, "size": 23, "en": "A brain where no voice gets shut out,\nwhere everyone has an equal right to speak.", "ja": "どの声も置き去りにされず、みんなが\n平等に意見を言う権利を持てる、そんな脳。", "zh-Hans": "这样的脑子里，没有谁的声音被排挤，\n每个人都有平等发言的权利。", "zh-Hant": "這樣的腦子裡，沒有誰的聲音被排擠，\n每個人都有平等發言的權利。"},
+      {"x": 464.5, "y": 499.88, "width": 403, "size": 23, "en": "Even if the world I live in is riddled\nwith inequality and phony harmony…", "ja": "たとえ僕の生きる世界が、不平等と\n見せかけの調和にまみれていても……", "zh-Hans": "纵然我生活的世界充斥着\n不平等与虚假的和谐……", "zh-Hant": "縱然我生活的世界充斥著\n不平等與虛假的和諧……"}
+    ]
+  },
+  "1304": {
+    height: 900.0,
+    mask: "masks/1304.png",
+    original: "인간이 그렇게 기를 쓰고 서로를 차별하는 이유 그냥 우리는 결국 다 너무 똑같다는 사실을 견딜 수가 없음 차별하지 않고서는 도저히 그 비참한 현실을 살아갈 자신이 없기에 눈을 감고",
+    lines: [
+      {"x": 35.12, "y": 189.25, "width": 403, "size": 23, "en": "Why do we go to such lengths\nto discriminate against each other?", "ja": "人間があれほど必死に\n互いを差別するわけ。", "zh-Hans": "人为什么这么拼命地\n互相歧视？", "zh-Hant": "人為什麼這麼拚命地\n互相歧視？"},
+      {"x": 464.5, "y": 189.25, "width": 403, "size": 23, "en": "We just can’t stand the fact\nthat in the end we’re all so alike.", "ja": "結局みんなあまりにも同じだってことに、\nただ耐えられない。", "zh-Hans": "我们就是受不了这样一个事实：\n归根结底，大家都太像了。", "zh-Hant": "我們就是受不了這樣一個事實：\n歸根究柢，大家都太像了。"},
+      {"x": 35.12, "y": 493.0, "width": 403, "size": 23, "en": "Without discrimination, we don’t have\nthe nerve to live with that miserable reality.", "ja": "差別でもしなきゃ、そんな惨めな現実を\n生きていく自信なんてないから、", "zh-Hans": "要是不搞歧视，我们实在没勇气\n面对这么可悲的现实，", "zh-Hant": "要是不搞歧視，我們實在沒勇氣\n面對這麼可悲的現實，"},
+      {"x": 464.5, "y": 493.0, "width": 403, "size": 23, "en": "so we close our eyes…", "ja": "目を閉じて。", "zh-Hans": "于是闭上眼睛。", "zh-Hant": "於是閉上眼睛。"}
+    ]
+  },
+  "1305": {
+    height: 900.0,
+    mask: "masks/1305.png",
+    original: "우리가 진정 평등사회를 바라려면 검은 벽면을 응시하고 거기서 감동을 느낄 수 있어야 한다 오 모든 화면이 모든 색을 품고 있으며 아무것도 나뉘지 않았구나 미술관은 불태워야 해",
+    lines: [
+      {"x": 35.12, "y": 179.25, "width": 403, "size": 23, "en": "If we truly want an equal society,", "ja": "本気で平等な社会を望むなら、", "zh-Hans": "如果我们真心向往平等社会，", "zh-Hant": "如果我們真心嚮往平等社會，"},
+      {"x": 464.5, "y": 179.25, "width": 403, "size": 23, "en": "we have to be able to gaze at a black wall\nand be moved by it.", "ja": "黒い壁面を見つめて、\nそこに感動できなくてはいけない。", "zh-Hans": "就得能凝视一面黑墙，\n并为之感动。", "zh-Hant": "就得能凝視一面黑牆，\n並為之感動。"},
+      {"x": 35.12, "y": 483.62, "width": 403, "size": 23, "en": "Oh, every canvas holds every color,\nand nothing is divided.", "ja": "おお、どの画面にもすべての色が宿り、\n何ひとつ分け隔てられていない。", "zh-Hans": "啊，每一幅画面都容纳着所有颜色，\n什么都没有被分开。", "zh-Hant": "啊，每一幅畫面都容納著所有顏色，\n什麼都沒有被分開。"},
+      {"x": 464.5, "y": 483.62, "width": 403, "size": 23, "en": "Art museums should be burned down.", "ja": "美術館は焼き払わなきゃ。", "zh-Hans": "美术馆就该烧掉。", "zh-Hant": "美術館就該燒掉。"}
+    ]
+  },
+  "1308": {
+    height: 900.0,
+    mask: "masks/1308.png",
+    original: "한때는 최후 심판의 날까지 염두에 두고 장기적인 안목으로 살 줄을 알았는데 지금은 발끝만 쳐다봐 너무 멀리 봤던 죄 그때 안목을 다 써버렸지",
+    lines: [
+      {"x": 35.12, "y": 190.5, "width": 403, "size": 23, "en": "I used to think long-term. I could see\nall the way to Judgment Day.", "ja": "かつては最後の審判の日まで見すえて、\n長い目で生きることができたのに。", "zh-Hans": "从前我眼光长远，\n连最后审判的日子都考虑在内。", "zh-Hant": "從前我眼光長遠，\n連最後審判的日子都考慮在內。"},
+      {"x": 464.5, "y": 190.5, "width": 403, "size": 23, "en": "Now I just stare at my toes.", "ja": "今はつま先ばかり見てる。", "zh-Hans": "现在我只盯着自己的脚尖。", "zh-Hant": "現在我只盯著自己的腳尖。"},
+      {"x": 35.12, "y": 494.25, "width": 403, "size": 23, "en": "The price of seeing too far ahead.", "ja": "遠くを見すぎた罰。", "zh-Hans": "这就是看得太远的代价。", "zh-Hant": "這就是看得太遠的代價。"},
+      {"x": 464.5, "y": 494.25, "width": 403, "size": 23, "en": "I used up all my foresight back then.", "ja": "あのとき先見の明を全部使い切っちゃった。", "zh-Hans": "我的远见，那时候就全用光了。", "zh-Hant": "我的遠見，那時候就全用光了。"}
+    ]
   }
 });

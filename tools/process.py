@@ -10,6 +10,7 @@
 - img/ 에 그림이 없어진 줄은 list.csv 에서 뺀다
 처리한 inbox 파일은 지운다. GitHub Actions 가 push 마다 실행한다.
 """
+import filecmp
 import os, sys, io, csv, re, shutil, zipfile, tempfile, collections, traceback
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,7 +19,8 @@ os.environ['TESSDATA_PREFIX'] = os.path.join(TOOLS, 'tessdata')
 sys.path.insert(0, TOOLS)
 
 INBOX, IMG, THUMB, LIST = (os.path.join(ROOT, d) for d in ('inbox', 'img', 'thumb', 'list.csv'))
-COLS = ['id', 'hidden', 'keywords', 'text', 'episode', 'page', 'review_status', 'review_note']
+PROOF_COLS = ['proof_source', 'proof_en', 'proof_ja', 'proof_zh_hans', 'proof_zh_hant']
+COLS = ['id', 'hidden', 'keywords', 'text', 'episode', 'page', 'review_status', 'review_note'] + PROOF_COLS
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.webp')
 
 
@@ -213,12 +215,16 @@ def add_comic(src, rows, hashes=None, episode='', page=''):
 def merge_bundle(folder, rows):
     """준비된 묶음: img/, thumb/, list.csv 를 그대로 합친다"""
     n = 0
+    changed_sources = set()
     for sub, dst in (('img', IMG), ('thumb', THUMB)):
         d = os.path.join(folder, sub)
         if os.path.isdir(d):
             for f in os.listdir(d):
                 if f.lower().endswith(IMG_EXT):
-                    shutil.copy2(os.path.join(d, f), os.path.join(dst, f)); n += 1
+                    src_file, dst_file = os.path.join(d, f), os.path.join(dst, f)
+                    if sub == 'img' and os.path.isfile(dst_file) and not filecmp.cmp(src_file, dst_file, shallow=False):
+                        changed_sources.add(os.path.splitext(f)[0])
+                    shutil.copy2(src_file, dst_file); n += 1
     lp = os.path.join(folder, 'list.csv')
     if os.path.exists(lp):
         byid = {r['id']: r for r in rows}
@@ -230,10 +236,16 @@ def merge_bundle(folder, rows):
                 if not r['id']:
                     continue
                 if r['id'] in byid:
+                    if 'text' in supplied_cols and byid[r['id']]['text'] != r['text']:
+                        changed_sources.add(r['id'])
                     # An older bundle has no review columns; do not erase a manual review.
                     byid[r['id']].update({c: r[c] for c in COLS if c in supplied_cols})
                 else:
                     rows.append(r); byid[r['id']] = r
+    # The old proof applied to different text or artwork. Recheck every language.
+    for row in rows:
+        if row['id'] in changed_sources:
+            row.update(dict.fromkeys(PROOF_COLS, ''))
     print(f'묶음 합침: 그림 {n}장')
     # 썸네일이 없는 그림은 만들어 준다
     for f in os.listdir(IMG):
