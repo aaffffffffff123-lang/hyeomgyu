@@ -2504,11 +2504,11 @@ Object.assign(comicPages, {
   "0662": {
     height: 761.096,
     mask: "masks/0662.png",
-    original: "행복하기에도 짧은 인생 왜 누군가를 증오하며 고통 받는 것에 인생을 낭비하시나요? 그냥 죽어 용서 어쩌구 하기엔 인생은 너무나 짧습니다 인생, 너무 어렵게 살지 말자",
+    original: "행복하기에도 짧은 인생 왜 누군가를 증오하며 고통 받는 것에 인생을 낭비하시나요? 그냥 죽여 용서 어쩌구 하기엔 인생은 너무나 짧습니다 인생, 너무 어렵게 살지 말자",
     lines: [
       {"x": 23.44, "y": 103.26, "width": 403, "size": 24, "en": "Life’s too short even for happiness.", "ja": "幸せに生きるだけでも人生は短い。", "zh-Hans": "人生苦短，连拿来快乐都嫌短。", "zh-Hant": "人生苦短，連拿來快樂都嫌短。"},
       {"x": 464.81, "y": 103.26, "width": 403, "size": 24, "en": "Why waste it hating someone\nand making yourself miserable?", "ja": "なぜ誰かを憎んで苦しむことに\n人生を費やすのですか？", "zh-Hans": "为什么要把人生浪费在\n对别人的怨恨和自己的痛苦上呢？", "zh-Hant": "為什麼要把人生浪費在\n對別人的怨恨和自己的痛苦上呢？"},
-      {"x": 27.44, "y": 463.41, "width": 302, "size": 64, "en": "Just die.", "ja": "死ね。", "zh-Hans": "去死吧。", "zh-Hant": "去死吧。"},
+      {"x": 27.44, "y": 463.41, "width": 302, "size": 64, "en": "Just kill them.", "ja": "殺しちゃえ。", "zh-Hans": "干脆杀了对方。", "zh-Hant": "乾脆殺了對方。"},
       {"x": 464.81, "y": 416.41, "width": 403, "size": 24, "en": "Life’s way too short for all that\ntalk about forgiveness.", "ja": "許すだの何だの言ってるほど\n人生は長くありません。", "zh-Hans": "人生实在太短，\n哪有空谈什么原谅。", "zh-Hant": "人生實在太短，\n哪有空談什麼原諒。"},
       {"x": 879.0, "y": 722.59, "width": 503, "size": 22, "align": "end", "en": "Let’s not make life so hard.", "ja": "人生、そう難しく考えずにいこう。", "zh-Hans": "日子嘛，别过得那么累。", "zh-Hant": "日子嘛，別過得那麼累。"}
     ]
