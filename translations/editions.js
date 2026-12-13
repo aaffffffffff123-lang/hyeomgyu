@@ -4560,5 +4560,105 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 487.88, "width": 402, "size": 22, "en": "Wait, what? So we never had to fix society\nin the first place? Haha…", "ja": "え〜、何それ。じゃあ社会をよくする必要なんて\n最初からなかったじゃん？ あはは……", "zh-Hans": "啊？搞了半天，原来根本用不着让社会\n变得更好嘛？哈哈……", "zh-Hant": "蛤？搞了半天，原來根本用不著讓社會\n變得更好嘛？哈哈……"},
       {"x": 464.5, "y": 487.88, "width": 402, "size": 22, "en": "Ohhh. And here I was wondering\nwhy life was so hard. Haha.", "ja": "あ〜、どうりで。なんで生きるのってこんなに\n大変なんだろって思ってたよ、あはは。", "zh-Hans": "噢，怪不得。我还纳闷日子怎么\n这么难过呢，哈哈。", "zh-Hant": "喔，難怪。我還納悶日子怎麼\n這麼難過呢，哈哈。"}
     ]
+  },
+  "1319": {
+    height: 900.0,
+    mask: "masks/1319.png",
+    original: "아침에 일어나기 힘든 원인: 삶을 대하는 태도 인생이 만만함 왜 이렇게 힘들지ㅠ 개좆밥 일 줄ㅋ 개선방법: 매일밤 각오가 되었을 때 눈을 감기",
+    lines: [
+      {"x": 35.12, "y": 176.75, "width": 403, "size": 23, "en": "Why it’s so hard to get up in the morning:", "ja": "朝起きるのがつらい原因：", "zh-Hans": "早上起不来的原因：", "zh-Hant": "早上爬不起來的原因："},
+      {"x": 464.5, "y": 176.75, "width": 403, "size": 23, "en": "Your attitude toward life", "ja": "人生に向き合う姿勢", "zh-Hans": "对待人生的态度", "zh-Hant": "對待人生的態度"},
+      {"x": 35.12, "y": 480.12, "width": 237, "size": 23, "en": "Thinking life’s a pushover", "ja": "人生をナメてる", "zh-Hans": "太小看人生了", "zh-Hant": "太小看人生了"},
+      {"x": 372.12, "y": 479.12, "width": 112, "size": 20, "align": "middle", "en": "Why’s this\nso hard? :(", "ja": "なんでこんなに\nしんどいの（泣）", "zh-Hans": "怎么会\n这么难啊呜呜", "zh-Hant": "怎麼會\n這麼難啊嗚嗚"},
+      {"x": 401.12, "y": 687.12, "width": 78, "size": 18, "align": "middle", "en": "Thought it’d\nbe fucking\neasy lol", "ja": "クソ余裕だと\n思ったわｗ", "zh-Hans": "还以为他妈的\n很容易呢哈哈", "zh-Hant": "還以為他媽的\n很容易咧哈哈"},
+      {"x": 464.5, "y": 480.12, "width": 400, "size": 22, "en": "How to fix it: Every night, close your eyes\nonce you’ve braced yourself.", "ja": "改善法：毎晩、覚悟ができてから\n目を閉じる。", "zh-Hans": "改善方法：每晚做好心理准备之后，\n再闭上眼睛。", "zh-Hant": "改善方法：每晚做好心理準備之後，\n再閉上眼睛。"}
+    ]
+  },
+  "1323": {
+    height: 900.0,
+    mask: "masks/1323.png",
+    original: "책 한 권 읽기도 힘든 현대인들을 위한 힐링도서 4컷 요약 “빠르게 힐링 얻어 가세요” 남들처럼 할 필요는 없어 근데 남들처럼 할 수 있어 사실 남들처럼 해야 됨ㅋ (더 잘해야 됨) 〔시상대: 2 1 3〕 Go back to work",
+    lines: [
+      {"x": 35.12, "y": 184.88, "width": 403, "size": 23, "en": "Self-help books in four panels for people\nwho can’t get through a single book", "ja": "本一冊読むのも大変な現代人のための\n癒やし本・四コマ要約", "zh-Hans": "为连一本书都读不完的现代人\n准备的四格疗愈书摘要", "zh-Hant": "為連一本書都讀不完的現代人\n準備的四格療癒書摘要"},
+      {"x": 438.12, "y": 259.88, "width": 255, "size": 20, "align": "end", "en": "“Get your quick dose of comfort here!”", "ja": "「手っ取り早く癒やされていってね」", "zh-Hans": "“快来给心灵充个电！”", "zh-Hant": "「快來給心靈充個電！」"},
+      {"x": 464.5, "y": 184.88, "width": 403, "size": 23, "en": "You don’t have to do what everyone else does.", "ja": "みんなと同じようにやらなくていい。", "zh-Hans": "你不必跟大家做得一样。", "zh-Hant": "你不必跟大家做得一樣。"},
+      {"x": 35.12, "y": 488.62, "width": 403, "size": 23, "en": "But you can do what everyone else does.", "ja": "でも、みんなと同じようにできるよ。", "zh-Hans": "不过，你也能跟大家做得一样。", "zh-Hant": "不過，你也能跟大家做得一樣。"},
+      {"x": 464.5, "y": 484.62, "width": 402, "size": 19, "en": "Actually, you have to do what everyone else does lol\n(And do it better.)", "ja": "ほんとはみんなと同じようにやらなきゃねｗ\n（みんなより上手にね）", "zh-Hans": "其实你得跟大家做得一样，哈哈\n（还得做得更好）", "zh-Hant": "其實你得跟大家做得一樣，哈哈\n（還得做得更好）"},
+      {"x": 870.5, "y": 769.62, "width": 219, "size": 22, "align": "end", "en": "Go back to work", "ja": "仕事に戻れ", "zh-Hans": "回去干活", "zh-Hant": "回去工作"}
+    ]
+  },
+  "1325": {
+    height: 900.0,
+    mask: "masks/1325.png",
+    original: "하나놈이 인간을 창조한 다음에 때려죽이는 이유 우리가 그림을 올릴 때 본 실력이 드러날까봐 낙서인 것처럼 대충 뭉개놓듯 하나놈도 그런 것이에요 ... 쾅쾅 오늘 습작ㅋ 올~ 제대로 만들면 멋있겠는데~",
+    lines: [
+      {"x": 35.12, "y": 184.88, "width": 403, "size": 23, "en": "Why that bastard God creates humans\nand then beats them to death", "ja": "神の野郎が人間を造っておいて\n殴り殺す理由", "zh-Hans": "上帝那混蛋为什么创造了人类，\n又把人活活打死", "zh-Hant": "上帝那個混蛋為什麼創造了人類，\n又把人活活打死"},
+      {"x": 464.5, "y": 181.88, "width": 402, "size": 21, "en": "When we post a drawing, we’re afraid our real skill\nwill show, so we mess it up a little to pass it off\nas a doodle. That bastard God does it too.", "ja": "絵を投稿するとき、本当の画力がバレないように\n落書きっぽく適当にごまかすでしょ。\n神の野郎もあれと同じなんですよ。", "zh-Hans": "我们发画的时候，怕露出自己的真实水平，\n就故意弄糙一点，装成随手涂的。\n上帝那混蛋也是这么回事。", "zh-Hant": "我們貼圖的時候，怕露出自己的真實畫功，\n就故意弄粗糙一點，裝成隨手塗的。\n上帝那個混蛋也是這麼回事。"},
+      {"x": 725.5, "y": 305.88, "width": 37, "size": 24, "align": "middle", "en": "…", "ja": "…", "zh-Hans": "…", "zh-Hant": "…"},
+      {"x": 366.12, "y": 613.62, "width": 86, "size": 24, "align": "middle", "weight": 700, "en": "BAM BAM", "ja": "ドカドカ", "zh-Hans": "砰砰", "zh-Hant": "砰砰"},
+      {"x": 718.5, "y": 499.62, "width": 124, "size": 18, "align": "middle", "en": "Today’s study lol", "ja": "今日の習作ｗ", "zh-Hans": "今天的习作哈", "zh-Hant": "今天的習作哈"},
+      {"x": 798.5, "y": 545.62, "width": 140, "size": 16, "align": "middle", "en": "Ooh, bet it’d look great\nif you made it for real!", "ja": "お〜、本気で作れば\nかっこよさそう〜", "zh-Hans": "哇，认真做的话\n肯定很帅吧～", "zh-Hant": "哇，認真做的話\n一定很帥吧～"}
+    ]
+  },
+  "1328": {
+    height: 938.75,
+    mask: "masks/1328.png",
+    original: "힝 내 작업은 쓰레기야ㅠ 아담과 이브 추방 내 작업은 쓰레기라고!! 대홍수 그때 ‘아냐 니 작업 좋아’ 한마디만 해주었으면 여기까지 오지 않았을 것이다... 그때부터 마음속에 악마가 생겼다",
+    lines: [
+      {"x": 35.12, "y": 53.62, "width": 403, "size": 23, "en": "Boo-hoo, my work is trash :(", "ja": "ふえーん、僕の作品はゴミだよぉ（泣）", "zh-Hans": "呜呜，我的作品就是垃圾", "zh-Hant": "嗚嗚，我的作品就是垃圾"},
+      {"x": 434.12, "y": 300.62, "width": 229, "size": 21, "align": "end", "en": "The expulsion of Adam and Eve", "ja": "アダムとイブの追放", "zh-Hans": "逐出亚当和夏娃", "zh-Hant": "逐出亞當與夏娃"},
+      {"x": 35.12, "y": 358.0, "width": 403, "size": 23, "en": "I said my work is trash!!", "ja": "僕の作品はゴミだってば！！", "zh-Hans": "我都说了，我的作品就是垃圾！！", "zh-Hant": "我就說了，我的作品就是垃圾！！"},
+      {"x": 435.12, "y": 605.0, "width": 141, "size": 22, "align": "end", "en": "The great flood", "ja": "大洪水", "zh-Hans": "大洪水", "zh-Hant": "大洪水"},
+      {"x": 462.5, "y": 842.25, "width": 407, "size": 22, "en": "If only someone had said, “No, your work is good,”\nback then, it wouldn’t have come to this…\nThat was when a devil took root inside.", "ja": "あのとき「いや、君の作品いいよ」と一言かけてくれたら、\nここまでにはならなかっただろう……\nあのときから心に悪魔が棲みついた。", "zh-Hans": "要是当时有人说一句“不啊，你的作品挺好的”，\n事情也不会走到这一步……\n就是从那时起，心里生出了一个魔鬼。", "zh-Hant": "要是當時有人說一句「不會啊，你的作品挺好的」，\n事情也不會走到這一步……\n就是從那時起，心裡生出了一個魔鬼。"}
+    ]
+  },
+  "1329": {
+    height: 900.0,
+    mask: "masks/1329.png",
+    original: "열심히 사는 이유 그 이유는 나태한 자신의 모습이 별로 좋아보이지 않아서 그 이유는 강요된 게으름의 수렁에서 허우적대는 사회적 약자를 혐오하는 흐름에 찌들어서 그 이유는 개빻아서",
+    lines: [
+      {"x": 35.12, "y": 183.62, "width": 403, "size": 23, "en": "Why I work so hard", "ja": "一生懸命生きる理由", "zh-Hans": "为什么这么努力地生活", "zh-Hant": "為什麼這麼努力地生活"},
+      {"x": 438.12, "y": 432.62, "width": 128, "size": 19, "align": "end", "en": "The reason?", "ja": "その理由は", "zh-Hans": "原因是……", "zh-Hant": "原因是……"},
+      {"x": 464.5, "y": 183.62, "width": 403, "size": 23, "en": "I don’t much like the sight of myself being lazy.", "ja": "怠けている自分の姿があまりよく見えないから。", "zh-Hans": "因为看不太惯自己懒散的样子。", "zh-Hant": "因為看不太慣自己懶散的樣子。"},
+      {"x": 867.5, "y": 432.62, "width": 128, "size": 19, "align": "end", "en": "The reason?", "ja": "その理由は", "zh-Hans": "原因是……", "zh-Hant": "原因是……"},
+      {"x": 35.12, "y": 485.0, "width": 402, "size": 21, "en": "I’ve soaked up all that contempt for the powerless,\nfor people floundering in an idleness\nthat’s been forced on them.", "ja": "怠けることを強いられ、その沼でもがく弱い立場の人を\n蔑む風潮が、自分にまで染みついているから。", "zh-Hans": "因为我也染上了那种风气，瞧不起社会上的弱者，\n哪怕他们正挣扎在被迫闲下来的泥潭里。", "zh-Hant": "因為我也染上了那種風氣，瞧不起社會上的弱者，\n哪怕他們正掙扎在被迫閒下來的泥淖裡。"},
+      {"x": 438.12, "y": 737.0, "width": 128, "size": 19, "align": "end", "en": "The reason?", "ja": "その理由は", "zh-Hans": "原因是……", "zh-Hant": "原因是……"},
+      {"x": 464.5, "y": 485.0, "width": 147, "size": 20, "en": "I’m fucked up.", "ja": "性根がクソだから。", "zh-Hans": "因为我他妈的烂透了。", "zh-Hant": "因為我他媽的爛透了。"}
+    ]
+  },
+  "1332": {
+    height: 900.0,
+    mask: "masks/1332.png",
+    original: "자기 자신과 화해하기 내면의 문화통치 소수의 지배 자아와 짓밟힌 피지배 자아들 인간 내면이 가시화된 사회-사회구조의 내재화",
+    lines: [
+      {"x": 35.12, "y": 187.38, "width": 403, "size": 23, "en": "Making peace with yourself", "ja": "自分自身と和解する", "zh-Hans": "和自己和解", "zh-Hant": "和自己和解"},
+      {"x": 464.5, "y": 186.38, "width": 218, "size": 22, "en": "Internal “cultural rule”", "ja": "内なる「文化統治」", "zh-Hans": "内心的“文化统治”", "zh-Hant": "內心的「文化統治」"},
+      {"x": 35.12, "y": 488.75, "width": 385, "size": 21, "en": "A few selves rule.\nThe others get trampled.", "ja": "支配する少数の自我と、\n踏みにじられる被支配の自我たち", "zh-Hans": "少数掌权的自我，\n和被踩在脚下的那些自我", "zh-Hant": "少數掌權的自我，\n和被踩在腳下的那些自我"},
+      {"x": 464.5, "y": 491.75, "width": 403, "size": 23, "en": "Society makes our inner lives visible.\nIts structure takes root inside us.", "ja": "人間の内面が目に見える形になった社会\n――社会構造の内面化", "zh-Hans": "社会让人的内心有了看得见的形状\n——社会结构的内化", "zh-Hant": "社會讓人的內心有了看得見的形狀\n——社會結構的內化"}
+    ]
+  },
+  "1355": {
+    height: 900.0,
+    mask: "masks/1355.png",
+    original: "느리면 느린 대로 각자의 속도에 맞춰서 살아 우린 좀 먼저 지나갈게 비켜 우르르 우르르",
+    lines: [
+      {"x": 35.12, "y": 186.12, "width": 403, "size": 23, "en": "If you’re slow, that’s okay.", "ja": "遅いなら遅いなりに、", "zh-Hans": "慢一点也没关系。", "zh-Hant": "慢一點也沒關係。"},
+      {"x": 464.5, "y": 186.12, "width": 403, "size": 23, "en": "Live at your own pace.", "ja": "それぞれのペースで生きていけばいい。", "zh-Hans": "每个人都按自己的节奏生活吧。", "zh-Hant": "每個人都照自己的步調生活吧。"},
+      {"x": 35.12, "y": 490.5, "width": 403, "size": 23, "en": "We’ll just go on ahead.", "ja": "うちら、先に行くね。", "zh-Hans": "我们就先过去啦。", "zh-Hant": "我們就先過去啦。"},
+      {"x": 323.12, "y": 729.5, "width": 60, "size": 19, "align": "middle", "en": "Move.", "ja": "どいて。", "zh-Hans": "让开。", "zh-Hant": "閃開。"},
+      {"x": 689.5, "y": 490.5, "width": 82, "size": 18, "en": "RUMBLE", "ja": "ドドド", "zh-Hans": "轰隆隆", "zh-Hant": "轟隆隆"},
+      {"x": 462.5, "y": 613.5, "width": 80, "size": 18, "en": "RUMBLE", "ja": "ドドド", "zh-Hans": "轰隆隆", "zh-Hant": "轟隆隆"}
+    ]
+  },
+  "1360": {
+    height: 900.0,
+    mask: "masks/1360.png",
+    original: "비둘기에게 먹이를 주지마세요 칫- 오구오구 배고파? 그럼 죽어!",
+    lines: [
+      {"x": 153.12, "y": 302.0, "width": 126, "size": 21, "align": "middle", "en": "PLEASE DON’T\nFEED THE\nPIGEONS", "ja": "ハトに\nエサを\nあげないで", "zh-Hans": "请勿\n给鸽子\n喂食", "zh-Hant": "請勿\n餵食\n鴿子"},
+      {"x": 318.12, "y": 411.0, "width": 40, "size": 18, "align": "middle", "en": "Tch.", "ja": "チッ", "zh-Hans": "嘁", "zh-Hant": "嘖"},
+      {"x": 465.5, "y": 186.0, "width": 285, "size": 22, "en": "Aww, are you hungry?", "ja": "よしよし、お腹すいたの？", "zh-Hans": "哎哟，小可爱，饿了呀？", "zh-Hant": "哎唷，小可愛，肚子餓啦？"},
+      {"x": 37.12, "y": 512.38, "width": 215, "size": 39, "en": "Then die!", "ja": "じゃあ死ね！", "zh-Hans": "那你就去死吧！", "zh-Hant": "那你就去死吧！"}
+    ]
   }
 });
