@@ -50,6 +50,8 @@ const ComicLettering = (() => {
           'font-weight':line.weight || 400, 'text-anchor':line.align || 'start',
           lengthAdjust:'spacingAndGlyphs', 'data-max-width':line.width});
         if (line.opacity != null) text.setAttribute('opacity', line.opacity);
+        if (line.fill) text.style.fill = line.fill;
+        if (line.stroke) text.style.stroke = line.stroke;
         if (line.angle) text.setAttribute('transform', 'rotate(' + line.angle + ' ' + line.x + ' ' + line.y + ')');
         text.textContent = part;
         svg.append(text);
