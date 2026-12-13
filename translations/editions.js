@@ -231,7 +231,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 28.76, "y": 176.17, "width": 404.26, "size": 29.79, "en": "Sincerity", "ja": "本心は、", "zh-Hans": "真心，", "zh-Hant": "真心，"},
       {"x": 466.89, "y": 176.17, "width": 408.51, "size": 27.66, "en": "is a scrap of tissue the wind carries off.", "ja": "風が吹けば飛ぶティッシュの切れ端。", "zh-Hans": "是一片风一吹就会飞走的纸巾。", "zh-Hant": "是一片風一吹就會飛走的面紙。"},
-      {"x": 28.76, "y": 484.67, "width": 404.26, "size": 27.66, "en": "A lie is the stone you set on top.", "ja": "嘘は、その上に置いた石ころ。", "zh-Hans": "谎言，是压在上面的石头。", "zh-Hant": "謊言，是壓在上面的石頭。"}
+      {"x": 28.76, "y": 484.67, "width": 404.26, "size": 27.66, "en": "A lie is the stone laid on top.", "ja": "嘘は、その上に置いた石ころ。", "zh-Hans": "谎言，是压在上面的石头。", "zh-Hant": "謊言，是壓在上面的石頭。"}
     ]
   },
   "0134": {
@@ -240,7 +240,7 @@ Object.assign(comicPages, {
     original: "내 주제를 너무 잘 아는 게 고통이야 그냥 암것도 모르고 싶어 그래야 행복할 수 있을 거 같아 그럼 주위 사람이 불편하잖아 그게 왜 불편한데...? 봐, 벌써.",
     lines: [
       {"x": 28.76, "y": 189.04, "width": 406.38, "size": 26.6, "en": "Knowing my place so well hurts.\nI wish I didn’t know a thing.\nThen maybe I could be happy.", "ja": "身の程がわかりすぎてつらい。\nいっそ何も知らずにいたい。\nそうすれば幸せになれそう。", "zh-Hans": "太清楚自己几斤几两，真痛苦。\n我宁愿什么都不知道，\n那样也许能幸福。", "zh-Hant": "太清楚自己幾斤幾兩，真痛苦。\n我寧願什麼都不知道，\n那樣也許能幸福。"},
-      {"x": 875.4, "y": 189.04, "width": 408.51, "size": 27.66, "align": "end", "en": "But think how awkward that is for us.", "ja": "そしたら周りが困るじゃん。", "zh-Hans": "那旁边的人多难受啊。", "zh-Hant": "那旁邊的人多難受啊。"},
+      {"x": 875.4, "y": 189.04, "width": 408.51, "size": 27.66, "align": "end", "en": "But that makes things awkward\nfor the people around you.", "ja": "そしたら周りが困るじゃん。", "zh-Hans": "那旁边的人多难受啊。", "zh-Hant": "那旁邊的人多難受啊。"},
       {"x": 28.76, "y": 501.8, "width": 408.51, "size": 27.66, "en": "Why would that be awkward…?", "ja": "なんで困るの…？", "zh-Hans": "有什么好难受的……？", "zh-Hant": "有什麼好難受的……？"},
       {"x": 875.4, "y": 501.8, "width": 219.15, "size": 27.66, "align": "end", "en": "See? Already.", "ja": "ほら、もう。", "zh-Hans": "你看，这就开始了。", "zh-Hant": "你看，這就開始了。"}
     ]
@@ -271,10 +271,10 @@ Object.assign(comicPages, {
     mask: "masks/0160.png",
     original: "행복하자 도태되기 싫으면 감사하자 그냥 아무 이유없이 꾸준히 덮자 건강하게 희망을 잃지 말자 살아온 시간이 아까우면",
     lines: [
-      {"x": 27.62, "y": 171.88, "width": 403, "size": 26, "en": "Be happy if you don’t want\nto get left behind.", "ja": "取り残されたくなければ幸せになろう", "zh-Hans": "不想被淘汰，就要开心", "zh-Hant": "不想被淘汰，就要開心"},
-      {"x": 465.75, "y": 171.88, "width": 403, "size": 26, "en": "Be grateful. No reason needed.", "ja": "理由なんかなくても感謝しよう", "zh-Hans": "要感恩，不为什么", "zh-Hant": "要感恩，不為什麼"},
-      {"x": 27.62, "y": 482.5, "width": 403, "size": 26, "en": "Keep covering it up.\nIt’s healthy.", "ja": "こまめに覆い隠そう。健やかに", "zh-Hans": "坚持把事情掩盖起来。要健康", "zh-Hant": "持續把事情掩蓋起來。要健康"},
-      {"x": 465.75, "y": 482.5, "width": 403, "size": 26, "en": "Don’t lose hope. Think of all\nthe years you’d waste.", "ja": "ここまで生きた時間が惜しいなら\n希望は捨てないでおこう", "zh-Hans": "不想白活这么多年，就别放弃希望", "zh-Hant": "不想白活這麼多年，就別放棄希望"}
+      {"x": 27.62, "y": 171.88, "width": 403, "size": 26, "en": "Let’s be happy if we don’t want\nto get left behind.", "ja": "取り残されたくなければ幸せになろう", "zh-Hans": "不想被淘汰，就要开心", "zh-Hant": "不想被淘汰，就要開心"},
+      {"x": 465.75, "y": 171.88, "width": 403, "size": 26, "en": "Let’s be grateful. For no reason.", "ja": "理由なんかなくても感謝しよう", "zh-Hans": "要感恩，不为什么", "zh-Hant": "要感恩，不為什麼"},
+      {"x": 27.62, "y": 482.5, "width": 403, "size": 26, "en": "Let’s keep covering it up.\nNice and healthy.", "ja": "こまめに覆い隠そう。健やかに", "zh-Hans": "坚持把事情掩盖起来。要健康", "zh-Hant": "持續把事情掩蓋起來。要健康"},
+      {"x": 465.75, "y": 482.5, "width": 403, "size": 26, "en": "Let’s not lose hope, if we don’t want\nall those years to go to waste.", "ja": "ここまで生きた時間が惜しいなら\n希望は捨てないでおこう", "zh-Hans": "不想白活这么多年，就别放弃希望", "zh-Hant": "不想白活這麼多年，就別放棄希望"}
     ]
   },
   "0163": {
@@ -1113,8 +1113,8 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.0, "y": 171.88, "width": 403, "size": 26, "en": "A very slow conversation.", "ja": "とても遅いやりとり。", "zh-Hans": "一场极其缓慢的交流。", "zh-Hant": "一場極其緩慢的交流。"},
       {"x": 465.75, "y": 171.88, "width": 403, "size": 26, "en": "Things that won’t line up in a row.", "ja": "一列に並ばないものたち。", "zh-Hans": "那些排不成一行的东西。", "zh-Hant": "那些排不成一行的東西。"},
-      {"x": 27.0, "y": 483.12, "width": 403, "size": 25, "en": "Feelings you read in layers, all at once.", "ja": "重なり、積もったまま読まれる感情。", "zh-Hans": "一层层叠着，被一起读到的情感。", "zh-Hant": "一層層疊著，被一起讀到的情感。"},
-      {"x": 465.75, "y": 483.12, "width": 403, "size": 26, "en": "That nobody reads.", "ja": "誰も読まない。", "zh-Hans": "却没有人去读。", "zh-Hant": "卻沒有人去讀。"}
+      {"x": 27.0, "y": 483.12, "width": 403, "size": 25, "en": "Feelings read layer upon layer.", "ja": "重なり、積もったまま読まれる感情。", "zh-Hans": "一层层叠着，被一起读到的情感。", "zh-Hant": "一層層疊著，被一起讀到的情感。"},
+      {"x": 465.75, "y": 483.12, "width": 403, "size": 26, "en": "That no one reads.", "ja": "誰も読まない。", "zh-Hans": "却没有人去读。", "zh-Hant": "卻沒有人去讀。"}
     ]
   },
   "0540": {
@@ -2064,8 +2064,8 @@ Object.assign(comicPages, {
     original: "아기 코끼리 어쩌구... 밧줄 어쩌구... 내가 갈 수 있는 길은 더 넓고 다양할 수 있습니다 스스로 그은 한계점이 나를 가로막는 것이 아닐까요? 주변에서 뭐라든 좆까고 앞으로 나아가세요 포기 말고. 저 이십 만 공시생들처럼",
     lines: [
       {"x": 27.0, "y": 182.83, "width": 403, "size": 23, "en": "Baby elephant, blah blah… rope, blah blah…", "ja": "子ゾウがどうとか… ロープがどうとか…", "zh-Hans": "小象怎么怎么……绳子怎么怎么……", "zh-Hant": "小象怎樣怎樣……繩子怎樣怎樣……"},
-      {"x": 465.33, "y": 182.83, "width": 403, "size": 24, "en": "You may have more paths open\nto you than you think.", "ja": "あなたに開かれた道は、もっと広く、\nもっといろいろあるかもしれません。", "zh-Hans": "你能走的路也许比你想的\n更宽，也更多。", "zh-Hant": "你能走的路也許比你想的\n更寬，也更多。"},
-      {"x": 27.0, "y": 493.67, "width": 403, "size": 24, "en": "Could it be the limits you set\nthat are holding you back?", "ja": "自分で引いた限界線が、自分の行く手を\nふさいでいるのでは？", "zh-Hans": "挡住你去路的，会不会正是\n你给自己划下的界限？", "zh-Hant": "擋住你去路的，會不會正是\n你給自己劃下的界線？"},
+      {"x": 465.33, "y": 182.83, "width": 403, "size": 24, "en": "There may be more paths open to me,\nand they may be wider.", "ja": "私が進める道は、もっと広く、\nもっといろいろあるかもしれません。", "zh-Hans": "我能走的路也许更宽，\n选择也更多。", "zh-Hant": "我能走的路也許更寬，\n選擇也更多。"},
+      {"x": 27.0, "y": 493.67, "width": 403, "size": 24, "en": "Could the limits I’ve set for myself\nbe what’s holding me back?", "ja": "自分で引いた限界線が、私の行く手を\nふさいでいるのでは？", "zh-Hans": "挡住我去路的，会不会正是\n我给自己划下的界限？", "zh-Hant": "擋住我去路的，會不會正是\n我給自己劃下的界限？"},
       {"x": 465.33, "y": 491.67, "width": 403, "size": 22, "en": "Fuck what they say. Keep going.\nDon't quit. Like those 200,000\ncivil service exam hopefuls.", "ja": "周りの声なんかクソくらえ。進みましょう。\n諦めずに。あの20万人の\n公務員試験受験生のように。", "zh-Hans": "别人说什么，让他们滚。往前走，\n别放弃。就像那二十万\n考公务员的人一样。", "zh-Hant": "別人說什麼，管他去死。往前走，\n別放棄。就像那二十萬\n考公職的人一樣。"}
     ]
   },
@@ -2562,8 +2562,8 @@ Object.assign(comicPages, {
     original: "팩폭, 팩트폭력이란 말 진짜 너무너무 싫어했는데 이제 그냥 내 만화의 정체성으로 받아들이기로 했다 앞으로는 캐릭터도 팩트폭행하는 쪽은 주먹 개크게 그리고 맞는 쪽은 얼굴을 개크게 그릴 거다 팩트로 때리는 말 맞을 준비",
     lines: [
       {"x": 27.0, "y": 178.67, "width": 403, "size": 24, "en": "I hated the phrase “getting hit with\nfacts.” Really hated it. Now I’ve\ndecided that’s what my comics are.", "ja": "「事実で殴る」って言葉が本当に大嫌い\nだったけど、もう自分の漫画の持ち味\nとして受け入れることにした。", "zh-Hans": "我以前特别特别讨厌“事实暴击”这个词，\n现在决定接受了：\n这就是我漫画的特色。", "zh-Hant": "我以前特別特別討厭「事實暴擊」這個詞，\n現在決定接受了：\n這就是我漫畫的特色。"},
-      {"x": 465.33, "y": 177.67, "width": 403, "size": 24, "en": "From now on, whoever hits you with facts\ngets really fucking huge fists.", "ja": "これからは事実で殴る側のキャラは\n拳をクソでかく描いて、", "zh-Hans": "今后，负责用事实揍人的角色，\n我会把拳头画得贼大，", "zh-Hant": "以後，負責用事實揍人的角色，\n我會把拳頭畫得超他媽大，"},
-      {"x": 27.0, "y": 488.5, "width": 403, "size": 24, "en": "Whoever gets hit gets a huge fucking face.", "ja": "殴られる側は顔をクソでかく描く。", "zh-Hans": "挨揍的呢，脸画得贼大。", "zh-Hant": "挨揍的呢，臉畫得超他媽大。"},
+      {"x": 465.33, "y": 177.67, "width": 403, "size": 24, "en": "From now on, whoever punches with facts\ngets huge fucking fists.", "ja": "これからは事実で殴る側のキャラは\n拳をクソでかく描いて、", "zh-Hans": "今后，负责用事实揍人的角色，\n我会把拳头画得贼大，", "zh-Hant": "以後，負責用事實揍人的角色，\n我會把拳頭畫得超他媽大，"},
+      {"x": 27.0, "y": 488.5, "width": 403, "size": 24, "en": "The one getting hit gets a huge fucking face.", "ja": "殴られる側は顔をクソでかく描く。", "zh-Hans": "挨揍的呢，脸画得贼大。", "zh-Hant": "挨揍的呢，臉畫得超他媽大。"},
       {"x": 465.33, "y": 490.5, "width": 209, "size": 21, "en": "(words that hit with facts)", "ja": "（事実で殴るひと言）", "zh-Hans": "（用事实揍人的话）", "zh-Hant": "（用事實揍人的話）"},
       {"x": 864.33, "y": 681.5, "width": 156, "size": 20, "align": "end", "en": "(ready to get hit)", "ja": "（殴られる準備）", "zh-Hans": "（准备挨揍）", "zh-Hant": "（準備挨揍）"}
     ]
@@ -2998,7 +2998,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 35.12, "y": 184.12, "width": 400, "size": 22, "en": "So many people dream of it.", "ja": "大勢の人の夢。", "zh-Hans": "多少人都梦想着", "zh-Hant": "多少人都夢想著"},
       {"x": 464.5, "y": 184.12, "width": 400, "size": 21, "en": "Fitting in. Being normal.", "ja": "「普通」の仲間入り。", "zh-Hans": "挤进“正常人”的行列。", "zh-Hant": "擠進「正常人」的行列。"},
-      {"x": 35.12, "y": 488.5, "width": 400, "size": 23, "en": "But once you fit in, what you feel is…", "ja": "でも、仲間入りして感じるのは、", "zh-Hans": "可真挤进去了，感受到的却是……", "zh-Hant": "可真擠進去了，感受到的卻是……"},
+      {"x": 35.12, "y": 488.5, "width": 400, "size": 23, "en": "But once they fit in, what they feel is…", "ja": "でも、仲間入りして感じるのは、", "zh-Hans": "可真挤进去了，感受到的却是……", "zh-Hant": "可真擠進去了，感受到的卻是……"},
       {"x": 464.5, "y": 488.5, "width": 400, "size": 23, "en": "Failure.", "ja": "失敗。", "zh-Hans": "失败。", "zh-Hant": "失敗。"}
     ]
   },
@@ -3828,7 +3828,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 35.12, "y": 171.0, "width": 400, "size": 23, "en": "There were no outcasts back then.", "ja": "昔は、のけ者なんていなかった。", "zh-Hans": "以前没有所谓被排挤的人。", "zh-Hant": "以前沒有所謂被排擠的人。"},
       {"x": 464.5, "y": 170.0, "width": 400, "size": 21, "en": "Just like there were no stutterers\nin that one Indigenous society in North America.", "ja": "北米のとある先住民社会には、\nどもる人がいなかったみたいにね。", "zh-Hans": "就像北美的某个原住民社会里，\n以前没有口吃的人一样。", "zh-Hant": "就像北美的某個原住民社會裡，\n以前沒有口吃的人一樣。"},
-      {"x": 35.12, "y": 474.75, "width": 400, "size": 23, "en": "So we invented the outcast.", "ja": "そこで「のけ者」を発明した。", "zh-Hans": "于是我们发明了“被排挤的人”。", "zh-Hant": "於是我們發明了「被排擠的人」。"},
+      {"x": 35.12, "y": 474.75, "width": 400, "size": 23, "en": "So the outcast was invented.", "ja": "そこで「のけ者」を発明した。", "zh-Hans": "于是，“被排挤的人”被发明了。", "zh-Hant": "於是，「被排擠的人」被發明了。"},
       {"x": 464.5, "y": 474.75, "width": 400, "size": 23, "en": "Only then could humans start\ncasting people out.", "ja": "そうして初めて、人間は誰かを\nのけ者にできるようになった。", "zh-Hans": "直到那时，人类才学会了排挤别人。", "zh-Hant": "直到那時，人類才學會了排擠別人。"}
     ]
   },
@@ -4112,7 +4112,7 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 184.33, "width": 403, "size": 23, "en": "Universal morality", "ja": "普遍倫理とは、", "zh-Hans": "所谓普遍伦理，", "zh-Hant": "所謂普遍倫理，"},
       {"x": 465.33, "y": 184.33, "width": 403, "size": 23, "en": "is for those times when you’d rather\nnot understand some poor cornered soul.", "ja": "追い詰められた気の毒な人を\nわざわざ理解したくないとき、", "zh-Hans": "在你懒得去理解那些\n被逼入绝境的可怜人时，", "zh-Hant": "在你懶得去理解那些\n被逼入絕境的可憐人時，"},
       {"x": 27.0, "y": 495.17, "width": 403, "size": 23, "en": "A handy conceptual tool,\ninvented for the occasion.", "ja": "そのために発明された、\n便利な概念上の道具だ。", "zh-Hans": "就有这样一种方便的概念工具，\n专为这种场合而发明。", "zh-Hant": "就有這樣一種方便的概念工具，\n專為這種場合而發明。"},
-      {"x": 465.33, "y": 495.17, "width": 403, "size": 23, "en": "Guilty or not, I still get stones\nthrown at me.", "ja": "私に罪があろうとなかろうと、\n石は飛んでくるように。", "zh-Hans": "就像我有罪也好，无罪也罢，\n石头照样会砸过来。", "zh-Hant": "就像我有罪也好，無罪也罷，\n石頭照樣會砸過來。"}
+      {"x": 465.33, "y": 495.17, "width": 403, "size": 23, "en": "Whether I’m guilty or not,\nstones still get thrown.", "ja": "私に罪があろうとなかろうと、\n石が投げられるのと同じだ。", "zh-Hans": "就像不管我有没有罪，\n石头照样会被扔出去。", "zh-Hant": "就像不管我有沒有罪，\n石頭照樣會被扔出去。"}
     ]
   },
   "1244": {
@@ -4280,11 +4280,11 @@ Object.assign(comicPages, {
     mask: "masks/1230.png",
     original: "자연은 존재 자체를 있는 그대로 받아들이지 편안 인간처럼 가치 평가는 하지 않아 그냥 죽여 그리고 그냥 죽어",
     lines: [
-      {"x": 27.0, "y": 186.33, "width": 403, "size": 23, "en": "Nature accepts you just as you are.", "ja": "自然は、存在をありのまま受け入れる。", "zh-Hans": "大自然接纳万物本来的样子。", "zh-Hant": "大自然接納萬物本來的樣子。"},
+      {"x": 27.0, "y": 186.33, "width": 403, "size": 23, "en": "Nature accepts everything just as it is.", "ja": "自然は、存在をありのまま受け入れる。", "zh-Hans": "大自然接纳万物本来的样子。", "zh-Hant": "大自然接納萬物本來的樣子。"},
       {"x": 345.0, "y": 290.33, "width": 87, "size": 19, "align": "middle", "en": "At peace", "ja": "安らぎ", "zh-Hans": "舒坦", "zh-Hant": "舒坦"},
-      {"x": 465.33, "y": 186.33, "width": 403, "size": 23, "en": "It doesn’t pass judgment like humans do.", "ja": "人間みたいに値踏みなんかしない。", "zh-Hans": "它不像人，会评判价值。", "zh-Hant": "它不像人，會評判價值。"},
-      {"x": 27.0, "y": 497.17, "width": 403, "size": 23, "en": "It just kills.", "ja": "ただ殺す。", "zh-Hans": "它就这么杀。", "zh-Hant": "它就這麼殺。"},
-      {"x": 465.33, "y": 497.17, "width": 403, "size": 23, "en": "And you just die.", "ja": "そして、ただ死ぬ。", "zh-Hans": "而你就这么死。", "zh-Hant": "而你就這麼死。"}
+      {"x": 465.33, "y": 186.33, "width": 403, "size": 23, "en": "It doesn’t pass judgment like humans do.", "ja": "人間みたいに値踏みなんかしない。", "zh-Hans": "它不会像人那样评判价值。", "zh-Hant": "它不會像人那樣評判價值。"},
+      {"x": 27.0, "y": 497.17, "width": 403, "size": 23, "en": "It just kills.", "ja": "ただ殺す。", "zh-Hans": "它就这么夺去生命。", "zh-Hant": "它就這麼奪去生命。"},
+      {"x": 465.33, "y": 497.17, "width": 403, "size": 23, "en": "And it just dies.", "ja": "そして自らも、ただ死ぬ。", "zh-Hans": "它自己也就这么死去。", "zh-Hant": "它自己也就這麼死去。"}
     ]
   },
   "1334": {
@@ -4421,7 +4421,7 @@ Object.assign(comicPages, {
     original: "생각해보면 산만하다는 건 자신 안의 자아들이 각자 동일한 한 표를 행사하고 있다는 것 소외되는 목소리 없이 모두가 동등하게 의견을 낼 권리를 부여받는 공간으로 조성된 뇌 비록 내가 사는 이 세상은 불평등과 거짓 화합으로 얼룩져있을지라도..",
     lines: [
       {"x": 35.12, "y": 196.12, "width": 403, "size": 23, "en": "Come to think of it, being scatterbrained", "ja": "考えてみれば、気が散るっていうのは、", "zh-Hans": "仔细想想，所谓注意力不集中，", "zh-Hant": "仔細想想，所謂注意力不集中，"},
-      {"x": 464.5, "y": 196.12, "width": 403, "size": 23, "en": "means every self inside you\ngets exactly one vote.", "ja": "自分の中にいるいくつもの自分が、\n等しく一票ずつ投じているということ。", "zh-Hans": "就是你内心的每一个自己，\n都平等地投下自己的一票。", "zh-Hant": "就是你內心的每一個自己，\n都平等地投下自己的一票。"},
+      {"x": 464.5, "y": 196.12, "width": 403, "size": 23, "en": "means every inner self gets an equal vote.", "ja": "自分の中にいるいくつもの自分が、\n等しく一票ずつ投じているということ。", "zh-Hans": "就是内心的每一个自我，\n都平等地投下自己的一票。", "zh-Hant": "就是內心的每一個自我，\n都平等地投下自己的一票。"},
       {"x": 35.12, "y": 499.88, "width": 403, "size": 23, "en": "A brain where no voice gets shut out,\nwhere everyone has an equal right to speak.", "ja": "どの声も置き去りにされず、みんなが\n平等に意見を言う権利を持てる、そんな脳。", "zh-Hans": "这样的脑子里，没有谁的声音被排挤，\n每个人都有平等发言的权利。", "zh-Hant": "這樣的腦子裡，沒有誰的聲音被排擠，\n每個人都有平等發言的權利。"},
       {"x": 464.5, "y": 499.88, "width": 403, "size": 23, "en": "Even if the world I live in is riddled\nwith inequality and phony harmony…", "ja": "たとえ僕の生きる世界が、不平等と\n見せかけの調和にまみれていても……", "zh-Hans": "纵然我生活的世界充斥着\n不平等与虚假的和谐……", "zh-Hant": "縱然我生活的世界充斥著\n不平等與虛假的和諧……"}
     ]
