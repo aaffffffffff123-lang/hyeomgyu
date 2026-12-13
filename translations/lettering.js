@@ -13,7 +13,8 @@ const ComicLettering = (() => {
     return !!lines?.length && lines.every(line => typeof line[lang] === 'string' && line[lang].trim());
   }
   function transcript(id, lang) {
-    return (edition(id)?.lines || []).map(line => line[lang] || '').join(' ');
+    const page = edition(id);
+    return page?.transcript?.[lang] || (page?.lines || []).map(line => line[lang] || '').join(' ');
   }
   function fit(svg) {
     for (const text of svg.querySelectorAll('text')) {

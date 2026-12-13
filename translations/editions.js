@@ -4458,5 +4458,107 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 494.25, "width": 403, "size": 23, "en": "The price of seeing too far ahead.", "ja": "遠くを見すぎた罰。", "zh-Hans": "这就是看得太远的代价。", "zh-Hant": "這就是看得太遠的代價。"},
       {"x": 464.5, "y": 494.25, "width": 403, "size": 23, "en": "I used up all my foresight back then.", "ja": "あのとき先見の明を全部使い切っちゃった。", "zh-Hans": "我的远见，那时候就全用光了。", "zh-Hant": "我的遠見，那時候就全用光了。"}
     ]
+  },
+  "1288": {
+    height: 900.0,
+    mask: "masks/1288.png",
+    original: "존재의 집은 언어가 아니라 사회시스템입니다 당장 주변을 둘러보세요 뭐가 선명한지 죽어버려 바보야 사랑해 고마워 누가 모양이 있죠? 누가 흘러내리죠?",
+    lines: [
+      {"x": 35.12, "y": 196.12, "width": 403, "size": 23, "en": "The social system is the house of Being,\nnot language.", "ja": "存在の家は言語ではなく、\n社会システムです。", "zh-Hans": "存在之家并非语言，\n而是社会系统。", "zh-Hant": "存在之家並非語言，\n而是社會系統。"},
+      {"x": 464.5, "y": 195.12, "width": 397, "size": 22, "en": "Look around you now. What stands out clearly?", "ja": "今すぐ辺りを見てください。何がくっきり見えますか。", "zh-Hans": "现在就看看四周，什么看得清清楚楚？", "zh-Hant": "現在就看看四周，什麼看得清清楚楚？"},
+      {"x": 607.5, "y": 405.12, "width": 62, "size": 17, "align": "middle", "en": "Drop dead.", "ja": "死んじまえ", "zh-Hans": "去死吧", "zh-Hant": "去死吧"},
+      {"x": 607.5, "y": 424.12, "width": 59, "size": 17, "align": "middle", "en": "Idiot.", "ja": "バカ", "zh-Hans": "笨蛋", "zh-Hant": "笨蛋"},
+      {"x": 719.5, "y": 398.12, "width": 61, "size": 17, "align": "middle", "en": "I love you.", "ja": "大好き", "zh-Hans": "我爱你", "zh-Hant": "我愛你"},
+      {"x": 719.5, "y": 417.12, "width": 60, "size": 17, "align": "middle", "en": "Thank you.", "ja": "ありがとう", "zh-Hans": "谢谢你", "zh-Hant": "謝謝你"},
+      {"x": 35.12, "y": 499.88, "width": 403, "size": 23, "en": "Who has a shape?", "ja": "誰に形がありますか？", "zh-Hans": "谁有形状？", "zh-Hant": "誰有形狀？"},
+      {"x": 464.5, "y": 499.88, "width": 403, "size": 23, "en": "Who’s melting away?", "ja": "誰がどろりと流れ落ちていますか？", "zh-Hans": "谁正融化着往下淌？", "zh-Hant": "誰正融化著往下淌？"}
+    ]
+  },
+  "1330": {
+    height: 900.0,
+    mask: "masks/1330.png",
+    original: "착한 말 양파 실험의 진실 비록 양파는 잘 자라지 않았으나 그 시절 실험하던 어린이들은 착한 말 인간이 되어버림 맥락없는 착한 말 맥락없는 착한 말 맥락없는 착한 말 아 냠냠 맛있다^^",
+    lines: [
+      {"x": 35.12, "y": 178.62, "width": 402, "size": 23, "en": "The truth about the kind-words onion experiment", "ja": "やさしい言葉をかけるタマネギ実験の真実", "zh-Hans": "“对洋葱说好话”实验的真相", "zh-Hant": "「對洋蔥說好話」實驗的真相"},
+      {"x": 464.5, "y": 175.62, "width": 401, "size": 21, "en": "The onions didn’t grow much, but the kids\nwho did the experiment back then grew up\nto be people who say nice things.", "ja": "タマネギはあまり育たなかったが、\nあの頃実験していた子どもたちは\n「やさしい言葉をかける人間」に育ってしまった。", "zh-Hans": "洋葱虽然没怎么长，当年做实验的孩子们\n倒是长成了满口好话的人。", "zh-Hant": "洋蔥雖然沒怎麼長，當年做實驗的孩子們\n倒是長成了滿口好話的人。"},
+      {"x": 35.12, "y": 480.38, "width": 201, "size": 19, "en": "Kind words out of context", "ja": "脈絡のないやさしい言葉", "zh-Hans": "没头没尾的好话", "zh-Hant": "沒頭沒尾的好話"},
+      {"x": 35.12, "y": 503.38, "width": 192, "size": 19, "en": "Kind words out of context", "ja": "脈絡のないやさしい言葉", "zh-Hans": "没头没尾的好话", "zh-Hant": "沒頭沒尾的好話"},
+      {"x": 35.12, "y": 527.38, "width": 169, "size": 18, "en": "Kind words out of context", "ja": "脈絡のないやさしい言葉", "zh-Hans": "没头没尾的好话", "zh-Hant": "沒頭沒尾的好話"},
+      {"x": 464.5, "y": 480.38, "width": 302, "size": 23, "en": "Ah, nom nom. Delicious ^^", "ja": "あむあむ、おいしいなあ＾＾", "zh-Hans": "啊，嚼嚼，真好吃^^", "zh-Hant": "啊，嚼嚼，真好吃^^"}
+    ]
+  },
+  "1116": {
+    height: 955.625,
+    mask: "masks/1116.png",
+    original: "사람들이 감성글 공유 중에 잡힌 청년을 끌고 와서 가운데 세우고 말하되 선생이여 이 자가 감성글을 공유하다가 현장에서 잡혔나이다 이에 일어나 이르시되 너희 중에 이 청년에게 넌 멋지고 특별하다고 말해줄 수 있는 자가 먼저 돌로 치라 하시고 그들이 이 말씀을 듣고 양심에 가책을 느껴 어른으로 시작하여 젊은이까지 하나씩 하나씩 나가고 오직 그 가운데 섰는 청년만 남았더라 일어나사 청년 외에 아무도 없는 것을 보시고 이르시되 청년이여 너에게 멋지고 특별하다고 말해줄 자가 어디있느냐 대답하되 주여 없나이다 이르시되 나도 너에게 할 말이 없노니 가서 감성글을 많이 공유하라〔감성글이나 많이 공유하라〕 하시니라",
+    transcript: {"en": "They brought a young man caught sharing sentimental posts and set him in their midst. “Teacher,” they said, “this man was caught in the very act of sharing sentimental posts.” He rose and said, “Let the one among you who can tell this young man, ‘You are cool and special,’ cast the first stone at him.” Hearing this, their consciences smote them. One by one they went out, the elders first, down to the youngest. Only the young man was left standing in their midst. He rose and saw no one but the young man. “Young man,” he said, “where are those who will tell you that you are cool and special?” He answered, “No one, Lord.” Then he said, “I too have nothing to say to you. Go and share plenty of sentimental posts.” Overprinted on the last line: “Go and just share plenty of sentimental posts.”", "ja": "人々は感傷的な投稿をシェアする現場で 捕らえた若者を連れてきて、真ん中に立たせた。 彼らは言った。「先生、この者は感傷的な投稿を シェアしているところを捕らえられました。」 そこで立ち上がって言われた。「あなたがたの中で、 この若者に『君はかっこよくて特別だ』と言える者が、 まずこの者に石を投げよ。」 これを聞いた者たちは良心のとがめを感じ、 年長者から若者に至るまで、一人また一人と去った。 あとには、真ん中に立つ若者だけが残された。 立ち上がり、若者のほかには誰もいないのを見て、 言われた。「若者よ、そなたに『君はかっこよくて 特別だ』と言ってくれる者はどこにいるのか。」 若者は答えた。「主よ、誰もおりません。」 そこで言われた。「わたしもそなたに言うことはない。行って、感傷的な投稿をたくさんシェアするがよい。」最後の行には「感傷的な投稿でもたくさんシェアするがよい」が重なっている。", "zh-Hans": "众人带来一个分享感性帖子时被抓的青年， 叫他站在当中。 他们说：“夫子，这人分享感性帖子， 是当场被拿住的。” 他就起身说：“你们中间谁能对这青年说 ‘你很酷，也很特别’，谁就先拿石头打他。” 众人听了这话，良心不安，从年长的到年轻的， 一个一个出去了，只留下那青年站在当中。 他起身，见只有那青年在，就说：“青年啊， 那些肯对你说‘你很酷，也很特别’的人在哪里呢？” 他回答说：“主啊，没有人。” 他说：“我也没有什么话要对你说。去吧。感性帖子，多分享些吧。”末句还叠印着“感性帖子，只管多分享些吧”。", "zh-Hant": "眾人帶來一個分享感性貼文時被抓的青年， 叫他站在當中。 他們說：「夫子，這人分享感性貼文， 是當場被拿住的。」 他就起身說：「你們中間誰能對這青年說 『你很酷，也很特別』，誰就先拿石頭打他。」 眾人聽了這話，良心不安，從年長的到年輕的， 一個一個出去了，只留下那青年站在當中。 他起身，見只有那青年在，就說：「青年啊， 那些肯對你說『你很酷，也很特別』的人在哪裡呢？」 他回答說：「主啊，沒有人。」 他說：「我也沒有什麼話要對你說。去吧。感性貼文，多分享些吧。」末句還疊印著「感性貼文，只管多分享些吧」。"},
+    lines: [
+      {"x": 27.62, "y": 49.12, "width": 409, "size": 22, "en": "They brought a young man caught sharing\nsentimental posts and set him in their midst.", "ja": "人々は感傷的な投稿をシェアする現場で\n捕らえた若者を連れてきて、真ん中に立たせた。", "zh-Hans": "众人带来一个分享感性帖子时被抓的青年，\n叫他站在当中。", "zh-Hant": "眾人帶來一個分享感性貼文時被抓的青年，\n叫他站在當中。"},
+      {"x": 465.75, "y": 49.12, "width": 409, "size": 22, "en": "“Teacher,” they said, “this man was caught\nin the very act of sharing sentimental posts.”", "ja": "彼らは言った。「先生、この者は感傷的な投稿を\nシェアしているところを捕らえられました。」", "zh-Hans": "他们说：“夫子，这人分享感性帖子，\n是当场被拿住的。”", "zh-Hant": "他們說：「夫子，這人分享感性貼文，\n是當場被拿住的。」"},
+      {"x": 27.62, "y": 359.75, "width": 410, "size": 22, "en": "He rose and said, “Let the one among you\nwho can tell this young man, ‘You are cool\nand special,’ cast the first stone at him.”", "ja": "そこで立ち上がって言われた。「あなたがたの中で、\nこの若者に『君はかっこよくて特別だ』と言える者が、\nまずこの者に石を投げよ。」", "zh-Hans": "他就起身说：“你们中间谁能对这青年说\n‘你很酷，也很特别’，谁就先拿石头打他。”", "zh-Hant": "他就起身說：「你們中間誰能對這青年說\n『你很酷，也很特別』，誰就先拿石頭打他。」"},
+      {"x": 465.75, "y": 359.75, "width": 408, "size": 22, "en": "Hearing this, their consciences smote them.\nOne by one they went out, the elders first,\ndown to the youngest. Only the young man\nwas left standing in their midst.", "ja": "これを聞いた者たちは良心のとがめを感じ、\n年長者から若者に至るまで、一人また一人と去った。\nあとには、真ん中に立つ若者だけが残された。", "zh-Hans": "众人听了这话，良心不安，从年长的到年轻的，\n一个一个出去了，只留下那青年站在当中。", "zh-Hant": "眾人聽了這話，良心不安，從年長的到年輕的，\n一個一個出去了，只留下那青年站在當中。"},
+      {"x": 27.62, "y": 669.75, "width": 409, "size": 22, "en": "He rose and saw no one but the young man.\n“Young man,” he said, “where are those\nwho will tell you that you are cool and special?”", "ja": "立ち上がり、若者のほかには誰もいないのを見て、\n言われた。「若者よ、そなたに『君はかっこよくて\n特別だ』と言ってくれる者はどこにいるのか。」", "zh-Hans": "他起身，见只有那青年在，就说：“青年啊，\n那些肯对你说‘你很酷，也很特别’的人在哪里呢？”", "zh-Hant": "他起身，見只有那青年在，就說：「青年啊，\n那些肯對你說『你很酷，也很特別』的人在哪裡呢？」"},
+      {"x": 465.75, "y": 670.75, "width": 409, "size": 22, "en": "He answered, “No one, Lord.”", "ja": "若者は答えた。「主よ、誰もおりません。」", "zh-Hans": "他回答说：“主啊，没有人。”", "zh-Hant": "他回答說：「主啊，沒有人。」"},
+      {"x": 465.75, "y": 902.75, "width": 405, "size": 21, "en": "Then he said, “I too have nothing to say to you.", "ja": "そこで言われた。「わたしもそなたに言うことはない。行って、", "zh-Hans": "他说：“我也没有什么话要对你说。去吧。", "zh-Hant": "他說：「我也沒有什麼話要對你說。去吧。"},
+      {"x": 541.75, "y": 927.75, "width": 77, "size": 20, "align": "end", "en": "Go", "ja": "感傷的な投稿", "zh-Hans": "感性帖子，", "zh-Hant": "感性貼文，"},
+      {"x": 546.75, "y": 923.75, "width": 55, "size": 18, "en": "and", "ja": "を", "zh-Hans": "多", "zh-Hant": "多"},
+      {"x": 547.75, "y": 932.75, "width": 56, "size": 18, "en": "and just", "ja": "でも", "zh-Hans": "只管多", "zh-Hant": "只管多"},
+      {"x": 605.75, "y": 927.75, "width": 269, "size": 20, "en": "share plenty of sentimental posts.”", "ja": "たくさんシェアするがよい。」", "zh-Hans": "分享些吧。”", "zh-Hant": "分享些吧。」"}
+    ]
+  },
+  "1315": {
+    height: 900.0,
+    mask: "masks/1315.png",
+    original: "어떤 감성들은 오글거린다는 말 하나로 묵살 당하는 이유 그냥 남의 변변찮은 내면을 보고 싶지가 않음 그저, 그런 소박한 맘 하지만 그것이 너무 큰 욕심임을 알게 될 때, 비로소 아이는 어른이 된다",
+    lines: [
+      {"x": 35.12, "y": 183.0, "width": 403, "size": 23, "en": "Why some feelings get dismissed\nwith a single word: “cringe”", "ja": "ある種の感性が「イタい」の一言で\n片づけられる理由", "zh-Hans": "为什么有些情怀，一句“肉麻”\n就给打发了", "zh-Hant": "為什麼有些情懷，一句「肉麻」\n就給打發了"},
+      {"x": 464.5, "y": 183.0, "width": 403, "size": 23, "en": "I just don’t want to see somebody else’s\nunremarkable inner life.", "ja": "ただ、人様のぱっとしない内面なんて\n見たくない。", "zh-Hans": "只是不想看别人那乏善可陈的内心世界。", "zh-Hant": "只是不想看別人那乏善可陳的內心世界。"},
+      {"x": 35.12, "y": 485.75, "width": 288, "size": 21, "en": "Just a modest little wish.", "ja": "ただ、それだけのささやかな願い。", "zh-Hans": "不过是这么个小小的心愿。", "zh-Hant": "不過是這麼個小小的心願。"},
+      {"x": 464.5, "y": 486.75, "width": 403, "size": 23, "en": "But only when a child realizes even that\nis too much to ask do they become an adult.", "ja": "でも、それすら望みすぎだと知ったとき、\n子どもは初めて大人になる。", "zh-Hans": "可当孩子明白连这都是奢求的时候，\n才算长大成人。", "zh-Hant": "可當孩子明白連這都是奢求的時候，\n才算長大成人。"}
+    ]
+  },
+  "1317": {
+    height: 900.0,
+    mask: "masks/1317.png",
+    original: "인간의 정신건강은 지저분한 방 때문에 나빠지는 것 이 아니고 사실 정돈된 방에 대한 집착이 인간을 병들게 하는 거라면? 마찬가지로 부조리한 사회에서 삶을 살아가는 것이 아니라 더 나은 삶에 대한 환상이 인간을 고통 속에 빠트리는 거라면",
+    lines: [
+      {"x": 35.12, "y": 187.38, "width": 403, "size": 23, "en": "A messy room is bad for our mental health…", "ja": "散らかった部屋のせいで人の心は\n病んでしまう……", "zh-Hans": "房间乱糟糟的，会损害人的心理健康……", "zh-Hant": "房間亂糟糟的，會損害人的心理健康……"},
+      {"x": 464.5, "y": 187.38, "width": 403, "size": 23, "en": "But what if it’s actually the obsession\nwith a tidy room that makes us sick?", "ja": "のではなく、実は整った部屋への執着こそが\n人を病ませているのだとしたら？", "zh-Hans": "可要是让人生病的，其实是对房间整洁的执念呢？", "zh-Hant": "可要是讓人生病的，其實是對房間整潔的執念呢？"},
+      {"x": 35.12, "y": 491.75, "width": 403, "size": 23, "en": "And what if, likewise, our suffering doesn’t\ncome from living in an unjust society…", "ja": "同じように、不条理な社会で生きていることが\n人を苦しめるのではなく、", "zh-Hans": "同样，要是让人痛苦的，并非生活在\n一个荒谬的社会里，", "zh-Hant": "同樣，要是讓人痛苦的，並非生活在\n一個荒謬的社會裡，"},
+      {"x": 464.5, "y": 491.75, "width": 403, "size": 23, "en": "but from the fantasy of a better life…", "ja": "よりよい暮らしへの幻想が人を苦しみに\n陥れているのだとしたら", "zh-Hans": "而是对更好生活的幻想呢……", "zh-Hant": "而是對更好生活的幻想呢……"}
+    ]
+  },
+  "1320": {
+    height: 900.0,
+    mask: "masks/1320.png",
+    original: "미술사(美術史) 인간의 자기모에화 〔책 표지: STORY … ART〕 징그러",
+    lines: [
+      {"x": 35.12, "y": 178.62, "width": 403, "size": 23, "en": "Art history", "ja": "美術史", "zh-Hans": "美术史", "zh-Hant": "美術史"},
+      {"x": 464.5, "y": 171.62, "width": 208, "size": 18, "en": "Humans turning themselves\ninto cute anime characters.", "ja": "人類の自己萌え化", "zh-Hans": "人类的自我萌化", "zh-Hant": "人類的自我萌化"},
+      {"x": 35.12, "y": 481.38, "width": 90, "size": 23, "en": "Gross.", "ja": "キモい。", "zh-Hans": "真恶心。", "zh-Hant": "真噁心。"}
+    ]
+  },
+  "1322": {
+    height: 900.0,
+    mask: "masks/1322.png",
+    original: "사회적 고립감이란 건 집단무의식이 개인에게 거는 주문 많은 사람이 고립을 개의치 않아 한다면 사회가 붕괴할 테니까 근데 개인은 너무나 무기력하기 때문에 그냥 시키는 대로 해",
+    lines: [
+      {"x": 35.12, "y": 185.5, "width": 403, "size": 23, "en": "Feeling socially isolated is a spell\nthe collective unconscious casts on each of us.", "ja": "社会から孤立しているという感覚は、\n集団的無意識が個人にかける呪文だ。", "zh-Hans": "社会孤立感，是集体无意识\n对个人施下的咒语。", "zh-Hant": "社會孤立感，是集體無意識\n對個人施下的咒語。"},
+      {"x": 464.5, "y": 185.5, "width": 403, "size": 23, "en": "If enough people didn’t mind being isolated,\nsociety would fall apart.", "ja": "孤立を気にしない人が大勢いれば、\n社会が崩壊してしまうから。", "zh-Hans": "因为要是很多人都不在乎被孤立，\n社会就会瓦解。", "zh-Hant": "因為要是很多人都不在乎被孤立，\n社會就會瓦解。"},
+      {"x": 35.12, "y": 489.88, "width": 403, "size": 23, "en": "But the individual is so powerless…", "ja": "でも、一人ひとりはあまりにも無力だから、", "zh-Hans": "可个人实在太无力了，", "zh-Hant": "可個人實在太無力了，"},
+      {"x": 464.5, "y": 489.88, "width": 403, "size": 23, "en": "they just do as they’re told.", "ja": "ただ、言われたとおりにする。", "zh-Hans": "也就照吩咐做了。", "zh-Hant": "也就照吩咐做了。"}
+    ]
+  },
+  "1314": {
+    height: 900.0,
+    mask: "masks/1314.png",
+    original: "야! 운동을 하면 스트레스에 대한 역치가 높아지기 때문에 정신적 고통도 견딜 만해져서 사회의 부조리를 참아내고 약자들의 신음 소리를 외면할 수 있게 된대! 훌쩍 헐~ 뭐야 그럼 사회를 개선할 필요가 없는 거였잖아~?;;;ㅋ 아 어쩐지 삶이 너무 어렵다 했지 나는 또ㅋㅋ",
+    lines: [
+      {"x": 35.12, "y": 183.12, "width": 403, "size": 21, "en": "Hey! Exercise raises your stress threshold,\nso even mental anguish gets easier to bear.", "ja": "ねえ！ 運動するとストレスに強くなるから、\n心の苦痛にも耐えられるようになって、", "zh-Hans": "哎！运动能提高你承受压力的能力，\n连精神上的痛苦也变得容易忍受了，", "zh-Hant": "欸！運動能提高你承受壓力的能力，\n連精神上的痛苦也變得容易忍受了，"},
+      {"x": 464.5, "y": 183.12, "width": 403, "size": 21, "en": "They say that means you can put up with\nsociety’s injustices and ignore the cries\nof the powerless!", "ja": "社会の理不尽にも耐えられて、弱い立場の人の\nうめき声にも知らん顔できるようになるんだって！", "zh-Hans": "听说这样就能忍下社会上的种种不公，\n连弱者的呻吟都能充耳不闻！", "zh-Hant": "聽說這樣就能忍下社會上的種種不公，\n連弱者的呻吟都能充耳不聞！"},
+      {"x": 794.5, "y": 406.12, "width": 40, "size": 17, "align": "end", "angle": -12, "en": "sniff", "ja": "ぐすっ", "zh-Hans": "吸鼻子", "zh-Hant": "吸鼻子"},
+      {"x": 35.12, "y": 487.88, "width": 402, "size": 22, "en": "Wait, what? So we never had to fix society\nin the first place? Haha…", "ja": "え〜、何それ。じゃあ社会をよくする必要なんて\n最初からなかったじゃん？ あはは……", "zh-Hans": "啊？搞了半天，原来根本用不着让社会\n变得更好嘛？哈哈……", "zh-Hant": "蛤？搞了半天，原來根本用不著讓社會\n變得更好嘛？哈哈……"},
+      {"x": 464.5, "y": 487.88, "width": 402, "size": 22, "en": "Ohhh. And here I was wondering\nwhy life was so hard. Haha.", "ja": "あ〜、どうりで。なんで生きるのってこんなに\n大変なんだろって思ってたよ、あはは。", "zh-Hans": "噢，怪不得。我还纳闷日子怎么\n这么难过呢，哈哈。", "zh-Hant": "喔，難怪。我還納悶日子怎麼\n這麼難過呢，哈哈。"}
+    ]
   }
 });
