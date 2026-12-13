@@ -3718,5 +3718,275 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 486.0, "width": 400, "size": 23, "en": "Is there even such a thing as a day?", "ja": "一日なんてある？", "zh-Hans": "还有所谓的“一天”吗？", "zh-Hant": "還有所謂的「一天」嗎？"},
       {"x": 464.5, "y": 486.0, "width": 400, "size": 21, "en": "There are no days. Just the years that went by,\nground to bits. Why are there so many?", "ja": "一日なんてない。ただ過ぎ去って、すり潰された\n歳月ばかり。なんでこんなにたくさん。", "zh-Hans": "没有什么一天。只有那些过去了、被碾碎了的岁月。\n怎么会有这么多。", "zh-Hant": "沒有什麼一天。只有那些過去了、被碾碎了的歲月。\n怎麼會有這麼多。"}
     ]
+  },
+  "1455": {
+    height: 900.0,
+    mask: "masks/1455.png",
+    original: "사람의 뇌는 부정의 개념을 이해 못 해 증명해볼게 코끼리는 생각하지 마 앍 코끼리가 머릿속에서 떠나질 않아! 자 그럼 이제, 사회적 약자는 생각하지 마 너무 쉬워",
+    lines: [
+      {"x": 35.12, "y": 186.88, "width": 400, "size": 21, "en": "The brain can’t handle a negative. Watch.\nDon’t think of an elephant.", "ja": "人間の脳は否定を理解できない。証明するよ。\nゾウのことは考えないで。", "zh-Hans": "人脑理解不了否定。我证明给你看。\n别想大象。", "zh-Hant": "人腦理解不了否定。我證明給你看。\n別想大象。"},
+      {"x": 464.5, "y": 187.88, "width": 400, "size": 21, "en": "Argh! I can’t get that elephant out of my head!", "ja": "ああっ、ゾウが頭から離れない！", "zh-Hans": "啊！大象在我脑子里挥之不去！", "zh-Hant": "啊！大象在我腦子裡揮之不去！"},
+      {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "Okay, now don’t think about the least\npowerful people in society.", "ja": "じゃあ今度は、社会的弱者のことは\n考えないで。", "zh-Hans": "好，那现在，别想社会上的弱势群体。", "zh-Hant": "好，那現在，別想社會上的弱勢群體。"},
+      {"x": 759.5, "y": 514.25, "width": 156, "size": 23, "align": "middle", "en": "Too easy.", "ja": "簡単すぎ。", "zh-Hans": "太容易了。", "zh-Hant": "太容易了。"}
+    ]
+  },
+  "1456": {
+    height: 900.0,
+    mask: "masks/1456.png",
+    original: "인정욕구? 난 그냥 밥 먹으면 되던데? 존나 많이 야, 니 인생을 살아 ㅋ",
+    lines: [
+      {"x": 35.12, "y": 188.5, "width": 400, "size": 23, "en": "Need for approval?", "ja": "承認欲求？", "zh-Hans": "想得到认可？", "zh-Hant": "想得到認可？"},
+      {"x": 464.5, "y": 188.5, "width": 400, "size": 23, "en": "Me, I just eat. Does the trick.", "ja": "俺は飯食えば済むけど？", "zh-Hans": "我吃个饭就行了啊？", "zh-Hant": "我吃個飯就行了啊？"},
+      {"x": 35.12, "y": 492.88, "width": 400, "size": 23, "en": "A fucking lot.", "ja": "クソほど食う。", "zh-Hans": "吃他妈一大堆。", "zh-Hant": "吃他媽一大堆。"},
+      {"x": 464.5, "y": 492.88, "width": 400, "size": 23, "en": "Dude, live your own life. Heh.", "ja": "おい、自分の人生を生きろよ。笑", "zh-Hans": "喂，过你自己的人生吧，呵。", "zh-Hant": "喂，過你自己的人生吧，呵。"}
+    ]
+  },
+  "1459": {
+    height: 900.0,
+    mask: "masks/1459.png",
+    original: "반사회적 사회 (Antisocial society) 한국의 자살률을 보면 “시간이 독약” 이 사회 자체가 하나의 거대한 반사회성(Antisocial)인 듯 이런 곳에서 획득한 정상성은 사실상 수치고 당신은 사회가 휘두르는 방망이라는 뜻",
+    lines: [
+      {"x": 28.0, "y": 152.0, "width": 842, "size": 32, "align": "start", "weight": 700, "en": "Antisocial Society", "ja": "反社会的な社会（Antisocial society）", "zh-Hans": "反社会的社会（Antisocial society）", "zh-Hant": "反社會的社會（Antisocial society）"},
+      {"x": 35.12, "y": 190.62, "width": 400, "size": 22, "en": "Looking at Korea’s suicide rate,", "ja": "韓国の自殺率を見ると、", "zh-Hans": "看看韩国的自杀率，", "zh-Hant": "看看韓國的自殺率，"},
+      {"x": 241.12, "y": 296.62, "width": 185, "size": 21, "en": "“Time is poison.”", "ja": "「時は毒薬」", "zh-Hans": "“时间是毒药”", "zh-Hant": "「時間是毒藥」"},
+      {"x": 464.5, "y": 190.62, "width": 400, "size": 21, "en": "it seems this whole society is one giant\nexpression of antisociality.", "ja": "この社会そのものが巨大な反社会性\n（Antisocial）のかたまりみたいだ。", "zh-Hans": "这社会本身似乎就是一个巨大的\n反社会性（Antisocial）的集合体。", "zh-Hant": "這社會本身似乎就是一個巨大的\n反社會性（Antisocial）的集合體。"},
+      {"x": 35.12, "y": 496.0, "width": 400, "size": 23, "en": "The “normality” you earn in a place like this\nis actually a disgrace.", "ja": "こんな所で身につけた「正常さ」は、\nむしろ恥で、", "zh-Hans": "在这种地方赢来的“正常”，\n其实是种耻辱。", "zh-Hant": "在這種地方贏來的「正常」，\n其實是種恥辱。"},
+      {"x": 464.5, "y": 496.0, "width": 400, "size": 23, "en": "It means you’re the bat society swings.", "ja": "君は社会が振るうこん棒だってこと。", "zh-Hans": "说明你就是社会挥舞的那根棍子。", "zh-Hant": "說明你就是社會揮舞的那根棍子。"}
+    ]
+  },
+  "1460": {
+    height: 900.0,
+    mask: "masks/1460.png",
+    original: "역대 교황들은 매일, 민중들이 자신의 삶에 대한 보상은 없다는 사실 아무도 자신의 삶을 감시하지 않는다는 사실을 알게 될지도 모른다는 불안에 떨며 밤마다 고삐 풀린 인류가 일으키는 대혼돈의 악몽에 시달렸다 기독교라는 거대 교도소의 소장으로서 자신의 어깨에 짊어진 책임감에 매순간 짓이겨진 것이다",
+    lines: [
+      {"x": 35.12, "y": 183.75, "width": 400, "size": 20, "en": "Every pope lived in daily fear that the people\nwould discover there was no reward for their lives,", "ja": "歴代の教皇は毎日おびえていた。民衆が、自分の\n生き方には何の報いもないと気づくかもしれない。", "zh-Hans": "历代教皇天天提心吊胆，怕民众有一天发现，\n自己这一生并没有什么奖赏，", "zh-Hant": "歷代教宗天天提心吊膽，怕民眾有一天發現，\n自己這一生並沒有什麼獎賞，"},
+      {"x": 464.5, "y": 184.75, "width": 400, "size": 22, "en": "and that nobody was keeping tabs\non how they lived.", "ja": "自分の生き方を見張っている者など、\n誰もいないと気づくかもしれない、と。", "zh-Hans": "也没有谁在监视自己怎么过日子。", "zh-Hant": "也沒有誰在監視自己怎麼過日子。"},
+      {"x": 35.12, "y": 489.12, "width": 400, "size": 21, "en": "Night after night they dreamed of the chaos\nhumanity would unleash, the reins gone slack.", "ja": "夜ごと、手綱を放たれた人類が引き起こす\n大混乱の悪夢にうなされた。", "zh-Hans": "他们夜夜做噩梦，梦见人类挣脱缰绳，\n引发天下大乱。", "zh-Hant": "他們夜夜做惡夢，夢見人類掙脫韁繩，\n引發天下大亂。"},
+      {"x": 464.5, "y": 488.12, "width": 400, "size": 20, "en": "As wardens of the vast prison called Christianity,\nthey were crushed every moment by the weight\nof that responsibility.", "ja": "キリスト教という巨大な刑務所の所長として、\n肩に負った責任に、一瞬一瞬\n押しつぶされていたのだ。", "zh-Hans": "作为“基督教”这座巨大监狱的典狱长，\n他们每时每刻都被肩上的责任\n压得喘不过气来。", "zh-Hant": "身為「基督教」這座巨大監獄的典獄長，\n他們每時每刻都被肩上的責任\n壓得喘不過氣來。"}
+    ]
+  },
+  "1461": {
+    height: 900.0,
+    mask: "masks/1461.png",
+    original: "인간이 다른 동물보다 더 소중하다. 그럼 같은 논리로 특정 인간군은 다른 인간군보다 소중하다는 말이잖아요 피지배계급이 왜 그런 의문을 가지는 거지? 누군가가 너보다 중요한 게 좋니? 이 인간만의 평등이라는 개념이 너무 말이 안 돼서 거짓말 같으니까 두려워서 다 부숴버리고 싶어요 안 그래도 우리 지배계급이 제일 좋아하는 농담이란다",
+    lines: [
+      {"x": 35.12, "y": 178.5, "width": 400, "size": 21, "en": "Humans matter more than other animals?\nBy that logic some groups of humans\nmatter more than others, too.", "ja": "人間は他の動物より大切だ。なら同じ理屈で、\nある集団の人間は別の集団の人間より\n大切だってことですよね。", "zh-Hans": "人比其他动物更珍贵。那按这个逻辑，\n有些人也比另一些人更珍贵，对吧？", "zh-Hant": "人比其他動物更珍貴。那按這個邏輯，\n有些人也比另一些人更珍貴，對吧？"},
+      {"x": 464.5, "y": 177.5, "width": 400, "size": 21, "en": "Why ask that if you’re one of the ruled?\nWant someone to matter more than you?", "ja": "支配される側がなぜそんな疑問を持つんだい？\n誰かが君より大事なほうがいいのかい？", "zh-Hans": "你一个被统治的人，怎么会问这个？\n你喜欢别人比你重要吗？", "zh-Hant": "你一個被統治的人，怎麼會問這個？\n你喜歡別人比你重要嗎？"},
+      {"x": 35.12, "y": 481.88, "width": 400, "size": 20, "en": "Equality just for humans makes so little sense\nit feels like a lie. It scares me.\nI want to smash it all.", "ja": "人間だけが平等って、あまりに筋が通らなくて\n嘘みたいで、怖くて、\n全部ぶち壊したいんです。", "zh-Hans": "只有人类才平等，这道理太说不通了，\n就像个谎言。我害怕，\n想把这一切都砸了。", "zh-Hant": "只有人類才平等，這道理太說不通了，\n就像個謊言。我害怕，\n想把這一切都砸了。"},
+      {"x": 464.5, "y": 481.88, "width": 285, "size": 21, "en": "That one’s a favorite joke\nof ours in the ruling class.", "ja": "ちょうどそれ、我々支配階級が\n一番好きな冗談なんだよ。", "zh-Hans": "这恰好是我们统治阶级\n最爱讲的笑话。", "zh-Hant": "這恰好是我們統治階級\n最愛講的笑話。"}
+    ]
+  },
+  "1462": {
+    height: 900.0,
+    mask: "masks/1462.png",
+    original: "어떤 순진한 사람들은 스스로를 사랑하라는 말을 들으면 나에게 사랑 받아야 하는 나와, 나를 사랑해야 하는 나로 분열돼 걍 비유로 한 말이었는데",
+    lines: [
+      {"x": 35.12, "y": 176.0, "width": 400, "size": 23, "en": "Some people are so innocent,", "ja": "ある種の素直な人は、", "zh-Hans": "有些人很天真，", "zh-Hant": "有些人很天真，"},
+      {"x": 464.5, "y": 175.0, "width": 353, "size": 21, "en": "when you tell them to love themselves,", "ja": "「自分を愛して」と言われると、", "zh-Hans": "听到“要爱自己”这句话，", "zh-Hant": "聽到「要愛自己」這句話，"},
+      {"x": 35.12, "y": 479.38, "width": 400, "size": 21, "en": "they split into the me that needs to be loved\nby me, and the me that has to love me.", "ja": "自分に愛されなきゃいけない自分と、\n自分を愛さなきゃいけない自分に分裂する。", "zh-Hans": "就分裂成了两个我：\n需要被我爱的我，和必须爱我的我。", "zh-Hant": "就分裂成了兩個我：\n需要被我愛的我，和必須愛我的我。"},
+      {"x": 464.5, "y": 480.38, "width": 400, "size": 23, "en": "It was just a figure of speech.", "ja": "ただのたとえだったのに。", "zh-Hans": "本来就只是个比喻。", "zh-Hant": "本來就只是個比喻。"}
+    ]
+  },
+  "1463": {
+    height: 900.0,
+    mask: "masks/1463.png",
+    original: "나가기 전에 존나 오래 씻음 여유는 없음 그냥 자아를 씻겨내려보내는 의식처럼 시간에 쫓기면서",
+    lines: [
+      {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "I take fucking forever to shower before I go out.", "ja": "出かける前、クソ長いこと体を洗う。", "zh-Hans": "出门前洗个澡洗他妈半天。", "zh-Hant": "出門前洗個澡洗他媽半天。"},
+      {"x": 464.5, "y": 182.88, "width": 400, "size": 23, "en": "I don’t have time to spare.", "ja": "時間に余裕はない。", "zh-Hans": "其实根本没那闲工夫。", "zh-Hant": "其實根本沒那閒工夫。"},
+      {"x": 35.12, "y": 486.25, "width": 398, "size": 21, "en": "It’s like a ritual for washing my self down the drain.", "ja": "自我を洗い流す儀式みたいに。", "zh-Hans": "就像是要把自我冲进下水道的一场仪式。", "zh-Hant": "就像是要把自我沖進下水道的一場儀式。"},
+      {"x": 464.5, "y": 487.25, "width": 400, "size": 23, "en": "With the clock ticking.", "ja": "時間に追われながら。", "zh-Hans": "一边还赶着时间。", "zh-Hant": "一邊還趕著時間。"}
+    ]
+  },
+  "1464": {
+    height: 900.0,
+    mask: "masks/1464.png",
+    original: "상사 욕을 개많이 하고 한숨 돌릴 때 문득, 어, 나도 이렇게 욕 먹고 있겠지 하는 생각이 들면 뭐 그것도 업무지 하고 신경 끄고 또 생각날 때마다 욕 개한다",
+    lines: [
+      {"x": 35.12, "y": 189.38, "width": 400, "size": 21, "en": "After I’ve talked a ton of shit about my boss\nand pause to catch my breath,", "ja": "上司の悪口をさんざん言って\nひと息ついたとき、", "zh-Hans": "狠狠骂了一通上司，喘口气的时候，", "zh-Hant": "狠狠罵了一通上司，喘口氣的時候，"},
+      {"x": 464.5, "y": 190.38, "width": 400, "size": 23, "en": "it hits me.", "ja": "ふと、", "zh-Hans": "突然想到，", "zh-Hant": "突然想到，"},
+      {"x": 35.12, "y": 493.75, "width": 400, "size": 21, "en": "“Oh. People must talk shit about me\nlike this too.”", "ja": "「あ、俺もこんなふうに言われてるんだろうな」\nって思ったら、", "zh-Hans": "“啊，别人肯定也这么骂我吧。”", "zh-Hant": "「啊，別人肯定也這麼罵我吧。」"},
+      {"x": 464.5, "y": 494.75, "width": 400, "size": 23, "en": "Well, that’s part of the job. I let it go,\nthen talk more shit whenever it comes to mind.", "ja": "まあそれも仕事だし、と気にすんのをやめて、\nまた思い出すたびボロクソに言う。", "zh-Hans": "嘛，那也是工作的一部分。懒得管了，\n下次想起来照样往死里骂。", "zh-Hant": "嘛，那也是工作的一部分。懶得管了，\n下次想起來照樣往死裡罵。"}
+    ]
+  },
+  "1465": {
+    height: 900.0,
+    mask: "masks/1465.png",
+    original: "끈질기게 버텨 그리고 그대로 늙어 그럼 이제 사람들이 그 초라함과 비참함을 소비해줘 약간의 한심함을 느끼면서 짝짝짝..",
+    lines: [
+      {"x": 35.12, "y": 184.12, "width": 400, "size": 23, "en": "Hang in there. Stick it out.", "ja": "しぶとく踏ん張れ。", "zh-Hans": "死撑下去。", "zh-Hant": "死撐下去。"},
+      {"x": 464.5, "y": 184.12, "width": 400, "size": 23, "en": "And grow old doing it.", "ja": "そのまま年を取れ。", "zh-Hans": "就这么一直撑到老。", "zh-Hant": "就這麼一直撐到老。"},
+      {"x": 35.12, "y": 488.5, "width": 400, "size": 23, "en": "Then people will gladly consume\nthe shabbiness and the misery.", "ja": "そうすりゃ、そのみすぼらしさや惨めさを\nみんなが消費してくれる。", "zh-Hans": "到时，自会有人来消费\n你的寒酸和悲惨。", "zh-Hant": "到時，自會有人來消費\n你的寒酸和悲慘。"},
+      {"x": 464.5, "y": 488.5, "width": 400, "size": 23, "en": "Thinking you’re a little pathetic.", "ja": "ちょっと情けないなと思いながら。", "zh-Hans": "一边觉得你有那么点窝囊。", "zh-Hant": "一邊覺得你有那麼點窩囊。"},
+      {"x": 517.5, "y": 686.5, "width": 78, "size": 16, "align": "middle", "en": "clap clap\nclap…", "ja": "パチパチ…", "zh-Hans": "啪啪啪……", "zh-Hant": "啪啪啪……"}
+    ]
+  },
+  "1467": {
+    height: 900.0,
+    mask: "masks/1467.png",
+    original: "옛날에는 왕따가 없었어 그 어떤 북미 원주민 사회에는 말더듬이가 없던 것처럼 말이야 그래서 왕따를 발명했고 그제서야 인간은 따돌림을 할 수 있게 되었지",
+    lines: [
+      {"x": 35.12, "y": 171.0, "width": 400, "size": 23, "en": "There were no outcasts back then.", "ja": "昔は、のけ者なんていなかった。", "zh-Hans": "以前没有所谓被排挤的人。", "zh-Hant": "以前沒有所謂被排擠的人。"},
+      {"x": 464.5, "y": 170.0, "width": 400, "size": 21, "en": "Just like there were no stutterers\nin that one Indigenous society in North America.", "ja": "北米のとある先住民社会には、\nどもる人がいなかったみたいにね。", "zh-Hans": "就像北美的某个原住民社会里，\n以前没有口吃的人一样。", "zh-Hant": "就像北美的某個原住民社會裡，\n以前沒有口吃的人一樣。"},
+      {"x": 35.12, "y": 474.75, "width": 400, "size": 23, "en": "So we invented the outcast.", "ja": "そこで「のけ者」を発明した。", "zh-Hans": "于是我们发明了“被排挤的人”。", "zh-Hant": "於是我們發明了「被排擠的人」。"},
+      {"x": 464.5, "y": 474.75, "width": 400, "size": 23, "en": "Only then could humans start\ncasting people out.", "ja": "そうして初めて、人間は誰かを\nのけ者にできるようになった。", "zh-Hans": "直到那时，人类才学会了排挤别人。", "zh-Hant": "直到那時，人類才學會了排擠別人。"}
+    ]
+  },
+  "1468": {
+    height: 900.0,
+    mask: "masks/1468.png",
+    original: "이미 했던 생각을 그때 그 흐름 그대로 또 하고 또 하고 그래서 기록하고 까먹고 그 생각을 또 함. 딱 그때 거기까지만",
+    lines: [
+      {"x": 35.12, "y": 181.25, "width": 400, "size": 21, "en": "I think a thought I’ve already had, following\nthe same train of thought again and again.", "ja": "前にもした考えごとを、そのときと同じ流れで\n何度も何度も繰り返して、", "zh-Hans": "我想一件早就想过的事，顺着当时的思路，\n想了又想。", "zh-Hant": "我想一件早就想過的事，順著當時的思路，\n想了又想。"},
+      {"x": 464.5, "y": 182.25, "width": 400, "size": 23, "en": "So I write it down,", "ja": "だから書き留めて、", "zh-Hans": "于是我记下来，", "zh-Hant": "於是我記下來，"},
+      {"x": 35.12, "y": 486.62, "width": 400, "size": 23, "en": "forget it,", "ja": "忘れて、", "zh-Hans": "忘掉，", "zh-Hant": "忘掉，"},
+      {"x": 464.5, "y": 485.62, "width": 400, "size": 21, "en": "then think it again. Only as far as last time.", "ja": "また同じことを考える。きっちり前回と同じ所まで。", "zh-Hans": "然后又想一遍。刚好想到上回那里为止。", "zh-Hant": "然後又想一遍。剛好想到上回那裡為止。"}
+    ]
+  },
+  "1469": {
+    height: 900.0,
+    mask: "masks/1469.png",
+    original: "나를 혼자 두지 마! 아무도 날 사랑하지 않아! 이런 엄청난 나를 누군가를 사랑하고 싶어 나의 사랑을 받을 만큼 대단한",
+    lines: [
+      {"x": 35.12, "y": 187.88, "width": 400, "size": 23, "en": "Don’t leave me alone! Nobody loves me!", "ja": "ひとりにしないで！ 誰も私を愛してくれない！", "zh-Hans": "别丢下我一个人！没人爱我！", "zh-Hant": "別丟下我一個人！沒人愛我！"},
+      {"x": 464.5, "y": 187.88, "width": 400, "size": 23, "en": "Me, of all people. I’m incredible.", "ja": "こんなにすごい私を。", "zh-Hans": "这么了不起的我啊。", "zh-Hant": "這麼了不起的我啊。"},
+      {"x": 35.12, "y": 491.62, "width": 400, "size": 23, "en": "I want to love someone.", "ja": "誰かを愛したい。", "zh-Hans": "我想去爱一个人。", "zh-Hant": "我想去愛一個人。"},
+      {"x": 464.5, "y": 490.62, "width": 400, "size": 21, "en": "Someone extraordinary enough to deserve my love.", "ja": "私に愛されるにふさわしいほど、すごい誰かを。", "zh-Hans": "一个了不起到配得上我的爱的人。", "zh-Hant": "一個了不起到配得上我的愛的人。"}
+    ]
+  },
+  "1470": {
+    height: 900.0,
+    mask: "masks/1470.png",
+    original: "나는 무너지지 않아 반쯤 주저앉아 그 상태로 살아가 무릎 다 나가",
+    lines: [
+      {"x": 35.12, "y": 187.25, "width": 400, "size": 23, "en": "I don’t collapse.", "ja": "僕は崩れ落ちない。", "zh-Hans": "我不会垮掉。", "zh-Hant": "我不會垮掉。"},
+      {"x": 464.5, "y": 187.25, "width": 400, "size": 23, "en": "I go halfway down.", "ja": "半分だけしゃがみ込む。", "zh-Hans": "我蹲下去一半。", "zh-Hant": "我蹲下去一半。"},
+      {"x": 35.12, "y": 491.62, "width": 400, "size": 23, "en": "I live like that.", "ja": "そのまんま生きる。", "zh-Hans": "就这么活着。", "zh-Hant": "就這麼活著。"},
+      {"x": 464.5, "y": 491.62, "width": 400, "size": 23, "en": "My knees give out.", "ja": "膝が両方いかれる。", "zh-Hans": "俩膝盖全废了。", "zh-Hant": "兩個膝蓋全廢了。"}
+    ]
+  },
+  "1471": {
+    height: 900.0,
+    mask: "masks/1471.png",
+    original: "돌이켜보면 세월만 보내는 것도 빡세 못 다 먹고 남긴 시간 썩어서 냄새 날까 걱정 이 정도 세월은 큰맘 먹어야 지나는 건 줄 알았음 아직 아무 맘도 안 먹었는데",
+    lines: [
+      {"x": 35.12, "y": 180.62, "width": 398, "size": 21, "en": "Looking back, just passing the years is hard work.", "ja": "思えば、ただ年月をやり過ごすのもしんどい。", "zh-Hans": "回头一想，光是把日子熬过去都够累。", "zh-Hant": "回頭一想，光是把日子熬過去都夠累。"},
+      {"x": 464.5, "y": 181.62, "width": 400, "size": 23, "en": "I worry the time I couldn’t finish eating\nwill rot and stink.", "ja": "食べきれずに残した時間が\n腐って臭わないか心配。", "zh-Hans": "吃不完剩下的那些时间，\n我怕它们会烂掉发臭。", "zh-Hant": "吃不完剩下的那些時間，\n我怕它們會爛掉發臭。"},
+      {"x": 35.12, "y": 486.0, "width": 400, "size": 23, "en": "I thought it took some resolve\nto let this many years go by.", "ja": "これだけの年月が過ぎるには、\nよほど腹をくくらなきゃいけないと思ってた。", "zh-Hans": "我以为非得下很大决心，\n才能过得去这么多年。", "zh-Hant": "我以為非得下很大決心，\n才能過得去這麼多年。"},
+      {"x": 464.5, "y": 486.0, "width": 400, "size": 23, "en": "I haven’t made up my mind about a thing yet.", "ja": "まだ何ひとつ決めてないのに。", "zh-Hans": "可我什么决心都还没下呢。", "zh-Hant": "可我什麼決心都還沒下呢。"}
+    ]
+  },
+  "1472": {
+    height: 900.0,
+    mask: "masks/1472.png",
+    original: "모두가 똑같은 삶을 사는 게 아니라 규격화된 사회 시스템(가족, 법률, 도덕)의 편리함을 누리는 거지 컨베이어 벨트가 아니고 일종의 대중교통 너 지금까지 지하철 노선을 두 발로 걸어온 거야 빙빙 돌아서",
+    lines: [
+      {"x": 35.12, "y": 178.75, "width": 400, "size": 21, "en": "It’s not that everybody lives the same life.", "ja": "みんなが同じ人生を歩んでるんじゃなくて、", "zh-Hans": "不是所有人都过着一模一样的生活，", "zh-Hant": "不是所有人都過著一模一樣的生活，"},
+      {"x": 464.5, "y": 178.75, "width": 401, "size": 21, "en": "They enjoy the convenience of standardized\nsocial systems: family, law, morality.", "ja": "規格化された社会の仕組み（家族、法律、道徳）の\n便利さを享受してるんだ。", "zh-Hans": "只是大家都享受着标准化的社会制度\n（家庭、法律、道德）带来的便利。", "zh-Hant": "只是大家都享受著標準化的社會制度\n（家庭、法律、道德）帶來的便利。"},
+      {"x": 35.12, "y": 483.12, "width": 400, "size": 21, "en": "Less a conveyor belt, more a kind of public transit.", "ja": "ベルトコンベヤーじゃなくて、一種の公共交通。", "zh-Hans": "不是传送带，更像是一种公共交通。", "zh-Hant": "不是輸送帶，更像是一種大眾運輸。"},
+      {"x": 464.5, "y": 484.12, "width": 400, "size": 23, "en": "You’ve been walking the subway route on foot\nthis whole time. Taking every bend.", "ja": "君は今まで、地下鉄の路線を自分の足で\n歩いてきたんだよ。ぐるぐる遠回りして。", "zh-Hans": "你到现在都是用两条腿在走地铁线啊，\n绕了一圈又一圈。", "zh-Hant": "你到現在都是用兩條腿在走捷運路線啊，\n繞了一圈又一圈。"}
+    ]
+  },
+  "1474": {
+    height: 900.0,
+    mask: "masks/1474.png",
+    original: "사회 구조적 부조리 속에서 자기계발은 개인이 스스로를 방어하기 위해 택하는 최소한의 호신술입니다 남들보다 조금 더 나아짐으로써 우위를 점하는 바로 그 구조적인 방식을 통해서 사회의 몽둥이",
+    lines: [
+      {"x": 35.12, "y": 178.12, "width": 400, "size": 21, "en": "Self-improvement in a structurally unjust society", "ja": "構造的に不条理な社会で、自己啓発とは", "zh-Hans": "在一个制度本身就不公的社会里，自我提升", "zh-Hant": "在一個制度本身就不公的社會裡，自我提升"},
+      {"x": 464.5, "y": 179.12, "width": 400, "size": 23, "en": "is the bare minimum of self-defense\na person can choose.", "ja": "個人が身を守るために選ぶ\n最低限の護身術です。", "zh-Hans": "是一个人为了保护自己\n所能选择的最起码的防身术。", "zh-Hant": "是一個人為了保護自己\n所能選擇的最起碼的防身術。"},
+      {"x": 35.12, "y": 483.5, "width": 400, "size": 23, "en": "You get the upper hand by being\njust a little better than others,", "ja": "他人よりわずかに上達して\n優位に立つという、", "zh-Hans": "靠着比别人强那么一点，\n就能占上风，", "zh-Hant": "靠著比別人強那麼一點，\n就能佔上風，"},
+      {"x": 464.5, "y": 482.5, "width": 399, "size": 21, "en": "using the very mechanism the system runs on.", "ja": "まさにその構造のやり方を通じて。", "zh-Hans": "用的恰恰就是这个体制的那套办法。", "zh-Hant": "用的恰恰就是這個體制的那套辦法。"},
+      {"x": 632.5, "y": 592.5, "width": 66, "size": 18, "align": "middle", "en": "Society’s\nclub", "ja": "社会の\nこん棒", "zh-Hans": "社会的\n棍棒", "zh-Hant": "社會的\n棍棒"}
+    ]
+  },
+  "1475": {
+    height: 900.0,
+    mask: "masks/1475.png",
+    original: "애기 때 앞에 걸어가는 사람 있으면 괜히 전력질주로 뛰어서 추월하고 우다다 존나 뿌듯해함 쉬익쉬익 지금도 그런 방식으로 자존감 채운다 (상상의 박수갈채) (상상의 환호성)",
+    lines: [
+      {"x": 35.12, "y": 180.62, "width": 402, "size": 21, "en": "As a kid, if someone was walking ahead of me,\nI’d sprint past them for no reason.", "ja": "子どもの頃、前を歩いてる人がいると、\nやたら全力疾走で追い越して、", "zh-Hans": "小时候看到有人走在前面，\n我就莫名其妙地全速冲过去超过人家。", "zh-Hant": "小時候看到有人走在前面，\n我就莫名其妙地全速衝過去超過人家。"},
+      {"x": 252.12, "y": 430.62, "width": 102, "size": 18, "align": "middle", "en": "patter patter", "ja": "ダダダッ", "zh-Hans": "哒哒哒", "zh-Hant": "噠噠噠"},
+      {"x": 464.5, "y": 181.62, "width": 400, "size": 23, "en": "I’d be so fucking proud of myself.", "ja": "クソほど得意になってた。", "zh-Hans": "那叫一个他妈的得意。", "zh-Hant": "那叫一個他媽的得意。"},
+      {"x": 816.5, "y": 277.62, "width": 64, "size": 16, "align": "middle", "en": "huff huff", "ja": "ぜえぜえ", "zh-Hans": "呼哧呼哧", "zh-Hant": "呼哧呼哧"},
+      {"x": 464.5, "y": 486.0, "width": 400, "size": 23, "en": "Still building my self-esteem the same way.", "ja": "今もそうやって自尊心を満たしてる。", "zh-Hans": "我现在也靠这招给自己攒自尊。", "zh-Hant": "我現在也靠這招給自己攢自尊。"},
+      {"x": 814.5, "y": 546.0, "width": 99, "size": 18, "align": "middle", "en": "(imaginary\napplause)", "ja": "（空想の\n拍手喝采）", "zh-Hans": "（想象中的\n掌声）", "zh-Hant": "（想像中的\n掌聲）"},
+      {"x": 513.5, "y": 678.0, "width": 104, "size": 18, "align": "middle", "en": "(imaginary\ncheers)", "ja": "（空想の\n歓声）", "zh-Hans": "（想象中的\n欢呼）", "zh-Hant": "（想像中的\n歡呼）"}
+    ]
+  },
+  "1476": {
+    height: 900.0,
+    mask: "masks/1476.png",
+    original: "스스로를 저평가하는 당신 왜 그렇게 생각하시죠 뭐가 그렇게 억울하시냐고요 자기연민 멈춰",
+    lines: [
+      {"x": 35.12, "y": 177.88, "width": 400, "size": 23, "en": "You, the one who underrates yourself.", "ja": "自分を過小評価してるあなた。", "zh-Hans": "你，就是那个低估自己的人。", "zh-Hant": "你，就是那個低估自己的人。"},
+      {"x": 464.5, "y": 177.88, "width": 400, "size": 23, "en": "Why do you think that?", "ja": "なぜそう思うんですか。", "zh-Hans": "你为什么这么想？", "zh-Hant": "你為什麼這麼想？"},
+      {"x": 35.12, "y": 481.25, "width": 344, "size": 21, "en": "I asked what you feel so wronged about.", "ja": "何がそんなに理不尽なのかって。", "zh-Hans": "我是问，你到底觉得自己有多冤？", "zh-Hant": "我是問，你到底覺得自己有多冤？"},
+      {"x": 464.5, "y": 482.25, "width": 400, "size": 23, "en": "Quit the self-pity.", "ja": "自己憐憫はそこまで。", "zh-Hans": "别自怜了。", "zh-Hant": "別自憐了。"}
+    ]
+  },
+  "1477": {
+    height: 900.0,
+    mask: "masks/1477.png",
+    original: "삶의 부조리함을 이해하고 받아들이는 사람 미친개씨발 싸패 살인마처럼 남들 다 부조리함과 싸우고 있을 때 무슨 무임승차 처 하는 쏘패 범죄자 새끼처럼",
+    lines: [
+      {"x": 35.12, "y": 183.5, "width": 400, "size": 23, "en": "Someone who understands and accepts\nthe absurdity of life.", "ja": "人生の不条理を理解して、\n受け入れてる人。", "zh-Hans": "那种理解并接受人生荒诞的人。", "zh-Hant": "那種理解並接受人生荒誕的人。"},
+      {"x": 464.5, "y": 182.5, "width": 398, "size": 21, "en": "Like some fucking psycho killer.", "ja": "まるでイカれたクソサイコ殺人鬼。", "zh-Hans": "跟个他妈的变态杀人狂似的。", "zh-Hant": "跟個他媽的變態殺人狂似的。"},
+      {"x": 35.12, "y": 487.88, "width": 400, "size": 23, "en": "While everybody else is fighting that absurdity.", "ja": "みんながその不条理と闘ってるってのに。", "zh-Hans": "别人都还在跟这荒诞较劲呢。", "zh-Hant": "別人都還在跟這荒誕較勁呢。"},
+      {"x": 464.5, "y": 487.88, "width": 400, "size": 23, "en": "Like some sociopathic piece of shit\nriding without paying.", "ja": "平気でタダ乗りするソシオパスの\nクソ犯罪者みたいに。", "zh-Hans": "跟个逃票白坐车的反社会混账罪犯似的。", "zh-Hant": "跟個逃票白坐車的反社會混帳罪犯似的。"}
+    ]
+  },
+  "1478": {
+    height: 900.0,
+    mask: "masks/1478.png",
+    original: "스스로에게서 도망치는 나 누가 지를 붙잡기라도 한다는 듯이 자기 혐오하는 나 누군 좋아했었던 것처럼",
+    lines: [
+      {"x": 35.12, "y": 175.38, "width": 400, "size": 23, "en": "Me, running away from myself.", "ja": "自分自身から逃げてる俺。", "zh-Hans": "我，在逃避自己。", "zh-Hant": "我，在逃避自己。"},
+      {"x": 464.5, "y": 175.38, "width": 400, "size": 23, "en": "As if anyone’s even trying to catch me.", "ja": "誰かが捕まえようとでもしてるみたいに。", "zh-Hans": "搞得好像有谁要逮住我似的。", "zh-Hant": "搞得好像有誰要逮住我似的。"},
+      {"x": 35.12, "y": 478.75, "width": 184, "size": 21, "en": "Me, hating myself.", "ja": "自分を嫌悪してる俺。", "zh-Hans": "我，在讨厌自己。", "zh-Hant": "我，在討厭自己。"},
+      {"x": 464.5, "y": 479.75, "width": 400, "size": 23, "en": "As if anyone ever liked me.", "ja": "誰かが好きだったことでもあるみたいに。", "zh-Hans": "搞得好像有谁喜欢过我似的。", "zh-Hant": "搞得好像有誰喜歡過我似的。"}
+    ]
+  },
+  "1481": {
+    height: 900.0,
+    mask: "masks/1481.png",
+    original: "나 작가가 꿈인데... 글을 너무 못 쓰는 것 같아ㅠ 작가라는 건 글을 잘 쓰는 사람이 되는 게 아니야 글을 쓰고 싶은 사람이 되는 거야 그런 마음들이 모여 지금의 출판시장을 만들었잖아",
+    lines: [
+      {"x": 35.12, "y": 193.12, "width": 394, "size": 21, "en": "I dream of being a writer…\nbut I think I really suck at writing. :(", "ja": "作家になるのが夢なんだけど…\n書くのが下手すぎる気がする（泣）", "zh-Hans": "我梦想当作家……\n可我好像写得太烂了呜呜。", "zh-Hant": "我夢想當作家……\n可我好像寫得太爛了嗚嗚。"},
+      {"x": 464.5, "y": 193.12, "width": 400, "size": 21, "en": "Being a writer isn’t about becoming someone\nwho writes well.", "ja": "作家っていうのは、文章がうまい人に\nなることじゃない。", "zh-Hans": "当作家不是要成为一个\n写得好的人。", "zh-Hant": "當作家不是要成為一個\n寫得好的人。"},
+      {"x": 35.12, "y": 497.5, "width": 400, "size": 21, "en": "It’s about becoming someone who wants to write.", "ja": "書きたい人になるってことだ。", "zh-Hans": "而是要成为一个想写的人。", "zh-Hant": "而是要成為一個想寫的人。"},
+      {"x": 464.5, "y": 497.5, "width": 400, "size": 21, "en": "Put all those feelings together and you get\ntoday’s publishing market.", "ja": "そういう気持ちが寄り集まって、\n今の出版市場ができたじゃないか。", "zh-Hans": "正是这些心情凑在一起，\n才有了今天的出版市场嘛。", "zh-Hant": "正是這些心情湊在一起，\n才有了今天的出版市場嘛。"}
+    ]
+  },
+  "1482": {
+    height: 900.0,
+    mask: "masks/1482.png",
+    original: "부정적인 사람 특징 세상과 삶에 대한 기대가 너무 큼 사실상 누구보다 대가리 꽃밭",
+    lines: [
+      {"x": 35.12, "y": 171.62, "width": 400, "size": 23, "en": "What negative people are like", "ja": "ネガティブな人の特徴", "zh-Hans": "消极的人的特点", "zh-Hant": "消極的人的特點"},
+      {"x": 464.5, "y": 171.62, "width": 400, "size": 23, "en": "They expect too much from life and the world.", "ja": "世の中にも人生にも期待しすぎ。", "zh-Hans": "对世界和人生抱的期望太高。", "zh-Hant": "對世界和人生抱的期望太高。"},
+      {"x": 35.12, "y": 475.0, "width": 401, "size": 21, "en": "Nobody’s head is fuller of sunshine and flowers.", "ja": "実は誰よりも頭ん中がお花畑。", "zh-Hans": "说白了，脑袋里的花比谁都开得灿烂。", "zh-Hant": "說白了，腦袋裡的花比誰都開得燦爛。"}
+    ]
+  },
+  "1483": {
+    height: 900.6254343293954,
+    mask: "masks/1483.png",
+    original: "세상에 폭력을 지불하면 보상을 받는 구조 위에 형성된 자본 사슬 때문에 촉발된 자연 혁명 이런 세상은 파괴돼야 돼",
+    lines: [
+      {"x": 35.14, "y": 191.11, "width": 400, "size": 23, "en": "You pay the world in violence.", "ja": "世の中に暴力を支払うと、", "zh-Hans": "你向世界支付暴力，", "zh-Hant": "你向世界支付暴力，"},
+      {"x": 464.82, "y": 191.11, "width": 400, "size": 23, "en": "The system pays you back.", "ja": "報酬がもらえる仕組み。", "zh-Hans": "这套机制就会给你回报。", "zh-Hant": "這套機制就會給你回報。"},
+      {"x": 35.14, "y": 495.7, "width": 400, "size": 23, "en": "A chain of capital builds up on top of that.", "ja": "その上にできた資本の連鎖。", "zh-Hans": "在这之上形成了资本的链条，", "zh-Hant": "在這之上形成了資本的鏈條，"},
+      {"x": 464.82, "y": 495.7, "width": 400, "size": 23, "en": "That sparks a revolution in nature.", "ja": "それが引き起こす自然の革命。", "zh-Hans": "由此引爆了一场自然的革命。", "zh-Hant": "由此引爆了一場自然的革命。"},
+      {"x": 522.82, "y": 572.7, "width": 119, "size": 17, "align": "middle", "angle": 5, "en": "A world like this\nhas to go.", "ja": "こんな世界は\n壊さなきゃ。", "zh-Hans": "这样的世界\n必须毁掉。", "zh-Hant": "這樣的世界\n必須毀掉。"}
+    ]
+  },
+  "1484": {
+    height: 900.6254343293954,
+    mask: "masks/1484.png",
+    original: "난 생각이 너무 많아 생각과 거리 두기 감정에 이름 붙이기",
+    lines: [
+      {"x": 35.14, "y": 183.61, "width": 400, "size": 23, "en": "I think too much.", "ja": "考えすぎちゃう。", "zh-Hans": "我想得太多了。", "zh-Hant": "我想得太多了。"},
+      {"x": 35.14, "y": 487.2, "width": 400, "size": 21, "en": "Put some distance between you and your thoughts.", "ja": "思考と距離を取る。", "zh-Hans": "和念头拉开距离。", "zh-Hant": "和念頭拉開距離。"},
+      {"x": 464.82, "y": 488.2, "width": 400, "size": 23, "en": "Give your feelings a name.", "ja": "感情に名前をつける。", "zh-Hans": "给情绪起个名字。", "zh-Hant": "給情緒取個名字。"}
+    ]
   }
 });
