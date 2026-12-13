@@ -274,7 +274,7 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 
 <script src="translations/comics.js"></script>
 <script src="translations/editions.js"></script>
-<script src="translations/site-language.js?v=support-methods"></script>
+<script src="translations/site-language.js?v=single-char-search"></script>
 <script src="translations/lettering.js"></script>
 <script>
 (function(){
@@ -611,7 +611,7 @@ function renderList(){
     let message='없어요';
     if(ctx.kind==='search'){
       if(!q) message='대사나 낱말을 넣으면 바로 나와요';
-      else message=norm(q).length<2?'두 글자 이상 넣어 주세요':'“{q}”가 들어간 만화가 없어요';
+      else message=!canSearch(q)?'두 글자 이상 넣어 주세요':'“{q}”가 들어간 만화가 없어요';
     }else if(ctx.kind==='bm') message='북마크한 만화가 없어요. 만화 아래 ☆를 누르면 여기 모여요';
     else if(ctx.kind==='browse') message='안 본 만화가 없어요. 다 봤어요';
     el.empty.textContent=tr(message,{q});
@@ -663,8 +663,18 @@ function similar(c){
   if(ids.length<12){ const pool=shuffle(discovery.filter(o=>o!==c&&!ids.includes(o.id)).map(o=>o.id),Math.random); while(ids.length<12&&pool.length) ids.push(pool.pop()); }
   return ids;
 }
+function canSearch(q){
+  const value=norm(q);
+  if(value.length>=2) return true;
+  switch(ArchiveLanguage.current){
+    case 'ja': return /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(value);
+    case 'zh-Hans':
+    case 'zh-Hant': return /\p{Script=Han}/u.test(value);
+    default: return false;
+  }
+}
 function search(q){
-  if(norm(q).length<2) return [];
+  if(!canSearch(q)) return [];
   const terms=q.trim().split(/\s+/).map(norm).filter(Boolean);
   const kwHit=[],txtHit=[];
   for(const c of comics){
