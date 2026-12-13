@@ -3282,5 +3282,225 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 484.75, "width": 400, "size": 21, "en": "A value only certain groups are allowed to have.", "ja": "一部の集団だけに許された価値。", "zh-Hans": "只对某些群体开放的价值。", "zh-Hant": "只對某些群體開放的價值。"},
       {"x": 464.5, "y": 484.75, "width": 400, "size": 23, "en": "That’s what an illusion is.", "ja": "そういうものこそが幻だ。", "zh-Hans": "这就是幻象。", "zh-Hant": "這就是幻象。"}
     ]
+  },
+  "1265": {
+    height: 900.0,
+    mask: "masks/1265.png",
+    original: "왜 사느냐, 그 생각을 계속하면 그 종착은 ‘자살’이다. 살 이유가 안 나오거든. 스님은 살 이유가 없으면 죽나요?",
+    lines: [
+      {"x": 35.12, "y": 191.88, "width": 402, "size": 21, "en": "Keep asking why we live and you end up at\n“suicide.” You can’t come up with a reason to live.", "ja": "なぜ生きるのか。考え続けた先にあるのは\n「自殺」だ。生きる理由が出てこないからね。", "zh-Hans": "人为什么活着？一直想下去，尽头就是\n“自杀”。因为你想不出活着的理由。", "zh-Hant": "人為什麼活著？一直想下去，盡頭就是\n「自殺」。因為你想不出活著的理由。"},
+      {"x": 464.5, "y": 191.88, "width": 400, "size": 19, "en": "Would you die without a reason to live, Master?", "ja": "お坊さんは、生きる理由がなかったら死ぬんですか？", "zh-Hans": "那师父，您要是没有活着的理由，就会死吗？", "zh-Hant": "那師父，您要是沒有活著的理由，就會死嗎？"}
+    ]
+  },
+  "1266": {
+    height: 900.0,
+    mask: "masks/1266.png",
+    original: "어쩌다 빈 자리를 찾아서 자리잡고 몰래 지은 거미줄처럼 피상적이고 이미 조금씩 무너지고 있기 때문",
+    lines: [
+      {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "In a vacant spot it chanced upon,", "ja": "たまたま空いた場所を見つけて、", "zh-Hans": "就像一张蛛网，碰巧找到个空位，", "zh-Hant": "就像一張蛛網，碰巧找到個空位，"},
+      {"x": 464.5, "y": 182.88, "width": 402, "size": 21, "en": "a spider settled in and spun a web in secret.", "ja": "そこにこっそり張られたクモの巣みたいに、", "zh-Hans": "在那儿落了脚，偷偷织了起来。", "zh-Hant": "在那兒落了腳，偷偷織了起來。"},
+      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "Like that web, it’s all surface", "ja": "うわべだけで、", "zh-Hans": "因为它只有薄薄一层表面，", "zh-Hant": "因為它只有薄薄一層表面，"},
+      {"x": 464.5, "y": 487.25, "width": 400, "size": 23, "en": "and already coming apart, bit by bit. That’s why.", "ja": "もう少しずつ崩れ始めているから。", "zh-Hans": "而且已经开始一点点散架了。", "zh-Hant": "而且已經開始一點點散架了。"}
+    ]
+  },
+  "1278": {
+    height: 900.0,
+    mask: "masks/1278.png",
+    original: "호흡의 들숨과 날숨에 집중하며 내가 지금 여기에 있음을 느끼고 부자는 지금 여기에 없음을 지금 저기서 잉여가치를 누리고 있음을 느끼세요",
+    lines: [
+      {"x": 35.12, "y": 192.88, "width": 400, "size": 23, "en": "Focus on your breath coming in and going out.", "ja": "吸う息と吐く息に意識を向けて、", "zh-Hans": "把注意力放在每一次吸气和呼气上，", "zh-Hant": "把注意力放在每一次吸氣和呼氣上，"},
+      {"x": 464.5, "y": 192.88, "width": 400, "size": 23, "en": "Feel that you’re here, now.", "ja": "今、自分がここにいるのを感じてください。", "zh-Hans": "感受此时此刻，自己就在这里。", "zh-Hant": "感受此時此刻，自己就在這裡。"},
+      {"x": 35.12, "y": 497.25, "width": 400, "size": 23, "en": "Feel that the rich aren’t here right now.", "ja": "今、金持ちはここにいないことを、", "zh-Hans": "感受此时此刻，有钱人不在这里。", "zh-Hant": "感受此時此刻，有錢人不在這裡。"},
+      {"x": 464.5, "y": 497.25, "width": 400, "size": 23, "en": "Feel them over there, right now,\nenjoying the surplus value.", "ja": "今あそこで剰余価値を享受していることを、\n感じてください。", "zh-Hans": "感受此时此刻，他们正在那边\n享用着剩余价值。", "zh-Hant": "感受此時此刻，他們正在那邊\n享用著剩餘價值。"}
+    ]
+  },
+  "1301": {
+    height: 900.0,
+    mask: "masks/1301.png",
+    original: "그러고보니 예술이 처음 시작된 이유가 뭐라드라 동굴 벽에 납작하게 눌러찍어놓으면 그것들이 연상시키는 어떤 불안으로부터 벗어날 수 있을 거라는 무슨 그런 조악한 믿음",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 21, "en": "Come to think of it, how did art get started again?", "ja": "そういや、なんで芸術が始まったんだっけ。", "zh-Hans": "说起来，艺术最早是怎么来的来着？", "zh-Hant": "說起來，藝術最早是怎麼來的來著？"},
+      {"x": 464.5, "y": 186.0, "width": 400, "size": 21, "en": "Press things flat against a cave wall", "ja": "洞窟の壁にぺたっと押し写しておけば、", "zh-Hans": "好像是说，把那些东西扁扁地印在洞壁上，", "zh-Hant": "好像是說，把那些東西扁扁地印在洞壁上，"},
+      {"x": 35.12, "y": 489.75, "width": 400, "size": 23, "en": "so you could get free of whatever dread\nthose things brought to mind.", "ja": "それらが呼び起こす得体の知れない不安から\n逃れられるっていう、", "zh-Hans": "就能摆脱那些东西让你联想到的\n某种不安。", "zh-Hant": "就能擺脫那些東西讓你聯想到的\n某種不安。"},
+      {"x": 464.5, "y": 489.75, "width": 400, "size": 23, "en": "Some crude belief like that.", "ja": "そんな雑な信仰だったっけ。", "zh-Hans": "好像就是这么个粗陋的信念。", "zh-Hant": "好像就是這麼個粗陋的信念。"}
+    ]
+  },
+  "1372": {
+    height: 900.0,
+    mask: "masks/1372.png",
+    original: "왜 사는지 모르겠는데 굳이 살기 누구처럼 얍삽하게 의미 안 찾고 진짜 삶을 직접 삶 얍삽이 관성으로도 살지 않음 걍 공허함에서 헤엄침",
+    lines: [
+      {"x": 35.12, "y": 177.88, "width": 400, "size": 23, "en": "No idea why I’m alive. Living anyway.", "ja": "なんで生きてるか知らんけど、あえて生きる。", "zh-Hans": "不知道为什么活着，偏要活。", "zh-Hant": "不知道為什麼活著，偏要活。"},
+      {"x": 464.5, "y": 177.88, "width": 399, "size": 21, "en": "I don’t pull that cheap “find meaning” trick\nlike some people. I live it.", "ja": "誰かさんみたいに意味を見つけてズルせず、\n本物の人生を自分で生きる。", "zh-Hans": "才不像某些人，靠找意义这种损招。\n我亲自过真正的人生。", "zh-Hant": "才不像某些人，靠找意義這種賤招。\n我親自過真正的人生。"},
+      {"x": 705.5, "y": 324.88, "width": 71, "size": 17, "align": "middle", "en": "Cheap!", "ja": "せこっ。", "zh-Hans": "真赖。", "zh-Hant": "好賤。"},
+      {"x": 35.12, "y": 482.25, "width": 400, "size": 23, "en": "I don’t coast on inertia either.", "ja": "惰性で生きてもいない。", "zh-Hans": "我也不是靠惯性活着。", "zh-Hant": "我也不是靠慣性活著。"},
+      {"x": 464.5, "y": 482.25, "width": 400, "size": 23, "en": "Just swimming in the void.", "ja": "ただ虚無の中を泳いでる。", "zh-Hans": "就在虚无里游泳。", "zh-Hant": "就在虛無裡游泳。"}
+    ]
+  },
+  "1380": {
+    height: 900.0,
+    mask: "masks/1380.png",
+    original: "인생의 사소한 것들을 소중하게 여기는 사람들의 특징 가치판단 개쌉오짐 그건 전혀 사소하지 않습니다 사소한 건 바로 당신",
+    lines: [
+      {"x": 35.12, "y": 177.25, "width": 400, "size": 23, "en": "People who treasure the little things in life\nhave something in common.", "ja": "人生のささやかなものを大事にする人の特徴。", "zh-Hans": "珍惜生活中小事的人有个共同点。", "zh-Hant": "珍惜生活中小事的人有個共同點。"},
+      {"x": 464.5, "y": 177.25, "width": 398, "size": 21, "en": "Judgmental as fuck about what matters.", "ja": "何にどんだけ価値があるか、クソほど決めつける。", "zh-Hans": "可他妈爱评判什么值不值了。", "zh-Hant": "可他媽愛評判什麼值不值了。"},
+      {"x": 35.12, "y": 481.62, "width": 400, "size": 23, "en": "There’s nothing little about that.", "ja": "それ、ちっともささやかじゃありません。", "zh-Hans": "那一点都不小。", "zh-Hant": "那一點都不小。"},
+      {"x": 464.5, "y": 481.62, "width": 400, "size": 23, "en": "You’re the little thing here.", "ja": "ささやかなのは、あなたのほう。", "zh-Hans": "小的是你。", "zh-Hant": "小的是你。"}
+    ]
+  },
+  "1382": {
+    height: 900.0,
+    mask: "masks/1382.png",
+    original: "자본주의 리얼리즘(Capitalist realism) 한 발짝 떨어져서 보는 가난 자신은 절대 갖지 않을 직업 등을 묘사하면서 자기연민하기",
+    lines: [
+      {"x": 35.12, "y": 188.5, "width": 400, "size": 23, "en": "Capitalist realism", "ja": "資本主義リアリズム（Capitalist realism）", "zh-Hans": "资本主义现实主义（Capitalist realism）", "zh-Hant": "資本主義現實主義（Capitalist realism）"},
+      {"x": 464.5, "y": 188.5, "width": 400, "size": 23, "en": "Poverty, seen from one step away.", "ja": "一歩引いたところから眺める貧困。", "zh-Hans": "隔着一步看贫穷。", "zh-Hant": "隔著一步看貧窮。"},
+      {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "Portraying jobs you yourself will never do\nand the like,", "ja": "自分は絶対に就かない仕事なんかを描きながら、", "zh-Hans": "描绘着自己绝不会干的工作之类的，", "zh-Hant": "描繪著自己絕不會幹的工作之類的，"},
+      {"x": 464.5, "y": 492.25, "width": 400, "size": 23, "en": "feeling sorry for yourself.", "ja": "自分を憐れむ。", "zh-Hans": "可怜自己。", "zh-Hant": "可憐自己。"}
+    ]
+  },
+  "1383": {
+    height: 900.0,
+    mask: "masks/1383.png",
+    original: "오늘 또 지각해서 갑자기 생각난 건데 기후위기 오는 거 다들 알았지만 계속 미룬 거잖아 행동을 그냥 세계가 인류에게 너무 가혹한 거 아닌가 싶더라고 난 인간이 환경파괴한 게 이해가 가 인류야 넌 지금 충분히 잘하고 있어!",
+    lines: [
+      {"x": 35.12, "y": 185.38, "width": 400, "size": 23, "en": "I was late again today and it hit me.", "ja": "今日も遅刻して、ふと思ったんだけど、", "zh-Hans": "我今天又迟到了，突然想到，", "zh-Hant": "我今天又遲到了，突然想到，"},
+      {"x": 464.5, "y": 185.38, "width": 400, "size": 21, "en": "Everybody knew the climate crisis was coming.\nWe just kept putting off doing anything.", "ja": "気候危機が来るのはみんな知ってたのに、\n行動するのを先延ばしにしてきたじゃん。", "zh-Hans": "大家都知道气候危机要来，\n可就是把该做的事一拖再拖。", "zh-Hant": "大家都知道氣候危機要來，\n可就是把該做的事一拖再拖。"},
+      {"x": 35.12, "y": 489.12, "width": 399, "size": 21, "en": "Maybe the world’s just too hard on humanity.", "ja": "単に世界のほうが人類に厳しすぎるんじゃ\nないかなって。", "zh-Hans": "我就想，会不会是这个世界对人类太苛刻了。", "zh-Hant": "我就想，會不會是這個世界對人類太苛刻了。"},
+      {"x": 464.5, "y": 489.12, "width": 401, "size": 21, "en": "I get why humans wrecked the environment.\nHey, humanity! You’re doing great as you are!", "ja": "人間が環境を壊したの、わかるよ。\n人類よ、今のままで十分よくやってるよ！", "zh-Hans": "我理解人类为什么破坏环境。\n人类啊，你现在已经做得够好了！", "zh-Hant": "我理解人類為什麼破壞環境。\n人類啊，你現在已經做得夠好了！"}
+    ]
+  },
+  "1384": {
+    height: 900.0,
+    mask: "masks/1384.png",
+    original: "현재를 즐기고 미래에 대한 두려움을 떨쳐내는 법 귀막기 눈감기 나만 아니면 되기",
+    lines: [
+      {"x": 35.12, "y": 184.12, "width": 400, "size": 23, "en": "How to enjoy the present\nand shake off your fear of the future", "ja": "今を楽しみ、未来への恐れを振り払う方法", "zh-Hans": "怎样享受当下，摆脱对未来的恐惧", "zh-Hant": "怎樣享受當下，擺脫對未來的恐懼"},
+      {"x": 464.5, "y": 184.12, "width": 400, "size": 23, "en": "Cover your ears.", "ja": "耳をふさぐ。", "zh-Hans": "捂住耳朵。", "zh-Hant": "摀住耳朵。"},
+      {"x": 35.12, "y": 488.5, "width": 400, "size": 23, "en": "Close your eyes.", "ja": "目をつぶる。", "zh-Hans": "闭上眼睛。", "zh-Hant": "閉上眼睛。"},
+      {"x": 464.5, "y": 488.5, "width": 400, "size": 23, "en": "Long as it’s not me.", "ja": "自分じゃなきゃいい。", "zh-Hans": "只要不是我就行。", "zh-Hant": "只要不是我就行。"}
+    ]
+  },
+  "1385": {
+    height: 900.0,
+    mask: "masks/1385.png",
+    original: "최근 2030이 우울한 이유 가난 혐오 저렇게 될까봐 근데 아무도 관심 없을까봐 지금 나처럼",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 398, "size": 21, "en": "Why 20- and 30-somethings feel so low these days", "ja": "最近、20代・30代が憂うつな理由", "zh-Hans": "现在二三十岁的人为什么抑郁", "zh-Hant": "現在二三十歲的人為什麼憂鬱"},
+      {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "Contempt for the poor.", "ja": "貧困への嫌悪。", "zh-Hans": "对穷人的鄙视。", "zh-Hant": "對窮人的鄙視。"},
+      {"x": 35.12, "y": 490.38, "width": 400, "size": 23, "en": "Scared I’ll end up like that.", "ja": "自分もああなるのが怖い。", "zh-Hans": "怕自己也会变成那样。", "zh-Hant": "怕自己也會變成那樣。"},
+      {"x": 464.5, "y": 490.38, "width": 400, "size": 23, "en": "And that nobody will care.\nJust like I don’t now.", "ja": "そのとき誰も気にしないのが怖い。\n今の自分みたいに。", "zh-Hans": "又怕到时候谁也不在乎。\n就像现在的我一样。", "zh-Hant": "又怕到時候誰也不在乎。\n就像現在的我一樣。"}
+    ]
+  },
+  "1388": {
+    height: 900.0,
+    mask: "masks/1388.png",
+    original: "닥치지도 않은 일에 대해 걱정하는 이유 아니 그럼 이미 닥쳐서 고통 받고 있는 사람들이 있는데 연민도 없이 부채감도 없이 난 아니지롱~ 하고 신나게 살아갈까요?? 인간도 아니야",
+    lines: [
+      {"x": 35.12, "y": 185.38, "width": 403, "size": 21, "en": "Why worry about things that haven’t happened yet?", "ja": "まだ起きてもいないことを心配する理由。", "zh-Hans": "为什么要担心还没发生的事？", "zh-Hant": "為什麼要擔心還沒發生的事？"},
+      {"x": 464.5, "y": 185.38, "width": 400, "size": 23, "en": "Well, they HAVE happened to some people.\nPeople are suffering right now.", "ja": "いや、もうそれが起きて、\n苦しんでる人がいるのに、", "zh-Hans": "可这些事已经落到有些人头上了，\n人家眼下正在受苦啊。", "zh-Hant": "可這些事已經落到有些人頭上了，\n人家眼下正在受苦啊。"},
+      {"x": 35.12, "y": 489.75, "width": 403, "size": 21, "en": "Am I supposed to feel no pity, no debt to them,\nand go “Not meee!” and live it up??", "ja": "同情も負い目も感じず、「私じゃないも～ん」\nって楽しく生きてりゃいいんですか？？", "zh-Hans": "难道我就该既不同情，也不觉得有所亏欠，\n喊着“反正不是我～”天天快活吗？？", "zh-Hant": "難道我就該既不同情，也不覺得有所虧欠，\n喊著「反正不是我～」天天快活嗎？？"},
+      {"x": 464.5, "y": 489.75, "width": 400, "size": 23, "en": "That’s not even human.", "ja": "人間ですらないよ。", "zh-Hans": "那还算人吗。", "zh-Hant": "那還算人嗎。"}
+    ]
+  },
+  "1392": {
+    height: 900.0,
+    mask: "masks/1392.png",
+    original: "성공하는 사람들의 특징 힘들 때 나보다 더 힘든 사람 발견 깔고 앉아서 쉼 웃-샤",
+    lines: [
+      {"x": 35.12, "y": 179.12, "width": 400, "size": 23, "en": "What successful people have in common", "ja": "成功する人の特徴", "zh-Hans": "成功人士的共同特点", "zh-Hant": "成功人士的共同特點"},
+      {"x": 464.5, "y": 179.12, "width": 400, "size": 23, "en": "When the going gets tough,", "ja": "つらいとき、", "zh-Hans": "难熬的时候，", "zh-Hant": "難熬的時候，"},
+      {"x": 35.12, "y": 483.5, "width": 400, "size": 23, "en": "find someone who’s got it worse.", "ja": "自分よりつらい人を見つける。", "zh-Hans": "找到一个比自己更难熬的人。", "zh-Hant": "找到一個比自己更難熬的人。"},
+      {"x": 464.5, "y": 481.5, "width": 258, "size": 20, "en": "Sit on them and take a break.", "ja": "その上に座ってひと休み。", "zh-Hans": "坐在人家身上歇会儿。", "zh-Hant": "坐在人家身上歇會兒。"},
+      {"x": 762.5, "y": 508.5, "width": 62, "size": 18, "align": "middle", "en": "Oof!", "ja": "よいしょ", "zh-Hans": "嘿咻", "zh-Hant": "嘿咻"}
+    ]
+  },
+  "1393": {
+    height: 900.0,
+    mask: "masks/1393.png",
+    original: "하나님이 우리에게 가르쳐준 거 내 죄를 다른 애한테 짬시킬 수 있음 그냥 덮어씌우고 죽이면 해결됨 인간아 다죽여",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 23, "en": "What God taught us", "ja": "神様が教えてくれたこと", "zh-Hans": "上帝教会我们的事", "zh-Hant": "上帝教會我們的事"},
+      {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "I can dump my sins on somebody else.", "ja": "自分の罪をよそのやつに丸投げできる。", "zh-Hans": "自己的罪可以甩给别人。", "zh-Hant": "自己的罪可以甩給別人。"},
+      {"x": 35.12, "y": 490.38, "width": 400, "size": 23, "en": "Just pin it all on them and kill them.\nProblem solved.", "ja": "罪を着せて殺せば解決。", "zh-Hans": "全栽到对方头上，再把人杀了，就解决了。", "zh-Hant": "全栽到對方頭上，再把人殺了，就解決了。"},
+      {"x": 464.5, "y": 490.38, "width": 400, "size": 23, "en": "Go on, humans. Kill ’em all.", "ja": "人間よ、みんな殺せ。", "zh-Hans": "人类啊，都杀了吧。", "zh-Hant": "人類啊，都殺了吧。"}
+    ]
+  },
+  "1394": {
+    height: 900.0,
+    mask: "masks/1394.png",
+    original: "며칠 전에 출근하다가 음식물쓰레기 수거차에서 떨어진 수거함이 내용물 도로에 쏟아놓고 쓰러져있는 거를 봤는데 지금 와서 생각해보면 외로워 보였던 듯 음식물쓰레기가. 처리장 가는 길에서도 낙오된 게. 그리고 그 수거함은 길바닥에 힘없이 입 벌리고 널부러져있던 게",
+    lines: [
+      {"x": 35.12, "y": 190.38, "width": 402, "size": 21, "en": "On my way to work the other day I saw\na bin that’d fallen off a food-waste truck,\nlying there, food scraps all over the road.", "ja": "この前、出勤途中に、生ごみ収集車から落ちた\n容器が、中身を道路にぶちまけて\n倒れてるのを見たんだけど、", "zh-Hans": "前几天上班路上，看见一个从厨余垃圾车上\n掉下来的桶，倒在地上，\n里头的东西撒了一马路。", "zh-Hant": "前幾天上班路上，看見一個從廚餘垃圾車上\n掉下來的桶，倒在地上，\n裡頭的東西撒了一馬路。"},
+      {"x": 464.5, "y": 190.38, "width": 400, "size": 23, "en": "Looking back on it now, it looked lonely.", "ja": "今思うと、なんか寂しそうだった。", "zh-Hans": "现在想想，好像挺孤单的。", "zh-Hant": "現在想想，好像挺孤單的。"},
+      {"x": 35.12, "y": 493.75, "width": 399, "size": 21, "en": "The food waste. Left behind even on the way\nto the processing plant.", "ja": "生ごみが。処理場に行く途中ですら\n取り残されて。", "zh-Hans": "我是说那些厨余。\n连去处理厂的路上都掉了队。", "zh-Hant": "我是說那些廚餘。\n連去處理廠的路上都掉了隊。"},
+      {"x": 464.5, "y": 494.75, "width": 400, "size": 23, "en": "And that bin, sprawled on the pavement,\nits mouth hanging limply open.", "ja": "それにあの容器も、力なく口を開けて\n道端に転がってたのが。", "zh-Hans": "还有那个桶，瘫在路面上，\n有气无力地张着嘴。", "zh-Hant": "還有那個桶，癱在路面上，\n有氣無力地張著嘴。"}
+    ]
+  },
+  "1396": {
+    height: 900.0,
+    mask: "masks/1396.png",
+    original: "몸이 무거워서가 아니라 너무 가벼워서 지면 위를 부유하기 때문에 어디 디디지를 못해 무기력한 거",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 270, "size": 20, "en": "It’s not that my body’s too heavy.", "ja": "体が重いんじゃなくて、", "zh-Hans": "不是因为身体太重，", "zh-Hant": "不是因為身體太重，"},
+      {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "It’s too light,", "ja": "軽すぎて、", "zh-Hans": "是因为太轻，", "zh-Hant": "是因為太輕，"},
+      {"x": 35.12, "y": 490.38, "width": 400, "size": 23, "en": "so I float above the ground.", "ja": "地面の上を漂ってるから、", "zh-Hans": "浮在地面上方，", "zh-Hant": "浮在地面上方，"},
+      {"x": 464.5, "y": 490.38, "width": 400, "size": 23, "en": "I can’t plant my feet anywhere.\nThat’s why I have no strength.", "ja": "どこにも足をつけなくて、力が出ない。", "zh-Hans": "脚哪儿都踩不实，所以才使不上劲。", "zh-Hant": "腳哪兒都踩不實，所以才使不上勁。"}
+    ]
+  },
+  "1397": {
+    height: 900.0,
+    mask: "masks/1397.png",
+    original: "나를 위한 주문 다 쉬었니? 또 쉬어? 쉬면 되는 거는 맞아?",
+    lines: [
+      {"x": 35.12, "y": 183.5, "width": 400, "size": 23, "en": "A spell I cast on myself", "ja": "自分にかける呪文", "zh-Hans": "念给自己的咒语", "zh-Hant": "念給自己的咒語"},
+      {"x": 464.5, "y": 183.5, "width": 400, "size": 23, "en": "All rested now?", "ja": "もう休めた？", "zh-Hans": "休息够了？", "zh-Hant": "休息夠了？"},
+      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "Resting again?", "ja": "また休むの？", "zh-Hans": "又休息？", "zh-Hant": "又休息？"},
+      {"x": 464.5, "y": 487.25, "width": 400, "size": 23, "en": "Is rest even what you need?", "ja": "ほんとに休めばいいの？", "zh-Hans": "你确定休息就行了？", "zh-Hant": "你確定休息就行了？"}
+    ]
+  },
+  "1402": {
+    height: 900.0,
+    mask: "masks/1402.png",
+    original: "옛날 사람들은 착한 사람과 나쁜 사람이 있다고 믿었어 왜요? 그땐 세상이 심심했거든 그저 서로 미워하는 재미로 살았지",
+    lines: [
+      {"x": 35.12, "y": 187.88, "width": 400, "size": 23, "en": "People used to believe there were\ngood people and bad people.", "ja": "昔の人は、善い人と悪い人がいるって\n信じてたんだ。", "zh-Hans": "从前的人相信，世上有好人也有坏人。", "zh-Hant": "從前的人相信，世上有好人也有壞人。"},
+      {"x": 464.5, "y": 187.88, "width": 400, "size": 23, "en": "Why?", "ja": "どうして？", "zh-Hans": "为什么？", "zh-Hant": "為什麼？"},
+      {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "The world was boring back then.", "ja": "あの頃は世の中が退屈だったからね。", "zh-Hans": "那时候世界太无聊了。", "zh-Hant": "那時候世界太無聊了。"},
+      {"x": 464.5, "y": 492.25, "width": 400, "size": 23, "en": "Hating each other was all they had for fun.", "ja": "お互いを憎むのだけが生きる楽しみだった。", "zh-Hans": "他们活着就图个互相憎恨的乐子。", "zh-Hant": "他們活著就圖個互相憎恨的樂子。"}
+    ]
+  },
+  "1403": {
+    height: 900.0,
+    mask: "masks/1403.png",
+    original: "극복하기 를 극복하기 짠- why should i 를 다시 극복하기 그걸 죽을 때까지 반복하기",
+    lines: [
+      {"x": 35.12, "y": 177.88, "width": 400, "size": 23, "en": "Getting over it", "ja": "乗り越えること", "zh-Hans": "克服它", "zh-Hant": "克服它"},
+      {"x": 464.5, "y": 177.88, "width": 400, "size": 23, "en": "Getting over getting over it", "ja": "を、乗り越えること", "zh-Hans": "克服「克服它」", "zh-Hant": "克服「克服它」"},
+      {"x": 564.5, "y": 318.88, "width": 75, "size": 20, "align": "middle", "en": "Ta-da!", "ja": "じゃーん", "zh-Hans": "锵锵", "zh-Hant": "鏘鏘"},
+      {"x": 689.5, "y": 325.88, "width": 155, "size": 20, "en": "why should i", "ja": "なんでわざわざ", "zh-Hans": "我干吗要这样", "zh-Hant": "我幹嘛要這樣"},
+      {"x": 35.12, "y": 482.25, "width": 400, "size": 23, "en": "Getting over that in turn", "ja": "を、また乗り越えること", "zh-Hans": "再克服这件事", "zh-Hant": "再克服這件事"},
+      {"x": 464.5, "y": 482.25, "width": 400, "size": 23, "en": "Repeat till you die.", "ja": "死ぬまで繰り返すこと", "zh-Hans": "一直重复到死", "zh-Hant": "一直重複到死"}
+    ]
+  },
+  "1404": {
+    height: 900.0,
+    mask: "masks/1404.png",
+    original: "죽고 싶어요 네네 기다리면 죽으세요",
+    lines: [
+      {"x": 35.12, "y": 179.75, "width": 215, "size": 23, "en": "I want to die.", "ja": "死にたいんです。", "zh-Hans": "我想死。", "zh-Hant": "我想死。"},
+      {"x": 437.12, "y": 178.75, "width": 108, "size": 21, "align": "end", "en": "Yes, yes.\nJust wait.\nYou will.", "ja": "はいはい。\n待てば\n死ねますよ。", "zh-Hans": "好，好。\n您等着，\n会死的。", "zh-Hant": "好，好。\n您等著，\n會死的。"}
+    ]
+  },
+  "1405": {
+    height: 900.0,
+    mask: "masks/1405.png",
+    original: "내가 이 사회의 살기 좆같음에 일조하고 있다는 생각 아니 생각이 아니고 진짜로 나도 이 사회의 일원이다 똑같이 나쁜데 더 가난할 뿐이다",
+    lines: [
+      {"x": 35.12, "y": 184.75, "width": 402, "size": 21, "en": "Sometimes I think I help make this society\nsuch a shitty place to live.", "ja": "この社会の生きづらさがクソみたいなのは、\n自分もそれに一役買ってるからだと思う。", "zh-Hans": "有时我想，这社会活着这么他妈糟心，\n我也有一份功劳。", "zh-Hant": "有時我想，這社會活著這麼他媽糟心，\n我也有一份功勞。"},
+      {"x": 464.5, "y": 184.75, "width": 400, "size": 23, "en": "No, I don’t just think it. I really do.", "ja": "いや、思うだけじゃなくて、実際に。", "zh-Hans": "不，不只是这么想。我确实出了力。", "zh-Hant": "不，不只是這麼想。我確實出了力。"},
+      {"x": 35.12, "y": 488.5, "width": 400, "size": 23, "en": "I’m a member of this society, too.", "ja": "自分もこの社会の一員だ。", "zh-Hans": "我也是这社会的一员。", "zh-Hant": "我也是這社會的一員。"},
+      {"x": 464.5, "y": 488.5, "width": 402, "size": 21, "en": "I’m just as bad. Just poorer.", "ja": "同じくらいたちが悪くて、ただもっと貧しいだけだ。", "zh-Hans": "我一样坏，只是更穷。", "zh-Hant": "我一樣壞，只是更窮。"}
+    ]
   }
 });
