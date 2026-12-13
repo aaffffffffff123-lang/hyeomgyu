@@ -4226,5 +4226,126 @@ Object.assign(comicPages, {
       {"x": 464.5, "y": 492.88, "width": 403, "size": 23, "en": "But don’t fall for it!", "ja": "でも、だまされるな！", "zh-Hans": "可别上当！", "zh-Hant": "可別上當！"},
       {"x": 759.5, "y": 705.88, "width": 71, "size": 18, "align": "middle", "angle": 25, "en": "CRACK", "ja": "バキッ", "zh-Hans": "咔嚓", "zh-Hant": "喀嚓"}
     ]
+  },
+  "0043": {
+    height: 957.5,
+    mask: "masks/0043.png",
+    original: "내현적 자기애를 가진 사람은 남들과 거리를 두는데 그건 사실 그들이 친해질 만큼 대단한 사람이 아니어서 피하는 것뿐이래 그리고 내가 바로 그 내현적 자기애를 가진 사람이야 두둥― 허.. ㄱ 그럼 너에겐 내가...? 우엥~!! 하하 그래! 내가 바로 내현적 자기애자다! 내현적 자기애 최고~!",
+    lines: [
+      {"x": 27.0, "y": 50.5, "width": 403, "size": 23, "en": "They say covert narcissists keep people\nat a distance because, deep down,\nthey don’t think anyone’s special\nenough to be worth getting close to.", "ja": "隠れナルシストが人と距離を置くのは、\n実は相手がわざわざ親しくなるほど\n大した人間じゃないと思って、\n避けてるだけなんだって。", "zh-Hans": "听说隐性自恋的人和别人保持距离，\n其实是觉得那些人没什么了不起的，\n不值得深交，所以才躲着他们。", "zh-Hant": "聽說隱性自戀的人跟別人保持距離，\n其實是覺得那些人沒什麼了不起的，\n不值得深交，所以才躲著他們。"},
+      {"x": 465.33, "y": 50.5, "width": 403, "size": 23, "en": "And I’m one of those covert narcissists.", "ja": "そして私が、その隠れナルシストなんだ。", "zh-Hans": "而我，就是这样的隐性自恋者。", "zh-Hant": "而我，就是這樣的隱性自戀者。"},
+      {"x": 782.33, "y": 166.5, "width": 113, "size": 30, "align": "middle", "angle": -12, "weight": 650, "en": "DUN\nDUNNN", "ja": "ド\nドーン", "zh-Hans": "咚\n咚——", "zh-Hant": "咚\n咚——"},
+      {"x": 27.0, "y": 361.33, "width": 403, "size": 23, "en": "Huh… Th-then what am I to you…?", "ja": "えっ… じ、じゃあ君にとって私は…？", "zh-Hans": "呃……那、那在你眼里我……？", "zh-Hant": "呃……那、那在你眼裡我……？"},
+      {"x": 874.33, "y": 361.33, "width": 112, "size": 24, "align": "end", "en": "Waaah!!", "ja": "うわーん！！", "zh-Hans": "呜哇～！！", "zh-Hant": "嗚哇～！！"},
+      {"x": 27.0, "y": 669.67, "width": 403, "size": 23, "en": "Haha, that’s right! I’m a covert narcissist!", "ja": "はは、そうだ！ 私こそ隠れナルシストだ！", "zh-Hans": "哈哈，没错！我就是个隐性自恋者！", "zh-Hant": "哈哈，沒錯！我就是個隱性自戀者！"},
+      {"x": 465.33, "y": 669.67, "width": 403, "size": 23, "en": "Covert narcissism rules!", "ja": "隠れナルシシズム最高～！", "zh-Hans": "隐性自恋最棒啦～！", "zh-Hant": "隱性自戀最棒啦～！"}
+    ]
+  },
+  "0074": {
+    height: 701.25,
+    mask: "masks/0074.png",
+    original: "빛을 나누면 희미해져 내 눈에만 반짝일 수 있게 누군가 너의 빛을 보게 된다면 내가 널 밟아죽여줄게",
+    lines: [
+      {"x": 28.0, "y": 81.0, "width": 405, "size": 26, "en": "Light grows dim when you share it.", "ja": "光は分け合うと薄れてしまう。", "zh-Hans": "光一旦分给别人，就暗淡了。", "zh-Hant": "光一旦分給別人，就黯淡了。"},
+      {"x": 466.75, "y": 81.0, "width": 405, "size": 26, "en": "So you can shine for my eyes alone,", "ja": "私の目にだけきらめくように、", "zh-Hans": "为了让你只在我眼里闪耀，", "zh-Hant": "為了讓你只在我眼裡閃耀，"},
+      {"x": 28.0, "y": 391.62, "width": 405, "size": 26, "en": "if anyone ever sees your light,", "ja": "誰かが君の光を見てしまったら、", "zh-Hans": "要是有人看见你的光，", "zh-Hant": "要是有人看見你的光，"},
+      {"x": 466.75, "y": 391.62, "width": 405, "size": 26, "en": "I’ll stomp you to death.", "ja": "私が君を踏み殺してあげる。", "zh-Hans": "我就把你踩死。", "zh-Hant": "我就把你踩死。"}
+    ]
+  },
+  "0512": {
+    height: 900.0,
+    mask: "masks/0512.png",
+    original: "작업을 하는 것은 마치 내 새끼를 낳아 세상 밖으로 내놓는 거와 같아 오랜 시간 공들여 마음에 품고 눈코입 하나하나 만들어가니까 아유 내 새끼... 저를 왜 낳으셨어요... 널 세상으로 내보내서 미안해!!! 낳지 말았어야 했는데!!!!",
+    lines: [
+      {"x": 27.0, "y": 176.12, "width": 403, "size": 23, "en": "Making art is like giving birth to my baby\nand sending it out into the world.", "ja": "作品を作るって、自分の子を産んで\n世に送り出すようなものなんだ。", "zh-Hans": "创作就像生下自己的孩子，\n再把它送到这个世界上。", "zh-Hant": "創作就像生下自己的孩子，\n再把它送到這個世界上。"},
+      {"x": 465.75, "y": 176.12, "width": 403, "size": 23, "en": "I carry it in my heart for ages,\nshaping its eyes, its nose, its mouth…", "ja": "長いこと大事に胸に抱いて、\n目も鼻も口も、一つずつ作っていくから。", "zh-Hans": "我把它揣在心里好久，花了多少心思，\n才一点点做出它的眼睛、鼻子和嘴巴。", "zh-Hant": "我把它揣在心裡好久，花了多少心思，\n才一點一點做出它的眼睛、鼻子和嘴巴。"},
+      {"x": 707.75, "y": 308.12, "width": 156, "size": 21, "en": "Aw, my\nbaby…", "ja": "ああ、\nうちの子…", "zh-Hans": "哎哟，\n我的宝贝……", "zh-Hant": "哎唷，\n我的寶貝……"},
+      {"x": 27.0, "y": 486.75, "width": 403, "size": 23, "en": "Why did you give birth to me…?", "ja": "どうして私を産んだの…？", "zh-Hans": "你为什么要生下我……", "zh-Hant": "你為什麼要生下我……"},
+      {"x": 466.75, "y": 486.75, "width": 405, "size": 23, "en": "I’m sorry I sent you out into the world!!!\nI should never have given birth to you!!!!", "ja": "世に送り出してごめんね！！！\n産まなきゃよかったのに！！！！", "zh-Hans": "对不起，我不该把你带到这世上！！！\n早知道就不该把你生下来！！！！", "zh-Hant": "對不起，我不該把你帶到這世上！！！\n早知道就不該把你生下來！！！！"}
+    ]
+  },
+  "1160": {
+    height: 900.0,
+    mask: "masks/1160.png",
+    original: "이루고 싶은 꿈이 있나요? 그럼 일단 일을 하세요 자신의 의지력을 믿지 마세요 사회의 컨베이어에 몸을 싣고 그것이 주는 관성을 감사히 사용하세요 호흡을 위해 수면 위로 고개를 내미는 순간 그 잠깐 동안",
+    lines: [
+      {"x": 27.0, "y": 178.83, "width": 403, "size": 23, "en": "Do you have a dream you want to fulfill?", "ja": "叶えたい夢はありますか？", "zh-Hans": "你有什么想实现的梦想吗？", "zh-Hant": "你有什麼想實現的夢想嗎？"},
+      {"x": 465.33, "y": 178.83, "width": 403, "size": 23, "en": "Then get a job first.\nDon’t count on your willpower.", "ja": "ならまず働きましょう。\n自分の意志の力を当てにしないで。", "zh-Hans": "那就先找份工作吧。\n别指望自己的意志力。", "zh-Hant": "那就先找份工作吧。\n別指望自己的意志力。"},
+      {"x": 27.0, "y": 489.67, "width": 403, "size": 23, "en": "Let society’s conveyor belt carry you.\nBe grateful for that momentum. Put it to use.", "ja": "社会のベルトコンベアに身を任せて、\nその惰性をありがたく利用しましょう。", "zh-Hans": "让自己搭上社会的传送带，\n心怀感激地利用它给你的惯性。", "zh-Hant": "讓自己搭上社會的輸送帶，\n心懷感激地利用它給你的慣性。"},
+      {"x": 465.33, "y": 489.67, "width": 403, "size": 23, "en": "In that brief moment when you lift\nyour head above water for air", "ja": "息をするために水面から顔を出す、\nそのほんのひとときに", "zh-Hans": "当你把头探出水面换气的\n那短短一瞬间", "zh-Hant": "當你把頭探出水面換氣的\n那短短一瞬間"}
+    ]
+  },
+  "1230": {
+    height: 900.0,
+    mask: "masks/1230.png",
+    original: "자연은 존재 자체를 있는 그대로 받아들이지 편안 인간처럼 가치 평가는 하지 않아 그냥 죽여 그리고 그냥 죽어",
+    lines: [
+      {"x": 27.0, "y": 186.33, "width": 403, "size": 23, "en": "Nature accepts you just as you are.", "ja": "自然は、存在をありのまま受け入れる。", "zh-Hans": "大自然接纳万物本来的样子。", "zh-Hant": "大自然接納萬物本來的樣子。"},
+      {"x": 345.0, "y": 290.33, "width": 87, "size": 19, "align": "middle", "en": "At peace", "ja": "安らぎ", "zh-Hans": "舒坦", "zh-Hant": "舒坦"},
+      {"x": 465.33, "y": 186.33, "width": 403, "size": 23, "en": "It doesn’t pass judgment like humans do.", "ja": "人間みたいに値踏みなんかしない。", "zh-Hans": "它不像人，会评判价值。", "zh-Hant": "它不像人，會評判價值。"},
+      {"x": 27.0, "y": 497.17, "width": 403, "size": 23, "en": "It just kills.", "ja": "ただ殺す。", "zh-Hans": "它就这么杀。", "zh-Hant": "它就這麼殺。"},
+      {"x": 465.33, "y": 497.17, "width": 403, "size": 23, "en": "And you just die.", "ja": "そして、ただ死ぬ。", "zh-Hans": "而你就这么死。", "zh-Hant": "而你就這麼死。"}
+    ]
+  },
+  "1334": {
+    height: 900.0,
+    mask: "masks/1334.png",
+    original: "우주 앞의 나의 고민이란 어찌나 티끌처럼 작고 사소한지 꼬마의 손끝에서 짓이겨지는 개미처럼 그래서 개미가 자신의 죽음을 티끌 날리듯 관조하고 아무도 개미가 자신의 죽음을 관조를 하든 말든 관심 없는 것처럼",
+    lines: [
+      {"x": 35.12, "y": 179.88, "width": 403, "size": 23, "en": "Before the universe, how tiny my worries are,\nhow insignificant, like a speck of dust.", "ja": "宇宙の前では、私の悩みなんて\nなんてちっぽけな塵みたいなものだろう。", "zh-Hans": "在宇宙面前，我的烦恼多么渺小，\n小得就像一粒尘埃。", "zh-Hant": "在宇宙面前，我的煩惱多麼渺小，\n小得就像一粒塵埃。"},
+      {"x": 464.5, "y": 179.88, "width": 403, "size": 23, "en": "Like an ant crushed under\na child’s fingertip.", "ja": "子どもの指先で押し潰されるアリのように。", "zh-Hans": "就像被小孩用指尖碾死的蚂蚁。", "zh-Hant": "就像被小孩用指尖碾死的螞蟻。"},
+      {"x": 35.12, "y": 484.25, "width": 403, "size": 23, "en": "So the ant regards its own death\nas it would a mote of dust drifting by,", "ja": "それでアリは、塵が舞うのを眺めるように\n自分の死を眺める。", "zh-Hans": "于是，蚂蚁静观自己的死亡，\n就像看着一粒尘埃飘过，", "zh-Hant": "於是，螞蟻靜觀自己的死亡，\n就像看著一粒塵埃飄過，"},
+      {"x": 464.5, "y": 484.25, "width": 403, "size": 23, "en": "and who cares whether the ant\ncontemplates its death or not?", "ja": "そのアリが自分の死を眺めようが\n眺めまいが、誰も気にしないように。", "zh-Hans": "就像谁也不在乎那只蚂蚁\n究竟有没有静观自己的死亡。", "zh-Hant": "就像誰也不在乎那隻螞蟻\n究竟有沒有靜觀自己的死亡。"}
+    ]
+  },
+  "1377": {
+    height: 900.0,
+    mask: "masks/1377.png",
+    original: "왜냐면 난 돈을 버는 게 아니라 정상성 수행 중인 거라서 오히려 돈이 들어감 몬주알지",
+    lines: [
+      {"x": 35.12, "y": 186.12, "width": 403, "size": 23, "en": "See, I’m not earning money.", "ja": "だって、お金を稼いでるんじゃなくて、", "zh-Hans": "因为我又不是在挣钱，", "zh-Hant": "因為我又不是在賺錢，"},
+      {"x": 464.5, "y": 186.12, "width": 403, "size": 23, "en": "I’m performing normality.", "ja": "「普通」を演じてるところだから。", "zh-Hans": "我是在表演「正常」。", "zh-Hant": "我是在表演「正常」。"},
+      {"x": 35.12, "y": 490.5, "width": 403, "size": 23, "en": "It actually costs me money.", "ja": "むしろお金がかかる。", "zh-Hans": "反倒还得花钱。", "zh-Hant": "反倒還得花錢。"},
+      {"x": 464.5, "y": 490.5, "width": 403, "size": 23, "en": "Y’know what I mean?", "ja": "わかるっしょ。", "zh-Hans": "懂我意思吧。", "zh-Hant": "懂我意思吧。"}
+    ]
+  },
+  "1433": {
+    height: 900.0,
+    mask: "masks/1433.png",
+    original: "사람들이 생각하는 우울증 (표정이 어두움) 빨리 나아져서 보통 사람들처럼 생활하고 싶어 실제 우울증 (밝음) 히히 이 고통을 극복하면 나는 일반인 단계를 건너뛰고 위대해진다(그냥 느껴짐) 고작 일반인이 될 거라면 극복하지도 않아 ㅋ ㅋㅋ ㅋ",
+    lines: [
+      {"x": 35.12, "y": 175.5, "width": 403, "size": 23, "en": "What people think depression looks like", "ja": "みんなが想像するうつ病", "zh-Hans": "人们想象中的抑郁症", "zh-Hant": "大家想像中的憂鬱症"},
+      {"x": 343.12, "y": 261.5, "width": 176, "size": 21, "align": "middle", "en": "(looks gloomy)", "ja": "(暗い顔)", "zh-Hans": "(神情阴郁)", "zh-Hant": "(神情陰鬱)"},
+      {"x": 267.12, "y": 361.5, "width": 174, "size": 20, "en": "I want to get better\nsoon and live like\neveryone else.", "ja": "早くよくなって、\n普通の人みたいに\n暮らしたい。", "zh-Hans": "想快点好起来，\n像普通人一样\n生活。", "zh-Hant": "想快點好起來，\n像普通人一樣\n生活。"},
+      {"x": 464.5, "y": 175.5, "width": 403, "size": 23, "en": "Actual depression", "ja": "実際のうつ病", "zh-Hans": "实际上的抑郁症", "zh-Hant": "實際上的憂鬱症"},
+      {"x": 548.5, "y": 262.5, "width": 81, "size": 20, "align": "middle", "en": "(cheerful)", "ja": "(明るい顔)", "zh-Hans": "(神情开朗)", "zh-Hant": "(神情開朗)"},
+      {"x": 562.5, "y": 384.5, "width": 82, "size": 22, "align": "middle", "en": "Hee hee.", "ja": "へへ。", "zh-Hans": "嘿嘿。", "zh-Hant": "嘿嘿。"},
+      {"x": 35.12, "y": 477.88, "width": 401, "size": 21, "en": "Once I beat this pain, I’ll skip ordinary and go\nstraight to greatness. (I can just feel it.)", "ja": "この苦しみを乗り越えたら、常人の段階を飛ばして\n偉大な人間になる。（なんとなくわかる）", "zh-Hans": "等我熬过这份痛苦，就能跳过普通人\n那个阶段，直接变得伟大。（就是有这感觉）", "zh-Hant": "等我熬過這份痛苦，就能跳過普通人\n那個階段，直接變得偉大。（就是有這感覺）"},
+      {"x": 464.5, "y": 479.88, "width": 403, "size": 23, "en": "If all I get to be is ordinary,\nwhy even bother getting better? Hahaha.", "ja": "ただの普通の人になるだけなら、\n乗り越えたりしないよ（笑）", "zh-Hans": "要是到头来只能当个普通人，\n我才不费劲走出来呢哈哈哈。", "zh-Hant": "要是到頭來只能當個普通人，\n我才不費力走出來呢哈哈哈。"}
+    ]
+  },
+  "1442": {
+    height: 900.0,
+    mask: "masks/1442.png",
+    original: "우와 거미야 너는 니 삶을 지탱하는 게 고작 이 연약한 거미줄뿐인데도 씩씩하게 살아가는구나 대단해~ 조그만 나뭇가지에 스쳐 당장 개박살 날 수 있는데도 꼿꼿하게 통제 불가능한 불확실에 휩쓸리면서 순간의 안정감이라도 느껴보려는 노력을 좌절과 회의 속에서 짧은 인생 다 사그라질 때까지 반복하는구나 푸슉 결국 그 거미줄이 남들에게는 흉물이어도",
+    lines: [
+      {"x": 35.12, "y": 181.75, "width": 403, "size": 23, "en": "Wow, little spider! All you’ve got to live on\nis that frail web, yet you carry on\nso bravely. Good for you!", "ja": "わあ、クモさん。生きる支えはその弱い糸だけ\nなのに、けなげに生きてるね。\nえらいねえ。", "zh-Hans": "哇，小蜘蛛，撑起你生活的就这么一张\n脆弱的网，你还能这么有精神地活着，\n真了不起呀～", "zh-Hant": "哇，小蜘蛛，撐起你生活的就這麼一張\n脆弱的網，你還能這麼有精神地活著，\n真了不起呀～"},
+      {"x": 464.5, "y": 181.75, "width": 403, "size": 23, "en": "One brush with a little twig could wreck\nthe whole damn thing, yet you stand firm.", "ja": "小枝がちょっとかすっただけで\nめちゃくちゃになりかねないのに、気丈だね。", "zh-Hans": "小树枝轻轻一擦，整张网都能烂个稀巴碎，\n你却还是挺得笔直。", "zh-Hant": "小樹枝輕輕一擦，整張網都能爛個稀巴爛，\n你卻還是挺得筆直。"},
+      {"x": 34.12, "y": 485.12, "width": 400, "size": 21, "en": "Tossed about by uncertainty beyond your control,\nyou keep trying to feel secure for even a moment,\nover and over, in frustration and doubt,\nuntil your short life burns away.", "ja": "どうにもならない不確かさに翻弄され、\nひとときでも安心しようともがいては、\n挫折と疑念の中でそれを繰り返すんだね。\n短い一生が燃え尽きるまで。", "zh-Hans": "被无法控制的变数裹挟着，为了哪怕一瞬的\n安稳，你就在挫败和怀疑中一次又一次地\n努力，直到短短的一生耗尽。", "zh-Hant": "被無法控制的變數捲著走，為了哪怕一瞬的\n安穩，你就在挫敗和懷疑中一次又一次地\n努力，直到短短的一生耗盡。"},
+      {"x": 61.12, "y": 677.12, "width": 39, "size": 14, "align": "middle", "en": "Pssht", "ja": "プシュッ", "zh-Hans": "噗咻", "zh-Hant": "噗咻"},
+      {"x": 464.5, "y": 486.12, "width": 403, "size": 23, "en": "Even if, in the end, all anyone else sees\nin your web is an eyesore.", "ja": "結局、その網はほかの人にとっては\nただの目障りなものだとしても。", "zh-Hans": "哪怕到头来，别人只觉得你那张网碍眼。", "zh-Hant": "哪怕到頭來，別人只覺得你那張網礙眼。"}
+    ]
+  },
+  "1457": {
+    height: 900.0,
+    mask: "masks/1457.png",
+    original: "내 삶이 없어 있어. 지금 그거 내 삶이 있어 존나 너무 있어",
+    lines: [
+      {"x": 35.12, "y": 179.88, "width": 403, "size": 23, "en": "I have no life of my own.", "ja": "私には私の人生がない。", "zh-Hans": "我没有自己的人生。", "zh-Hant": "我沒有自己的人生。"},
+      {"x": 385.12, "y": 373.88, "width": 71, "size": 19, "align": "middle", "en": "You do.", "ja": "あるよ。", "zh-Hans": "有啊。", "zh-Hant": "有啊。"},
+      {"x": 868.5, "y": 180.88, "width": 157, "size": 23, "align": "end", "en": "That, right there.", "ja": "今の、それ。", "zh-Hans": "喏，就这个。", "zh-Hant": "喏，就這個。"},
+      {"x": 35.12, "y": 484.25, "width": 403, "size": 23, "en": "I have a life of my own.", "ja": "私には私の人生がある。", "zh-Hans": "我有自己的人生。", "zh-Hant": "我有自己的人生。"},
+      {"x": 464.5, "y": 484.25, "width": 403, "size": 23, "en": "Way too fucking much of one.", "ja": "クソほどありすぎる。", "zh-Hans": "我他妈有得太多了。", "zh-Hant": "我他媽有得太多了。"}
+    ]
   }
 });
