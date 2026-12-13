@@ -4660,5 +4660,117 @@ Object.assign(comicPages, {
       {"x": 465.5, "y": 186.0, "width": 285, "size": 22, "en": "Aww, are you hungry?", "ja": "よしよし、お腹すいたの？", "zh-Hans": "哎哟，小可爱，饿了呀？", "zh-Hant": "哎唷，小可愛，肚子餓啦？"},
       {"x": 37.12, "y": 512.38, "width": 215, "size": 39, "en": "Then die!", "ja": "じゃあ死ね！", "zh-Hans": "那你就去死吧！", "zh-Hant": "那你就去死吧！"}
     ]
+  },
+  "1369": {
+    height: 900.0,
+    mask: "masks/1369.png",
+    original: "처음 평등이란 개념을 배운 인간은 이렇게 아름다운 것이 있나 싶어하다가 이제 차츰 사람 간의 평등만 존재할 수가 없, 아니 지구 생태계를 멈춰야 된다는 걸 깨닫게 돼 이때 머리에 랙이 걸려 그러다가 좀 앓으면 평등에 면역이 생겨서 걍 살 수 있어짐",
+    lines: [
+      {"x": 35.12, "y": 190.5, "width": 403, "size": 23, "en": "When you first learn about equality,\nyou wonder how anything could be so beautiful.", "ja": "初めて平等という考えを知ると、\nこんなに美しいものがあるのかと思う。", "zh-Hans": "人刚听说平等这个概念时，会想，\n世上竟有这么美好的东西。", "zh-Hant": "人剛聽說平等這個概念時，會想，\n世上竟有這麼美好的東西。"},
+      {"x": 464.5, "y": 188.5, "width": 398, "size": 22, "en": "Slowly it dawns on you that equality can’t stop\nat humans—wait, you’d have to shut down\nEarth’s whole ecosystem.", "ja": "そのうち、人間の間だけの平等なんて成り立たな…\nいや、地球の生態系を丸ごと止めなきゃ\nいけないんだと気づく。", "zh-Hans": "慢慢才意识到，平等不可能只限于人类之……\n不对，得让地球的整个生态系统\n都停下来才行。", "zh-Hant": "慢慢才意識到，平等不可能只限於人類之……\n不對，得讓地球的整個生態系統\n都停下來才行。"},
+      {"x": 35.12, "y": 494.25, "width": 403, "size": 23, "en": "That’s when your brain freezes.", "ja": "ここで頭がフリーズする。", "zh-Hans": "这时脑子就卡住了。", "zh-Hant": "這時腦子就卡住了。"},
+      {"x": 464.5, "y": 494.25, "width": 403, "size": 23, "en": "Then you’re sick for a bit, you develop\nimmunity to equality, and life goes on.", "ja": "そうやってしばらく寝込むと、平等に免疫が\nできて、普通に生きていけるようになる。", "zh-Hans": "这么病上一阵，就对平等有了免疫力，\n日子也就能照过了。", "zh-Hant": "這麼病上一陣子，就對平等有了免疫力，\n日子也就能照過了。"}
+    ]
+  },
+  "1370": {
+    height: 900.0,
+    mask: "masks/1370.png",
+    original: "인권: 인간이 다른 생물종과 비교했을 때 독점적으로 갖는 세습 기득권 근데 어쩔 수 없는 게 신이 그 권리를 인간한테만 주고 걍 뒤져버림 신은 죽었다 글타고 공산주의 할 수는 없잖아 너 빨갱이야? 게다가 인간이라고 다 누리는 것도 아니고 1세계 시민이면 모를까 그 외는 그저 일반 생명에 불과함 〔그림: =〕",
+    lines: [
+      {"x": 35.12, "y": 181.75, "width": 403, "size": 23, "en": "Human rights: hereditary privileges that,\nof all living species, only humans enjoy.", "ja": "人権：あらゆる生物種のうち、人間だけが\n独占している世襲の既得権。", "zh-Hans": "人权：在所有物种中，唯独人类\n世代独享的既得特权。", "zh-Hant": "人權：在所有物種中，唯獨人類\n世代獨享的既得特權。"},
+      {"x": 464.5, "y": 181.75, "width": 403, "size": 23, "en": "Can’t be helped. God gave those rights\nto humans alone, then just dropped dead.", "ja": "しょうがない。神が人間にだけその権利を\nやって、そのままくたばったんだ。", "zh-Hans": "那也没辙。神只把这权利给了人类，\n然后就蹬腿死了。", "zh-Hant": "那也沒轍。神只把這權利給了人類，\n然後就蹬腿死了。"},
+      {"x": 649.5, "y": 405.75, "width": 86, "size": 14, "align": "middle", "en": "God is dead.", "ja": "神は死んだ", "zh-Hans": "上帝死了", "zh-Hant": "上帝已死"},
+      {"x": 35.12, "y": 486.12, "width": 403, "size": 23, "en": "Still, we can’t just go communist.\nWhat are you, a commie?", "ja": "だからって共産主義ってわけにもいかないだろ。\nお前、アカか？", "zh-Hans": "总不能就搞共产主义吧。\n你是赤色分子啊？", "zh-Hant": "總不能就搞共產主義吧。\n你是赤色分子啊？"},
+      {"x": 464.5, "y": 486.12, "width": 403, "size": 23, "en": "Besides, being human doesn’t mean you get\nthose rights. First World citizens, maybe.\nEveryone else is just another life form.", "ja": "それに人間ならみんなが享受できるわけでもない。\n第一世界の市民ならまだしも、それ以外は\nただの生き物にすぎない。", "zh-Hans": "再说，也不是人人都享有这些权利。\n第一世界的公民也就罢了，\n其余的不过是普通生物。", "zh-Hant": "再說，也不是人人都享有這些權利。\n第一世界的公民也就罷了，\n其餘的不過是普通生物。"}
+    ]
+  },
+  "1373": {
+    height: 900.0,
+    mask: "masks/1373.png",
+    original: "누군 구원 받고 천국 가 누군 지옥 가 특권과 차별이 기본 설정인데 되겠냐 당연히 이런 사회밖에 생각 못 하지 지옥의 삶? 무ㅓ 난 지옥에 안 갈 거니까...",
+    lines: [
+      {"x": 35.12, "y": 180.5, "width": 403, "size": 23, "en": "Some get saved and go to heaven.", "ja": "救われて天国に行くやつもいる。", "zh-Hans": "有的人得救，上了天堂。", "zh-Hant": "有的人得救，上了天堂。"},
+      {"x": 464.5, "y": 180.5, "width": 403, "size": 23, "en": "Some go to hell.", "ja": "地獄に行くやつもいる。", "zh-Hans": "有的人下地狱。", "zh-Hant": "有的人下地獄。"},
+      {"x": 35.12, "y": 484.88, "width": 403, "size": 23, "en": "Privilege and discrimination are the default.\nHow’s that supposed to work?", "ja": "特権と差別が初期設定で、うまくいくと思うか？", "zh-Hans": "特权和歧视都是默认设置，这能行吗？", "zh-Hant": "特權和歧視都是預設值，這能行嗎？"},
+      {"x": 464.5, "y": 484.88, "width": 403, "size": 23, "en": "Of course this is the only society we can imagine.", "ja": "そりゃ、こんな社会しか思いつかないよな。", "zh-Hans": "怪不得我们只能想出这样的社会。", "zh-Hant": "怪不得我們只能想出這樣的社會。"},
+      {"x": 583.5, "y": 539.88, "width": 122, "size": 20, "align": "middle", "en": "Life in hell?", "ja": "地獄の暮らし？", "zh-Hans": "地狱里的日子？", "zh-Hant": "地獄裡的日子？"},
+      {"x": 791.5, "y": 540.88, "width": 140, "size": 21, "align": "middle", "angle": 13, "en": "Well,\nI’m not going\nto hell anyway…", "ja": "ま、\n俺は地獄には\n行かないし…", "zh-Hans": "呃，\n反正我又不会\n下地狱……", "zh-Hant": "呃，\n反正我又不會\n下地獄……"}
+    ]
+  },
+  "1375": {
+    height: 900.0,
+    mask: "masks/1375.png",
+    original: "변신2(Die Verwandlung zwei) 어느 날 아침 눈을 떠보니 바퀴벌레로 변해버린 한 남성 그동안 계급사회에 대한 염증으로 무기력한 삶을 살아가던 남성은 이제 생존을 위한 필사의 도주를 해야만 하는데... 하지만 죽음의 위협 속에서 깨닫는, 단지 인간이라는 사실만으로 누려왔던 많은 특권들 “도망치면 비로소 보이는 것들” 악몽에서 깬 주인공은 이 사회 밑바닥의 본인조차도 계급구조의 수혜자였다는 사실을 깨닫고 감사하는 마음으로 피지배계급으로서의 삶을 힘차게 살아간다",
+    lines: [
+      {"x": 28.12, "y": 147.5, "width": 830, "size": 32, "align": "start", "weight": 700, "en": "The Metamorphosis 2 (Die Verwandlung zwei)", "ja": "変身2（Die Verwandlung zwei）", "zh-Hans": "变形记2（Die Verwandlung zwei）", "zh-Hant": "變形記2（Die Verwandlung zwei）"},
+      {"x": 35.12, "y": 189.5, "width": 399, "size": 23, "en": "One morning a man wakes up to find\nhe’s turned into a cockroach.", "ja": "ある朝、目を覚ますとゴキブリに\n変わっていた男。", "zh-Hans": "一天早上，一个男人醒来，\n发现自己变成了一只蟑螂。", "zh-Hant": "一天早上，一個男人醒來，\n發現自己變成了一隻蟑螂。"},
+      {"x": 464.5, "y": 190.5, "width": 403, "size": 23, "en": "Worn down by his disgust with class society,\nhe’s long drifted through life. Now he\nhas to run for his life…", "ja": "階級社会に嫌気がさし、無気力な日々を\n送ってきた男は今、生き延びるために\n必死で逃げなければならない…。", "zh-Hans": "他早已厌倦了阶级社会，浑浑噩噩地\n过着日子。如今为了活命，\n他不得不拼命逃跑……", "zh-Hant": "他早已厭倦了階級社會，渾渾噩噩地\n過著日子。如今為了活命，\n他不得不拚命逃跑……"},
+      {"x": 35.12, "y": 493.88, "width": 401, "size": 22, "en": "But facing death, he discovers all the\nprivileges he once enjoyed simply\nbecause he was human.", "ja": "だが死の恐怖の中で気づく。ただ人間だと\nいうだけで、いくつもの特権を\n享受していたことに。", "zh-Hans": "可就在死亡的威胁下，他才发觉，\n单凭生而为人，自己竟曾\n享有那么多特权。", "zh-Hant": "可就在死亡的威脅下，他才發覺，\n單憑生而為人，自己竟曾\n享有那麼多特權。"},
+      {"x": 236.12, "y": 745.88, "width": 402, "size": 24, "align": "middle", "weight": 700, "en": "“The things you only see when you run away”", "ja": "「逃げて初めて見えてくるもの」", "zh-Hans": "“逃跑之后才看得见的事物”", "zh-Hant": "「逃跑之後才看得見的事物」"},
+      {"x": 464.5, "y": 490.88, "width": 401, "size": 21, "en": "Our hero wakes from his nightmare and\nrealizes that even he, at the very bottom\nof society, has benefited from its class\nstructure. With gratitude in his heart, he\nembraces life as one of the ruled.", "ja": "悪夢から覚めた主人公は、社会の底辺にいる\n自分でさえ階級構造の恩恵を受けていたと\n悟る。そして感謝の心を胸に、\n被支配階級の一員として\n力強く生きていく。", "zh-Hans": "主角从噩梦中醒来，明白了即便身处\n社会最底层，自己也是阶级结构的\n受益者。于是他心怀感恩，\n精神抖擞地过起了\n被统治阶级的生活。", "zh-Hant": "主角從惡夢中醒來，明白了即便身處\n社會最底層，自己也是階級結構的\n受益者。於是他心懷感恩，\n精神抖擻地過起了\n被統治階級的生活。"}
+    ]
+  },
+  "1376": {
+    height: 900.0,
+    mask: "masks/1376.png",
+    original: "생명이 소중한 이유 생명을 위해 다른 생명을 죽임 (그만큼 소중하다는 뜻;;) 이거 어떤 사람은 그만큼 생명이 존나 하나도 안 소중하다는 뜻으로 해석해버리는데 그건 님이 개씨발 싸이코패스 리틀히틀러라서 그럼 원래 달리는 자동차의 바퀴는 반대로 굴러가는 것처럼 보이는 법 같은 원리로 인생은 아름답습니다",
+    lines: [
+      {"x": 35.12, "y": 186.75, "width": 403, "size": 23, "en": "Why life is precious", "ja": "命が大切な理由", "zh-Hans": "生命为什么宝贵", "zh-Hant": "生命為什麼寶貴"},
+      {"x": 464.5, "y": 184.75, "width": 402, "size": 23, "en": "To sustain life, we take other lives.", "ja": "命のために、ほかの命を奪う。", "zh-Hans": "为了生命，杀死别的生命。", "zh-Hant": "為了生命，殺死別的生命。"},
+      {"x": 464.5, "y": 217.75, "width": 394, "size": 22, "en": "(That’s how precious it is;;)", "ja": "(それだけ大切ってことだよ；；)", "zh-Hans": "（这说明生命就是这么宝贵；；）", "zh-Hant": "（這說明生命就是這麼寶貴；；）"},
+      {"x": 35.12, "y": 489.12, "width": 401, "size": 22, "en": "Some people take that to mean life isn’t worth\na fucking thing. That’s because you’re a\nfucking psychopath, you little Hitler. The\nwheels on a moving car always look like\nthey’re spinning backwards.", "ja": "これを「それだけ命なんてクソほどの価値もない」\nって意味に取る人がいるけど、それはあんたが\nクソやべえサイコパスのちびヒトラーだからだよ。\n走ってる車のタイヤって、もともと\n逆に回ってるように見えるもんだろ。", "zh-Hans": "有人偏把这理解成生命他妈的根本一文不值。\n那是因为你他妈就是个小希特勒，\n一个心理变态。开动的车子，\n轮子本来就看着像是在倒转。", "zh-Hant": "有人偏把這理解成生命他媽的根本一文不值。\n那是因為你他媽就是個小希特勒，\n一個心理變態。行進中的車子，\n輪子本來就看著像是在倒轉。"},
+      {"x": 464.5, "y": 491.12, "width": 403, "size": 23, "en": "By the same principle, life is beautiful.", "ja": "同じ原理で、人生は美しいのです。", "zh-Hans": "根据同样的原理，人生是美好的。", "zh-Hant": "根據同樣的原理，人生是美好的。"}
+    ]
+  },
+  "1381": {
+    height: 900.0,
+    mask: "masks/1381.png",
+    original: "가성비 기분 대충 규칙적으로 움직이는 걸로도 기분이 나아짐 세계평화? 인류공영? 필요 없어 ㅋ 정상인들은 여전히 세상에 가득한 약자들의 신음소리에 귀가 먹먹한데... 근데 그렇게 허접한 걸 기분이라고 할 수 있을까? 그런 거 나아져서 뭐하게ㅋㅋ",
+    lines: [
+      {"x": 34.12, "y": 176.88, "width": 145, "size": 20, "en": "Mood on a budget", "ja": "コスパのいい気分", "zh-Hans": "好心情，真划算", "zh-Hant": "好心情，真划算"},
+      {"x": 464.5, "y": 179.88, "width": 403, "size": 23, "en": "Just moving around somewhat regularly\ncan lift your mood.", "ja": "そこそこ定期的に体を動かすだけでも\n気分はよくなる。", "zh-Hans": "只要稍微有规律地动一动，\n心情就会变好。", "zh-Hant": "只要稍微有規律地動一動，\n心情就會變好。"},
+      {"x": 561.5, "y": 304.88, "width": 102, "size": 16, "align": "middle", "angle": 16, "en": "World peace?", "ja": "世界平和？", "zh-Hans": "世界和平？", "zh-Hant": "世界和平？"},
+      {"x": 731.5, "y": 283.88, "width": 99, "size": 16, "align": "middle", "angle": -19, "en": "Prosperity for all?", "ja": "人類の繁栄？", "zh-Hans": "人类共荣？", "zh-Hant": "人類共榮？"},
+      {"x": 861.5, "y": 408.88, "width": 138, "size": 17, "align": "end", "en": "Who needs ’em lol", "ja": "いらないわｗ", "zh-Hans": "用不着，哈", "zh-Hant": "用不著，哈"},
+      {"x": 35.12, "y": 483.62, "width": 403, "size": 23, "en": "Meanwhile, normal people’s ears are still ringing\nwith the cries of the powerless all over the world…", "ja": "まともな人たちは今も、世に満ちた弱者のうめき声で\n耳がじんじんしてるっていうのに…。", "zh-Hans": "可正常人的耳朵，到现在还被满世界\n弱者的呻吟声震得嗡嗡响……", "zh-Hant": "可正常人的耳朵，到現在還被滿世界\n弱者的呻吟聲震得嗡嗡響……"},
+      {"x": 464.5, "y": 483.62, "width": 403, "size": 23, "en": "Can you even call something that flimsy\na mood?", "ja": "そんなちゃちなものを気分って\n呼んでいいのかな？", "zh-Hans": "那么不值一提的东西，\n也能叫心情吗？", "zh-Hant": "那麼不值一提的東西，\n也能叫心情嗎？"},
+      {"x": 865.5, "y": 732.62, "width": 331, "size": 19, "align": "end", "en": "What good is lifting a mood like that? lol", "ja": "そんなのよくなってどうすんのｗｗ", "zh-Hans": "这种心情变好了又有啥用，哈哈", "zh-Hant": "這種心情變好了又有啥用，哈哈"}
+    ]
+  },
+  "1386": {
+    height: 900.0,
+    mask: "masks/1386.png",
+    original: "중산층이 가난 콘텐츠를 파는 이유 가난한 사람은 가난 콘텐츠 소비자가 뭘 보고 싶어하는지 모르고 오히려 수치심을 느낌 그냥 자원만 가지고 있고 가공 기술은 없는 근데 또 소비자가 보고 싶은 거는 캐리커처라 진짜 가난이 뭔지 알 필요도 없음 직접 재배한 가난 콘텐츠 사세요 으 저거봐 징그러",
+    lines: [
+      {"x": 35.12, "y": 189.25, "width": 403, "size": 23, "en": "Why the middle class sells content about poverty", "ja": "中流階級が貧困コンテンツを売る理由", "zh-Hans": "中产阶级为什么贩卖贫穷题材", "zh-Hant": "中產階級為什麼販賣貧窮題材"},
+      {"x": 464.5, "y": 189.25, "width": 403, "size": 23, "en": "Poor people don’t know what consumers of\npoverty content want to see. If anything,\nthey feel ashamed.", "ja": "貧しい人には、貧困コンテンツの消費者が\n何を見たがっているかわからない。\nむしろ恥ずかしくなってしまう。", "zh-Hans": "穷人不知道消费贫穷题材的人想看什么，\n反倒觉得羞耻。", "zh-Hant": "窮人不知道消費貧窮題材的人想看什麼，\n反倒覺得羞恥。"},
+      {"x": 35.12, "y": 493.62, "width": 403, "size": 23, "en": "All raw material, no way to process it.", "ja": "原料はあっても、加工する技術がない。", "zh-Hans": "手里只有原材料，却没有加工技术。", "zh-Hant": "手裡只有原材料，卻沒有加工技術。"},
+      {"x": 464.5, "y": 493.62, "width": 403, "size": 23, "en": "Besides, what the audience wants is a caricature.\nYou don’t even need to know what real poverty is.", "ja": "そもそも消費者が見たいのはカリカチュアだから、\n本物の貧困なんて知る必要もない。", "zh-Hans": "再说，观众想看的是夸张的漫画形象，\n根本不需要知道真正的贫穷是什么。", "zh-Hant": "再說，觀眾想看的是誇張的漫畫形象，\n根本不需要知道真正的貧窮是什麼。"},
+      {"x": 544.5, "y": 618.62, "width": 188, "size": 18, "en": "Get your homegrown\npoverty content here!", "ja": "自家栽培の\n貧困コンテンツだよー", "zh-Hans": "快来买啊，自家种的\n贫穷题材！", "zh-Hant": "快來買啊，自家種的\n貧窮題材！"},
+      {"x": 765.5, "y": 691.62, "width": 98, "size": 19, "en": "Ugh, look.\nGross.", "ja": "うわ、見て。\nキモッ。", "zh-Hans": "呃，你看。\n真恶心。", "zh-Hant": "呃，你看。\n真噁心。"}
+    ]
+  },
+  "1387": {
+    height: 900.0,
+    mask: "masks/1387.png",
+    original: "3년째 새해를 직장에서 맞이하면서 〔달력: 1 JANUARY〕 난 직원이라서 어쩔 수 없이 나온다지만은 안 나온다고 아무도 눈치 주지 않는데도 추운 날 추운 곳에서 혼자 조용히 마지막 날을 보내는 이 많은 일용직 알바들에게 새해는 길거리에 떠도는 소문처럼 실체가 없는",
+    lines: [
+      {"x": 35.12, "y": 187.38, "width": 403, "size": 23, "en": "My third New Year in a row at work.", "ja": "3年続けて職場で新年を迎えて思う。", "zh-Hans": "连续第三年在单位跨年。", "zh-Hant": "連續第三年在公司跨年。"},
+      {"x": 292.12, "y": 366.38, "width": 135, "size": 22, "align": "middle", "angle": -25, "en": "JANUARY", "ja": "1月", "zh-Hans": "一月", "zh-Hant": "一月"},
+      {"x": 464.5, "y": 187.38, "width": 403, "size": 23, "en": "I’m on staff, so I have to come in, but…", "ja": "俺は社員だから仕方なく出てくるけど、", "zh-Hans": "我是正式员工，不来不行，可是……", "zh-Hant": "我是正式員工，不來不行，可是……"},
+      {"x": 35.12, "y": 491.12, "width": 403, "size": 23, "en": "For all these day laborers spending the last day\nof the year quietly, alone, in a cold place on a\ncold day, even though nobody would give them\na hard time for staying home, the New Year is…", "ja": "来なくても誰にも白い目で見られないのに、\n寒い日に寒い場所で、ひとり静かに年の瀬を\n過ごす、この大勢の日雇いバイトたちにとって\n新年は、", "zh-Hans": "这么多日结工，明明不来上班也没人给脸色看，\n却在大冷天里，各自一个人守在这冰冷的地方，\n静静地度过一年的最后一天。对他们来说，\n新年……", "zh-Hant": "這麼多日薪工，明明不來上班也沒人給臉色看，\n卻在大冷天裡，各自一個人守在這冰冷的地方，\n靜靜地度過一年的最後一天。對他們來說，\n新年……"},
+      {"x": 463.5, "y": 489.12, "width": 404, "size": 22, "en": "…as insubstantial as a rumor on the street…", "ja": "街に流れる噂のように、実体のない――", "zh-Hans": "就像街头流传的传闻一样，没有实质的……", "zh-Hant": "就像街頭流傳的傳聞一樣，沒有實體的……"}
+    ]
+  },
+  "1458": {
+    height: 900.0,
+    mask: "masks/1458.png",
+    original: "틀을 깨는 예술가 이제 좀 지겹지 않아? 이제는 좀 범위 내 예술가. 국제 표준 예술가 이런 거 좀 보고 싶다 〔로고: ISO 9001:2015〕 순종적인 예술가. 예술인 인증 받고 창작 지원금 받아서 작품 활동하는 예술가 보고 싶다 그리고 기존 예술에 대한 반발이라는 의미에서, 사회 제도를 재료로 만들어진다는 의미에서, 그런 예술사조를 체제예술이라고 부르고 싶다 Systemic Art",
+    lines: [
+      {"x": 35.12, "y": 174.88, "width": 403, "size": 23, "en": "Tired of artists who break the mold yet?", "ja": "型を破る芸術家、もうそろそろ飽きない？", "zh-Hans": "打破框框的艺术家，你还没看腻吗？", "zh-Hant": "打破框框的藝術家，你還沒看膩嗎？"},
+      {"x": 464.5, "y": 174.88, "width": 403, "size": 23, "en": "I’d like to see some artists who stay within bounds.\nInternational-standard artists. That kind of thing.", "ja": "そろそろ枠内におさまる芸術家とか。\n国際規格の芸術家とか、そういうのが見たい。", "zh-Hans": "现在想看些待在框框里的艺术家。\n国际标准艺术家。就是这种。", "zh-Hant": "現在想看些待在框框裡的藝術家。\n國際標準藝術家。就是這種。"},
+      {"x": 35.12, "y": 473.62, "width": 403, "size": 21, "en": "Obedient artists. The kind who get certified as artists,\nget an arts grant, and make their art. That’s\nwhat I want to see.", "ja": "従順な芸術家。芸術家認定を受けて、\n創作助成金で作品をつくる。そんな芸術家が\n見てみたい。", "zh-Hans": "顺从的艺术家。我想看那种拿了艺术家认证、\n领了创作补助，然后去搞创作的\n艺术家。", "zh-Hant": "順從的藝術家。我想看那種拿了藝術家認證、\n領了創作補助，然後去搞創作的\n藝術家。"},
+      {"x": 464.5, "y": 475.62, "width": 403, "size": 21, "en": "And since it’s a reaction against established art,\nand its raw material is society’s institutions,\nI’d like to call that movement\n“Systemic Art.”", "ja": "そして既存の芸術への反発という意味で、\nまた社会制度を素材として作られるという意味で、\nそうした芸術運動を「体制芸術」と\n呼びたい。", "zh-Hans": "既是对既有艺术的反抗，\n又是以社会制度为素材创作的，\n所以我想把这样的艺术思潮称为\n“体制艺术”。", "zh-Hant": "既是對既有藝術的反抗，\n又是以社會制度為素材創作的，\n所以我想把這樣的藝術思潮稱為\n「體制藝術」。"}
+    ]
   }
 });
