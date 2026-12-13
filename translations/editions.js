@@ -3988,5 +3988,243 @@ Object.assign(comicPages, {
       {"x": 35.14, "y": 487.2, "width": 400, "size": 21, "en": "Put some distance between you and your thoughts.", "ja": "思考と距離を取る。", "zh-Hans": "和念头拉开距离。", "zh-Hant": "和念頭拉開距離。"},
       {"x": 464.82, "y": 488.2, "width": 400, "size": 23, "en": "Give your feelings a name.", "ja": "感情に名前をつける。", "zh-Hans": "给情绪起个名字。", "zh-Hant": "給情緒取個名字。"}
     ]
+  },
+  "0031": {
+    height: 900.0,
+    mask: "masks/0031.png",
+    original: "이렇게 못난 나를 도대체 왜 사랑하라고 하는 거지... 안 그럼 주변에 존나 애정 갈구하면서 좆같이 폐 끼치고 다니니까 잠깐... 남들에게 폐를 끼치면서도 스스로를 사랑하지 않는다는 것은 자기 밖에 모른다는 거고 그건 스스로를 사랑한다는 것이 아닌가.. 그럼 스스로를 ㅅ 안 돼!",
+    lines: [
+      {"x": 27.0, "y": 170.17, "width": 403, "size": 23, "en": "Why am I supposed to love myself\nwhen I’m such a loser…?", "ja": "こんなにダメな自分を、なんで\n愛せなんて言うんだろう…", "zh-Hans": "我这么没出息，凭什么还要我\n爱自己啊……", "zh-Hant": "我這麼沒出息，憑什麼還要我\n愛自己啊……"},
+      {"x": 466.17, "y": 170.17, "width": 403, "size": 23, "en": "Otherwise you go around begging for\nfucking affection and driving people nuts.", "ja": "じゃなきゃ愛情くれくれって、周りに\nクソ迷惑かけまくるからだよ。", "zh-Hans": "不然你他妈成天到处讨爱，\n烦都烦死人了。", "zh-Hant": "不然你他媽成天到處討愛，\n煩都煩死人了。"},
+      {"x": 27.0, "y": 481.0, "width": 405, "size": 22, "en": "Wait… If I don’t love myself even when\nit’s a pain for everyone else, all I care\nabout is me. Isn’t that loving myself…?", "ja": "待てよ… 人に迷惑かけてまで自分を\n愛さないって、自分のことしか考えて\nないってことだ。ってことはもう\n自分を愛してるんじゃ…？", "zh-Hans": "等等……宁肯给别人添麻烦也不爱自己，\n说明我光顾着自己。\n那不就已经是在爱自己了吗……", "zh-Hant": "等等……寧可給別人添麻煩也不愛自己，\n就表示我只顧著自己。\n那不就已經是在愛自己了嗎……"},
+      {"x": 466.17, "y": 481.0, "width": 237, "size": 23, "en": "Then I should l—", "ja": "じゃあ自分を、あ…", "zh-Hans": "那我就该对自己——", "zh-Hant": "那我就該對自己——"},
+      {"x": 710.17, "y": 481.0, "width": 104, "size": 23, "en": "Don’t!", "ja": "ダメ！", "zh-Hans": "不行！", "zh-Hant": "不行！"}
+    ]
+  },
+  "0081": {
+    height: 900.0,
+    mask: "masks/0081.png",
+    original: "나이를 먹으니까 알겠더라 세상에 날 사랑해줄 의무가 있는 사람은 아무도 없다는 것을... 아무 노력도 하지 않고 징징대기만 하던 지난 날의 나를 반성해ㅎ 맞아 너 같은 애들까지도 다 거저 받았으면 난 그냥 땅에 버렸을 듯ㅋㅋ 뭐 가난을 대물림 받았으면 열심히 벌 수밖에~",
+    lines: [
+      {"x": 27.0, "y": 166.62, "width": 403, "size": 23, "en": "Getting older, I’ve realized that nobody\nin the world owes me their love…", "ja": "歳を取ってわかったよ。世の中に\n私を愛する義務のある人なんて\n一人もいないんだって…", "zh-Hans": "年纪大了才明白，这世上\n没有谁有义务爱我……", "zh-Hant": "年紀大了才明白，這世上\n沒有誰有義務愛我……"},
+      {"x": 465.75, "y": 166.62, "width": 403, "size": 23, "en": "All I did was whine without even trying.\nNot proud of the old me, heh.", "ja": "何の努力もせずに泣き言ばっかり\n言ってた昔の自分、反省してるよ、へへ。", "zh-Hans": "以前我什么努力都不做，只会哭唧唧。\n我反省了，嘿。", "zh-Hant": "以前我什麼努力都不做，只會哭哭啼啼。\n我反省了，嘿。"},
+      {"x": 27.0, "y": 477.25, "width": 403, "size": 23, "en": "Yeah. If even people like you got it for free,\nI’d just toss mine on the ground lol.", "ja": "だよね。あんたみたいなのまでタダで\nもらえるなら、私ならそのへんに捨てるわ笑", "zh-Hans": "就是。要是连你这种人都能白拿，\n换我早扔地上了哈哈。", "zh-Hant": "就是啊。要是連你這種人都能白拿，\n換我早扔地上了哈哈。"},
+      {"x": 465.75, "y": 477.25, "width": 403, "size": 23, "en": "Well, if all you inherited was poverty,\nyou’ve just gotta work for your money, huh?", "ja": "ま、親から貧乏を受け継いだんなら、\nせっせと稼ぐしかないよね〜", "zh-Hans": "哎，既然继承的是贫穷，\n那就只能卖力挣钱喽～", "zh-Hant": "唉，既然繼承的是貧窮，\n那就只能拚命賺錢囉～"}
+    ]
+  },
+  "1126": {
+    height: 900.0,
+    mask: "masks/1126.png",
+    original: "야 그래도 나보단 낫네 난 니가 부럽다야 난 니가 더 부러운뎅? 아니거든 니가 더 부럽거든? 씨발아 니가 더 부럽다고! 뭐 씨발 좆까지만 니가 더 부러워!!!!",
+    lines: [
+      {"x": 27.0, "y": 176.0, "width": 403, "size": 23, "en": "Hey, you’re still better off than me.\nI envy you.", "ja": "でもさ、お前のほうがまだマシだよ。\nうらやましいなあ。", "zh-Hans": "哎，你怎么也比我强。我羡慕你啊。", "zh-Hant": "欸，你怎麼也比我強。我羨慕你啊。"},
+      {"x": 465.33, "y": 176.0, "width": 403, "size": 23, "en": "I envy you more, though?", "ja": "えー、むしろお前のほうがうらやましいけど？", "zh-Hans": "可我更羡慕你诶？", "zh-Hant": "可是我更羨慕你耶？"},
+      {"x": 438.0, "y": 486.83, "width": 366, "size": 23, "align": "end", "en": "Nuh-uh! I envy YOU more!", "ja": "ちがうし！ こっちのほうがうらやましいし！", "zh-Hans": "才不是！我才更羡慕你！", "zh-Hant": "才不是！我才更羨慕你！"},
+      {"x": 465.33, "y": 485.83, "width": 167, "size": 21, "en": "I envy YOU more,\nasshole!", "ja": "私のほうがだよ、\nクソが！", "zh-Hans": "我他妈才\n更羡慕你！", "zh-Hant": "我他媽才\n更羨慕你！"},
+      {"x": 877.33, "y": 485.83, "width": 204, "size": 21, "align": "end", "en": "Oh, fuck off! I envy\nYOU more!!!!", "ja": "はあ？ ふざけんな、\n私のほうがだよ!!!!", "zh-Hans": "放你妈的屁！我才\n更羡慕你！！！！", "zh-Hant": "放你媽的屁！我才\n更羨慕你！！！！"}
+    ]
+  },
+  "1130": {
+    height: 900.0,
+    mask: "masks/1130.png",
+    original: "주변 사람들이 자꾸 저한테 넌 스스로에게 좀 더 관대할 필요가 있는 거 같다고 하는데 넌 그 정도는 아니라는 말인가요? 와 너 진짜 너무 삐뚤었다... 너무 삐뚤어서 360도를 돌아버렸잖아 어이어이 숨 쉴 틈 좀 달라고? ㅋㅋ",
+    lines: [
+      {"x": 27.0, "y": 180.17, "width": 403, "size": 23, "en": "People keep telling me I should\ngo a little easier on myself.", "ja": "周りの人に、自分にもう少し優しく\nしたほうがいいよってよく言われるんですけど、", "zh-Hans": "身边的人老跟我说，\n我应该对自己宽容一点。", "zh-Hant": "身邊的人老跟我說，\n我應該對自己寬容一點。"},
+      {"x": 465.33, "y": 180.17, "width": 403, "size": 23, "en": "Do they mean I’m not THAT great?", "ja": "私なんてその程度でもないってことですか？", "zh-Hans": "意思是我根本没那么了不起吗？", "zh-Hant": "意思是我根本沒那麼了不起嗎？"},
+      {"x": 27.0, "y": 491.0, "width": 403, "size": 23, "en": "Wow, you’re really twisted… So twisted\nyou’ve come a full 360 degrees.", "ja": "うわ、ほんとひねくれてるね…\nひねくれすぎて360度回っちゃったよ。", "zh-Hans": "哇，你想得也太歪了……\n歪得都转了整整360度了。", "zh-Hant": "哇，你想得也太歪了……\n歪得都轉了整整360度了。"},
+      {"x": 875.33, "y": 491.0, "width": 395, "size": 23, "align": "end", "en": "Hey, hey, let me breathe, will you? Haha.", "ja": "おいおい、ちょっとは息つかせてよ（笑）", "zh-Hans": "喂喂，给我喘口气行不行？哈哈。", "zh-Hant": "喂喂，讓我喘口氣行不行？哈哈。"}
+    ]
+  },
+  "1148": {
+    height: 900.0,
+    mask: "masks/1148.png",
+    original: "철학이 권력 체계의 중심부에서 이데올로기의 역할을 수행하던 시절에 개인의 자유를 옹호하여 배척당한 스피노자조차도 이렇게 말했다 부분은 전체를 통해서 보고 부분을 통해서 전체를 봐야 한다",
+    lines: [
+      {"x": 27.0, "y": 189.33, "width": 403, "size": 23, "en": "Back when philosophy served as the\nideology at the very heart of power,", "ja": "哲学が権力体制の中枢で\nイデオロギーを担っていた時代、", "zh-Hans": "当哲学在权力体系的核心\n充当意识形态时，", "zh-Hant": "當哲學在權力體系的核心\n充當意識形態時，"},
+      {"x": 465.33, "y": 189.33, "width": 403, "size": 23, "en": "even Spinoza, cast out for defending\nindividual freedom, had this to say.", "ja": "個人の自由を擁護して排斥された\nあのスピノザでさえ、こう言った。", "zh-Hans": "就连因捍卫个人自由而遭排斥的\n斯宾诺莎也这样说过。", "zh-Hant": "就連因捍衛個人自由而遭排斥的\n史賓諾莎也這麼說過。"},
+      {"x": 27.0, "y": 501.17, "width": 331, "size": 22, "en": "See the parts", "ja": "部分を見るには", "zh-Hans": "要看部分，", "zh-Hant": "要看部分，"},
+      {"x": 27.0, "y": 523.17, "width": 270, "size": 22, "align": "start", "weight": 700, "en": "through the whole.", "ja": "全体を通して。", "zh-Hans": "就得透过整体。", "zh-Hant": "就得透過整體。"},
+      {"x": 465.33, "y": 501.17, "width": 365, "size": 22, "en": "And through the parts,", "ja": "そして部分を通して、", "zh-Hans": "再透过部分，", "zh-Hant": "再透過部分，"},
+      {"x": 465.33, "y": 523.17, "width": 285, "size": 22, "align": "start", "weight": 700, "en": "see the whole.", "ja": "全体を見よ。", "zh-Hans": "去看整体。", "zh-Hant": "去看整體。"}
+    ]
+  },
+  "1152": {
+    height: 900.0,
+    mask: "masks/1152.png",
+    original: "그런데 천재는 밑에 깔려있는 범재의 작업물들과의 대비를 통해서만 천재일 수 있기 때문에 범재에 예속되어 있다 반면 범재는 그냥 좆밥이다 나는 내 발로 직접 땅을 디디고 서있기 때문에 나 자신의 독자성을 경험하 변증법적 반전은 일어나지 않는다",
+    lines: [
+      {"x": 27.0, "y": 176.0, "width": 403, "size": 23, "en": "A genius is only a genius by contrast\nwith the work of the mediocrities below,\nand is thus dependent on them.", "ja": "天才は、その下にいる凡才たちの作品と\n対比されて初めて天才たりうる。\nゆえに天才は凡才に従属している。", "zh-Hans": "然而，天才只有与底下那些庸才的作品\n相对照，才成其为天才。\n因此天才从属于庸才。", "zh-Hant": "然而，天才只有與底下那些庸才的作品\n相對照，才成其為天才。\n因此天才從屬於庸才。"},
+      {"x": 465.33, "y": 176.0, "width": 403, "size": 23, "en": "And the mediocrity?", "ja": "一方、凡才は", "zh-Hans": "而庸才呢，", "zh-Hant": "而庸才呢，"},
+      {"x": 26.0, "y": 486.83, "width": 145, "size": 19, "en": "Just a fucking\nnobody.", "ja": "ただのクソザコだ。", "zh-Hans": "就是个菜逼。", "zh-Hant": "就是個廢咖。"},
+      {"x": 183.0, "y": 492.83, "width": 253, "size": 19, "en": "My own feet stand on the\nground, so I experience\nmy own independen—", "ja": "この足で直接地面に立つ\nからこそ、私自身の\n独自性を経験し…", "zh-Hans": "我用自己的双脚站在地上，\n因此我体验到自身的\n独立性——", "zh-Hant": "我用自己的雙腳站在地上，\n因此我體驗到自身的\n獨立性——"},
+      {"x": 465.33, "y": 486.83, "width": 402, "size": 23, "en": "There is no dialectical reversal.", "ja": "弁証法的な逆転は起こらない。", "zh-Hans": "辩证法的逆转并未发生。", "zh-Hant": "辯證法的逆轉並未發生。"}
+    ]
+  },
+  "1153": {
+    height: 900.0,
+    mask: "masks/1153.png",
+    original: "인간이 아직 신비(神祕)라는 걸 믿고 있었던 시절에 사방에 흩뿌려진 감정의 파편들을 별자리처럼 상상의 선으로 연결해서 그걸 이야기라고 부르고 그 환상으로 자아를 지탱했다고 하더라고 나중엔 사회가 발전해서 소설가들을 다 죽였대",
+    lines: [
+      {"x": 27.0, "y": 191.83, "width": 403, "size": 23, "en": "Back when people still believed\nin mysteries,", "ja": "人間がまだ神秘というものを\n信じていた頃、", "zh-Hans": "在人类还相信世间有神秘可言的年代，", "zh-Hant": "在人類還相信世間有神祕可言的年代，"},
+      {"x": 465.33, "y": 191.83, "width": 403, "size": 23, "en": "they’d join scattered bits of feeling\nwith imaginary lines, like constellations,\nand call them stories.", "ja": "散らばった感情のかけらを星座のように\n想像の線でつないで、\nそれを物語と呼んで、", "zh-Hans": "人们用想象的线，把四下散落的情感碎片\n像星座一样连起来，管它叫故事，", "zh-Hant": "人們用想像的線，把四下散落的情感碎片\n像星座一樣連起來，管它叫故事，"},
+      {"x": 27.0, "y": 502.67, "width": 403, "size": 23, "en": "They say this fiction kept the self\nintact.", "ja": "その幻想で自我を支えていたんだって。", "zh-Hans": "听说，他们就靠这种幻想撑起自我。", "zh-Hant": "聽說，他們就靠這種幻想撐起自我。"},
+      {"x": 465.33, "y": 502.67, "width": 403, "size": 23, "en": "Then society progressed. The novelists?\nAll killed, I hear.", "ja": "その後、社会が発展して、\n小説家はみんな殺したんだって。", "zh-Hans": "据说后来社会进步了，\n就把小说家全杀了。", "zh-Hant": "據說後來社會進步了，\n就把小說家全殺了。"}
+    ]
+  },
+  "1211": {
+    height: 900.0,
+    mask: "masks/1211.png",
+    original: "긴 세월 수많은 희생을 통해 얻어진 인간의 자생력을 얘기하며 의미 없는 죽음은 없다는 말을 할 때 그건 그저 그들은 죽었고 우리는 죽지 않았기 때문이라는 것을 생각하면 사실 죽음이란 얼마나 의미가 없는지",
+    lines: [
+      {"x": 26.0, "y": 176.33, "width": 401, "size": 20, "en": "When we speak of humanity’s resilience,\nwon through ages of sacrifice,", "ja": "長い歳月と数々の犠牲を経て得た\n人間の自ら立ち直る力を語り、", "zh-Hans": "当我们谈起人类历经漫长岁月、\n付出无数牺牲才获得的自生之力，", "zh-Hant": "當我們談起人類歷經漫長歲月、\n付出無數犧牲才獲得的自生之力，"},
+      {"x": 465.33, "y": 179.33, "width": 403, "size": 23, "en": "and say that no death is meaningless,", "ja": "無意味な死はないと言うとき、", "zh-Hans": "说没有哪一场死亡毫无意义，", "zh-Hant": "說沒有哪一場死亡毫無意義，"},
+      {"x": 26.0, "y": 489.17, "width": 404, "size": 22, "en": "when I think we only say it because\nthey died and we didn’t,", "ja": "そう言うのはただ、彼らは死んで\n私たちは死ななかったからだと思うと、", "zh-Hans": "可一想到我们之所以这么说，\n只因为他们死了，而我们没死，", "zh-Hant": "可一想到我們之所以這麼說，\n只因為他們死了，而我們沒死，"},
+      {"x": 465.33, "y": 490.17, "width": 403, "size": 23, "en": "how little meaning death really has.", "ja": "死とは実のところ、なんと意味のないものか。", "zh-Hans": "死亡其实是多么没有意义啊。", "zh-Hant": "死亡其實是多麼沒有意義啊。"}
+    ]
+  },
+  "1212": {
+    height: 900.0,
+    mask: "masks/1212.png",
+    original: "재능은 새가 나는 것이 재능이고 꾸준함은 인간이 비행기를 만든 것 필사처럼 남의 재능을 열심히 베끼는 재능의 낙수효과",
+    lines: [
+      {"x": 27.0, "y": 186.83, "width": 403, "size": 23, "en": "Talent is a bird taking flight.", "ja": "才能とは、鳥が空を飛ぶこと。", "zh-Hans": "天赋，就是鸟儿会飞。", "zh-Hant": "天賦，就是鳥兒會飛。"},
+      {"x": 465.33, "y": 186.83, "width": 403, "size": 23, "en": "Persistence is humans building a plane.", "ja": "根気とは、人間が飛行機を作ること。", "zh-Hans": "坚持，就是人类造出了飞机。", "zh-Hant": "堅持，就是人類造出了飛機。"},
+      {"x": 27.0, "y": 497.67, "width": 403, "size": 23, "en": "Diligently copying someone else’s talent,\nas if transcribing it by hand.", "ja": "書き写すように、せっせと他人の才能をなぞる。", "zh-Hans": "一笔一画，勤勤恳恳地临摹别人的天赋。", "zh-Hant": "一筆一畫，勤勤懇懇地臨摹別人的天賦。"},
+      {"x": 465.33, "y": 497.67, "width": 403, "size": 23, "en": "Trickle-down talent.", "ja": "才能のトリクルダウン。", "zh-Hans": "天赋的涓滴效应。", "zh-Hant": "天賦的涓滴效應。"}
+    ]
+  },
+  "1221": {
+    height: 900.0,
+    mask: "masks/1221.png",
+    original: "내가 어릴 때 만난 바퀴벌레들은 다들 커다랗고 당당하고 가끔 날개를 펴고 날아다니는 그런 자유로움이 있었는데 지금은 그냥 너무 조그맣고 초라하구나",
+    lines: [
+      {"x": 27.0, "y": 177.67, "width": 403, "size": 23, "en": "The cockroaches I met as a kid", "ja": "子供の頃に出会ったゴキブリたちは、", "zh-Hans": "小时候我遇到的那些蟑螂，", "zh-Hant": "小時候我遇到的那些蟑螂，"},
+      {"x": 465.33, "y": 177.67, "width": 403, "size": 23, "en": "were all big and bold.", "ja": "みんなでかくて堂々としていて、", "zh-Hans": "个个都那么大，神气得很。", "zh-Hant": "個個都那麼大，神氣得很。"},
+      {"x": 27.0, "y": 488.5, "width": 403, "size": 23, "en": "Sometimes they’d spread their wings\nand just fly. They had that kind of freedom.", "ja": "時には羽を広げて飛び回る、\nそんな自由さがあったのに。", "zh-Hans": "有时它们张开翅膀就飞起来了，\n有那么一股自由劲儿。", "zh-Hant": "有時牠們張開翅膀就飛起來了，\n有那麼一股自由勁兒。"},
+      {"x": 465.33, "y": 488.5, "width": 403, "size": 23, "en": "Now they just look so small and sad.", "ja": "今はただ、ずいぶん小さくてみすぼらしいな。", "zh-Hans": "现在看来，只觉得它们好小，好寒酸啊。", "zh-Hant": "現在看來，只覺得牠們好小，好寒酸啊。"}
+    ]
+  },
+  "1226": {
+    height: 900.0,
+    mask: "masks/1226.png",
+    original: "보편윤리란 궁지에 몰린 불쌍한 사람들을 굳이 이해하고 싶지 않을 때 를 위해 발명된 편리한 관념적 도구이다 나에게 죄가 있든 없든 돌은 던져지는 것처럼",
+    lines: [
+      {"x": 27.0, "y": 184.33, "width": 403, "size": 23, "en": "Universal morality", "ja": "普遍倫理とは、", "zh-Hans": "所谓普遍伦理，", "zh-Hant": "所謂普遍倫理，"},
+      {"x": 465.33, "y": 184.33, "width": 403, "size": 23, "en": "is for those times when you’d rather\nnot understand some poor cornered soul.", "ja": "追い詰められた気の毒な人を\nわざわざ理解したくないとき、", "zh-Hans": "在你懒得去理解那些\n被逼入绝境的可怜人时，", "zh-Hant": "在你懶得去理解那些\n被逼入絕境的可憐人時，"},
+      {"x": 27.0, "y": 495.17, "width": 403, "size": 23, "en": "A handy conceptual tool,\ninvented for the occasion.", "ja": "そのために発明された、\n便利な概念上の道具だ。", "zh-Hans": "就有这样一种方便的概念工具，\n专为这种场合而发明。", "zh-Hant": "就有這樣一種方便的概念工具，\n專為這種場合而發明。"},
+      {"x": 465.33, "y": 495.17, "width": 403, "size": 23, "en": "Guilty or not, I still get stones\nthrown at me.", "ja": "私に罪があろうとなかろうと、\n石は飛んでくるように。", "zh-Hans": "就像我有罪也好，无罪也罢，\n石头照样会砸过来。", "zh-Hant": "就像我有罪也好，無罪也罷，\n石頭照樣會砸過來。"}
+    ]
+  },
+  "1244": {
+    height: 900.0,
+    mask: "masks/1244.png",
+    original: "말이 가진 힘에 대해 생각해보면 우리는 서로 연결되어있다기보단 단지 함께 짓눌려있을 뿐 아닌가",
+    lines: [
+      {"x": 35.12, "y": 181.62, "width": 403, "size": 23, "en": "When I think about the power of words,", "ja": "言葉の持つ力について考えると、", "zh-Hans": "想想语言的力量，", "zh-Hant": "想想語言的力量，"},
+      {"x": 464.5, "y": 181.62, "width": 403, "size": 23, "en": "I wonder if we’re really connected,", "ja": "私たちは互いにつながっているというより、", "zh-Hans": "我们哪是彼此相连，", "zh-Hant": "我們哪是彼此相連，"},
+      {"x": 35.12, "y": 486.0, "width": 403, "size": 23, "en": "or just being crushed together.", "ja": "ただ一緒に押し潰されているだけじゃないか。", "zh-Hans": "会不会只是被一起压在了底下？", "zh-Hant": "會不會只是被一起壓在了底下？"}
+    ]
+  },
+  "1249": {
+    height: 900.0,
+    mask: "masks/1249.png",
+    original: "가끔 비둘기를 볼 때 느끼는 우울함은 우리처럼 집을 짓고 새끼도 낳고 가정을 꾸리는 존재들이 우리 옆에서 거리에 함부로 버려진 쓰레기처럼 초라하게 살아가는데 그것이 그냥 내가 포함된 풍경이라는 사실 때문일까",
+    lines: [
+      {"x": 35.12, "y": 186.0, "width": 403, "size": 23, "en": "That sadness I sometimes feel\nwhen I see pigeons…", "ja": "鳩を見ると時々感じる、あの憂うつは、", "zh-Hans": "有时看见鸽子，心里会涌起一阵忧郁。", "zh-Hant": "有時看見鴿子，心裡會湧起一陣憂鬱。"},
+      {"x": 464.5, "y": 186.0, "width": 403, "size": 23, "en": "They build homes, have young,\nraise families just like us,", "ja": "私たちと同じように家を作り、\n子を産んで家庭を築く生き物が、", "zh-Hans": "它们也像我们一样筑巢、生儿育女、\n有自己的家，", "zh-Hant": "牠們也像我們一樣築巢、生兒育女、\n有自己的家，"},
+      {"x": 35.12, "y": 489.75, "width": 403, "size": 23, "en": "yet right beside us they eke out a life\nlike trash tossed onto the street.", "ja": "すぐそばで、道端に投げ捨てられたゴミの\nように、みすぼらしく生きている。", "zh-Hans": "却就在我们身边，像随手丢在街上的\n垃圾一样，活得那么寒酸。", "zh-Hant": "卻就在我們身邊，像隨手丟在街上的\n垃圾一樣，活得那麼寒酸。"},
+      {"x": 464.5, "y": 489.75, "width": 403, "size": 23, "en": "Is it because that’s simply the scenery,\nand I’m part of it too?", "ja": "それがただの風景で、そこに私も\n含まれているからだろうか。", "zh-Hans": "是因为这一切只是街景，\n而我也在这幅景里吗？", "zh-Hant": "是因為這一切只是街景，\n而我也在這幅景裡嗎？"}
+    ]
+  },
+  "1252": {
+    height: 900.0,
+    mask: "masks/1252.png",
+    original: "사회 시스템이 개좆이던 시절 인류는 인간의 선의라는 종교를 발명하여 그 신앙으로 시스템적 불안을 버텨내는 동시에 외면 앞으로 닥쳐올 재난들에 무방비상태로 노출되고 마는데...",
+    lines: [
+      {"x": 35.12, "y": 184.75, "width": 403, "size": 23, "en": "Back when social systems were shit,", "ja": "社会の仕組みがクソだった頃、", "zh-Hans": "当社会制度烂得跟屎一样时，", "zh-Hant": "當社會制度爛得跟屎一樣時，"},
+      {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "humanity invented a religion\ncalled human kindness.", "ja": "人類は、人の善意という宗教を\n発明した。", "zh-Hans": "人类发明了一个叫作「人的善意」的宗教。", "zh-Hant": "人類發明了一個叫作「人的善意」的宗教。"},
+      {"x": 35.12, "y": 489.12, "width": 403, "size": 23, "en": "That faith helped them live with an unstable\nsystem and turn a blind eye to it,", "ja": "その信仰で不安定な仕組みに耐え、\n同時にそれから目をそらし、", "zh-Hans": "人们靠这份信仰忍受制度的不安稳，\n也靠它对这一切视而不见，", "zh-Hant": "人們靠這份信仰忍受制度的不安穩，\n也靠它對這一切視而不見，"},
+      {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "leaving them utterly defenseless\nagainst the disasters to come…", "ja": "やがて来る災厄に、まるきり無防備な\nままさらされてしまうのだった…。", "zh-Hans": "结果，面对即将降临的灾难，\n他们毫无防备……", "zh-Hant": "結果，面對即將降臨的災難，\n他們毫無防備……"}
+    ]
+  },
+  "1253": {
+    height: 900.0,
+    mask: "masks/1253.png",
+    original: "자연동굴이나 바위 그늘에 잠시 머물 수 있을 뿐 대자연의 눈칫밥 먹으며 집도 없이 떠돌이 생활을 하던 우리 선조들의 한과 설움 그걸 생각하면 감히 이 지구를 용서할 수가 없는 것입니다... 수십 만 년의 괴롭힘, 그리고 처절한 복수",
+    lines: [
+      {"x": 35.12, "y": 182.88, "width": 403, "size": 23, "en": "A brief stay in a cave or under\na rock ledge: that was all they had.", "ja": "天然の洞窟や岩陰で、\nしばし雨露をしのぐのが精いっぱい。", "zh-Hans": "只能在天然洞穴里，或在岩壁下，\n暂时栖身。", "zh-Hant": "只能在天然洞穴裡，或在岩壁下，\n暫時棲身。"},
+      {"x": 464.5, "y": 182.88, "width": 403, "size": 23, "en": "Think of our ancestors’ bitterness and grief,\nwandering homeless, living on whatever\nMother Nature deigned to give them.", "ja": "大自然の顔色をうかがい、家もなく\nさまよい暮らした祖先たちの、\nあの恨みと悲しみ。", "zh-Hans": "仰大自然的鼻息，居无定所，四处流浪，\n我们的先祖心里有多少怨，多少苦。", "zh-Hant": "仰大自然的鼻息，居無定所，四處流浪，\n我們的先祖心裡有多少怨，多少苦。"},
+      {"x": 35.12, "y": 487.25, "width": 403, "size": 23, "en": "When I think of that, how could I\npossibly forgive this Earth…?", "ja": "それを思うと、この地球を許すことなど\nとてもできないのです…。", "zh-Hans": "一想到这些，我怎敢原谅这地球……", "zh-Hant": "一想到這些，我怎敢原諒這地球……"},
+      {"x": 464.5, "y": 486.25, "width": 390, "size": 21, "en": "Hundreds of thousands of years of torment,", "ja": "何十万年ものいじめ、", "zh-Hans": "数十万年的欺凌，", "zh-Hant": "數十萬年的欺凌，"},
+      {"x": 867.5, "y": 520.25, "width": 214, "size": 22, "align": "end", "en": "and a brutal revenge.", "ja": "そして、凄絶な復讐。", "zh-Hans": "以及惨烈的复仇。", "zh-Hant": "以及慘烈的復仇。"}
+    ]
+  },
+  "1254": {
+    height: 900.0,
+    mask: "masks/1254.png",
+    original: "밤에 택배 일용직노동자들이 도로 연석에 줄줄이 앉아 어둠 속에서 식사하는 것을 보면 지금 역사가 발전해왔던 거 맞나? 하는 의문이 든다 하지만 그 모두가 마치 어떤 풍경처럼 자연스러워서",
+    lines: [
+      {"x": 35.12, "y": 184.75, "width": 403, "size": 23, "en": "At night I see day laborers from the parcel\ndepot sitting in a row on the curb,\neating in the dark.", "ja": "夜、宅配の日雇い労働者たちが縁石に\nずらっと腰を下ろし、暗がりで\n食事をしているのを見ると、", "zh-Hans": "夜里看见快递日工沿着马路牙子\n坐成一排，在黑暗里吃饭，", "zh-Hant": "夜裡看見做快遞的臨時工沿著路緣\n坐成一排，在黑暗裡吃飯，"},
+      {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "Has history really moved forward?", "ja": "歴史って、本当に進歩してきたのか？", "zh-Hans": "历史真的进步了吗？", "zh-Hant": "歷史真的進步了嗎？"},
+      {"x": 35.12, "y": 489.12, "width": 403, "size": 23, "en": "It makes me wonder.", "ja": "そんな疑問がわく。", "zh-Hans": "我不由得这样想。", "zh-Hant": "我不由得這樣想。"},
+      {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "And yet it all looks so natural,\nas if it were just part of the scenery.", "ja": "でも、それが何もかも風景のように\n自然に見えて。", "zh-Hans": "可是这一切看起来又那么自然，\n像一幅寻常的街景。", "zh-Hant": "可是這一切看起來又那麼自然，\n像一幅尋常的街景。"}
+    ]
+  },
+  "1255": {
+    height: 900.0,
+    mask: "masks/1255.png",
+    original: "사람의 몸으로 세상에 오신 하나님은 약간, 약자들을 끌어올리기보다 그냥 내려가, 개선 의지 없음의 상징적 표현이 아닌가",
+    lines: [
+      {"x": 35.12, "y": 187.88, "width": 403, "size": 23, "en": "God coming into the world in human form\nis kind of like…", "ja": "神様が人の姿でこの世に来たのって、\nなんというか、", "zh-Hans": "上帝以人的模样来到世上，这多少有点像……", "zh-Hant": "上帝以人的模樣來到世上，這多少有點像……"},
+      {"x": 464.5, "y": 187.88, "width": 403, "size": 23, "en": "Instead of lifting the weak up,", "ja": "弱い人たちを引き上げるより、", "zh-Hans": "与其把弱者拉上来，", "zh-Hant": "與其把弱者拉上來，"},
+      {"x": 35.12, "y": 492.25, "width": 403, "size": 23, "en": "he just goes down there.", "ja": "自分が下に行っちゃう。", "zh-Hans": "他干脆自己下去。", "zh-Hant": "祂乾脆自己下去。"},
+      {"x": 464.5, "y": 492.25, "width": 403, "size": 23, "en": "A symbol of having no will to fix things?", "ja": "よくする気がないことの象徴じゃないか。", "zh-Hans": "这不就是压根儿不想改善现状的象征吗？", "zh-Hant": "這不就是壓根兒不想改善現況的象徵嗎？"}
+    ]
+  },
+  "1263": {
+    height: 900.0,
+    mask: "masks/1263.png",
+    original: "감정에 이름을 붙여 2차원 평면적으로 잘라냄으로써 길들일 수 있다 그 이상의 인지체계는 언어로 인해 이미 망가졌기 때문 마치 사회가 그 바깥의 삶을 외면하고 자리를 박탈하는 것처럼 우리 머릿속 언어체계는 그 바깥 존재의 목을 조르기 때문",
+    lines: [
+      {"x": 35.12, "y": 184.75, "width": 403, "size": 23, "en": "Name a feeling, cut it down to two flat\ndimensions, and you can tame it.", "ja": "感情に名前をつけ、平らな二次元に\n切り取れば、手なずけられる。", "zh-Hans": "给情感起个名字，把它裁成二维的平面，\n就能驯服它。", "zh-Hant": "給情感起個名字，把它裁成二維的平面，\n就能馴服它。"},
+      {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "Language has already wrecked our ability\nto perceive anything beyond that.", "ja": "それ以上をとらえる認知の仕組みは、\n言葉によってもう壊されているから。", "zh-Hans": "因为能感知更高维度的认知体系，\n早已被语言毁了。", "zh-Hant": "因為能感知更高維度的認知體系，\n早已被語言毀了。"},
+      {"x": 35.12, "y": 489.12, "width": 403, "size": 23, "en": "Just as society looks away from life outside\nit and denies it a place,", "ja": "社会がその外側の生を見ようとせず、\n居場所を奪うように、", "zh-Hans": "就像社会对它以外的生活视而不见，\n还夺走它们的容身之地，", "zh-Hant": "就像社會對它以外的生活視而不見，\n還奪走它們的容身之地，"},
+      {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "the language in our heads throttles\nwhatever exists outside it.", "ja": "頭の中の言語体系は、その外にある\nものの首を絞めるから。", "zh-Hans": "因为我们脑中的语言体系，也在扼住\n一切存在于它之外的事物的咽喉。", "zh-Hant": "因為我們腦中的語言體系，也在扼住\n一切存在於它之外的事物的咽喉。"}
+    ]
+  },
+  "1271": {
+    height: 900.0,
+    mask: "masks/1271.png",
+    original: "괜찮아 대충, 아무렇게나 살아도 돼 대단하게 살 수 없다면 똑같아 아무도 그 차이를 느끼지 못해",
+    lines: [
+      {"x": 34.12, "y": 187.25, "width": 405, "size": 22, "en": "It’s okay. Live any old way you want.", "ja": "大丈夫。適当に、いい加減に生きてもいい。", "zh-Hans": "没事，随便过吧，怎么过都行。", "zh-Hant": "沒事，隨便過吧，怎麼過都行。"},
+      {"x": 464.5, "y": 187.25, "width": 403, "size": 23, "en": "If you can’t lead an extraordinary life,", "ja": "すごい生き方ができないなら、", "zh-Hans": "要是活不出什么名堂，", "zh-Hant": "要是活不出什麼名堂，"},
+      {"x": 35.12, "y": 491.62, "width": 403, "size": 23, "en": "it’s all the same.", "ja": "おんなじだよ。", "zh-Hans": "都一样。", "zh-Hant": "都一樣。"},
+      {"x": 464.5, "y": 491.62, "width": 403, "size": 23, "en": "Nobody can tell the difference.", "ja": "その違いなんて、誰にもわからない。", "zh-Hans": "没人看得出有什么区别。", "zh-Hant": "沒人看得出有什麼差別。"}
+    ]
+  },
+  "1275": {
+    height: 900.0,
+    mask: "masks/1275.png",
+    original: "은근하게 숨이 막혀서 문득 내 불안의 근본적인 원인에 대해 생각해봤는데 아마 실패한 삶에 대한 혐오가 아닐까 불쌍하네 가끔 인간은 하나도 복잡하지 않다는 생각이 든다",
+    lines: [
+      {"x": 35.12, "y": 178.5, "width": 403, "size": 23, "en": "I felt like I couldn’t quite breathe.", "ja": "なんとなく息が詰まって、", "zh-Hans": "隐隐觉得有点喘不过气。", "zh-Hant": "隱隱覺得有點喘不過氣。"},
+      {"x": 464.5, "y": 178.5, "width": 403, "size": 23, "en": "It got me wondering where my anxiety\nreally comes from.", "ja": "ふと、自分の不安の根っこは何だろうと\n考えてみた。", "zh-Hans": "忽然想了想，我这份不安究竟从哪儿来。", "zh-Hant": "忽然想了想，我這份不安究竟從哪兒來。"},
+      {"x": 35.12, "y": 482.88, "width": 403, "size": 23, "en": "Maybe it’s disgust at a life of failure.", "ja": "たぶん、失敗した人生への嫌悪じゃないか。", "zh-Hans": "大概是对失败人生的厌恶吧。", "zh-Hant": "大概是對失敗人生的厭惡吧。"},
+      {"x": 152.12, "y": 657.88, "width": 100, "size": 16, "align": "middle", "en": "Poor thing.", "ja": "かわいそうに。", "zh-Hans": "真可怜。", "zh-Hant": "真可憐。"},
+      {"x": 464.5, "y": 482.88, "width": 403, "size": 23, "en": "Sometimes I think people aren’t\ncomplicated at all.", "ja": "人間ってちっとも複雑じゃないなと\n時々思う。", "zh-Hans": "有时候我觉得，人一点也不复杂。", "zh-Hant": "有時候我覺得，人一點也不複雜。"}
+    ]
+  },
+  "1276": {
+    height: 900.0,
+    mask: "masks/1276.png",
+    original: "가끔 인간의 순수함에 눈물이 날 거 같을 때가 있다 그래 맞아 인간은 이런 순수함이 있었지 하지만 속으면 안 돼! 빠각",
+    lines: [
+      {"x": 35.12, "y": 189.12, "width": 403, "size": 23, "en": "Sometimes the innocence of human beings\nnearly brings me to tears.", "ja": "人間の純粋さに、時々涙が出そうになる。", "zh-Hans": "有时看见人的纯真，我都快掉泪了。", "zh-Hant": "有時看見人的純真，我都快掉淚了。"},
+      {"x": 867.5, "y": 189.12, "width": 155, "size": 22, "align": "end", "en": "Yeah, that’s right.", "ja": "そう、そうだ。", "zh-Hans": "对啊。", "zh-Hant": "對啊。"},
+      {"x": 35.12, "y": 492.88, "width": 403, "size": 23, "en": "I’d forgotten people could be this pure.", "ja": "人間には、こういう純粋さがあったんだ。", "zh-Hans": "原来人也有这么纯真的一面啊。", "zh-Hant": "原來人也有這麼純真的一面啊。"},
+      {"x": 464.5, "y": 492.88, "width": 403, "size": 23, "en": "But don’t fall for it!", "ja": "でも、だまされるな！", "zh-Hans": "可别上当！", "zh-Hant": "可別上當！"},
+      {"x": 759.5, "y": 705.88, "width": 71, "size": 18, "align": "middle", "angle": 25, "en": "CRACK", "ja": "バキッ", "zh-Hans": "咔嚓", "zh-Hant": "喀嚓"}
+    ]
   }
 });
