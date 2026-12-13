@@ -752,7 +752,14 @@ el.bRandom.onclick=goRandom;
 el.bSim.onclick=()=>{ if(cur) location.hash='#sim/'+cur.id; };
 el.bBm.onclick=()=>{ if(!cur||cur.type==='video') return; if(bm.has(cur.id)){bm.delete(cur.id);toast('북마크에서 뺐어요');}else{bm.add(cur.id);toast('북마크했어요');} saveBm(); el.bBm.classList.toggle('on',bm.has(cur.id)); };
 el.bSave.onclick=()=>{ if(cur&&cur.type!=='video') save(cur); };
-el.bList.onclick=()=>{ if(!ctx) return; const keep=ctx; history.pushState({},'',ctxHash()); openList(keep.kind,keep.kind==='browse'?browseIds():keep.ids,keep.title,keep.extra,true); if(keep.kind==='search') el.search.classList.add('show'); };
+el.bList.onclick=()=>{
+  if(!ctx) return;
+  const keep=ctx;
+  history.pushState({},'',ctxHash());
+  const ids=keep.kind==='browse'?browseIds():keep.ids;
+  openList(keep.kind,ids,keep.title,keep.extra,true);
+  if(keep.kind==='search') el.search.classList.add('show');
+};
 el.bPrev.onclick=()=>step(-1); el.bNext.onclick=()=>step(1);
 el.edgeL.onclick=()=>step(-1); el.edgeR.onclick=()=>step(1);
 el.bSearch.onclick=()=>{ location.hash='#s'; };
