@@ -4772,5 +4772,104 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 473.62, "width": 403, "size": 21, "en": "Obedient artists. The kind who get certified as artists,\nget an arts grant, and make their art. That’s\nwhat I want to see.", "ja": "従順な芸術家。芸術家認定を受けて、\n創作助成金で作品をつくる。そんな芸術家が\n見てみたい。", "zh-Hans": "顺从的艺术家。我想看那种拿了艺术家认证、\n领了创作补助，然后去搞创作的\n艺术家。", "zh-Hant": "順從的藝術家。我想看那種拿了藝術家認證、\n領了創作補助，然後去搞創作的\n藝術家。"},
       {"x": 464.5, "y": 475.62, "width": 403, "size": 21, "en": "And since it’s a reaction against established art,\nand its raw material is society’s institutions,\nI’d like to call that movement\n“Systemic Art.”", "ja": "そして既存の芸術への反発という意味で、\nまた社会制度を素材として作られるという意味で、\nそうした芸術運動を「体制芸術」と\n呼びたい。", "zh-Hans": "既是对既有艺术的反抗，\n又是以社会制度为素材创作的，\n所以我想把这样的艺术思潮称为\n“体制艺术”。", "zh-Hant": "既是對既有藝術的反抗，\n又是以社會制度為素材創作的，\n所以我想把這樣的藝術思潮稱為\n「體制藝術」。"}
     ]
+  },
+  "1390": {
+    height: 900.0,
+    mask: "masks/1390.png",
+    original: "그러고 보면 이 짓도 그냥 어떤 상념에 내 맘대로 이름을 붙이는 행위에 불과한데 일루와 바둑아~ 오오오오오 월월아~ 아이구 월월이 마치 허공에 포스트잇을 붙이듯",
+    lines: [
+      {"x": 35.12, "y": 191.75, "width": 403, "size": 23, "en": "Come to think of it, all I’m doing here\nis giving a passing thought whatever name\nI feel like giving it.", "ja": "考えてみれば、こうしてるのも、ふと浮かんだ\n考えに自分の好きな名前をつけてるだけ\nなんだけど。", "zh-Hans": "说起来，我做的这事，也不过是给脑子里\n闪过的一个念头随便起个自己喜欢的名字。", "zh-Hant": "說起來，我做的這件事，也不過是給腦子裡\n閃過的一個念頭隨便取個自己喜歡的名字。"},
+      {"x": 200.12, "y": 411.75, "width": 201, "size": 20, "en": "C’mere, Spot!\nOoooh!", "ja": "ポチ、おいで～！\nおおおお～", "zh-Hans": "小花，过来呀～\n哦哦哦哦哦", "zh-Hant": "小花，過來呀～\n喔喔喔喔喔"},
+      {"x": 432.12, "y": 560.12, "width": 277, "size": 20, "align": "end", "en": "Woof-Woof! Aww, Woof-Woof!", "ja": "ワンワ～ン、よしよしワンワン！", "zh-Hans": "汪汪～哎哟，我们汪汪！", "zh-Hant": "汪汪～哎唷，我們汪汪！"},
+      {"x": 464.5, "y": 496.12, "width": 403, "size": 23, "en": "Like sticking a Post-it to thin air.", "ja": "まるで空中に付箋を貼るみたいに。", "zh-Hans": "就像往半空中贴便利贴。", "zh-Hant": "就像往半空中貼便利貼。"}
+    ]
+  },
+  "1391": {
+    height: 900.0,
+    mask: "masks/1391.png",
+    original: "어느 날 꿈에서 내 자아 중에 가장 작고 약한 애가 말을 걸어왔어 고마워 항상 내 조그만 목소리도 무시하지 않고 들어줘서 im not a fascist 우리는 하나가 아니란 점을 늘 잊지 말아줘 우리는 다 달라 우리는 분열되어있어",
+    lines: [
+      {"x": 35.12, "y": 188.62, "width": 403, "size": 23, "en": "One night in a dream, the smallest, weakest\nof my selves came up and spoke to me.", "ja": "ある晩、夢の中で、何人もいる自分のうち\nいちばん小さくて弱い子が話しかけてきた。", "zh-Hans": "有天晚上，我梦见那么多个我当中，\n最小、最弱的那个过来跟我说话。", "zh-Hant": "有天晚上，我夢見那麼多個我當中，\n最小、最弱的那個過來跟我說話。"},
+      {"x": 464.5, "y": 188.62, "width": 403, "size": 23, "en": "Thanks for always listening,\neven to a little voice like mine.", "ja": "こんなに小さな僕の声にも、いつも\nちゃんと耳を傾けてくれてありがとう。", "zh-Hans": "谢谢你一直都愿意听我说，\n连我这么微弱的声音也没忽略。", "zh-Hant": "謝謝你一直都願意聽我說，\n連我這麼微弱的聲音也沒忽略。"},
+      {"x": 673.5, "y": 365.62, "width": 38, "size": 10, "align": "middle", "en": "im not\na\nfascist", "ja": "ぼくは\nファシスト\nじゃない", "zh-Hans": "我不是\n法西斯\n分子", "zh-Hant": "我不是\n法西斯\n分子"},
+      {"x": 35.12, "y": 491.0, "width": 402, "size": 22, "en": "Please always remember that we aren’t one.", "ja": "僕らはひとつじゃないってこと、\nずっと忘れないでね。", "zh-Hans": "请永远记得，我们并不是一个整体。", "zh-Hant": "請永遠記得，我們並不是一個整體。"},
+      {"x": 464.5, "y": 493.0, "width": 403, "size": 23, "en": "We’re all different. We’re divided.", "ja": "僕らはみんな違う。僕らは分裂してる。", "zh-Hans": "我们各不相同。我们是分裂的。", "zh-Hant": "我們各不相同。我們是分裂的。"}
+    ]
+  },
+  "1408": {
+    height: 900.0,
+    mask: "masks/1408.png",
+    original: "힘든 사람들 힘든 얘기 들을 기력이 없다 그니까 잘 살아라 재밌는 영상 이건 명령이다 옛!!!",
+    lines: [
+      {"x": 35.12, "y": 185.0, "width": 153, "size": 20, "en": "Folks in a rough spot", "ja": "つらい思いをしてる人たち", "zh-Hans": "日子不好过的人们", "zh-Hant": "日子不好過的人們"},
+      {"x": 464.5, "y": 186.0, "width": 328, "size": 21, "en": "I’m too drained to hear how hard it’s been.", "ja": "しんどい話を聞く気力がない。", "zh-Hans": "我没力气听你们诉苦。", "zh-Hant": "我沒力氣聽你們訴苦。"},
+      {"x": 35.12, "y": 492.38, "width": 403, "size": 23, "en": "So you’d better all be doing well.", "ja": "だから元気でやれよ。", "zh-Hans": "所以你们都给我过好日子。", "zh-Hant": "所以你們都給我過好日子。"},
+      {"x": 153.12, "y": 573.38, "width": 82, "size": 14, "align": "middle", "en": "Funny video", "ja": "おもしろ動画", "zh-Hans": "搞笑视频", "zh-Hant": "搞笑影片"},
+      {"x": 464.5, "y": 492.38, "width": 403, "size": 23, "en": "That’s an order.", "ja": "これは命令だ。", "zh-Hans": "这是命令。", "zh-Hant": "這是命令。"},
+      {"x": 702.5, "y": 597.38, "width": 91, "size": 18, "align": "middle", "weight": 700, "en": "YES, SIR!!!", "ja": "ハイッ!!!", "zh-Hans": "是，长官!!!", "zh-Hant": "是，長官!!!"}
+    ]
+  },
+  "1409": {
+    height: 900.0,
+    mask: "masks/1409.png",
+    original: "우연히 본인의 개체성을 느끼고 그 근원을 찾아서 바닥을 더듬기 그 행동 자체가 자아(무슨 실체가 x) 마치 인공위성은 원래 끝없이 추락하는 중인 것처럼 그 쳇바퀴 구조가 사람을 살아가게 함 나는",
+    lines: [
+      {"x": 35.12, "y": 183.62, "width": 403, "size": 23, "en": "You happen to feel your own individuality\nand grope along the floor for its source.", "ja": "ふと自分がひとつの個体だと感じて、\nその源を探して床を手でまさぐる。", "zh-Hans": "偶然感觉到自己是一个独立的个体，\n就在地上摸索，寻找这种感觉的源头。", "zh-Hant": "偶然感覺到自己是一個獨立的個體，\n就在地上摸索，尋找這種感覺的源頭。"},
+      {"x": 464.5, "y": 182.62, "width": 401, "size": 22, "en": "That very act is the self (no separate thing to find).", "ja": "その行為自体が自我（何か実体があるわけじゃない）。", "zh-Hans": "这个动作本身就是自我（并没有什么实体）。", "zh-Hant": "這個動作本身就是自我（並沒有什麼實體）。"},
+      {"x": 35.12, "y": 488.0, "width": 403, "size": 23, "en": "The way a satellite in orbit\nis always falling.", "ja": "人工衛星が、実はずっと\n落ち続けているように。", "zh-Hans": "就像轨道上的人造卫星\n其实一直在下落。", "zh-Hant": "就像軌道上的人造衛星\n其實一直在下落。"},
+      {"x": 464.5, "y": 488.0, "width": 403, "size": 23, "en": "That hamster wheel keeps us going.", "ja": "その回し車の仕組みが人を生かしてる。", "zh-Hans": "就是这套像仓鼠滚轮一样的机制，让人活下去。", "zh-Hant": "就是這套像倉鼠滾輪一樣的機制，讓人活下去。"},
+      {"x": 802.5, "y": 645.0, "width": 56, "size": 22, "align": "middle", "en": "I…", "ja": "僕は…", "zh-Hans": "我……", "zh-Hant": "我……"}
+    ]
+  },
+  "1413": {
+    height: 900.0,
+    mask: "masks/1413.png",
+    original: "70 People in 정상성 VS 70 People in 개별성 (나를 이 개별성의 공해에서 구해줘)",
+    transcript: {"en": "70 People in Normality VS 70 People in Individuality (Save me from all this individuality pollution.)", "ja": "「普通」の70人 VS 「個」の70人 （この「個」の公害から助けてくれ）", "zh-Hans": "“常态”中的70人 VS “个体性”中的70人 （救救我吧，这“个体性”造成的污染真受不了）", "zh-Hant": "「常態」中的70人 VS 「個體性」中的70人 （救救我吧，這「個體性」造成的污染真受不了）"},
+    lines: [
+      {"x": 35.12, "y": 183.5, "width": 259, "size": 22, "en": "70 People in Normality", "ja": "「普通」の70人", "zh-Hans": "“常态”中的70人", "zh-Hant": "「常態」中的70人"},
+      {"x": 865.5, "y": 183.5, "width": 261, "size": 22, "align": "end", "en": "70 People in Individuality", "ja": "「個」の70人", "zh-Hans": "“个体性”中的70人", "zh-Hant": "「個體性」中的70人"},
+      {"x": 464.5, "y": 488.25, "width": 400, "size": 21, "en": "(Save me from all this individuality pollution.)", "ja": "（この「個」の公害から助けてくれ）", "zh-Hans": "（救救我吧，这“个体性”造成的污染真受不了）", "zh-Hant": "（救救我吧，這「個體性」造成的污染真受不了）"}
+    ]
+  },
+  "1437": {
+    height: 930.625,
+    mask: "masks/1437.png",
+    original: "너희 중에 죄 없는 자가 먼저 돌로 치라 두두두두 두두두두 두두두두 두두두두 죄인 죽어! 어 뭐야 이새끼도 죄인인가본데? 두두두두 두두두두",
+    lines: [
+      {"x": 35.12, "y": 46.0, "width": 400, "size": 21, "en": "Let the one among you who is without sin\ncast the first stone.", "ja": "あなたがたの中で罪のない者が、\nまず石を投げなさい。", "zh-Hans": "你们中间谁没有罪，\n谁就先扔石头。", "zh-Hant": "你們中間誰沒有罪，\n誰就先扔石頭。"},
+      {"x": 98.12, "y": 288.0, "width": 60, "size": 14, "align": "middle", "angle": -14, "en": "thud thud", "ja": "ドドドド", "zh-Hans": "咚咚咚咚", "zh-Hant": "咚咚咚咚"},
+      {"x": 347.12, "y": 293.0, "width": 60, "size": 14, "align": "middle", "angle": 15, "en": "thud thud", "ja": "ドドドド", "zh-Hans": "咚咚咚咚", "zh-Hant": "咚咚咚咚"},
+      {"x": 540.5, "y": 287.0, "width": 57, "size": 14, "align": "middle", "angle": -14, "opacity": 0.52, "en": "thud thud", "ja": "ドドドド", "zh-Hans": "咚咚咚咚", "zh-Hant": "咚咚咚咚"},
+      {"x": 787.5, "y": 293.0, "width": 57, "size": 14, "align": "middle", "angle": 15, "opacity": 0.52, "en": "thud thud", "ja": "ドドドド", "zh-Hans": "咚咚咚咚", "zh-Hant": "咚咚咚咚"},
+      {"x": 241.12, "y": 447.38, "width": 73, "size": 15, "align": "middle", "opacity": 0.52, "en": "Die, sinner!", "ja": "死ね、罪人！", "zh-Hans": "罪人，去死！", "zh-Hant": "罪人，去死！"},
+      {"x": 465.5, "y": 348.38, "width": 188, "size": 20, "en": "Huh? Looks like this\nbastard’s a sinner too.", "ja": "あれ？ こいつも\n罪人じゃねえか？", "zh-Hans": "咦？这混蛋好像\n也是个罪人？", "zh-Hant": "咦？這混蛋好像\n也是個罪人？"},
+      {"x": 609.5, "y": 898.25, "width": 58, "size": 14, "align": "middle", "angle": -14, "en": "thud thud", "ja": "ドドドド", "zh-Hans": "咚咚咚咚", "zh-Hant": "咚咚咚咚"},
+      {"x": 850.5, "y": 901.25, "width": 39, "size": 13, "align": "middle", "angle": 15, "en": "thud thud", "ja": "ドドドド", "zh-Hans": "咚咚咚咚", "zh-Hant": "咚咚咚咚"}
+    ]
+  },
+  "1438": {
+    height: 900.0,
+    mask: "masks/1438.png",
+    original: "부자가 더 돈을 아끼는 이유 SAVING&INVEST 〔돈주머니: $ $〕 자연다큐 감독이 위기에 처한 펭귄들을 도와주지 않는 것처럼 초인적인 인내심으로 연민을 참는 중인 거예요 SUPER PATIENCE",
+    lines: [
+      {"x": 35.12, "y": 188.25, "width": 402, "size": 22, "en": "Why the rich hold on to their money even tighter", "ja": "金持ちほど財布のひもが固い理由", "zh-Hans": "为什么有钱人反而更舍不得花钱", "zh-Hant": "為什麼有錢人反而更捨不得花錢"},
+      {"x": 307.12, "y": 252.25, "width": 156, "size": 21, "align": "middle", "weight": 700, "en": "SAVING & INVEST", "ja": "貯蓄＆投資", "zh-Hans": "储蓄与投资", "zh-Hant": "儲蓄與投資"},
+      {"x": 464.5, "y": 189.25, "width": 403, "size": 23, "en": "Just like a nature filmmaker who won’t help\npenguins in danger,", "ja": "自然ドキュメンタリーの監督が、危機に陥った\nペンギンを助けないように、", "zh-Hans": "就像自然纪录片的导演不出手\n救身陷险境的企鹅一样，", "zh-Hant": "就像自然紀錄片的導演不出手\n救身陷險境的企鵝一樣，"},
+      {"x": 35.12, "y": 488.62, "width": 400, "size": 20, "en": "they use superhuman patience to hold their pity\nin check.", "ja": "超人的な忍耐力で、湧いてくる同情を\nこらえてます。", "zh-Hans": "有钱人也是靠超人的忍耐力，才忍住了\n那份同情心。", "zh-Hant": "有錢人也是靠超人的忍耐力，才忍住了\n那份同情心。"},
+      {"x": 665.5, "y": 735.62, "width": 405, "size": 40, "align": "middle", "weight": 700, "en": "SUPER PATIENCE", "ja": "スーパー忍耐力", "zh-Hans": "超强忍耐力", "zh-Hant": "超強忍耐力"}
+    ]
+  },
+  "1473": {
+    height: 900.0,
+    mask: "masks/1473.png",
+    original: "자기 자신에게서 도망치는 친구에게 자연스럽게 행동해 니 바로 뒤에 있어...! 방금 저기로 지나갔어요! (내가 따돌렸어)",
+    lines: [
+      {"x": 35.12, "y": 179.5, "width": 401, "size": 22, "en": "To a friend running from their own self", "ja": "自分自身から逃げている友達へ", "zh-Hans": "给正在逃离自己的朋友", "zh-Hant": "給正在逃離自己的朋友"},
+      {"x": 355.12, "y": 398.5, "width": 112, "size": 21, "align": "middle", "en": "Act\nnatural.", "ja": "自然に\n振る舞って。", "zh-Hans": "表现得\n自然点。", "zh-Hant": "表現得\n自然點。"},
+      {"x": 866.5, "y": 180.5, "width": 214, "size": 21, "align": "end", "en": "Right behind you…!", "ja": "すぐ後ろにいるよ…！", "zh-Hans": "就在你身后……！", "zh-Hant": "就在你身後……！"},
+      {"x": 35.12, "y": 483.88, "width": 268, "size": 22, "en": "They just went that way!", "ja": "たった今、あっちに行きましたよ！", "zh-Hans": "刚刚往那边去了！", "zh-Hant": "剛剛往那邊去了！"},
+      {"x": 464.5, "y": 483.88, "width": 180, "size": 21, "en": "(I threw them off.)", "ja": "（うまくまいたよ）", "zh-Hans": "（我把人甩掉了）", "zh-Hant": "（我把人甩掉了）"}
+    ]
   }
 });
