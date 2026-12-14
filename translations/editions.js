@@ -5159,5 +5159,167 @@ Object.assign(comicPages, {
       {"x": 28.0, "y": 418.38, "width": 315, "size": 23, "en": "So you’re out. Heh.", "ja": "だから君は不合格。ふふ。", "zh-Hans": "所以你出局了，呵。", "zh-Hant": "所以你出局了，呵。"},
       {"x": 466.75, "y": 418.38, "width": 400, "size": 23, "en": "The real you is just too lame.", "ja": "ありのままの君はダサすぎる。", "zh-Hans": "你本来的样子实在太逊了。", "zh-Hant": "你本來的樣子實在太遜了。"}
     ]
+  },
+  "0233": {
+    height: 719.375,
+    mask: "masks/0233.png",
+    original: "덜 마른 시멘트 시절 생긴 남들의 발자국은 평생 내 발을 걸어 넘어트릴 거예요 일어나지 말고 계속 넘어져있으세요",
+    lines: [
+      {"x": 27.62, "y": 89.75, "width": 406, "size": 21, "en": "The footprints people left in me\nback when I was wet cement", "ja": "私がまだ固まっていないセメントだった頃に\n人がつけていった足跡は、", "zh-Hans": "我还是没干的水泥时，\n别人踩下的那些脚印，", "zh-Hant": "我還是沒乾的水泥時，\n別人踩下的那些腳印，"},
+      {"x": 466.75, "y": 90.75, "width": 385, "size": 21, "en": "will keep tripping me up all my life.", "ja": "一生、私の足を引っかけて転ばせるんです。", "zh-Hans": "会绊我一辈子。", "zh-Hant": "會絆我一輩子。"},
+      {"x": 28.62, "y": 401.38, "width": 350, "size": 22, "en": "Don’t get up. Just stay down.", "ja": "起き上がらずに、ずっと転んだままでいてください。", "zh-Hans": "别起来了，就一直这么趴着吧。", "zh-Hant": "別起來了，就一直這麼趴著吧。"}
+    ]
+  },
+  "0260": {
+    height: 900.0,
+    mask: "masks/0260.png",
+    original: "나 자신과의 싸움에서 이겼을 때 진 쪽의 나는 어디로 가는걸까 나 자신에게도 버림 받은 그 진짜 패배자 새끼는 어디 숨어서 혼자 몰래 질질 짜고 있는걸까",
+    lines: [
+      {"x": 27.0, "y": 167.25, "width": 406, "size": 21, "en": "When I win a fight against myself,\nwhere does the loser go?", "ja": "自分との闘いに勝ったとき、\n負けたほうの僕はどこへ行くんだろう。", "zh-Hans": "跟自己较量赢了以后，\n输掉的那个我去了哪儿？", "zh-Hant": "跟自己較量贏了以後，\n輸掉的那個我去了哪裡？"},
+      {"x": 465.75, "y": 167.25, "width": 406, "size": 21, "en": "That pathetic fuck,\nabandoned even by me…", "ja": "僕にまで見捨てられた、\nあの筋金入りの負け犬は、", "zh-Hans": "那个连我自己都抛弃了的窝囊废，", "zh-Hant": "那個連我自己都拋棄了的窩囊廢，"},
+      {"x": 27.0, "y": 477.88, "width": 406, "size": 21, "en": "Is he hiding somewhere,\nblubbering away all by himself?", "ja": "どこかに隠れて、\nひとりでこっそりめそめそしてるんだろうか。", "zh-Hans": "是不是正躲在什么地方，\n独自偷偷哭鼻子？", "zh-Hant": "是不是正躲在什麼地方，\n一個人偷偷哭鼻子？"}
+    ]
+  },
+  "0265": {
+    height: 737.5,
+    mask: "masks/0265.png",
+    original: "니 잘못이 아니야 하지만 책임은 니가 지는거야 도대체 왜요 그럼 씨발아",
+    lines: [
+      {"x": 438.62, "y": 93.38, "width": 248, "size": 23, "align": "end", "en": "It’s not your fault.", "ja": "君のせいじゃない。", "zh-Hans": "这不是你的错。", "zh-Hant": "這不是你的錯。"},
+      {"x": 877.75, "y": 93.38, "width": 386, "size": 21, "align": "end", "en": "But you’re the one who has to take responsibility.", "ja": "でも責任を取るのは君だ。", "zh-Hans": "但责任得你来负。", "zh-Hant": "但責任得你來扛。"},
+      {"x": 31.62, "y": 405.0, "width": 215, "size": 22, "en": "Why on earth is that?", "ja": "どうしてですか？", "zh-Hans": "这到底是为什么？", "zh-Hant": "這到底是為什麼？"},
+      {"x": 567.75, "y": 406.0, "width": 192, "size": 23, "en": "Who else, asshole?", "ja": "じゃあ誰がやんだ、ボケ。", "zh-Hans": "不然谁来，你个混蛋。", "zh-Hant": "不然誰來，你個混蛋。"}
+    ]
+  },
+  "0273": {
+    height: 900.0,
+    mask: "masks/0273.png",
+    original: "나 자신을 어떻게 하면 좋아할 수 있을까? 좁아터진 속에 욱여넣느라 이리저리 뒤틀린 거대한 자기애를 어떻게 버릴 수 있을까? 없다.",
+    lines: [
+      {"x": 27.0, "y": 184.5, "width": 403, "size": 21, "en": "How can I get myself to like who I am?", "ja": "どうすれば自分を好きになれるんだろう？", "zh-Hans": "我要怎么做才能喜欢自己？", "zh-Hant": "我要怎麼做才能喜歡自己？"},
+      {"x": 465.33, "y": 182.5, "width": 404, "size": 19, "en": "How do I get rid of all that self-love,\ntwisted every which way to fit\ninside this cramped little body?", "ja": "この狭苦しい体に無理やり詰め込まれて、\nあちこちねじれた巨大な自己愛を、\nどうすれば捨てられるんだろう？", "zh-Hans": "为了硬塞进这副狭小的身躯，\n那份庞大的自恋被扭得七弯八拐。\n我要怎样才能把它丢掉？", "zh-Hant": "為了硬塞進這副狹小的身軀，\n那份龐大的自戀被扭得七彎八拐。\n我要怎樣才能把它丟掉？"},
+      {"x": 465.33, "y": 519.33, "width": 289, "size": 42, "en": "There’s no way.", "ja": "無理だ。", "zh-Hans": "没办法。", "zh-Hant": "沒辦法。"}
+    ]
+  },
+  "0381": {
+    height: 900.0,
+    mask: "masks/0381.png",
+    original: "상처 많은 사람 모두모두 모여라 작은 상처 큰 상처 모두모두 모여라 쾅!",
+    lines: [
+      {"x": 27.62, "y": 177.5, "width": 407, "size": 23, "en": "All you wounded souls, gather round!", "ja": "傷だらけのみんな、集まれ集まれ！", "zh-Hans": "受过很多伤的人，都来，都来！", "zh-Hant": "受過很多傷的人，都來，都來！"},
+      {"x": 466.75, "y": 177.5, "width": 403, "size": 22, "en": "Little wounds, big wounds, every last one!", "ja": "小さな傷も大きな傷も、みんなみんな。", "zh-Hans": "小伤大伤，统统都来。", "zh-Hant": "小傷大傷，統統都來。"},
+      {"x": 27.62, "y": 489.12, "width": 201, "size": 24, "en": "Gather round!", "ja": "集まれ！", "zh-Hans": "都过来！", "zh-Hant": "都過來！"},
+      {"x": 503.75, "y": 627.12, "width": 84, "size": 36, "align": "middle", "weight": 700, "en": "SLAM!", "ja": "バタン！", "zh-Hans": "砰！", "zh-Hant": "砰！"}
+    ]
+  },
+  "0438": {
+    height: 900.0,
+    mask: "masks/0438.png",
+    original: "만약... 부모가 피해자라면? 출산이 누구 말처럼 구조의 증상일 뿐이라면? 그 증거로 커서도 여전히 아무에게도 사랑 받지 못하고 떠도는 거라면?",
+    lines: [
+      {"x": 28.0, "y": 179.67, "width": 130, "size": 25, "en": "What if…", "ja": "もし…", "zh-Hans": "如果……", "zh-Hant": "如果……"},
+      {"x": 466.33, "y": 178.67, "width": 294, "size": 22, "en": "the parents are the victims?", "ja": "親のほうが被害者だったら？", "zh-Hans": "父母才是受害者呢？", "zh-Hant": "父母才是受害者呢？"},
+      {"x": 27.0, "y": 488.5, "width": 406, "size": 21, "en": "What if having children is just a symptom\nof the social structure, like someone said?", "ja": "誰かが言うように、出産もまた\n社会構造の症状にすぎないとしたら？", "zh-Hans": "如果生孩子就像有人说的那样，\n只是社会结构的一种症状呢？", "zh-Hant": "如果生孩子就像有人說的那樣，\n只是社會結構的一種症狀呢？"},
+      {"x": 465.33, "y": 488.5, "width": 406, "size": 21, "en": "And what if the proof is growing up\nand still wandering around, loved by no one?", "ja": "大人になっても誰にも愛されずに\nさまよっているのが、その証拠だとしたら？", "zh-Hans": "如果长大后依然无人疼爱、四处漂泊，\n就是证据呢？", "zh-Hant": "如果長大後依然無人疼愛、四處漂泊，\n就是證據呢？"}
+    ]
+  },
+  "0449": {
+    height: 900.0,
+    mask: "masks/0449.png",
+    original: "조그마한 것은 조그맣게 죽는다 조그만 죽음 조그만 여백 조그만",
+    lines: [
+      {"x": 27.62, "y": 179.38, "width": 404, "size": 23, "en": "Little things die little deaths.", "ja": "小さなものは、小さく死ぬ。", "zh-Hans": "小小的东西，小小地死去。", "zh-Hant": "小小的東西，小小地死去。"},
+      {"x": 465.75, "y": 180.38, "width": 242, "size": 24, "en": "A little death", "ja": "小さな死", "zh-Hans": "小小的死亡", "zh-Hant": "小小的死亡"},
+      {"x": 27.62, "y": 491.0, "width": 255, "size": 24, "en": "A little blank space", "ja": "小さな余白", "zh-Hans": "小小的留白", "zh-Hant": "小小的留白"},
+      {"x": 465.75, "y": 491.0, "width": 144, "size": 24, "en": "A little", "ja": "小さな", "zh-Hans": "小小的", "zh-Hant": "小小的"}
+    ]
+  },
+  "0481": {
+    height: 900.0,
+    mask: "masks/0481.png",
+    original: "이 초라하고 보잘것없어 보이는 조그만 것들에도— 삶이 있고 영혼이 있고 ... 이름이 있다는 걸 아나요~ 하지만 이제 없죠~",
+    lines: [
+      {"x": 27.62, "y": 170.38, "width": 406, "size": 21, "en": "Did you know these little things\nthat seem so humble and insignificant—", "ja": "こんなにみすぼらしく、ちっぽけに見える\n小さなものたちにも──", "zh-Hans": "这些看起来卑微又不起眼的小东西——", "zh-Hant": "這些看起來卑微又不起眼的小東西——"},
+      {"x": 465.75, "y": 172.38, "width": 346, "size": 22, "en": "have lives, and souls…", "ja": "命があって、魂があって…", "zh-Hans": "也有生命，有灵魂……", "zh-Hant": "也有生命，有靈魂……"},
+      {"x": 28.62, "y": 484.0, "width": 340, "size": 22, "en": "and even names?", "ja": "名前があるって知ってますか〜？", "zh-Hans": "你知道它们还有名字吗～", "zh-Hant": "你知道牠們還有名字嗎～"},
+      {"x": 466.75, "y": 485.0, "width": 256, "size": 23, "en": "Well, now they don’t.", "ja": "でも、もうありませんけどね〜", "zh-Hans": "不过现在没了～", "zh-Hant": "不過現在沒了～"}
+    ]
+  },
+  "0490": {
+    height: 900.0,
+    mask: "masks/0490.png",
+    original: "여백은 모일 수가 없어 또 다른 게 채워질 테니까 그럼 있을 곳을 잃겠지 서로를 모르고 각자 그 안에서만 돌아다녀야 돼",
+    lines: [
+      {"x": 27.62, "y": 175.0, "width": 275, "size": 19, "en": "Blank spaces can’t gather together.", "ja": "余白は集まれない。", "zh-Hans": "空白没法聚在一起。", "zh-Hant": "空白沒法聚在一起。"},
+      {"x": 465.75, "y": 175.0, "width": 300, "size": 20, "en": "Something else would fill them.", "ja": "ほかの何かで埋まってしまうから。", "zh-Hans": "因为别的东西又会把它们填满。", "zh-Hant": "因為別的東西又會把它們填滿。"},
+      {"x": 27.62, "y": 485.62, "width": 264, "size": 20, "en": "Then they’d lose their place.", "ja": "そうしたら居場所がなくなる。", "zh-Hans": "那样它们就没地方待了。", "zh-Hant": "那樣它們就沒地方待了。"},
+      {"x": 465.75, "y": 485.62, "width": 403, "size": 19, "en": "They have to wander inside their own\nspaces, never knowing each other.", "ja": "お互いのことを知らないまま、\nそれぞれその中だけを歩き回るしかない。", "zh-Hans": "它们只能各自在自己的空间里游走，\n彼此互不相识。", "zh-Hant": "它們只能各自在自己的空間裡遊走，\n彼此互不相識。"}
+    ]
+  },
+  "0533": {
+    height: 744.6575342465753,
+    mask: "masks/0533.png",
+    original: "너무 상심하지 마 언젠간 사람들이 너의 작업을 알아줄 거야 고마워 (물론 나는 존나 잘 모르겠지만) (씨발 좁밥한테 격려 받으니까 더 좆같네)",
+    lines: [
+      {"x": 437.44, "y": 89.4, "width": 315, "size": 18, "align": "end", "en": "Don’t lose heart. Someday people\nwill recognize your work.", "ja": "そんなに落ち込むなよ。いつかみんなが\n君の作品を認めてくれるよ。", "zh-Hans": "别太灰心。总有一天，\n大家会认可你的作品。", "zh-Hant": "別太灰心。總有一天，\n大家會肯定你的作品。"},
+      {"x": 23.44, "y": 355.4, "width": 78, "size": 18, "en": "Thanks.", "ja": "ありがとう。", "zh-Hans": "谢谢。", "zh-Hant": "謝謝。"},
+      {"x": 877.81, "y": 353.4, "width": 354, "size": 18, "align": "end", "stroke": "#e7e7e7", "en": "(Though I sure as fuck don’t get it.)", "ja": "（まあ、俺にはクッソよくわからんけど。）", "zh-Hans": "（反正我他妈是看不懂。）", "zh-Hant": "（反正我他媽是看不懂。）"},
+      {"x": 436.44, "y": 666.55, "width": 400, "size": 17, "align": "end", "stroke": "#e7e7e7", "en": "(Fuck. A pep talk from this loser just makes me feel worse.)", "ja": "（クソ。こんなザコに励まされると余計みじめだ。）", "zh-Hans": "（操，被这种废物一鼓励，我反而更他妈难受了。）", "zh-Hant": "（幹，被這種廢物一鼓勵，我反而更他媽難受了。）"}
+    ]
+  },
+  "0591": {
+    height: 793.1506849315068,
+    mask: "masks/0591.png",
+    original: "야이놈들아 남들이 진심을 담아 쓴 글에 중2병이라느니 오글거린다느니 씨발새끼들아!!! 그거 걍 못 쓴 거니까 앞으로는 못 썼다고 해라",
+    lines: [
+      {"x": 24.44, "y": 117.79, "width": 268, "size": 33, "en": "Hey, you jerks.", "ja": "おい、てめえら。", "zh-Hans": "喂，你们这帮家伙。", "zh-Hant": "喂，你們這幫傢伙。"},
+      {"x": 465.81, "y": 99.79, "width": 409, "size": 20, "en": "Calling someone’s heartfelt writing edgy\nteenage bullshit, saying it’s cringe…", "ja": "人が心を込めて書いた文章を、\n中二病だの、読んでてイタいだのって、", "zh-Hans": "人家真心实意写出来的东西，\n你们一会儿说中二，一会儿又说尬……", "zh-Hant": "人家真心實意寫出來的東西，\n你們一下說中二，一下又說尷尬……"},
+      {"x": 21.44, "y": 444.95, "width": 409, "size": 46, "weight": 700, "en": "You fuckers!!!", "ja": "クソ野郎どもが!!!", "zh-Hans": "你们这帮狗东西！！！", "zh-Hant": "你們這群王八蛋！！！"},
+      {"x": 463.81, "y": 417.95, "width": 407, "size": 22, "en": "It’s just badly written.\nNext time say it’s badly written.", "ja": "単に文章が下手なんだから、\nこれからは下手って言え。", "zh-Hans": "那就是写得烂。\n下次就直说写得烂。", "zh-Hant": "那就是寫得爛。\n下次就直說寫得爛。"}
+    ]
+  },
+  "0615": {
+    height: 900.0,
+    mask: "masks/0615.png",
+    original: "기존의 질서를 뒤 흔 드 는...! 하지만, 절 대.. 무너뜨리진 않는...! 영원한 아 웃 싸 이 더...! 소수자 감성...!",
+    lines: [
+      {"x": 27.0, "y": 182.62, "width": 405, "size": 24, "weight": 700, "en": "Shaking up the established order…!", "ja": "既存の秩序を揺るがす…！", "zh-Hans": "撼动现有秩序……！", "zh-Hant": "撼動現有秩序……！"},
+      {"x": 465.75, "y": 179.62, "width": 395, "size": 22, "weight": 700, "en": "But never… ever\nbringing it down…!", "ja": "けれど、絶対に…\n崩しはしない…！", "zh-Hans": "但是，绝对……\n不会推翻它……！", "zh-Hant": "但是，絕對……\n不會推翻它……！"},
+      {"x": 27.0, "y": 494.25, "width": 407, "size": 25, "weight": 700, "en": "Forever an outsider…!", "ja": "永遠のアウトサイダー…！", "zh-Hans": "永远的局外人……！", "zh-Hant": "永遠的局外人……！"},
+      {"x": 466.75, "y": 492.25, "width": 388, "size": 23, "weight": 700, "en": "That minority sensibility…!", "ja": "マイノリティの感性…！", "zh-Hans": "少数群体的感性……！", "zh-Hant": "少數群體的感性……！"}
+    ]
+  },
+  "0637": {
+    height: 900.0,
+    mask: "masks/0637.png",
+    original: "난 재능이 없다는 쉬운 핑계 재능은 추상적 개념이라는 자기위로 난 재능이 없다는 쉬운 핑계 재능은 추상적 개념이라는 자기위로",
+    lines: [
+      {"x": 27.62, "y": 188.0, "width": 397, "size": 20, "en": "“I have no talent.” An easy excuse.", "ja": "「才能がない」という安易な言い訳。", "zh-Hans": "“我没天赋”，一个省事的借口。", "zh-Hant": "「我沒天分」，一個省事的藉口。"},
+      {"x": 463.75, "y": 185.0, "width": 410, "size": 19, "en": "“Talent is an abstract idea.”\nThat’s how I comfort myself.", "ja": "「才能なんて抽象的な概念だ」という自分への慰め。", "zh-Hans": "“天赋只是个抽象概念”，一句自我安慰。", "zh-Hant": "「天分只是個抽象概念」，一句自我安慰。"},
+      {"x": 27.62, "y": 498.62, "width": 397, "size": 20, "en": "“I have no talent.” An easy excuse.", "ja": "「才能がない」という安易な言い訳。", "zh-Hans": "“我没天赋”，一个省事的借口。", "zh-Hant": "「我沒天分」，一個省事的藉口。"},
+      {"x": 463.75, "y": 495.62, "width": 410, "size": 19, "en": "“Talent is an abstract idea.”\nThat’s how I comfort myself.", "ja": "「才能なんて抽象的な概念だ」という自分への慰め。", "zh-Hans": "“天赋只是个抽象概念”，一句自我安慰。", "zh-Hant": "「天分只是個抽象概念」，一句自我安慰。"}
+    ]
+  },
+  "0668": {
+    height: 900.0,
+    mask: "masks/0668.png",
+    original: "아픔을 나누면 좁밥이 됩니다 언제까지나 타인으로만... 꼭 명심하세요",
+    lines: [
+      {"x": 28.62, "y": 184.75, "width": 254, "size": 23, "en": "Share your pain", "ja": "痛みを分かち合えば、", "zh-Hans": "和别人分享痛苦，", "zh-Hant": "和別人分享痛苦，"},
+      {"x": 465.75, "y": 184.75, "width": 368, "size": 23, "en": "and you become a fucking pushover.", "ja": "クソザコになります。", "zh-Hans": "你就成了任人拿捏的废物。", "zh-Hant": "你就成了任人拿捏的廢物。"},
+      {"x": 27.62, "y": 494.38, "width": 336, "size": 22, "en": "Always strangers…", "ja": "いつまでも、他人のままで…", "zh-Hans": "始终只是外人……", "zh-Hant": "始終只是外人……"},
+      {"x": 465.75, "y": 495.38, "width": 277, "size": 24, "en": "Do keep that in mind.", "ja": "くれぐれもお忘れなく。", "zh-Hans": "请务必记住。", "zh-Hant": "請務必記住。"}
+    ]
+  },
+  "0708": {
+    height: 900.0,
+    mask: "masks/0708.png",
+    original: "솔직하게 말하지 않기 듣기 좋은 말만 하기 날 위해서 개선해야 할 곳들을 솔직하게 말해줘 넌 개선되지 않아 씨발 그 정도로 솔직하게는 말고>_<",
+    lines: [
+      {"x": 27.0, "y": 179.5, "width": 407, "size": 21, "en": "Don’t say what you really think.\nTell people what they want to hear.", "ja": "本音は言わない。\n耳に心地いいことだけ言う。", "zh-Hans": "不说真心话。\n只说人家爱听的。", "zh-Hant": "不說真心話。\n只說人家愛聽的。"},
+      {"x": 466.75, "y": 179.5, "width": 408, "size": 21, "en": "Do me a favor. Be honest with me\nabout what I need to work on.", "ja": "私のために、どこを直したらいいか\n正直に言って。", "zh-Hans": "帮我个忙，老实告诉我，\n我哪儿需要改进。", "zh-Hant": "幫我個忙，老實告訴我，\n我哪裡需要改進。"},
+      {"x": 436.0, "y": 492.12, "width": 262, "size": 22, "align": "end", "en": "You won’t get any better.", "ja": "君はよくならないよ。", "zh-Hans": "你不会变好的。", "zh-Hant": "你不會變好的。"},
+      {"x": 466.75, "y": 492.12, "width": 406, "size": 22, "en": "Fuck, not that honest >_<", "ja": "クソ、そこまで正直に言わなくても >_<", "zh-Hans": "操，也不用这么老实吧 >_<", "zh-Hant": "幹，也不用這麼老實吧 >_<"}
+    ]
   }
 });
