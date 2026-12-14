@@ -5321,5 +5321,176 @@ Object.assign(comicPages, {
       {"x": 436.0, "y": 492.12, "width": 262, "size": 22, "align": "end", "en": "You won’t get any better.", "ja": "君はよくならないよ。", "zh-Hans": "你不会变好的。", "zh-Hant": "你不會變好的。"},
       {"x": 466.75, "y": 492.12, "width": 406, "size": 22, "en": "Fuck, not that honest >_<", "ja": "クソ、そこまで正直に言わなくても >_<", "zh-Hans": "操，也不用这么老实吧 >_<", "zh-Hant": "幹，也不用這麼老實吧 >_<"}
     ]
+  },
+  "0039": {
+    height: 900.0,
+    mask: "masks/0039.png",
+    original: "니가 무슨 짓을 해도 떠날 사람은 떠나게 돼있고 곁에 남을 사람들은 남게 돼있어 나대지 마",
+    lines: [
+      {"x": 437.62, "y": 168.75, "width": 405, "size": 23, "align": "end", "en": "Whatever you do,", "ja": "君が何をしたって、", "zh-Hans": "不管你做什么，", "zh-Hant": "不管你做什麼，"},
+      {"x": 875.75, "y": 168.75, "width": 405, "size": 23, "align": "end", "en": "the people who are going to leave will leave.", "ja": "去る人は去るし、", "zh-Hans": "要走的人终究会走，", "zh-Hant": "要走的人終究會走，"},
+      {"x": 437.62, "y": 479.38, "width": 405, "size": 23, "align": "end", "en": "and the ones who’ll stay by your side will stay.", "ja": "そばに残る人は残る。", "zh-Hans": "会留在你身边的人自然会留下。", "zh-Hant": "會留在你身邊的人自然會留下。"},
+      {"x": 875.75, "y": 479.38, "width": 405, "size": 23, "align": "end", "en": "Quit acting up.", "ja": "調子に乗るな。", "zh-Hans": "少出风头。", "zh-Hant": "少在那邊出風頭。"}
+    ]
+  },
+  "0052": {
+    height: 900.0,
+    mask: "masks/0052.png",
+    original: "내가 너에게 따뜻하게 대함으로써 니가 살아갈 용기를 얻는다면 난 너의 삶의 무게만큼 짓눌리게 될 거야 난 고작 그런 걸로 살아갈 용기를 얻지 않아 그럼 꺼져",
+    lines: [
+      {"x": 27.62, "y": 174.62, "width": 408, "size": 20, "en": "If being kind to you gives you\nthe courage to keep living,", "ja": "僕が君に優しくすることで、\n君に生きる勇気が湧くとしたら、", "zh-Hans": "要是我对你好一点，\n就能给你活下去的勇气，", "zh-Hant": "要是我對你好一點，\n就能給你活下去的勇氣，"},
+      {"x": 466.75, "y": 175.62, "width": 405, "size": 21, "en": "I’ll be crushed under the weight of your life.", "ja": "僕は君の人生の重みに押しつぶされる。", "zh-Hans": "那我就得被你这条命的分量压垮。", "zh-Hant": "那我就得被你這條命的重量壓垮。"},
+      {"x": 41.62, "y": 486.25, "width": 390, "size": 20, "en": "It takes more than that to give me\nthe courage to keep living.", "ja": "その程度のことで\n生きる勇気なんて湧かないよ。", "zh-Hans": "光凭这点事，\n我可没法鼓起活下去的勇气。", "zh-Hant": "光憑這點事，\n我可沒法鼓起活下去的勇氣。"},
+      {"x": 466.75, "y": 488.25, "width": 213, "size": 22, "en": "Then fuck off.", "ja": "じゃあ失せろ。", "zh-Hans": "那就滚。", "zh-Hant": "那就滾。"}
+    ]
+  },
+  "0141": {
+    height: 900.0,
+    mask: "masks/0141.png",
+    original: "주위에 심한 열등감에 시달리는 사람이 있다면 그를 곁에 가까이 두어 친절하게 대하고 그의 한탄에 귀기울여주어라 그것이 당신의 자존감을 촉촉히 적셔줄 것이다",
+    lines: [
+      {"x": 27.62, "y": 179.12, "width": 406, "size": 21, "en": "If you know someone who feels\nterribly inferior to other people,", "ja": "ひどい劣等感に苦しんでいる人が\n身近にいたら、", "zh-Hans": "如果你身边有人深受自卑感折磨，", "zh-Hant": "如果你身邊有人深受自卑感折磨，"},
+      {"x": 465.75, "y": 179.12, "width": 406, "size": 21, "en": "keep them close and be kind to them.", "ja": "その人をそばに置いて、親切にしなさい。", "zh-Hans": "就把那人留在身边，好好待他，", "zh-Hant": "就把那人留在身邊，好好待他，"},
+      {"x": 27.62, "y": 489.75, "width": 406, "size": 21, "en": "Listen to their tales of woe.", "ja": "その嘆きに耳を傾けなさい。", "zh-Hans": "听他倾诉苦楚。", "zh-Hant": "聽他傾訴苦楚。"},
+      {"x": 465.75, "y": 489.75, "width": 406, "size": 21, "en": "It’ll keep your own self-esteem nicely watered.", "ja": "そうすれば、あなたの自尊心が\nしっとりと潤うでしょう。", "zh-Hans": "你的自尊心自然会得到滋润。", "zh-Hant": "你的自尊心自然會得到滋潤。"}
+    ]
+  },
+  "0162": {
+    height: 900.0,
+    mask: "masks/0162.png",
+    original: "노후대비? 늙은 나를 벌써부터 부양해야 한다구? 아직 나타나지도 않은 늙은 내가 젊은 나를 괴롭힌다구?",
+    lines: [
+      {"x": 27.83, "y": 178.5, "width": 406, "size": 21, "en": "Retirement planning? I have to start\nsupporting my elderly self already?", "ja": "老後の備え？　年老いた自分を\nもう今から養えっていうの？", "zh-Hans": "养老？我现在就得开始\n养年老的我了？", "zh-Hant": "養老？我現在就得開始\n養年老的我了？"},
+      {"x": 466.17, "y": 178.5, "width": 406, "size": 21, "en": "Old me isn’t even here yet,\nand he’s already making young me suffer?", "ja": "まだ現れてもいない年老いた僕が、\n若い僕を苦しめるっていうの？", "zh-Hans": "年老的我都还没出现，\n就开始折磨年轻的我了？", "zh-Hant": "年老的我都還沒出現，\n就開始折磨年輕的我了？"}
+    ]
+  },
+  "0192": {
+    height: 900.0,
+    mask: "masks/0192.png",
+    original: "나에게서 벗어나는 건 애타게 바라지 않아도 내 차례는 꼭 오는 일인데 너무 인내심이 없는 건지도 몰라 얼마 되지도 않는 시간 가지고 굳이 기다리란 말은 아냐",
+    lines: [
+      {"x": 27.62, "y": 184.75, "width": 406, "size": 21, "en": "My turn to be free of myself will come,\nwhether I long for it or not.", "ja": "切に願わなくても、自分から解放される\n順番は必ず回ってくるのに。", "zh-Hans": "就算我不苦苦盼着摆脱自己，\n也总会轮到我的。", "zh-Hant": "就算我不苦苦盼著擺脫自己，\n也總會輪到我的。"},
+      {"x": 465.75, "y": 184.75, "width": 406, "size": 21, "en": "Maybe I’m just impatient.\nIt’s not even that long a wait.", "ja": "大して長くもない時間なのに、\n僕は気が短すぎるのかも。", "zh-Hans": "也许是我太没耐心了，\n明明也没多久。", "zh-Hant": "也許是我太沒耐心了，\n明明也沒多久。"},
+      {"x": 467.75, "y": 496.38, "width": 385, "size": 22, "en": "I’m not saying you have to wait.", "ja": "別に、待てって言ってるわけじゃないよ。", "zh-Hans": "我可没说你非得等。", "zh-Hant": "我可沒說你非得等。"}
+    ]
+  },
+  "0227": {
+    height: 900.0,
+    mask: "masks/0227.png",
+    original: "난 자존감 낮은 쓰레기야 아니야!! 그건 자존감 높은 사람이 있다는 환영을 강화시킬 뿐이야!!!",
+    lines: [
+      {"x": 27.0, "y": 177.67, "width": 406, "size": 21, "en": "I’m a piece of trash with low self-esteem.", "ja": "僕なんて自己肯定感の低いクズだ。", "zh-Hans": "我是个自我评价很低的废物。", "zh-Hant": "我是個自我評價很低的廢物。"},
+      {"x": 875.33, "y": 180.67, "width": 125, "size": 23, "align": "end", "en": "No!!", "ja": "違う！！", "zh-Hans": "不对！！", "zh-Hant": "不對！！"},
+      {"x": 28.0, "y": 487.5, "width": 406, "size": 20, "en": "Saying that just feeds the illusion\nthat some people have high self-esteem!!!", "ja": "そう言うと、自己肯定感の高い人がいるって\n幻想を強めるだけだよ！！！", "zh-Hans": "你这么说只会加深一种错觉，\n好像真有自我评价很高的人似的！！！", "zh-Hant": "你這麼說只會加深一種錯覺，\n好像真有自我評價很高的人似的！！！"}
+    ]
+  },
+  "0262": {
+    height: 696.25,
+    mask: "masks/0262.png",
+    original: "아무 맥락도 없는 위로 너무도 유치하고 의미없는 그런 것에 위로를 받고 있다는 게 슬펐다. 인생에 처맞으면서 늘어나는 건 맷집이 아니라 그런 좁밥같음이라는 것이",
+    lines: [
+      {"x": 27.62, "y": 70.38, "width": 406, "size": 21, "en": "Words of comfort from out of nowhere.", "ja": "何の脈絡もない慰め。", "zh-Hans": "几句没来由的安慰。", "zh-Hant": "幾句沒來由的安慰。"},
+      {"x": 465.75, "y": 70.38, "width": 406, "size": 21, "en": "That something so childish and meaningless\ncould actually comfort me", "ja": "あんなに子どもじみて意味もないものに\n自分が慰められていることが、", "zh-Hans": "那么幼稚、那么没意义的话，\n竟然真的安慰到了我，", "zh-Hant": "那麼幼稚、那麼沒意義的話，\n竟然真的安慰到了我，"},
+      {"x": 27.62, "y": 381.0, "width": 406, "size": 21, "en": "made me sad.", "ja": "悲しかった。", "zh-Hans": "这让我很难过。", "zh-Hant": "這讓我很難過。"},
+      {"x": 466.75, "y": 379.0, "width": 404, "size": 20, "en": "Life keeps beating the shit out of me.\nI don’t get tougher. I just turn into\nmore of a pathetic little fuck.", "ja": "人生にぶん殴られて身につくのは\n打たれ強さじゃなくて、\nそういうクソザコっぷりなんだってことが。", "zh-Hans": "生活一次次把我揍得半死，\n我没变得更扛揍，\n倒是他妈越来越窝囊了。", "zh-Hant": "生活一次次把我揍得半死，\n我沒變得更耐打，\n倒是他媽的越來越窩囊了。"}
+    ]
+  },
+  "0268": {
+    height: 900.0,
+    mask: "masks/0268.png",
+    original: "어릴 때 어른들 말 그래도 좀 들었어야 됐는데 이제 와서 누구 말을 듣기엔 너무 늦었다 관성 때문에 난 못 해 날 가르치려는 자는 죽인다",
+    lines: [
+      {"x": 27.0, "y": 172.88, "width": 406, "size": 21, "en": "I should’ve listened to the grown-ups\nat least a little when I was a kid.", "ja": "子どもの頃、少しは大人の言うことを\n聞いておけばよかった。", "zh-Hans": "小时候还是该多少听点大人的话。", "zh-Hant": "小時候還是該多少聽點大人的話。"},
+      {"x": 465.75, "y": 172.88, "width": 406, "size": 21, "en": "It’s too late to start listening to anyone now.\nInertia.", "ja": "今さら人の言うことを聞くには遅すぎる。\n慣性ってやつで。", "zh-Hans": "现在才想开始听别人的，已经太迟了。\n惯性使然。", "zh-Hant": "現在才想開始聽別人的，已經太遲了。\n慣性使然。"},
+      {"x": 27.0, "y": 483.5, "width": 406, "size": 21, "en": "I can’t do it.", "ja": "僕には無理だ。", "zh-Hans": "我做不到。", "zh-Hant": "我做不到。"},
+      {"x": 465.75, "y": 483.5, "width": 406, "size": 21, "en": "I’ll kill anyone who tries to teach me.", "ja": "俺に教えようとする奴は殺す。", "zh-Hans": "谁想教我，我就宰了谁。", "zh-Hant": "誰想教我，我就宰了誰。"}
+    ]
+  },
+  "0326": {
+    height: 900.0,
+    mask: "masks/0326.png",
+    original: "아무것도 안 해도 괜찮아 아니 아무것도 하지 마 겁먹지 마 불안해하지 마 진짜 아무것도 안 하는 사람은 어떻게 되는지 궁금하니까 다른 애들은 쫄보라서 중간에 관두더라",
+    lines: [
+      {"x": 27.62, "y": 187.25, "width": 406, "size": 21, "en": "It’s okay to do nothing.\nActually, don’t do anything.", "ja": "何もしなくていいよ。\nいや、何もしないで。", "zh-Hans": "什么都不做也没关系。\n不，你就什么都别做。", "zh-Hant": "什麼都不做也沒關係。\n不，你就什麼都別做。"},
+      {"x": 465.75, "y": 187.25, "width": 406, "size": 21, "en": "Don’t be scared. Don’t worry.", "ja": "怖がらないで。不安に思わないで。", "zh-Hans": "别害怕，别不安。", "zh-Hant": "別害怕，別不安。"},
+      {"x": 27.62, "y": 497.88, "width": 406, "size": 21, "en": "I want to see what happens to someone\nwho really does nothing.", "ja": "本当に何もしない人がどうなるのか、\n知りたいから。", "zh-Hans": "我想看看，一个人真的什么都不做，\n最后会怎么样。", "zh-Hant": "我想看看，一個人真的什麼都不做，\n最後會怎麼樣。"},
+      {"x": 465.75, "y": 497.88, "width": 406, "size": 21, "en": "The others all chickened out halfway.", "ja": "ほかの連中はビビって途中でやめちゃってさ。", "zh-Hans": "其他人都胆小，半路就不干了。", "zh-Hant": "其他人都膽小，半路就不幹了。"}
+    ]
+  },
+  "0330": {
+    height: 900.0,
+    mask: "masks/0330.png",
+    original: "자존감이 낮은 사람은 칭찬을 들으면 받아들이지를 못하지 겨우 고깟 칭찬은 말야~ 우리를 만족시키고 싶다면 좀 더 나은 표현을 찾아봐 그건 간지러울 뿐이니까~",
+    lines: [
+      {"x": 27.62, "y": 167.25, "width": 406, "size": 21, "en": "People with low self-esteem\ncan’t take a compliment.", "ja": "自己肯定感が低い人は\n褒められても受け入れられない。", "zh-Hans": "自我评价低的人，听了夸奖也接受不了。", "zh-Hant": "自我評價低的人，聽了誇獎也接受不了。"},
+      {"x": 465.75, "y": 167.25, "width": 406, "size": 21, "en": "Not a measly little compliment like that, anyway.", "ja": "まあ、その程度の褒め言葉じゃね〜", "zh-Hans": "区区这么两句夸奖嘛～", "zh-Hant": "區區這麼兩句誇獎嘛～"},
+      {"x": 27.62, "y": 477.88, "width": 406, "size": 21, "en": "If you want to satisfy us,\ncome up with something better.", "ja": "僕らを満足させたかったら、\nもっといい言い方を考えて。", "zh-Hans": "想让我们满意，\n就想个更好的说法。", "zh-Hant": "想讓我們滿意，\n就想個更好的說法。"},
+      {"x": 465.75, "y": 477.88, "width": 406, "size": 21, "en": "That just tickles.", "ja": "それじゃ、くすぐったいだけだから〜", "zh-Hans": "这点程度只够挠痒痒嘛～", "zh-Hant": "這點程度只夠搔癢嘛～"}
+    ]
+  },
+  "0434": {
+    height: 900.0,
+    mask: "masks/0434.png",
+    original: "가끔 홍대에 가면 버스킹 하는 걸 많이 볼 수 있었는데 그중에서 제일 신기하고 재밌던 거는 멈춰서서 구경하고 있는 관객들이었다 홍대의 명물 -뭐든지 재밌게 보는 관객들",
+    lines: [
+      {"x": 27.0, "y": 173.0, "width": 405, "size": 22, "en": "On my occasional trips to Hongdae,\nI’d see lots of street performers.", "ja": "たまに弘大（ホンデ）に行くと、\n路上ライブをよく見かけた。", "zh-Hans": "偶尔去弘大，总能看到不少街头表演。", "zh-Hant": "偶爾去弘大，總能看到不少街頭表演。"},
+      {"x": 465.75, "y": 173.0, "width": 405, "size": 22, "en": "What fascinated and entertained me the most", "ja": "中でも一番不思議で面白かったのは、", "zh-Hans": "其中最让我觉得新鲜有趣的，", "zh-Hant": "其中最讓我覺得新鮮有趣的，"},
+      {"x": 27.0, "y": 483.62, "width": 405, "size": 22, "en": "were the people who’d stopped to watch.", "ja": "立ち止まって見物している観客だった。", "zh-Hans": "是那些停下脚步看表演的观众。", "zh-Hant": "是那些停下腳步看表演的觀眾。"},
+      {"x": 465.75, "y": 483.62, "width": 405, "size": 22, "en": "A Hongdae attraction:\naudiences who find anything entertaining.", "ja": "弘大名物\n何を見ても面白がる観客たち", "zh-Hans": "弘大一景——\n看什么都觉得有趣的观众", "zh-Hant": "弘大一景——\n看什麼都覺得有趣的觀眾"}
+    ]
+  },
+  "0604": {
+    height: 900.0,
+    mask: "masks/0604.png",
+    original: "예술가란 뭘까? 일단 넌 아냐 ㅋㅋ아 당연하지 난 한번도 내가 예술 비슷한 거라도 한다고 생각한 적 없다야 하기만 해봐 눈깔 뽑아버릴라니까",
+    lines: [
+      {"x": 27.0, "y": 176.88, "width": 213, "size": 21, "en": "What is an artist?", "ja": "芸術家って何だろう？", "zh-Hans": "什么是艺术家？", "zh-Hant": "什麼是藝術家？"},
+      {"x": 436.0, "y": 182.88, "width": 196, "size": 21, "align": "end", "en": "Well, you’re not one.", "ja": "とりあえず、お前は違う。", "zh-Hans": "反正你不是。", "zh-Hant": "反正你不是。"},
+      {"x": 27.0, "y": 487.5, "width": 217, "size": 20, "en": "Ha, of course.\nI’ve never thought\nanything I do was even\nremotely like art.", "ja": "はは、そりゃそうだ。\n自分が芸術っぽいことを\nしてるなんて、一度も\n思ったことないよ。", "zh-Hans": "哈哈，那当然。\n我从来没觉得\n自己做的事\n跟艺术沾边。", "zh-Hant": "哈哈，那當然。\n我從來沒覺得\n自己做的事\n跟藝術沾邊。"},
+      {"x": 439.0, "y": 708.5, "width": 216, "size": 21, "align": "end", "en": "Just you try it.\nI’ll gouge your eyes out.", "ja": "やってみろ。\n目ん玉くり抜くぞ。", "zh-Hans": "你敢试试。\n我把你眼珠子抠出来。", "zh-Hant": "你敢試試。\n我把你眼珠子挖出來。"}
+    ]
+  },
+  "0613": {
+    height: 900.0,
+    mask: "masks/0613.png",
+    original: "문자로만 예를 들어도 틀이라는 건 누군가에겐 밟고 올라가는 계단이지만 누군 굴러서 팔다리가 부러지는 거지 아무 틀도 없다면 올라갈 곳도 없겠지만",
+    lines: [
+      {"x": 28.62, "y": 182.25, "width": 401, "size": 21, "en": "Take writing, for instance. A framework", "ja": "たとえば文字ひとつ取っても、枠というものは、", "zh-Hans": "就拿文字来说吧。所谓的框架，", "zh-Hant": "就拿文字來說吧。所謂的框架，"},
+      {"x": 466.75, "y": 182.25, "width": 400, "size": 21, "en": "gives some people a staircase to climb.", "ja": "ある人には踏んで上れる階段だけど、", "zh-Hans": "对有些人来说，是能踩着往上爬的楼梯。", "zh-Hant": "對有些人來說，是能踩著往上爬的樓梯。"},
+      {"x": 28.62, "y": 492.88, "width": 405, "size": 20, "en": "Others tumble down it and break their arms and legs.", "ja": "別の人はそこを転げ落ちて、手足の骨を折る。", "zh-Hans": "有些人却会滚下去，摔断手脚。", "zh-Hant": "有些人卻會滾下去，摔斷手腳。"},
+      {"x": 465.75, "y": 492.88, "width": 410, "size": 20, "en": "Without a framework, though, there’d be nowhere to climb.", "ja": "もっとも、枠が何もなければ上る場所もないけど。", "zh-Hans": "可要是什么框架都没有，也就没地方可爬了。", "zh-Hant": "可要是什麼框架都沒有，也就沒地方可爬了。"}
+    ]
+  },
+  "0631": {
+    height: 900.0,
+    mask: "masks/0631.png",
+    original: "잘하는 사람이 아니라 .................. 꾸준히 하는 사람이 결국 프로가 된다 그리고 바로 거기서 인간 사회의 비극이",
+    lines: [
+      {"x": 26.62, "y": 172.75, "width": 411, "size": 20, "en": "It’s not the ones who are good at it…………", "ja": "うまい人じゃなくて…………", "zh-Hans": "不是那些做得好的人…………", "zh-Hant": "不是那些做得好的人…………"},
+      {"x": 464.75, "y": 172.75, "width": 411, "size": 20, "en": "It’s the ones who keep at it who end up going pro.", "ja": "コツコツ続ける人が、結局プロになる。", "zh-Hans": "到头来，成为专业人士的是那些坚持做下去的人。", "zh-Hant": "到頭來，成為專業人士的是那些堅持做下去的人。"},
+      {"x": 26.62, "y": 483.38, "width": 411, "size": 20, "en": "And that’s where the tragedy of human society…", "ja": "そして、まさにそこに人間社会の悲劇が…", "zh-Hans": "而人类社会的悲剧，恰恰就在这里……", "zh-Hant": "而人類社會的悲劇，恰恰就在這裡……"}
+    ]
+  },
+  "0676": {
+    height: 741.875,
+    mask: "masks/0676.png",
+    original: "남들이 뒤에서 욕하는 것에 신경쓰지 마 어차피 계속 할거니까 니가 신경쓰든 말든 씹새야 농담이야 임마ㅋㅋ 우리가 뭐라고 욕하는지 직접 듣고도 멀쩡할 자신있냐?",
+    lines: [
+      {"x": 27.62, "y": 100.62, "width": 407, "size": 23, "en": "Don’t worry about people talking shit\nbehind your back.", "ja": "陰で悪口を言われても\n気にするなよ。", "zh-Hans": "别在意别人在背后骂你。", "zh-Hant": "別在意別人在背後罵你。"},
+      {"x": 465.75, "y": 100.62, "width": 407, "size": 23, "en": "We’ll keep doing it anyway,\nwhether you mind or not, asshole.", "ja": "どうせこれからも言うからな。\nお前が気にしようがしまいが、クソ野郎。", "zh-Hans": "反正我们照骂，\n管你在不在意，傻逼。", "zh-Hant": "反正我們照罵，\n管你在不在意，混蛋。"},
+      {"x": 27.62, "y": 411.25, "width": 407, "size": 23, "en": "I’m kidding, man. Ha ha.", "ja": "冗談だって、おい。はは。", "zh-Hans": "开玩笑的啦，哈哈。", "zh-Hant": "開玩笑的啦，哈哈。"},
+      {"x": 465.75, "y": 411.25, "width": 407, "size": 23, "en": "Think you could hear what we say about you\nand still be okay?", "ja": "俺たちがお前を何て言ってるか、\n直接聞いても平気でいられる自信ある？", "zh-Hans": "真让你亲耳听听我们怎么骂你，\n你有把握受得了吗？", "zh-Hant": "真讓你親耳聽聽我們怎麼罵你，\n你有把握受得了嗎？"}
+    ]
+  },
+  "0681": {
+    height: 900.0,
+    mask: "masks/0681.png",
+    original: "가난은 부끄러운 것이 아니고 불편한 거래 난 부끄럽지도 불편하지도 않아 현재로도 만족하고 있다구 지금 내 손에 있는 이 과자 한 봉지에 감사해! 내가 불편하다고 씨발아",
+    lines: [
+      {"x": 60.62, "y": 180.25, "width": 377, "size": 21, "en": "They say there’s no shame in being poor.\nIt just makes life uncomfortable.", "ja": "貧乏は恥ずかしいことじゃなくて、\nただ生活に困るだけなんだって。", "zh-Hans": "听说穷没什么好丢脸的，\n就是日子过得不舒服。", "zh-Hant": "聽說窮沒什麼好丟臉的，\n就是日子過得不舒服。"},
+      {"x": 465.75, "y": 180.25, "width": 407, "size": 22, "en": "I’m not ashamed or uncomfortable.", "ja": "僕は恥ずかしくないし、困ってもいないよ。", "zh-Hans": "我既不觉得丢脸，也没觉得不舒服啊。", "zh-Hant": "我既不覺得丟臉，也沒覺得不舒服啊。"},
+      {"x": 27.62, "y": 489.88, "width": 405, "size": 22, "en": "I’m happy with what I have.\nI’m grateful for this bag of snacks\nin my hand right now!", "ja": "今のままで満足してるし、\n今、手に持ってるこのお菓子一袋に\n感謝してるよ！", "zh-Hans": "我对现在的日子很满意。\n我就很感激手里有这包零食！", "zh-Hant": "我對現在的日子很滿意。\n我就很感激手裡有這包零食！"},
+      {"x": 875.75, "y": 490.88, "width": 399, "size": 22, "align": "end", "en": "I’M the one who’s uncomfortable, asshole.", "ja": "こっちが困るんだよ、クソが。", "zh-Hans": "是我觉得不舒服，你个混蛋。", "zh-Hant": "是我覺得不舒服，你個混蛋。"}
+    ]
   }
 });
