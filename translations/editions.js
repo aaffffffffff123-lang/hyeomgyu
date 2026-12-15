@@ -6006,5 +6006,215 @@ Object.assign(comicPages, {
       {"x": 790.75, "y": 520.5, "width": 99, "size": 20, "align": "middle", "en": "clap clap clap", "ja": "パチパチパチ", "zh-Hans": "啪啪啪", "zh-Hant": "啪啪啪"},
       {"x": 813.75, "y": 570.5, "width": 101, "size": 20, "align": "middle", "en": "clap clap clap", "ja": "パチパチパチ", "zh-Hans": "啪啪啪", "zh-Hant": "啪啪啪"}
     ]
+  },
+  "0071": {
+    height: 900,
+    mask: "masks/0071.png",
+    original: "너 혹시 남들을 대할 때의 나와 진짜 내가 너무 달라서 고민이지 않아? 마치 가면을 쓰고 생활하는 것처럼 헉... 어케 알았어? 괜히 한 대 때리고 싶더라고 확마",
+    lines: [
+      {"x": 437, "y": 181, "width": 409, "size": 21, "align": "end", "en": "Ever worry that the way you act around\npeople is nothing like the real you?\nLike you’re always wearing a mask?", "ja": "人といる時の自分と本当の自分が\n違いすぎて悩んでたりしない？\nずっと仮面をかぶってるみたいでさ。", "zh-Hans": "你是不是在烦恼，自己在别人面前\n跟真实的自己差太多了？\n就像一直戴着面具生活一样。", "zh-Hant": "你是不是在煩惱，自己在別人面前\n跟真實的自己差太多了？\n好像一直戴著面具過日子。"},
+      {"x": 466, "y": 185, "width": 387, "size": 25, "en": "Whoa… How’d you know?", "ja": "えっ…なんでわかったの？", "zh-Hans": "啊……你怎么知道的？", "zh-Hant": "咦……你怎麼知道的？"},
+      {"x": 437, "y": 495, "width": 407, "size": 24, "align": "end", "en": "I just felt like punching you for no reason.", "ja": "なんか無性にお前を殴りたくなってさ。", "zh-Hans": "就是莫名其妙想揍你一拳。", "zh-Hant": "就莫名其妙很想揍你一拳。"},
+      {"x": 874, "y": 494, "width": 164, "size": 24, "align": "end", "en": "Why, you…!", "ja": "このっ！", "zh-Hans": "我揍你！", "zh-Hant": "我揍你喔！"}
+    ]
+  },
+  "0079": {
+    height: 900,
+    mask: "masks/0079.png",
+    original: "당신이 인생을 살면서 얻은 소소한 깨달음들 잘 그러모아 서랍 속에 고이 넣어두세요 죽을 때까지 삶은.. 아니 그냥 영원히 읍",
+    lines: [
+      {"x": 28, "y": 183, "width": 409, "size": 22, "en": "All those little insights you’ve picked up\nalong the way…", "ja": "これまでの人生で得た小さな気づきの数々。", "zh-Hans": "你这一路走来积累的那些人生小感悟，", "zh-Hant": "你一路走來累積的那些人生小小的體悟，"},
+      {"x": 466, "y": 187, "width": 409, "size": 23, "en": "Gather them up and tuck them away in a drawer.", "ja": "かき集めて、大事に引き出しにしまいましょう。", "zh-Hans": "请好好收拢，放进抽屉里妥善保管。", "zh-Hant": "請好好收齊，放進抽屜裡妥善保管。"},
+      {"x": 27, "y": 498, "width": 348, "size": 25, "en": "Until the day you die.", "ja": "死ぬまで。", "zh-Hans": "直到你死的那天。", "zh-Hant": "直到你死的那天。"},
+      {"x": 101, "y": 573, "width": 64, "size": 20, "align": "middle", "angle": 4, "en": "Life is…", "ja": "人生は…", "zh-Hans": "人生啊…", "zh-Hant": "人生啊…"},
+      {"x": 466, "y": 498, "width": 393, "size": 25, "en": "Actually, just leave them there forever.", "ja": "いや、もう永遠に。", "zh-Hans": "不，还是永远放在里面吧。", "zh-Hant": "不，還是永遠放在裡面吧。"},
+      {"x": 551, "y": 592, "width": 60, "size": 21, "align": "middle", "en": "Mmf!", "ja": "むぐっ", "zh-Hans": "唔！", "zh-Hant": "唔！"}
+    ]
+  },
+  "0085": {
+    height: 900,
+    mask: "masks/0085.png",
+    original: "취향을 잣대로 사람을 판단하지 마세요 그건 아주 편협한 시각입니다 고작 취향이 구리다고 인간도 구릴까요? 선호의 차이일 뿐인데 네 사실입니다 그래도 하지 마세요!!!",
+    lines: [
+      {"x": 25, "y": 179, "width": 406, "size": 26, "en": "Please don’t judge people by their taste.", "ja": "好みで人を判断するのはやめましょう。", "zh-Hans": "请不要凭喜好去评判一个人。", "zh-Hant": "請不要憑喜好去評斷一個人。"},
+      {"x": 467, "y": 177, "width": 405, "size": 25, "en": "That’s a very narrow-minded way to think.", "ja": "それはとても偏った見方です。", "zh-Hans": "这种看法非常狭隘。", "zh-Hant": "這種看法非常狹隘。"},
+      {"x": 27, "y": 484, "width": 402, "size": 24, "en": "Just because someone’s taste sucks,\ndoes that mean they suck too?", "ja": "センスが悪いからって、\n人間までダメなんでしょうか？", "zh-Hans": "难道一个人品味烂，\n人就一定也烂吗？", "zh-Hant": "難道一個人品味爛，\n人就一定也爛嗎？"},
+      {"x": 437, "y": 744, "width": 352, "size": 23, "align": "end", "en": "It’s just a matter of preference.", "ja": "好みが違うだけなのに。", "zh-Hans": "明明只是喜好不同而已。", "zh-Hant": "明明只是喜好不同而已。"},
+      {"x": 876, "y": 487, "width": 408, "size": 25, "align": "end", "en": "Yes, it does. Still, don’t do it!!!", "ja": "はい、そうです。でもやめましょう！！！", "zh-Hans": "对，就是这么回事。但还是别这么做！！！", "zh-Hant": "對，就是這樣。但還是別這麼做！！！"}
+    ]
+  },
+  "0114": {
+    height: 699.375,
+    mask: "masks/0114.png",
+    original: "사람 간의 마음은 시소와 같아서 어쩌구저쩌구 ... 하지만 언제든 마음만 먹으면 내려버릴 수 있는 건, 발이 땅에 닿아있는 사람이다 나 그만할 거야 벌떡 와!!",
+    lines: [
+      {"x": 27, "y": 73, "width": 409, "size": 23, "en": "Feelings between two people are like a\nseesaw, blah blah blah… But the one\nwho can get off whenever they like", "ja": "人と人の気持ちはシーソーのようなもので\nどうたらこうたら…でも、\nいつでも好きな時に降りられるのは、", "zh-Hans": "人与人之间的感情就像跷跷板，\n如此这般，云云……不过，\n想下来就能随时下来的，", "zh-Hant": "人與人之間的感情就像蹺蹺板，\n什麼的，有的沒的……不過，\n想下來就能隨時下來的，"},
+      {"x": 672, "y": 78, "width": 407, "size": 27, "align": "middle", "en": "is the one with their feet on the ground.", "ja": "足が地面についているほうだ。", "zh-Hans": "是脚能着地的那个人。", "zh-Hant": "是腳踩得到地的那個人。"},
+      {"x": 436, "y": 386, "width": 365, "size": 30, "align": "end", "en": "I’m done.", "ja": "もうやめる。", "zh-Hans": "我不玩了。", "zh-Hant": "我不玩了。"},
+      {"x": 298, "y": 598, "width": 130, "size": 22, "en": "springs up", "ja": "すくっ", "zh-Hans": "噌", "zh-Hant": "唰"},
+      {"x": 874, "y": 391, "width": 94, "size": 40, "align": "end", "weight": 700, "en": "YAY!!", "ja": "わー!!", "zh-Hans": "哇！！", "zh-Hant": "哇！！"}
+    ]
+  },
+  "0150": {
+    height: 900,
+    mask: "masks/0150.png",
+    original: "야 그만해! 지금 니 상태가 어떤지 알아? 피해의식이 너무 심해서 굳이 조심해서 돌려말할 필요도 없이 다 드러내고 솔직하게 말해도 되는 수준이야 돌려말하는 게 재밌는데",
+    lines: [
+      {"x": 436, "y": 185, "width": 265, "size": 25, "align": "end", "en": "Hey, cut it out!", "ja": "おい、やめろって！", "zh-Hans": "喂，别这样了！", "zh-Hant": "欸，別這樣了啦！"},
+      {"x": 876, "y": 185, "width": 408, "size": 25, "align": "end", "en": "Do you know how bad you’ve gotten?", "ja": "今のお前がどんな状態かわかってる？", "zh-Hans": "你知道你现在都成什么样了吗？", "zh-Hant": "你知道你現在變成什麼樣子了嗎？"},
+      {"x": 25, "y": 494, "width": 410, "size": 22, "en": "You’ve got such a persecution complex\nthat I don’t even have to drop subtle hints.\nI can just come right out and say it all.", "ja": "お前、被害妄想がひどすぎて、もうこっちが\n気を遣って遠回しに言わなくても、\n全部正直にぶちまけていいレベルだぞ。", "zh-Hans": "你觉得谁都在针对你，都严重到我\n根本用不着小心翼翼地拐弯抹角，\n直接把心里话全说出来就行了。", "zh-Hant": "你覺得誰都在針對你，已經嚴重到我\n根本用不著小心翼翼地拐彎抹角，\n直接把心裡話全講出來就好了。"},
+      {"x": 876, "y": 496, "width": 406, "size": 24, "align": "end", "en": "But dropping hints is the fun part.", "ja": "遠回しに言うのが楽しいのに。", "zh-Hans": "可我就觉得拐弯抹角好玩。", "zh-Hant": "可是拐彎抹角才好玩啊。"}
+    ]
+  },
+  "0187": {
+    height: 900,
+    mask: "masks/0187.png",
+    original: "세상에서 가장 쉬운 치유 스스로의 약점을 파악하고 인정한 후 받아들여라 왜냐면 그곳이 앞으로 집중적으로 처맞을 곳이기 때문이다",
+    lines: [
+      {"x": 232, "y": 187, "width": 409, "size": 35, "align": "middle", "weight": 700, "en": "The Easiest Way to Heal", "ja": "世界一簡単な癒やし方", "zh-Hans": "世上最简单的自我疗愈", "zh-Hant": "世上最簡單的自我療癒"},
+      {"x": 435, "y": 239, "width": 403, "size": 27, "align": "end", "en": "Find your weak spot.", "ja": "自分の弱点を見極め、", "zh-Hans": "找出自己的弱点，", "zh-Hant": "找出自己的弱點，"},
+      {"x": 501, "y": 239, "width": 361, "size": 27, "en": "Acknowledge it.", "ja": "認めたうえで、", "zh-Hans": "承认它，", "zh-Hant": "承認它，"},
+      {"x": 60, "y": 541, "width": 355, "size": 28, "en": "Accept it.", "ja": "受け入れろ。", "zh-Hans": "然后接受它。", "zh-Hant": "然後接受它。"},
+      {"x": 466, "y": 491, "width": 410, "size": 24, "en": "Because from now on, that’s where\nyou’ll take one hell of a beating.", "ja": "なぜなら、これからそこを集中的に\nボコボコにされるからだ。", "zh-Hans": "因为从今往后，人家就会\n专挑那个地方往死里揍。", "zh-Hant": "因為從今以後，人家就會\n專挑那個地方往死裡揍。"}
+    ]
+  },
+  "0203": {
+    height: 725.75342,
+    mask: "masks/0203.png",
+    original: "시작부터 망한 쓰레기 인생 그래도 지금까지 용케 끌고 왔네 휴... 수고 많았어 나야 토닥토닥 아오 그걸 왜 여기까지 끌고 왔어 이새끼야!!! 빡!!",
+    lines: [
+      {"x": 24, "y": 89, "width": 409, "size": 26, "en": "My garbage life was doomed from the start.", "ja": "最初から終わってたゴミみたいな人生。", "zh-Hans": "我这从一开始就完蛋的垃圾人生。", "zh-Hant": "我這從一開始就完蛋的垃圾人生。"},
+      {"x": 465, "y": 89, "width": 411, "size": 26, "en": "Still, I managed to drag it all this way.", "ja": "それでもよくここまで引きずってきたな。", "zh-Hans": "亏我还能一路把它拖到现在。", "zh-Hant": "虧我還能一路把它拖到現在。"},
+      {"x": 26, "y": 400, "width": 403, "size": 26, "en": "Whew… Good job, me.", "ja": "ふう…よく頑張ったな、俺。", "zh-Hans": "呼……辛苦了，我自己。", "zh-Hant": "呼……辛苦了，我自己。"},
+      {"x": 289, "y": 488, "width": 91, "size": 22, "align": "middle", "angle": 18, "en": "pat pat", "ja": "ぽんぽん", "zh-Hans": "拍拍", "zh-Hant": "拍拍"},
+      {"x": 464, "y": 400, "width": 413, "size": 24, "en": "Ugh, why’d you drag it all the way here,", "ja": "ああもう、なんでここまで引きずってきたんだよ", "zh-Hans": "靠，你干吗把这玩意儿一路拖到这儿来，", "zh-Hant": "靠，你幹嘛把這玩意兒一路拖到這裡來，"},
+      {"x": 464, "y": 442, "width": 233, "size": 41, "weight": 700, "en": "you asshole!!!", "ja": "この野郎！！！", "zh-Hans": "你个混蛋！！！", "zh-Hant": "你這混蛋！！！"},
+      {"x": 463, "y": 633, "width": 142, "size": 58, "weight": 700, "en": "BAM!!", "ja": "ゴッ!!", "zh-Hans": "砰!!", "zh-Hant": "砰!!"}
+    ]
+  },
+  "0281": {
+    height: 900,
+    mask: "masks/0281.png",
+    original: "어제 너무 지쳐서 야근 쉬는 시간에 눈감고 음악을 듣다가 울 뻔했는데 그때 느꼈다 내가 그동안 음악을 제대로 감상할 심리적 여유도 없었구나 그럼 이제 다시 불안 속을 달려볼까~",
+    lines: [
+      {"x": 26, "y": 162, "width": 411, "size": 21, "en": "I was working late yesterday, dead tired.\nOn my break I closed my eyes and put on\nsome music. I almost cried.", "ja": "昨日、残業の休憩中、へとへとで\n目を閉じて音楽を聴いてたら、\n泣きそうになった。", "zh-Hans": "昨天加班累坏了，趁休息的时候\n闭上眼听了会儿音乐，差点哭了。", "zh-Hant": "昨天加班累壞了，趁休息的時候\n閉上眼睛聽了會兒音樂，差點哭了。"},
+      {"x": 465, "y": 164, "width": 410, "size": 22, "en": "That’s when I realized I hadn’t had the\nheadspace to really enjoy music in ages.", "ja": "その時気づいた。ずっと音楽をじっくり\n味わう心の余裕すらなかったんだ。", "zh-Hans": "那一刻我才发现，原来这段时间\n我连好好欣赏音乐的心思都没有。", "zh-Hant": "那一刻我才發現，原來這陣子\n我連好好欣賞音樂的餘裕都沒有。"},
+      {"x": 466, "y": 478, "width": 406, "size": 25, "en": "Well, time to run headlong into anxiety again~", "ja": "さ、また不安の中を走りますか〜", "zh-Hans": "好啦，继续在不安中奔跑吧～", "zh-Hant": "好啦，繼續在不安裡奔跑吧～"}
+    ]
+  },
+  "0336": {
+    height: 900,
+    mask: "masks/0336.png",
+    original: "사실 내 앞가림 이만큼이라도 겨우 하는 거 엄청 대단한 건데 아무도 칭찬 안 해준다 존나 위태롭고 무서운데. 우우~ 그래서 나도 안 한다",
+    lines: [
+      {"x": 30, "y": 161, "width": 405, "size": 23, "en": "Honestly, it’s pretty damn impressive\nthat I even manage to scrape by like this.", "ja": "正直、どうにかこうにか自分の面倒を\nここまで見てるだけですごいことなのに。", "zh-Hans": "说真的，光是能勉强把自己的日子\n过成这样，就已经很了不起了。", "zh-Hant": "說真的，光是能勉強把自己的日子\n過成這樣，就已經很了不起了。"},
+      {"x": 467, "y": 166, "width": 407, "size": 25, "en": "Nobody ever gives me any credit.", "ja": "誰も褒めてくれない。", "zh-Hans": "可谁都没夸过我。", "zh-Hant": "可是都沒人誇我。"},
+      {"x": 30, "y": 476, "width": 405, "size": 25, "en": "I could fall any second. It’s fucking scary.", "ja": "こんなに危なっかしくてクソ怖いのに。", "zh-Hans": "明明随时都会摔下来，吓都他妈吓死了。", "zh-Hant": "明明隨時都會摔下去，他媽的怕得要死。"},
+      {"x": 632, "y": 631, "width": 120, "size": 27, "en": "Booo~", "ja": "ブーッ", "zh-Hans": "嘘～", "zh-Hant": "噓～"},
+      {"x": 872, "y": 725, "width": 247, "size": 25, "align": "end", "en": "So I don’t either.", "ja": "だから俺も褒めない。", "zh-Hans": "所以我也不夸。", "zh-Hant": "所以我也不誇。"}
+    ]
+  },
+  "0380": {
+    height: 900,
+    mask: "masks/0380.png",
+    original: "콱콱콱콱 너의 감정은 네가 아니야 짝짝짝짝 너는 그저 외부에서 입력하는 대로 감정을 산출하는 알고리즘의 다발 자판기 편안",
+    lines: [
+      {"x": 168, "y": 232, "width": 172, "size": 21, "align": "middle", "angle": 18, "weight": 700, "en": "TUG TUG TUG TUG", "ja": "グイグイグイグイ", "zh-Hans": "拽拽拽拽", "zh-Hant": "扯扯扯扯"},
+      {"x": 875, "y": 188, "width": 405, "size": 26, "align": "end", "en": "You are not your emotions.", "ja": "お前の感情は、お前自身じゃない。", "zh-Hans": "你的情绪不等于你自己。", "zh-Hant": "你的情緒不等於你自己。"},
+      {"x": 522, "y": 310, "width": 124, "size": 18, "align": "middle", "angle": -50, "weight": 700, "en": "slap slap slap slap", "ja": "ぺちぺちぺちぺち", "zh-Hans": "啪啪啪啪", "zh-Hant": "啪啪啪啪"},
+      {"x": 35, "y": 492, "width": 405, "size": 22, "en": "You’re just a bunch of algorithms that\nspit out emotions based on external input.", "ja": "お前は外からの入力に応じて感情を\n出力するだけのアルゴリズムの束だ。", "zh-Hans": "你只不过是一堆算法，根据外界的输入\n输出相应的情绪。", "zh-Hant": "你不過是一堆演算法，根據外界的輸入\n輸出相應的情緒。"},
+      {"x": 465, "y": 497, "width": 126, "size": 23, "en": "Vending\nmachine", "ja": "自販機", "zh-Hans": "自动售货机", "zh-Hant": "自動販賣機"},
+      {"x": 757, "y": 615, "width": 53, "size": 19, "align": "middle", "en": "at ease", "ja": "安心", "zh-Hans": "安心", "zh-Hant": "安心"}
+    ]
+  },
+  "0402": {
+    height: 729.375,
+    mask: "masks/0402.png",
+    original: "신은 우리를 구덩이 속에 처넣고 거기서 우리가 발버둥치며 뱉어내는 조개의 진주 같은 것들을 주워갔습니다 퉤퉤 예뻐서요 Α Ω 아멘",
+    lines: [
+      {"x": 28, "y": 85, "width": 405, "size": 25, "en": "God dumped us in a pit", "ja": "神は私たちを穴に放り込み、", "zh-Hans": "上帝把我们扔进坑里，", "zh-Hant": "上帝把我們扔進坑裡，"},
+      {"x": 464, "y": 83, "width": 410, "size": 22, "en": "and gathered up the things we spat out\nas we struggled, like pearls from oysters.", "ja": "そこで私たちがもがきながら吐き出す、\n貝の真珠のようなものを拾っていかれました。", "zh-Hans": "把我们挣扎时吐出来的、\n像蚌里的珍珠一样的东西捡走了。", "zh-Hant": "把我們掙扎時吐出來的、\n像蚌裡的珍珠一樣的東西撿走了。"},
+      {"x": 654, "y": 160, "width": 81, "size": 22, "align": "middle", "angle": -18, "en": "ptoo ptoo", "ja": "ペッペッ", "zh-Hans": "呸呸", "zh-Hant": "呸呸"},
+      {"x": 436, "y": 396, "width": 276, "size": 25, "align": "end", "en": "Because they were pretty.", "ja": "きれいだったからです。", "zh-Hans": "因为好看。", "zh-Hant": "因為好看。"},
+      {"x": 607, "y": 483, "width": 94, "size": 24, "align": "middle", "en": "Amen.", "ja": "アーメン", "zh-Hans": "阿门。", "zh-Hant": "阿們。"}
+    ]
+  },
+  "0436": {
+    height: 776.71233,
+    mask: "masks/0436.png",
+    original: "가끔 도로에서 차에 치여 죽은 고양이가 그대로 끊임없이 바퀴들에 짓이겨져 서서히 길바닥과 동화되는 걸 보면 마치 그애들 나름의 장례식 같다는 생각을 한다 우우-",
+    lines: [
+      {"x": 25, "y": 103, "width": 412, "size": 22, "en": "Sometimes I see a cat killed by a car", "ja": "時々、道路で車にひかれて死んだ猫が、", "zh-Hans": "有时看到路上被车撞死的猫，", "zh-Hant": "有時看到路上被車撞死的貓，"},
+      {"x": 464, "y": 102, "width": 411, "size": 22, "en": "get crushed under wheel after wheel,\nslowly becoming part of the road,", "ja": "そのまま何度もタイヤに押し潰されて、\n少しずつ路面と一体になっていくのを見ると、", "zh-Hans": "就那样被车轮一遍遍碾过，\n慢慢和路面融为一体，", "zh-Hant": "就這樣被車輪一次次輾過，\n慢慢和路面融為一體，"},
+      {"x": 25, "y": 416, "width": 410, "size": 23, "en": "and I think maybe that’s their own\nkind of funeral.", "ja": "あれもあの子たちなりのお葬式なのかな\nと思う。", "zh-Hans": "我就想，这也许就是\n它们自己的葬礼。", "zh-Hant": "我就想，這或許就是\n牠們自己的葬禮。"},
+      {"x": 869, "y": 419, "width": 110, "size": 23, "align": "end", "en": "Oooo—", "ja": "ううー", "zh-Hans": "呜呜——", "zh-Hant": "嗚嗚——"}
+    ]
+  },
+  "0452": {
+    height: 725,
+    mask: "masks/0452.png",
+    original: "\"나이는 숫자에 불과하다\" \"마치 통장 잔고처럼\" \"마치 통장 잔고처럼\" 치 통장 잔고처",
+    lines: [
+      {"x": 433, "y": 101, "width": 397, "size": 32, "align": "end", "en": "“Age is just a number.”", "ja": "「年齢なんてただの数字だ」", "zh-Hans": "“年龄不过是个数字”", "zh-Hant": "「年齡不過是個數字」"},
+      {"x": 871, "y": 101, "width": 351, "size": 30, "align": "end", "en": "“Just like my bank balance.”", "ja": "「通帳の残高と同じように」", "zh-Hans": "“就像我的存款余额一样”", "zh-Hant": "「就像我的存款餘額一樣」"},
+      {"x": 878, "y": 152, "width": 396, "size": 39, "align": "end", "opacity": 0.28, "en": "“Just like my bank balance.”", "ja": "「通帳の残高と同じように」", "zh-Hans": "“就像我的存款余额一样”", "zh-Hant": "「就像我的存款餘額一樣」"},
+      {"x": 876, "y": 230, "width": 409, "size": 58, "align": "end", "opacity": 0.28, "en": "…my bank balance.", "ja": "…通帳の残高と同じ", "zh-Hans": "…存款余额一样", "zh-Hant": "…存款餘額一樣"}
+    ]
+  },
+  "0539": {
+    height: 699.375,
+    mask: "masks/0539.png",
+    original: "스스로에게 집중하는 건 푸세식 변소에 들어가서 구멍에 머리 처박고 있는 것 씁하 씁하! 만화는 내가 억지로 낸 창문이고 내 냄새를 맡고 사람들이 몰려든다",
+    lines: [
+      {"x": 24, "y": 76, "width": 411, "size": 24, "en": "Focusing on myself is like walking into\nan outhouse and sticking my head\ndown the hole.", "ja": "自分自身に集中するってのは、\nぼっとん便所に入って、\n穴に頭を突っ込んでるってことだ。", "zh-Hans": "专注于自己，就像走进旱厕，\n把脑袋伸进粪坑里。", "zh-Hant": "專注在自己身上，就像走進茅廁，\n把頭伸進糞坑裡。"},
+      {"x": 115, "y": 213, "width": 86, "size": 21, "align": "middle", "angle": -16, "en": "sniff\nsniff!", "ja": "スーハー\nスーハー！", "zh-Hans": "吸呼\n吸呼！", "zh-Hant": "吸呼\n吸呼！"},
+      {"x": 466, "y": 79, "width": 406, "size": 24, "en": "My comics are a window I hacked into the wall.", "ja": "漫画は俺が無理やり開けた窓で、", "zh-Hans": "漫画是我硬凿出来的一扇窗，", "zh-Hant": "漫畫是我硬鑿出來的一扇窗，"},
+      {"x": 30, "y": 390, "width": 405, "size": 24, "en": "People catch my scent and come running.", "ja": "俺のにおいを嗅ぎつけて人が群がってくる。", "zh-Hans": "人们闻到我的味儿，就都围了过来。", "zh-Hant": "大家聞到我的味道，就全圍了過來。"}
+    ]
+  },
+  "0678": {
+    height: 689.375,
+    mask: "masks/0678.png",
+    original: "와 저 별들 좀 봐 저 셀 수도 없이 많은 별들 사이에 내가 서있네 이 거대한 우주에 비하면 나는 얼마나 작고 하찮은 존재인지 우주까지 갈 것도 없이 내 기준만으로도 넌 하찮아",
+    lines: [
+      {"x": 25, "y": 69, "width": 407, "size": 24, "en": "Wow, look at all those stars. And here I am,\nstanding among more stars than I can count.", "ja": "わあ、あの星を見て。数えきれないほどの\n星の中に、僕が立ってるんだなあ。", "zh-Hans": "哇，快看那些星星。我就站在\n这数也数不清的星星之间啊。", "zh-Hant": "哇，快看那些星星。我就站在\n這數也數不清的星星之間啊。"},
+      {"x": 463, "y": 69, "width": 412, "size": 24, "en": "Compared to this vast universe,\nI’m so tiny, so insignificant…", "ja": "この広い宇宙に比べたら、僕はなんて\n小さくて、ちっぽけな存在なんだろう。", "zh-Hans": "跟这浩瀚的宇宙相比，\n我是多么渺小，多么微不足道啊。", "zh-Hant": "跟這浩瀚的宇宙相比，\n我是多麼渺小，多麼微不足道啊。"},
+      {"x": 462, "y": 374, "width": 415, "size": 23, "en": "Why bring the whole universe into it?\nYou’re insignificant even by my standards.", "ja": "宇宙まで持ち出さなくても、\n俺から見たってお前はちっぽけだよ。", "zh-Hans": "用不着跟宇宙比，\n光在我眼里你就够微不足道的了。", "zh-Hant": "用不著跟宇宙比，\n光在我眼裡你就夠微不足道了。"}
+    ]
+  },
+  "0696": {
+    height: 900,
+    mask: "masks/0696.png",
+    original: "우와 너 이제껏 이런 실력을 감추고 있던 거야? ㅎ... 다른 사람한테 보여주긴 뭔가 부끄러워서.. 근데 왜 나한텐 안 감춰? 악ㅋㄱㅋㄱㅋㄲㄱㄱㄱㄱㅋㄱㄱㅋㄱㄱㄱㄱㅋㄱㄱㄱㄱㄱㅋㅋㄱㄱㅋ 내가 만만하냐?",
+    lines: [
+      {"x": 27, "y": 182, "width": 197, "size": 24, "en": "Wow, you’ve\nbeen hiding\nall that talent\nthis whole time?", "ja": "え、こんなに\nすごいのに\n今までずっと\n隠してたの？", "zh-Hans": "哇，你这么\n有本事，一直\n藏着没让人\n知道啊？", "zh-Hant": "哇，你這麼\n厲害，之前\n一直都藏著\n不讓人知道喔？"},
+      {"x": 435, "y": 182, "width": 186, "size": 24, "align": "end", "en": "Heh… I’m kinda\nembarrassed to\nshow it to other\npeople…", "ja": "へへ…人に\n見せるのは\nなんだか\n恥ずかしくて…", "zh-Hans": "嘿……给别人\n看的话，总觉得\n有点不好意思嘛……", "zh-Hant": "嘿……拿給別人\n看，總覺得\n有點不好意思嘛……"},
+      {"x": 468, "y": 184, "width": 403, "size": 26, "en": "Then why aren’t you hiding it from me?", "ja": "じゃあ、なんで俺には隠さないの？", "zh-Hans": "那你怎么不瞒着我？", "zh-Hant": "那你怎麼沒瞞著我？"},
+      {"x": 31, "y": 487, "width": 379, "size": 25, "en": "AHAHAHAHAHAHAHAHAHAHA\nHAHAHAHAHAHAHAHAHAHAHA", "ja": "あはははははははははははははは\nはははははははははははははははは", "zh-Hans": "啊哈哈哈哈哈哈哈哈哈哈哈哈哈哈\n哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈", "zh-Hant": "啊哈哈哈哈哈哈哈哈哈哈哈哈哈哈\n哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈"},
+      {"x": 468, "y": 494, "width": 356, "size": 26, "en": "What, am I a joke to you?", "ja": "俺のことナメてんの？", "zh-Hans": "你压根没把我放在眼里吧？", "zh-Hant": "你根本沒把我放在眼裡吧？"}
+    ]
+  },
+  "1070": {
+    height: 900,
+    mask: "masks/1070.png",
+    original: "사실 별로 힘든 것도 아닌데 나만 이런 걸로 징징거리고 있는 거 같아서 너무 싫어 아냐 남들도 다 똑같애 좁밥 나약한 새끼들 다 뒤져라 리얼",
+    lines: [
+      {"x": 25, "y": 180, "width": 410, "size": 23, "en": "It’s not even that hard. I hate feeling\nlike I’m the only one whining about\nsomething like this.", "ja": "別に大してつらいわけでもないのに、\nこんなことでグチグチ言ってるのが\n自分だけみたいで、すごく嫌なんだ。", "zh-Hans": "其实也没多难熬，可好像就我一个人\n在为这点事哼哼唧唧，\n我特讨厌自己这样。", "zh-Hant": "其實也沒多難熬，可是好像只有我\n會為了這點事一直唉唉叫，\n我好討厭自己這樣。"},
+      {"x": 875, "y": 180, "width": 404, "size": 24, "align": "end", "en": "Nah, everyone else does it too.", "ja": "いや、みんな同じだよ。", "zh-Hans": "哪有，别人也都一样。", "zh-Hant": "哪有，大家都一樣啦。"},
+      {"x": 27, "y": 493, "width": 384, "size": 26, "en": "Weak little shits.", "ja": "クソ雑魚どもが。", "zh-Hans": "一群没用的窝囊废。", "zh-Hant": "一群沒用的廢物。"},
+      {"x": 466, "y": 492, "width": 286, "size": 26, "en": "Drop dead, all of you.", "ja": "全員くたばれ。", "zh-Hans": "全都去死吧。", "zh-Hant": "通通去死啦。"},
+      {"x": 875, "y": 492, "width": 78, "size": 23, "align": "end", "en": "For real.", "ja": "それな。", "zh-Hans": "真的。", "zh-Hant": "真的。"}
+    ]
+  },
+  "1170": {
+    height: 900,
+    mask: "masks/1170.png",
+    original: "너 왠지 이거 좋아할 거 같아 어 맞아 맞아! 이런 게 내 취향인 거 어떻게 알았어? 난 이거 존나 싫어하거든 혐규 세 컷,",
+    lines: [
+      {"x": 29, "y": 192, "width": 406, "size": 26, "en": "Something tells me you’d like this.", "ja": "なんかお前、これ好きそう。", "zh-Hans": "总觉得你会喜欢这个。", "zh-Hant": "總覺得你會喜歡這個。"},
+      {"x": 469, "y": 190, "width": 405, "size": 25, "en": "Yeah, I love it! How’d you know\nit’s just my thing?", "ja": "うん、そうそう！なんで俺の好みが\nわかったの？", "zh-Hans": "对对对！你怎么知道\n我就喜欢这种？", "zh-Hant": "對對對！你怎麼知道\n我就愛這種的？"},
+      {"x": 29, "y": 501, "width": 402, "size": 26, "en": "’Cause I fucking hate it.", "ja": "俺、これ大っ嫌いだから。", "zh-Hans": "因为我他妈最讨厌这个了。", "zh-Hant": "因為我他媽超討厭這個。"},
+      {"x": 678, "y": 708, "width": 346, "size": 34, "align": "middle", "en": "Hyeomgyu in Three Panels,", "ja": "ヒョムギュの３コマ、", "zh-Hans": "Hyeomgyu 三格漫画，", "zh-Hant": "Hyeomgyu 三格漫畫，"}
+    ]
   }
 });
