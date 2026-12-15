@@ -5651,5 +5651,15 @@ Object.assign(comicPages, {
       {"x": 463.07, "y": 32.3, "width": 401, "size": 21, "en": "“Satisfaction is in the process, not the result.”", "ja": "「満足は結果ではなく、過程から生まれる」", "zh-Hans": "“满足感来自过程，而非结果。”", "zh-Hant": "「滿足感來自過程，而非結果。」"},
       {"x": 866.07, "y": 337.31, "width": 395, "size": 21, "align": "end", "en": "Apparently, satisfaction is just\nyour body fooling you.", "ja": "満足感って、体の勘違いなんだって。", "zh-Hans": "听说满足感是身体的错觉。", "zh-Hant": "聽說滿足感是身體的錯覺。"}
     ]
+  },
+  "0400": {
+    height: 900.0,
+    mask: "masks/0400.png",
+    original: "아물지 않는 상처는 없어 얼마가 걸리든 결국은 탕 짠—",
+    lines: [
+      {"x": 28.0, "y": 183.12, "width": 284, "size": 25, "en": "Every wound heals.\nHowever long it takes, in the end—", "ja": "治らない傷なんてないよ。\nいくら時間がかかっても、最後は——", "zh-Hans": "没有不会愈合的伤口。\n不管要多久，到最后——", "zh-Hant": "沒有不會癒合的傷口。\n不管要多久，到最後——"},
+      {"x": 299.0, "y": 248.12, "width": 138, "size": 64, "weight": 700, "en": "BANG!", "ja": "パンッ", "zh-Hans": "砰！", "zh-Hant": "砰！"},
+      {"x": 467.75, "y": 497.75, "width": 206, "size": 32, "weight": 600, "en": "Ta-da!", "ja": "じゃーん", "zh-Hans": "当当——！", "zh-Hant": "噹噹——！"}
+    ]
   }
 });
