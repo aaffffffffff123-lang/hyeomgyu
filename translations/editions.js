@@ -7236,5 +7236,296 @@ Object.assign(comicPages, {
       {"x": 214, "y": 781, "width": 10, "size": 21, "align": "middle", "angle": 20, "weight": 600, "en": "H", "ja": "あ", "zh-Hans": "啊", "zh-Hant": "啊"},
       {"x": 592, "y": 803, "width": 86, "size": 22, "align": "middle", "en": "twitch", "ja": "ピクッ", "zh-Hans": "一抽", "zh-Hant": "抽動"}
     ]
-  }
+  },
+  "0049": {height:900,mask:"masks/0049.png",
+    original:"삶은 짧다길래 쓸데없는 인간관계를 슬금슬금 다 쳐냈다 인연은 나의 위치를 확인시켜주는 이정표 읽고 지나쳐야 하는 것이라구 한다 구르는 돌엔 이끼가 끼지 않는다니까 더 이상 구르지 못할 때 친구도 많아지겠지",
+    lines:[
+    {"x":26,"y":175,"width":410,"size":25,"en":"Life’s short, they said. So little by little,\nI cut everyone I didn’t need out of my life.","ja":"人生は短いっていうから、いらない縁を\n少しずつ全部切っていった","zh-Hans":"听说人生苦短，我就不声不响地\n把没用的人际关系全断了","zh-Hant":"聽說人生苦短，我就不動聲色地\n把沒用的人際關係全斷了"},
+    {"x":466,"y":175,"width":410,"size":25,"en":"The people you meet are signposts\ntelling you where you are.","ja":"人との出会いは、今いる場所を\n教えてくれる道しるべ","zh-Hans":"遇见的人就像路标，\n告诉我自己走到了哪儿","zh-Hant":"遇見的人就像路標，\n告訴我自己走到了哪裡"},
+    {"x":26,"y":485,"width":411,"size":26,"en":"You’re supposed to read them and move on.","ja":"読んだら通り過ぎるもんだってさ","zh-Hans":"听说看完就该走过去了","zh-Hant":"聽說看完就該繼續往前走了"},
+    {"x":463,"y":484,"width":414,"size":25,"en":"A rolling stone gathers no moss,\nso I bet I’ll have plenty of friends\nonce I can’t roll anymore.","ja":"転がる石には苔が生えないっていうし\nもう転がれなくなったら\n友達もいっぱいできるだろうな","zh-Hans":"都说滚石不生苔，\n等我滚不动了，\n朋友也就多了吧","zh-Hant":"都說滾石不生苔，\n等我滾不動了，\n朋友也就多了吧"}
+  ]},
+  "0088": {height:900,mask:"masks/0088.png",
+    original:"사실 좋은 관계가 아니라 그냥 거울이 필요한 거 같아 진짜 거울은, 그것은 살면서 제일 마주치지 말아야 할 존재지 표면이 올록볼록한 거울이 필요해 누가 널 이렇게 찌그러트렸나... 솜씨가 참 좋네...",
+    lines:[
+    {"x":25,"y":179,"width":410,"size":23,"en":"I think all I really need is a mirror,\nnot a good relationship.","ja":"ほんとはいい関係が欲しいんじゃなくて\nただ鏡が要るんだと思う","zh-Hans":"其实我想要的好像不是什么好关系，\n只是一面镜子","zh-Hant":"其實我想要的好像不是一段好關係，\n只是一面鏡子"},
+    {"x":463,"y":180,"width":415,"size":24,"en":"An actual mirror, though? That’s the last\nthing you should ever come face to face with.","ja":"本物の鏡、それだけは人生で絶対に\n向き合っちゃいけない存在だよ","zh-Hans":"真镜子嘛，那可是这辈子\n最不能面对的东西","zh-Hant":"真正的鏡子嘛，那可是這輩子\n最不能面對的東西"},
+    {"x":27,"y":492,"width":403,"size":25,"en":"I need a mirror that’s all bumpy.","ja":"表面がでこぼこの鏡が欲しい","zh-Hans":"我需要一面凹凸不平的镜子","zh-Hant":"我需要一面凹凸不平的鏡子"},
+    {"x":27,"y":713,"width":238,"size":25,"en":"Who twisted you\nout of shape like this…","ja":"誰がこんなに\n君を歪めたんだ…","zh-Hans":"谁把你扭曲成\n这样了啊……","zh-Hant":"誰把你扭曲成\n這樣了啊……"},
+    {"x":465,"y":747,"width":280,"size":25,"en":"Nice work…","ja":"いい腕してるな…","zh-Hans":"手艺真不错啊……","zh-Hant":"手藝真不錯啊……"}
+  ]},
+  "0097": {height:947.5,mask:"masks/0097.png",
+    original:"나에게서 위로를 받으실 분? 만 원 드립니다 10000 나는 만오천 원 으 짠돌이... 퉤!",
+    lines:[
+    {"x":27,"y":49,"width":406,"size":27,"en":"Anyone want me to comfort them?","ja":"僕に慰めてほしい人います？","zh-Hans":"有人想让我安慰一下吗？","zh-Hant":"有人想讓我安慰一下嗎？"},
+    {"x":466,"y":49,"width":402,"size":27,"en":"I’ll pay you ₩10,000.","ja":"１万ウォン差し上げます","zh-Hans":"我付你一万韩元","zh-Hant":"我付你一萬韓元"},
+    {"x":309,"y":361,"width":276,"size":26,"align":"end","en":"I’ll pay ₩15,000.","ja":"僕は１万５千ウォン","zh-Hans":"我出一万五千韩元","zh-Hant":"我出一萬五千韓元"},
+    {"x":428,"y":670,"width":300,"size":27,"align":"end","en":"Ugh, cheapskate…","ja":"うわ、ケチくさ…","zh-Hans":"咦，真抠门……","zh-Hant":"噁，小氣鬼……"},
+    {"x":875,"y":845,"width":82,"size":27,"align":"end","weight":700,"en":"PTUI!","ja":"ペッ！","zh-Hans":"呸！","zh-Hant":"呸！"}
+  ]},
+  "0101": {height:900,mask:"masks/0101.png",
+    original:"가까워질수록 상대의 약점이 드러나보이죠 구체적인 칭찬을 하며 상대의 자존감을 내 손으로 덮어주세요 그리고 상대가 당신에게 아주 많이 의지하게 되었을 때 그 손으로 존나 쥐어뜯어요. 너무 가까운 거리라서 피할 수 없습니다",
+    lines:[
+    {"x":26,"y":175,"width":411,"size":24,"en":"The closer you get to someone,\nthe easier it is to spot their weak points.","ja":"親しくなるほど、相手の弱いところが\n見えてきますよね","zh-Hans":"关系越亲近，就越能看清\n对方的弱点，对吧","zh-Hant":"關係越親近，就越能看清\n對方的弱點，對吧"},
+    {"x":467,"y":176,"width":409,"size":25,"en":"Give them specific compliments as you\ncup their self-esteem in your hand.","ja":"具体的に褒めながら、相手の自尊心を\nそっと手で覆ってあげましょう","zh-Hans":"具体说说你欣赏对方哪一点，\n用手轻轻护住对方的自尊心","zh-Hant":"具體說說你欣賞對方哪一點，\n用手輕輕護住對方的自尊心"},
+    {"x":26,"y":486,"width":410,"size":25,"en":"Then, once they’ve come to rely on you\na whole lot…","ja":"そして、相手があなたにすっかり\n頼りきるようになったら","zh-Hans":"然后，等对方变得\n特别特别依赖你的时候","zh-Hant":"然後，等對方變得\n非常非常依賴你的時候"},
+    {"x":468,"y":486,"width":409,"size":25,"en":"Rip the fucking thing out with that hand.\nYou’re too close for them to dodge.","ja":"その手で思いっきりむしり取ります。\n近すぎてよけられません","zh-Hans":"就用那只手他妈的狠狠一把扯下来。\n离得太近，对方根本躲不开","zh-Hant":"就用那隻手他媽的狠狠一把扯下來。\n距離太近，對方根本躲不掉"}
+  ]},
+  "0149": {height:900,mask:"masks/0149.png",
+    original:"누군가 너에게 상처를 주는 건 그들이 가진 오래된 상처 때문이야. 너의 문제가 아니야 건강한 사람이라면 너의 그런 점을 참아줬을 테니까ㅠ 모두가 저에게 상처를 주는데도요? ㅋㅋ어. 누구나 상처가 있지 씨발아",
+    lines:[
+    {"x":27,"y":176,"width":410,"size":24,"en":"When people hurt you, it’s because of\nold wounds of their own.\nIt’s not you.","ja":"誰かが君を傷つけるのは、その人自身に\n昔からの傷があるからだよ。\n君のせいじゃない","zh-Hans":"别人伤害你，是因为他们自己\n心里有旧伤。不是你的问题","zh-Hant":"別人傷害你，是因為他們自己\n心裡有舊傷。不是你的問題"},
+    {"x":465,"y":176,"width":412,"size":24,"en":"A healthy person would’ve put up with\nthat side of you 😢","ja":"心が健康な人なら、君のそういうとこも\n我慢してくれたはずだよ（泣）","zh-Hans":"心理健康的人，肯定能忍得了\n你那一点的呜呜","zh-Hant":"心理健康的人，一定能忍得了\n你那一點的嗚嗚"},
+    {"x":436,"y":488,"width":406,"size":24,"align":"end","en":"Even if everyone hurts me?","ja":"みんなが僕を傷つけるんですけど？","zh-Hans":"可所有人都伤害我啊？","zh-Hant":"可是每個人都傷害我耶？"},
+    {"x":466,"y":489,"width":169,"size":24,"en":"lol yeah.\nEveryone’s got\nscars, asshole.","ja":"笑　うん。\n誰にだって傷は\nあるよ、クソが","zh-Hans":"哈哈，对啊。\n谁没点伤啊，\n傻逼。","zh-Hant":"哈哈，對啊。\n誰沒受過傷啊，\n白癡。"}
+  ]},
+  "0157": {height:900,mask:"masks/0157.png",
+    original:"아침에 일어나면 간밤에 뭉개진 나를 멍하니 쳐다보다가 주섬주섬 하나씩 다시 쌓아 그리고 흘러내리는 것들을 다시 손으로 밀어올리기를 하루종일 반복하고 잠에 들어 다음날 깨어나면 다시 뭉개진 나를 멍하니 쳐다보다가",
+    lines:[
+    {"x":28,"y":188,"width":406,"size":27,"en":"In the morning I wake up and stare blankly\nat the mess I’ve been mashed into overnight","ja":"朝起きると、一晩でぐちゃぐちゃに\nなった自分をぼんやり眺めて","zh-Hans":"早上醒来，我呆呆地看着\n一夜之间瘫成一摊的自己","zh-Hant":"早上醒來，我呆呆地看著\n一夜之間癱成一攤的自己"},
+    {"x":467,"y":189,"width":409,"size":27,"en":"then pick up the pieces, one by one,\nand stack myself back up.","ja":"ひとつずつ拾い集めて\nまた積み上げる","zh-Hans":"再一点一点捡起来，\n重新把自己堆好","zh-Hant":"再一點一點撿起來，\n重新把自己堆好"},
+    {"x":28,"y":499,"width":406,"size":26,"en":"All day long, every time a part of me\nslips down, I push it back up by hand.","ja":"ずり落ちてくるものを手で押し戻して\n一日中その繰り返し","zh-Hans":"一有东西往下滑，我就用手推回去，\n一整天都在重复这个动作","zh-Hant":"一有東西往下滑，我就用手推回去，\n一整天都在重複這個動作"},
+    {"x":465,"y":500,"width":410,"size":26,"en":"Then I fall asleep, wake up the next day\nand stare blankly at the mess I’ve been\nmashed into overnight","ja":"眠って、次の日に目が覚めると\nまたぐちゃぐちゃになった自分を\nぼんやり眺めて","zh-Hans":"睡着了，第二天醒来，\n我又呆呆地看着\n瘫成一摊的自己","zh-Hant":"睡著了，隔天醒來，\n我又呆呆地看著\n癱成一攤的自己"}
+  ]},
+  "0159": {height:900,mask:"masks/0159.png",
+    original:"Q. 삶이 너무 지칩니다 어쩌면 좋죠 A. 인생을 쫓기듯 사는 기분이 들죠 마치 뒤에서 누가 날 잡으려고 달려오는 것처럼 막 잡히면 좆될 거 같고 그건 그 존재가 이제 내 바로 뒤까지 쫓아왔기 때문이에요 더 빨리.",
+    lines:[
+    {"x":26,"y":189,"width":411,"size":26,"en":"Q. I’m so tired of life. What do I do?","ja":"Q. 生きるのに疲れました。どうしたら？","zh-Hans":"问：活着太累了，我该怎么办？","zh-Hant":"問：活著好累，該怎麼辦？"},
+    {"x":465,"y":185,"width":412,"size":25,"en":"A. You feel like you’re always on the run,\nlike someone’s racing to catch you and\nyou’re fucked if they do, right?","ja":"A. 何かに追われて生きてる感じでしょ。\n誰かが後ろから追いかけてきて、\n捕まったらマジで終わり、みたいな","zh-Hans":"答：觉得自己活得像在逃命，对吧？\n就好像背后有人追着要抓你，\n一旦被抓住就他妈完了","zh-Hant":"答：覺得自己活得像在逃命，對吧？\n就好像背後有人追著要抓你，\n一被抓到就他媽的完了"},
+    {"x":26,"y":498,"width":410,"size":25,"en":"That’s because whatever’s chasing you\nis right behind you now.","ja":"それは、そいつがもうすぐ後ろまで\n追いついてきたからです","zh-Hans":"那是因为那东西已经\n追到你身后了","zh-Hant":"那是因為那東西已經\n追到你身後了"},
+    {"x":884,"y":814,"width":398,"size":52,"align":"end","weight":700,"en":"Faster.","ja":"もっと速く。","zh-Hans":"再快点。","zh-Hant":"再快點。"}
+  ]},
+  "0193": {height:900,mask:"masks/0193.png",
+    original:"씨발 다 때려치구 싶다 제자리걸음만 하고 있는 기분이야 너의 처음과 지금을 비교해봐 어때 확실하게 발전한 거 같지 않니? 어 맞아...! 그러네 .. 아무 발전도 없다고 생각했는데 그래 전혀. 그런건 그냥 나이를 먹었다고 표현한단다",
+    lines:[
+    {"x":26,"y":171,"width":412,"size":26,"en":"Fuck, I wanna quit everything.\nI feel like I’m running in place.","ja":"くそ、もう全部やめてえ。\nずっと足踏みしてる気がする","zh-Hans":"操，真想全都撂挑子不干了。\n感觉自己一直在原地踏步","zh-Hant":"幹，真想通通不幹了。\n感覺自己一直在原地踏步"},
+    {"x":468,"y":171,"width":407,"size":26,"en":"Compare yourself now to when you started.","ja":"始めた頃の自分と今の自分を比べてみな","zh-Hans":"把现在的你跟刚开始的你比比看","zh-Hant":"拿現在的你跟剛開始的你比比看"},
+    {"x":26,"y":481,"width":296,"size":25,"en":"See? Don’t you think\nyou’ve made progress?","ja":"どう？　ちゃんと成長\nしたと思わない？","zh-Hans":"怎么样？是不是觉得\n自己进步多了？","zh-Hant":"怎麼樣？是不是覺得\n自己進步很多？"},
+    {"x":437,"y":701,"width":397,"size":26,"align":"end","en":"Oh, yeah…! You’re right… And I thought\nI hadn’t made any progress at all.","ja":"あっ、ほんとだ…！　そっか…\n全然成長してないと思ってたのに","zh-Hans":"啊，对哦……！还真是……\n我还以为自己一点进步都没有呢","zh-Hant":"啊，對耶……！真的耶……\n我還以為自己一點進步都沒有呢"},
+    {"x":465,"y":481,"width":406,"size":25,"en":"Right. None at all. That’s just\ncalled getting older.","ja":"うん、全然だね。そういうのはただ\n年を取ったって言うんだよ","zh-Hans":"对，一点都没有。\n那种情况就叫年纪大了。","zh-Hant":"對，一點都沒有。\n那種情況就叫年紀大了。"}
+  ]},
+  "0202": {height:900,mask:"masks/0202.png",
+    original:"가난하면 결국 자기가 벌어야 되는 것처럼 자존감도 물려받은 게 없으면 알아서 벌어야지 그럴 능력이 안 되면 누구처럼 앵벌이라도 하든가 전 스스로를 사랑하지 못합니다ㅋ 그래서 동정심으로 채운 자존감이라도 몇 푼 쥐든가",
+    lines:[
+    {"x":26,"y":182,"width":411,"size":25,"en":"When you’re poor, you have to go out\nand earn your own money.","ja":"貧乏なら結局、自分で稼ぐしか\nないのと同じで","zh-Hans":"穷人到头来得自己挣钱，","zh-Hant":"窮人到頭來得自己賺錢，"},
+    {"x":466,"y":183,"width":410,"size":25,"en":"Same with self-esteem. If you didn’t inherit\nany, you have to earn it.","ja":"自己肯定感だって、親からもらって\nないなら自分で稼がなきゃ","zh-Hans":"自尊心也一样，家里没留给你，\n你就得自己挣","zh-Hant":"自尊心也一樣，家裡沒留給你，\n就得自己賺"},
+    {"x":27,"y":493,"width":409,"size":25,"en":"If you can’t even do that, go beg for it.\nLike someone I know.","ja":"その稼ぎもないなら、どこかの誰かさん\nみたいに物乞いでもすれば","zh-Hans":"没那个本事，就学学某人，\n上街讨饭去呗","zh-Hant":"沒那個本事，就學學某人，\n上街乞討啊"},
+    {"x":307,"y":570,"width":129,"size":23,"en":"I can’t love\nmyself lol","ja":"自分を愛せ\nません笑","zh-Hans":"我没法爱\n自己哈哈","zh-Hant":"我沒辦法愛\n自己哈哈"},
+    {"x":466,"y":494,"width":411,"size":25,"en":"Might get a few pennies’ worth of\nself-esteem out of people’s pity.","ja":"そうすりゃ同情でかき集めた自己肯定感が\n小銭くらいにはなるだろ","zh-Hans":"这样靠别人施舍的同情，\n好歹还能攒下几毛钱的自尊心","zh-Hant":"這樣靠別人施捨的同情，\n好歹還能湊個幾塊錢的自尊心"}
+  ]},
+  "0215": {height:900,mask:"masks/0215.png",
+    original:"내가 볼 땐 넌 니 앞에 있는 역경을 어떻게든 잘 헤쳐갈 스타일이야 그래? 지금까지 잘 버텨온 거 같긴 해 하지만 자주 주저앉고 싶어 내가 더 갈 수 있을까 싶고. 근데 앞으로 그리고 마지막에 한번에 터져",
+    lines:[
+    {"x":29,"y":180,"width":404,"size":25,"en":"You strike me as the type who’ll find a way\nthrough whatever life throws at you.","ja":"お前って、どんな困難にぶつかっても\nなんだかんだ乗り越えられるタイプだよな","zh-Hans":"我觉得你就是那种不管遇到什么困难，\n总能想办法挺过去的人","zh-Hant":"我覺得你就是那種不管遇到什麼困難，\n總有辦法撐過去的人"},
+    {"x":466,"y":180,"width":410,"size":25,"en":"Really? I guess I’ve held up pretty well\nso far.","ja":"そう？　まあ今までは結構\n踏ん張ってきた気はするけど","zh-Hans":"是吗？想想我到现在为止\n好像还真挺能扛的","zh-Hant":"是嗎？想想我到現在\n好像還滿能撐的"},
+    {"x":26,"y":490,"width":411,"size":24,"en":"But a lot of the time I just wanna give up.\nI wonder how much longer I can go on. And then—","ja":"でもしょっちゅう座り込みたくなるよ。\nまだ先に進めるのかって。この先だって","zh-Hans":"可我常常想一屁股坐下算了，\n都不知道还能不能走下去。可是以后","zh-Hant":"可是我常常想一屁股坐下算了，\n都不知道還能不能走下去。可是以後"},
+    {"x":466,"y":490,"width":409,"size":26,"en":"And at the end you blow up all at once.","ja":"で、最後に一気に爆発するんだ","zh-Hans":"然后到最后，一下子全爆发出来","zh-Hant":"然後到最後，一次全部爆發"}
+  ]},
+  "0219": {height:693.125,mask:"masks/0219.png",
+    original:"지금껏 이만큼 잃었으니 다음번엔 다시 따서 전부 보상 받을 수 있겠지 그런 막연하고 근거없는 기대감. 때문에 죽지 못하는 거 같다 도박중독처럼 우리 역할은 그냥 앉아있다가 가끔 일어나 박수 쳐주고 다시 앉는 것뿐인데",
+    lines:[
+    {"x":26,"y":77,"width":409,"size":24,"en":"I’ve lost so much already. Next time\nI’m bound to win it all back.","ja":"これだけ負けたんだから、次こそは\n勝って全部取り返せるはずだ","zh-Hans":"都已经输了这么多了，\n下次总该能全赢回来了吧","zh-Hant":"都已經輸了這麼多了，\n下次總能全部贏回來了吧"},
+    {"x":466,"y":74,"width":407,"size":22,"en":"That vague, baseless hope.\nI think that’s why I can’t bring myself to die.\nLike a compulsive gambler.","ja":"そんな漠然とした根拠のない期待。\nそのせいで死ぬに死ねない気がする。\nギャンブル依存症みたいに","zh-Hans":"就是这么点虚无缥缈、毫无根据的盼头。\n我想我才一直舍不得死。\n就像赌上了瘾一样","zh-Hant":"就是這麼一點渺茫又毫無根據的期待。\n我想我才一直捨不得死。\n就像賭上了癮一樣"},
+    {"x":26,"y":389,"width":407,"size":26,"en":"And all we’re here to do is sit,","ja":"僕らの役目なんて、ただ座ってて","zh-Hans":"可我们的角色无非就是坐在那儿","zh-Hant":"可是我們的角色無非就是坐在那裡"},
+    {"x":466,"y":388,"width":409,"size":25,"en":"stand up and clap once in a while,\nthen sit back down.","ja":"たまに立ち上がって拍手して、\nまた座るだけなのに","zh-Hans":"偶尔站起来鼓鼓掌，\n然后再坐下","zh-Hant":"偶爾站起來鼓鼓掌，\n然後再坐下"}
+  ]},
+  "0224": {height:900,mask:"masks/0224.png",
+    original:"만약 진정한 나로 산다면 나는 사람도 못 만나고 방에만 처박혀서 결국 굶어죽어야 된다 진정한 나라는 것은 지하에 숨겨놓고 짬날 때마다 존나 패고 조롱해서 감히 기를 펼 수 없게 해야 되는 것이다 진정한 나를 사랑한다면",
+    lines:[
+    {"x":26,"y":184,"width":409,"size":24,"en":"If I lived as my true self, I’d never see\nanyone. I’d just hole up in my room\nand eventually starve to death.","ja":"本当の自分で生きたら、誰にも会えず\n部屋に引きこもったまま\n結局は飢え死にするしかない","zh-Hans":"要是活出真我，我就连人都没法见，\n只能窝在房间里，\n最后活活饿死","zh-Hant":"要是活出真我，我就連人都沒辦法見，\n只能窩在房間裡，\n最後活活餓死"},
+    {"x":466,"y":185,"width":408,"size":25,"en":"You have to hide your true self in the basement","ja":"本当の自分は地下に隠しておいて","zh-Hans":"得把真正的自己藏在地下室里","zh-Hant":"得把真正的自己藏在地下室裡"},
+    {"x":26,"y":496,"width":408,"size":25,"en":"and beat the shit out of it and mock it\nevery chance you get,","ja":"暇さえあればボコボコにして笑いものにし","zh-Hans":"一有空就往死里揍，狠狠嘲笑","zh-Hant":"一有空就往死裡揍，狠狠嘲笑"},
+    {"x":466,"y":496,"width":409,"size":24,"en":"so it never dares hold its head up again.\nIf you love your true self.","ja":"二度とでかい顔ができないようにする。\n本当の自分を愛してるならね","zh-Hans":"让它再也不敢抬头做人。\n如果你爱真正的自己的话","zh-Hant":"讓它再也不敢抬頭做人。\n如果你愛真正的自己的話"}
+  ]},
+  "0244": {height:693.125,mask:"masks/0244.png",
+    original:"내가 딱히 좋아하는 게 없는 것은 눈이 높은 게 아니라 열등감 때문이었다. 상대를 깎아내리고 얻은 부스러기로 내 자존감을 채우는 삶에서 뭔가를 싫어하지 않는다는 건 나를 위태롭게 하니까. 사소함에 집착하기 시작했다.",
+    lines:[
+    {"x":25,"y":75,"width":414,"size":24,"en":"I never really liked anything. I thought I was\npicky. Turns out I just felt inferior.","ja":"特に好きなものがないのは、理想が高い\nからじゃなくて劣等感のせいだった。","zh-Hans":"我没什么特别喜欢的东西，\n不是因为眼光高，而是因为自卑。","zh-Hant":"我沒什麼特別喜歡的東西，\n不是因為眼光高，而是因為自卑。"},
+    {"x":466,"y":77,"width":406,"size":24,"en":"When you live off the scraps of self-esteem\nyou get from cutting people down,\nyou can’t afford to go without\nsomething to hate.","ja":"人をこき下ろして出た削りカスで自尊心を\n満たす生活じゃ、何かを嫌って\nいないと自分の足元が\n危うくなるから。","zh-Hans":"我靠贬低别人时刮下来的那点碎屑\n填补自己的自尊心。\n日子过成这样，要是没个东西\n可讨厌，我就危险了。","zh-Hant":"我靠貶低別人時刮下來的那點碎屑\n填補自己的自尊心。\n日子過成這樣，要是沒個東西\n可以討厭，我就危險了。"},
+    {"x":27,"y":389,"width":408,"size":25,"en":"I started obsessing over the little things.","ja":"些細なことに執着し始めた。","zh-Hans":"我开始对鸡毛蒜皮的小事耿耿于怀。","zh-Hant":"我開始對雞毛蒜皮的小事耿耿於懷。"}
+  ]},
+  "0248": {height:900,mask:"masks/0248.png",
+    original:"스스로 사고를 하는 사람은 맨손으로 경사면을 오르는 사람이고 책 읽는 사람은 그 옆에 있는 계단으로 올라가는 사람이다 하지만 계단이 끊기면 책 읽는 사람은 더 이상 가지 못하고 스스로 사고하는 사람은 계단 옆을 계속 기어올랐습니다",
+    lines:[
+    {"x":28,"y":190,"width":407,"size":25,"en":"People who think for themselves\nclimb a slope with their bare hands.","ja":"自分で考える人は、素手で斜面を\nよじ登る人で","zh-Hans":"独立思考的人，\n就像徒手爬坡的人","zh-Hant":"獨立思考的人，\n就像徒手爬坡的人"},
+    {"x":466,"y":190,"width":411,"size":25,"en":"People who read books\ntake the stairs beside it.","ja":"本を読む人は、その横の階段を\n上っていく人だ","zh-Hans":"读书的人，\n就像走旁边的楼梯上去的人","zh-Hant":"看書的人，\n就像走旁邊的樓梯上去的人"},
+    {"x":28,"y":501,"width":405,"size":25,"en":"But when the stairs ended,\nthe reader couldn’t go any farther.","ja":"でも階段が途切れると、本を読む人は\nそれ以上先には進めず","zh-Hans":"可楼梯一断，读书的人\n就没法再往上走了","zh-Hant":"可是樓梯一斷，看書的人\n就沒辦法再往上走了"},
+    {"x":466,"y":501,"width":410,"size":25,"en":"The independent thinker kept crawling up\nright alongside the stairs.","ja":"自分で考える人は、ずっと階段の横を\n這い上がり続けました","zh-Hans":"而独立思考的人，\n一直在楼梯旁边往上爬","zh-Hant":"而獨立思考的人，\n一直在樓梯旁邊往上爬"}
+  ]},
+  "0309": {height:1222.5,mask:"masks/0309.png",
+    original:"그게 내 길을 만들었죠",
+    lines:[
+    {"x":875,"y":1197,"width":550,"size":25,"align":"end","en":"That’s how my path took shape.","ja":"そうして僕の道ができたんです","zh-Hans":"我的路就是这么来的","zh-Hant":"我的路就是這麼來的"}
+  ]},
+  "0339": {height:833.42466,mask:"masks/0339.png",
+    original:"제가 잘못 생각하는 게 있다면 지적해주세요ㅋ 빻 ㅋ 스스로 알아내겠습니다 친절한 설명은 금물! 무조건 패세요 인간은 스스로 답을 찾아낼 것입니다 (못 하면 자살)",
+    lines:[
+    {"x":25,"y":128,"width":409,"size":27,"en":"If I’ve got something wrong,\nplease point it out lol","ja":"僕の考えに間違いがあったら\n指摘してくださいね笑","zh-Hans":"要是我哪里想错了，\n还请指出来哈","zh-Hant":"要是我有哪裡想錯了，\n麻煩跟我說一聲嘿"},
+    {"x":594,"y":166,"width":134,"size":46,"align":"middle","angle":-29,"weight":800,"en":"WHAM","ja":"バキッ","zh-Hans":"啪","zh-Hant":"啪"},
+    {"x":33,"y":443,"width":394,"size":31,"en":"lol I’ll figure it out myself.","ja":"はは、自分で考えます。","zh-Hans":"哈，我还是自己想吧。","zh-Hant":"哈，我還是自己想好了。"},
+    {"x":670,"y":451,"width":400,"size":41,"align":"middle","weight":700,"en":"No kind explanations!","ja":"ご丁寧な説明は厳禁！","zh-Hans":"严禁好心解释！","zh-Hant":"嚴禁好心解釋！"},
+    {"x":670,"y":508,"width":399,"size":41,"align":"middle","weight":700,"en":"Just beat them up.","ja":"とにかく殴りましょう","zh-Hans":"只管揍就行了","zh-Hant":"儘管揍下去就對了"},
+    {"x":670,"y":564,"width":407,"size":40,"align":"middle","weight":600,"en":"People will find the answer\non their own.","ja":"人は自分の力で\n答えにたどり着きます","zh-Hans":"人会自己\n找到答案的","zh-Hant":"人會自己\n找到答案的"},
+    {"x":670,"y":683,"width":378,"size":33,"align":"middle","en":"(If they can’t, they kill themselves.)","ja":"（できなきゃ自殺）","zh-Hans":"（找不到就自杀）","zh-Hant":"（找不到就自殺）"}
+  ]},
+  "0362": {height:900,mask:"masks/0362.png",
+    original:"시린 맘에 휴지 한 칸 같은 아름다운 글귀들 세상에 소중하지 않은 사람은 하나도 없어.. 그런 걸로도 위로를 받는 사람들이 많다는 것은 단지 정도의 차이가 있을 뿐이야 아직 세상은 살 만한 곳이라는 뜻이 아닐까???",
+    lines:[
+    {"x":27,"y":180,"width":407,"size":25,"en":"Beautiful quotes, like a single square\nof toilet paper for a freezing heart.","ja":"冷えきった心にトイレットペーパー\nひと切れのような、美しい言葉の数々","zh-Hans":"这些美丽的句子，就像给冰冷的心\n盖上一小格卫生纸","zh-Hant":"這些美麗的句子，就像替冰冷的心\n蓋上一小格衛生紙"},
+    {"x":467,"y":183,"width":201,"size":27,"en":"Every single\nperson in the\nworld matters…","ja":"この世に大切じゃ\nない人なんて\n一人もいないよ…","zh-Hans":"这世上没有\n一个人是\n不重要的……","zh-Hant":"這世上沒有\n一個人是\n不重要的……"},
+    {"x":29,"y":490,"width":405,"size":23,"en":"If so many people can take comfort\nin even that,","ja":"そんなものでも慰められる人が\n大勢いるのは","zh-Hans":"连这种话都能安慰到\n那么多人，","zh-Hant":"連這種話都能安慰到\n那麼多人，"},
+    {"x":437,"y":660,"width":170,"size":25,"align":"end","en":"Just a\nmatter of\nhow much.","ja":"ただの\n程度の差\nだよ","zh-Hans":"只是\n重要程度\n不同而已","zh-Hant":"只是\n重要程度\n不同而已"},
+    {"x":466,"y":489,"width":411,"size":24,"en":"doesn’t that mean the world’s still\na decent place to live???","ja":"まだまだ世の中、捨てたもんじゃ\nないってことかな？？？","zh-Hans":"是不是说明这世界\n还算值得一活呢？？？","zh-Hant":"是不是表示這世界\n還算值得一活呢？？？"}
+  ]},
+  "0469": {height:900,mask:"masks/0469.png",
+    original:"국민기초생활보장 항목에 관심도 집어넣었어야 해 살아가는 데 필요한 최소한의 관심도 받지 못한 사람들을 봐 굶주려 뒤틀린 인정욕은 저주 받은 광기로 자라나 내 안의 광기를 드러내고 있잖아 자책하지 마 넌 사회의 실수야",
+    lines:[
+    {"x":25,"y":173,"width":411,"size":24,"en":"They should’ve included attention\nin the basic welfare package.","ja":"生活保護の支給項目に「人からの関心」も\n入れておくべきだったんだ","zh-Hans":"国家最低生活保障里，\n早该把「关注」也算进去","zh-Hant":"國家的基本生活保障裡，\n早該把「關注」也算進去"},
+    {"x":464,"y":173,"width":414,"size":24,"en":"Look at the people who never got even\nthe bare minimum of attention to live on.","ja":"生きていくのに最低限必要な関心すら\n向けてもらえなかった人たちを見ろよ","zh-Hans":"看看那些连活下去所需的\n最低限度的关注都得不到的人","zh-Hant":"看看那些連活下去所需的\n最低限度的關注都得不到的人"},
+    {"x":25,"y":483,"width":412,"size":22,"en":"A twisted hunger for approval grows into a cursed\nmadness. Look how it’s bringing out the madness in me.","ja":"飢えて歪んだ承認欲求が呪われた狂気に育ち、\nほら、僕の中の狂気まで引きずり出してる","zh-Hans":"渴求认可的心饿到扭曲，长成了恶咒般的疯狂，\n把我内心的疯狂都给勾出来了","zh-Hant":"渴望認同的心餓到扭曲，長成了詛咒般的瘋狂，\n把我心裡的瘋狂都給引出來了"},
+    {"x":465,"y":484,"width":408,"size":25,"en":"Don’t blame yourself. You’re society’s mistake.","ja":"自分を責めるな。お前は社会のミスだ","zh-Hans":"别自责，你是社会犯的错","zh-Hant":"別自責，你是社會犯的錯"}
+  ]},
+  "0557": {height:900,mask:"masks/0557.png",
+    original:"이건 마치 다 씹어 뭉개고 단물 빠진 껌을 한쪽 벽에 줄 맞춰서 붙여놓는 거랑 비슷해 형태가 없어 머릿속을 헤집고 다니면서 괴롭히는 것에 불연속성을 부여함으로써 생기는 실체를 잡아채 밖으로 꺼내 말려죽이는 거랑",
+    lines:[
+    {"x":27,"y":178,"width":408,"size":24,"en":"It’s like taking wads of gum you’ve chewed\ntill every bit of flavor’s gone","ja":"これは、さんざん噛みつぶして\n味の抜けたガムを","zh-Hans":"这就像把嚼得稀烂、\n一点甜味都不剩的口香糖","zh-Hant":"這就像把嚼得稀爛、\n一點甜味都不剩的口香糖"},
+    {"x":465,"y":177,"width":411,"size":24,"en":"and sticking them on one wall in neat rows.","ja":"壁一面にきちんと並べて貼るようなもの","zh-Hans":"整整齐齐地一排排粘在一面墙上","zh-Hant":"整整齊齊地一排排黏在一面牆上"},
+    {"x":25,"y":489,"width":410,"size":24,"en":"Like taking that shapeless thing that tears\nthrough my head, tormenting me,","ja":"形がないから頭の中をかき回しては\n僕を苦しめるものに","zh-Hans":"也像是给那个因为没有形状，就在我脑子里\n翻来搅去、折磨我的东西","zh-Hant":"也像是給那個因為沒有形狀，就在我腦子裡\n翻攪個不停、折磨我的東西"},
+    {"x":465,"y":488,"width":411,"size":23,"en":"putting breaks in it so it takes shape,\nthen grabbing hold of it, pulling it out\nand leaving it to dry up and die.","ja":"切れ目を入れて、そこに生まれた実体を\nひっつかんで外に引きずり出し、\n干からびさせて殺すようなもの","zh-Hans":"制造一些断点，让它有了实体，\n再一把抓住，拽出来，活活晾死","zh-Hant":"製造一些斷點，讓它有了實體，\n再一把抓住，扯出來，活活晾死"}
+  ]},
+  "0558": {height:686.25,mask:"masks/0558.png",
+    original:"저는 원래 내성적이고 자신감도 없는 어두운 사람이었는데 만화를 그리면서 자신감도 얻고 밝아졌습니다! 님 만화 존나 씨발 구리니까 혼자만 보시고 여기저기 올리면서 깝치지 좀 마세요 네, 방금 다시 잃었습니다!ㅎ",
+    lines:[
+    {"x":26,"y":75,"width":409,"size":26,"en":"I used to be gloomy and shy, with no\nconfidence at all. Drawing comics made me\nhappier and gave me confidence!","ja":"もともと内気で自信もなくて暗い人間\nだったんですが、漫画を描くように\nなって自信がついて明るくなりました！","zh-Hans":"我以前性格内向，又阴沉又没自信，\n自从开始画漫画，\n我人也开朗了，自信也有了！","zh-Hant":"我以前個性內向，又陰沉又沒自信，\n自從開始畫漫畫，\n我人也開朗了，自信也有了！"},
+    {"x":466,"y":75,"width":409,"size":25,"en":"Your comics are fucking dogshit. Keep them\nto yourself. Quit posting them everywhere\nlike you’re hot shit.","ja":"お前の漫画クソほどつまんねえから\n一人で見てろよ。調子こいて\nあちこちに載せんな","zh-Hans":"你这漫画他妈的烂透了，留着自己看吧。\n别他妈到处发，\n少出来嘚瑟了","zh-Hant":"你的漫畫他媽的有夠爛，留著自己看就好。\n別他媽到處貼，\n少在那邊囂張"},
+    {"x":238,"y":393,"width":383,"size":27,"align":"middle","en":"Yep,\njust lost it again! Ha.","ja":"はい、\nたった今また失いました！笑","zh-Hans":"好，\n刚刚又没了！哈","zh-Hant":"好，\n剛剛又沒了！哈"}
+  ]},
+  "0602": {height:900,mask:"masks/0602.png",
+    original:"그래 맞아 난 관심 끌려고 만화 그리는 사람이야 하지만 내가 왜 만화를 그리면서까지 그토록 관심을 끌려고 하는지는 아무도 묻지 않았지... 그 거대한 외로움이 뿌리내린 곳이 어딘지 말이야 왜 관심을 끌고 싶은데?",
+    lines:[
+    {"x":28,"y":187,"width":408,"size":25,"en":"Yeah, that’s right. I draw comics\nfor attention.","ja":"うん、そうだよ。僕は人の気を引くために\n漫画を描いてる","zh-Hans":"对，没错。我画漫画\n就是为了博关注","zh-Hant":"對，沒錯。我畫漫畫\n就是為了引人注意"},
+    {"x":467,"y":186,"width":408,"size":24,"en":"But nobody ever asked why I wanted\nattention so badly I’d go so far as to\ndraw comics for it…","ja":"でも、漫画まで描いてどうしてそんなに\n人の気を引きたいのか、\n誰も聞いてくれなかった…","zh-Hans":"可是从来没人问过我，为什么我\n那么想引人注意，\n甚至不惜去画漫画……","zh-Hant":"可是從來沒人問過我，為什麼我\n那麼想引人注意，\n甚至不惜去畫漫畫……"},
+    {"x":875,"y":410,"width":396,"size":24,"align":"end","en":"Where all that loneliness\ntook root, I mean.","ja":"あの途方もない孤独が\nどこに根を張ったのかってことだよ","zh-Hans":"我是说，那份巨大的孤独\n究竟扎根在什么地方","zh-Hant":"我是說，那份巨大的孤獨\n究竟在哪裡扎了根"},
+    {"x":438,"y":497,"width":404,"size":26,"align":"end","en":"Why do you want attention?","ja":"なんで人の気を引きたいの？","zh-Hans":"那你为什么想引人注意？","zh-Hant":"那你為什麼想引人注意？"}
+  ]},
+  "0606": {height:900,mask:"masks/0606.png",
+    original:"어떻게 글을 쓰게 되셨나요? 뭔가 멋진 동기를 갖고 계실 거 같은데 허허 딱히 거창한 동기는 없습니다 그저 나 자신의 열등감을 보상 받으려는 욕구였지요 으... 그럼 안 읽을래요 다 옛날 일입니다 지금은 극복했어요!!!",
+    lines:[
+    {"x":28,"y":179,"width":405,"size":24,"en":"What got you into writing? I bet there’s\nan inspiring story behind it.","ja":"執筆を始めたきっかけは？　きっと\n素敵な動機があるんでしょうね","zh-Hans":"您是怎么走上写作这条路的？\n背后的故事一定很精彩吧","zh-Hant":"您是怎麼開始寫作的？\n背後的故事一定很精彩吧"},
+    {"x":466,"y":179,"width":410,"size":23,"en":"Ha ha, nothing quite so grand.\nI just wanted to compensate for my\ninferiority complex.","ja":"はは、大した動機じゃありませんよ。\n自分の劣等感を埋め合わせたい、\nただそれだけでした","zh-Hans":"哈哈，没什么了不起的动机。\n无非是想弥补一下自己的自卑感罢了","zh-Hant":"哈哈，沒什麼了不起的動機。\n無非是想彌補一下自己的自卑感罷了"},
+    {"x":436,"y":490,"width":228,"size":24,"align":"end","en":"Ew… I’ll pass, then.","ja":"うわ…じゃあ読みません","zh-Hans":"呃……那我不看了","zh-Hant":"呃……那我不看了"},
+    {"x":470,"y":491,"width":406,"size":25,"en":"That was ages ago! I’m over it now!!!","ja":"昔の話です！今はもう克服しましたよ！！！","zh-Hans":"那都是以前的事了！现在我已经克服了！！！","zh-Hant":"那都是以前的事了！現在我已經克服了！！！"}
+  ]},
+  "0627": {height:900,mask:"masks/0627.png",
+    original:"머릿속에 생각이 많은 사람과 그렇지 않은 사람의 차이점은 쓸모가 있어 금방 자리를 찾아 정리되는 생각과 쓸모없이 한참을 부유하기만 하다가 가라앉는 생각의 차이가 아닐까 그리고 그 뿌연 먼지들이 일으키는 착각이 아닐까 생각을 해본다",
+    lines:[
+    {"x":26,"y":176,"width":411,"size":23,"en":"Maybe the difference between busy minds\nand quiet ones","ja":"頭の中が考え事でいっぱいの人と\nそうでない人の違いは","zh-Hans":"有的人满脑子都是想法，\n有的人却不是，区别会不会在于","zh-Hant":"有的人滿腦子都是想法，\n有的人卻不是，差別會不會在於"},
+    {"x":465,"y":177,"width":409,"size":22,"en":"is that useful thoughts quickly fall into place","ja":"役に立つ考えはすぐに居場所が見つかって\n片づくけど","zh-Hans":"有用的念头很快就能各归其位，","zh-Hant":"有用的念頭很快就能各歸其位，"},
+    {"x":26,"y":488,"width":408,"size":24,"en":"while useless ones drift around for ages\nbefore they settle.","ja":"役に立たない考えはいつまでも漂ってから\nやっと沈む、という違いじゃないか","zh-Hans":"没用的念头却得飘上好久，\n才会慢慢沉下去","zh-Hant":"沒用的念頭卻得飄上好久，\n才會慢慢沉下去"},
+    {"x":465,"y":488,"width":409,"size":24,"en":"Or maybe all that dust in the air just makes\nit look that way. Just a thought.","ja":"それで、あのもうもうと舞うほこりが\n見せる錯覚なんじゃないか、と考えてみる","zh-Hans":"又或者，这只不过是那一片灰蒙蒙的尘埃\n造成的错觉呢？我这样想着。","zh-Hant":"又或者，這只是那一片灰濛濛的灰塵\n造成的錯覺呢？我這麼想著。"}
+  ]},
+  "0658": {height:705,mask:"masks/0658.png",
+    original:"사람들은 나를 싫어해... 나도야... 힘내... 니맘 잘 알아... 아니 나도 니가 싫다고... 왜 나는 아닐거라고 생각해... 존나 어이없네... 내가 만만하냐... 미안... 미안해하지마 좆같으니까...",
+    lines:[
+    {"x":30,"y":78,"width":341,"size":26,"en":"People hate me…","ja":"みんな僕のこと嫌いなんだ…","zh-Hans":"大家都讨厌我……","zh-Hant":"大家都討厭我……"},
+    {"x":435,"y":165,"width":91,"size":23,"align":"end","en":"Me too…","ja":"僕も…","zh-Hans":"我也是…","zh-Hant":"我也是…"},
+    {"x":700,"y":79,"width":237,"size":25,"align":"end","en":"Hang in there…\nI know how you feel…","ja":"元気出して…\n気持ちわかるよ…","zh-Hans":"振作点……\n我懂你的感受……","zh-Hant":"打起精神來……\n我懂你的感受……"},
+    {"x":437,"y":386,"width":406,"size":25,"align":"end","en":"No, I mean I hate you too…\nWhy would you think I don’t…","ja":"いや、僕もお前が嫌いだって…\nなんで僕だけ違うと思ったの…","zh-Hans":"不是，我是说我也讨厌你……\n你凭什么觉得我就不讨厌你……","zh-Hant":"不是，我是說我也討厭你……\n你憑什麼覺得我就不討厭你……"},
+    {"x":437,"y":447,"width":169,"size":22,"align":"end","en":"Unfuckingreal…","ja":"マジでありえねえ…","zh-Hans":"真他妈无语……","zh-Hant":"真他媽傻眼……"},
+    {"x":436,"y":488,"width":114,"size":23,"align":"end","en":"Am I a\npushover…","ja":"僕のこと\nなめてる？","zh-Hans":"我就那么\n好欺负吗…","zh-Hant":"我就那麼\n好欺負嗎…"},
+    {"x":518,"y":419,"width":134,"size":25,"en":"Sorry…","ja":"ごめん…","zh-Hans":"对不起……","zh-Hant":"對不起……"},
+    {"x":874,"y":388,"width":201,"size":24,"align":"end","en":"Don’t be sorry.\nIt pisses me off…","ja":"謝んなよ…\nクソうぜえから…","zh-Hans":"别跟我道歉……\n真他妈恶心……","zh-Hant":"別跟我道歉……\n有夠他媽噁心……"}
+  ]},
+  "0673": {height:900,mask:"masks/0673.png",
+    original:"야 니가 널 싫어하는데 남들이 어떻게 널 좋아하겠니 그럼 내가 스스로를 사랑하면 남들도 나를 좋아해줄까...? 힘들겠지만 나의 이 모습을 내가 사 아니 씨발 너 자신도 싫어할 정돈데 남들이 어떻게 좋아하냐고 새끼야",
+    lines:[
+    {"x":24,"y":174,"width":409,"size":26,"en":"Hey, if you hate yourself, how’s anyone\nelse supposed to like you?","ja":"なあ、自分のことが嫌いなのに、\n人に好かれるわけないだろ","zh-Hans":"哎，你自己都讨厌自己，\n别人怎么会喜欢你？","zh-Hant":"欸，你自己都討厭自己了，\n別人怎麼會喜歡你？"},
+    {"x":464,"y":173,"width":412,"size":26,"en":"So if I love myself, will other people\nlike me too…?","ja":"じゃあ、自分を愛せるようになったら\nみんなも僕を好きになってくれる…？","zh-Hans":"那如果我爱自己，\n别人也会喜欢我吗……？","zh-Hant":"那如果我愛自己，\n別人也會喜歡我嗎……？"},
+    {"x":464,"y":427,"width":413,"size":24,"en":"It’ll be hard, but if I can learn to lo—","ja":"難しいけど、ありのままの自分を愛せ","zh-Hans":"虽然很难，但只要我能爱上这样的自","zh-Hant":"雖然很難，但只要我能愛上這樣的自"},
+    {"x":24,"y":484,"width":414,"size":24,"en":"No, fuckwit. I mean even YOU can’t stand you.\nHow the fuck could anyone else like you?","ja":"ちげえよクソが。お前ですら嫌うほどの\n奴を誰が好きになるんだよ、ボケ","zh-Hans":"操，我是说你这人连你自己都嫌，\n别人他妈的怎么可能喜欢你，傻逼","zh-Hant":"幹，我是說連你自己都討厭你了，\n別人他媽的怎麼可能喜歡你，白癡"}
+  ]},
+  "0679": {height:1068.49315,mask:"masks/0679.png",
+    original:"접시 하나를 들고, 바닥에 던지세요! 쨍그랑 네, 했습니다! 깨졌나요? 네, 깨졌습니다! 이제 접시한테 미안하다고 말해주세요! 미안해 접시가 전의 모습으로 돌아갈 수 있을까요? 그건 접시의 몫이죠! 정답입니다!",
+    lines:[
+    {"x":24,"y":70,"width":412,"size":26,"en":"Take a plate and throw it on the floor!","ja":"お皿を一枚持って、床に投げつけて！","zh-Hans":"拿起一个盘子，往地上摔！","zh-Hant":"拿起一個盤子，往地上摔！"},
+    {"x":114,"y":270,"width":86,"size":20,"align":"middle","angle":-23,"weight":700,"en":"CRASH","ja":"ガシャン","zh-Hans":"哗啦","zh-Hant":"哐啷"},
+    {"x":669,"y":99,"width":394,"size":61,"align":"middle","weight":700,"en":"Done!","ja":"はい、投げました！","zh-Hans":"好，摔了！","zh-Hant":"好，摔了！"},
+    {"x":24,"y":382,"width":410,"size":29,"en":"Did it break?","ja":"割れましたか？","zh-Hans":"碎了吗？","zh-Hant":"碎了嗎？"},
+    {"x":669,"y":409,"width":400,"size":54,"align":"middle","weight":700,"en":"Yes, it did!","ja":"はい、割れました！","zh-Hans":"是的，碎了！","zh-Hant":"對，碎了！"},
+    {"x":23,"y":693,"width":416,"size":25,"en":"Now tell the plate you’re sorry!","ja":"では、お皿にごめんなさいと言って！","zh-Hans":"现在，请向盘子道歉！","zh-Hant":"現在，請跟盤子道歉！"},
+    {"x":93,"y":854,"width":113,"size":33,"align":"middle","en":"Sorry.","ja":"ごめん","zh-Hans":"对不起","zh-Hant":"對不起"},
+    {"x":462,"y":688,"width":418,"size":22,"en":"Can the plate go back to the way it was?","ja":"お皿はもとの姿に戻れるでしょうか？","zh-Hans":"盘子还能恢复原样吗？","zh-Hant":"盤子還能恢復原狀嗎？"},
+    {"x":864,"y":758,"width":149,"size":28,"align":"end","weight":600,"en":"That’s up to\nthe plate!","ja":"それはお皿\n次第です！","zh-Hans":"那就得看\n盘子了！","zh-Hant":"那就要看\n盤子了！"},
+    {"x":672,"y":1032,"width":414,"size":68,"align":"middle","weight":700,"en":"Correct!","ja":"正解です！","zh-Hans":"回答正确！","zh-Hant":"答對了！"}
+  ]},
+  "1063": {height:900,mask:"masks/1063.png",
+    original:"어떻게 다른 사람이 널 흉봐도 그렇게 아무렇지 않아? 뭐 모든 사람이 날 좋아할 수는 없잖아 걔가 내 욕을 한다고 내가 가치없어지는 것도 아니구 말야ㅎ 와 넌 정말 정신적으로 건강하구나 (사랑 받고 자라서 씨발새끼)",
+    lines:[
+    {"x":27,"y":182,"width":408,"size":24,"en":"Why doesn’t it bother you when people\ntalk behind your back?","ja":"人に陰口たたかれても、なんでそんなに\n平気でいられるの？","zh-Hans":"别人背后说你坏话，\n你怎么一点都不在乎啊？","zh-Hant":"別人在背後說你壞話，\n你怎麼一點都不在意啊？"},
+    {"x":465,"y":182,"width":411,"size":24,"en":"Well, not everyone’s gonna like me.\nIt’s not like I’m worth any less just ’cause\nthat guy talks shit about me. Heh.","ja":"まあ、みんなに好かれるのは無理だし。\nあいつが悪口言ったくらいで僕の価値が\n下がるわけでもないしね笑","zh-Hans":"哪能人人都喜欢我啊。\n他骂我几句，我又不会因此\n变得一文不值，哈哈","zh-Hant":"哪可能每個人都喜歡我啊。\n他罵我幾句，我又不會因此\n變得一文不值，哈哈"},
+    {"x":437,"y":495,"width":410,"size":26,"align":"end","en":"Wow, you’re so well-adjusted.","ja":"へえ、お前ってほんと心が健康だな","zh-Hans":"哇，你心理真健康啊","zh-Hant":"哇，你心理真的好健康喔"},
+    {"x":876,"y":495,"width":408,"size":24,"align":"end","en":"(Grew up loved, the fucking bastard.)","ja":"（愛されて育ちやがってクソ野郎）","zh-Hans":"（从小有人疼是吧，狗东西）","zh-Hant":"（從小就有人疼，媽的混蛋）"}
+  ]},
+  "1075": {height:900,mask:"masks/1075.png",
+    original:"막간 QnA 가끔, 만화가 직접 겪은 일들이냐는 질문을 받는데요 네 사실이고, 전부 실제로 일어났던 사건입니다 그래서 사람도 많이 죽였어요 막간TIP: 나중에 만화로 그릴거라고 하면 사람을 죽여도 안 잡혀간다",
+    lines:[
+    {"x":232,"y":229,"width":303,"size":58,"align":"middle","weight":600,"en":"Quick Q&A","ja":"幕間Ｑ＆Ａ","zh-Hans":"幕间问答","zh-Hant":"幕間問答"},
+    {"x":466,"y":175,"width":408,"size":23,"en":"People sometimes ask if I’ve lived through\nthe stuff I draw.","ja":"たまに、漫画の内容は実体験ですかって\n聞かれるんですけど","zh-Hans":"偶尔有人问，漫画里的事\n都是我亲身经历的吗","zh-Hant":"偶爾有人問，漫畫裡的事\n都是我親身經歷的嗎"},
+    {"x":27,"y":486,"width":409,"size":24,"en":"Yep, all true. Every bit of it really happened.","ja":"はい、実話です。全部本当にあったことです","zh-Hans":"是的，全都是真事，真的发生过","zh-Hant":"對，全都是真的，確實發生過"},
+    {"x":466,"y":486,"width":410,"size":25,"en":"So I’ve killed a lot of people, too.","ja":"なので、人も大勢殺しました","zh-Hans":"所以我也杀了不少人","zh-Hant":"所以我也殺了不少人"},
+    {"x":742,"y":605,"width":135,"size":19,"en":"Quick tip! Say\nyou’ll draw a\ncomic about it\nlater and you\nwon’t get arrested\neven for murder.","ja":"豆知識：後で\n漫画にすると\n言えば、人を\n殺しても逮捕\nされない","zh-Hans":"小贴士：只要说\n以后会把这事\n画成漫画，就算\n杀了人也不会\n被抓走","zh-Hant":"小撇步：只要說\n以後會把這件事\n畫成漫畫，就算\n殺了人也不會\n被抓走"}
+  ]},
+  "1082": {height:900,mask:"masks/1082.png",
+    original:"별 거 아닌 것에도 잘 웃어주는 사람은 깊은 내면 속에서 외로움을 지니고 있대 앗 그럼 너 그것들이 전부 나 외롭다는 신호였던 거야? 헉...ㅎ 머쓱 그래서 우리보고 어쩌라고? 꼭 그렇게 눈치를 줘야겠어? 씨발아?",
+    lines:[
+    {"x":27,"y":183,"width":410,"size":24,"en":"It says people who laugh at the littlest things\nare lonely deep down.","ja":"ちょっとしたことでも笑ってくれる人は\n心の奥では寂しさを抱えてるんだって","zh-Hans":"这上面说，连小事都愿意捧场笑一笑的人，\n内心深处其实很孤独","zh-Hant":"上面說，連小事都願意捧場笑一笑的人，\n內心深處其實很寂寞"},
+    {"x":466,"y":182,"width":409,"size":23,"en":"Oh! Was that you trying to tell us\nyou were lonely all those times?","ja":"あっ、じゃああれ全部、俺は寂しいよって\nサインだったの？","zh-Hans":"啊，那你之前每次笑，\n都是在暗示我们你很孤独？","zh-Hant":"啊，那你之前每次笑，\n都是在暗示我們你很寂寞？"},
+    {"x":784,"y":246,"width":137,"size":23,"align":"end","en":"Oh… heh.","ja":"ドキッ…へへ","zh-Hans":"啊……嘿嘿","zh-Hant":"啊……嘿嘿"},
+    {"x":873,"y":221,"width":101,"size":17,"align":"end","en":"*awkward*","ja":"気まずっ","zh-Hans":"尴尬","zh-Hant":"尷尬"},
+    {"x":26,"y":493,"width":410,"size":25,"en":"So what do you want us to do about it?","ja":"で、俺たちにどうしろって？","zh-Hans":"所以你想让我们怎么样？","zh-Hant":"所以是要我們怎樣？"},
+    {"x":466,"y":493,"width":406,"size":24,"en":"Do you have to keep dropping hints like that,\nyou prick?","ja":"いちいちそんなふうに察しろってか？\nクソ野郎？","zh-Hans":"非得这么拐弯抹角地暗示我们吗？\n傻逼？","zh-Hant":"一定要這樣一直暗示我們嗎？\n王八蛋？"}
+  ]},
+  "1099": {height:900,mask:"masks/1099.png",
+    original:"애써 괜찮은 척하지 않아도 돼 너의 상처를 외면하지 말고 보듬어줘 힘들면 잠시 쉬었다 가도 된대 응 고마워 (오늘도 또 나에겐 하지도 못할 위로를 남에게 하고 있구나...) (지 앞가림이나 잘할 것이지 좆깝치네 무슨 자신감이지)",
+    lines:[
+    {"x":28,"y":185,"width":408,"size":22,"en":"You don’t have to act okay. Don’t ignore\nyour pain. Be kind to yourself. If you’re tired,\nit’s okay to rest.","ja":"無理に平気なふりしなくていいよ。\n傷から目をそらさずに、いたわってあげて。\nつらい時は少し\n休んでいいって","zh-Hans":"不用硬撑着装没事。别对自己的伤口\n视而不见，好好呵护它。\n累了就歇歇吧","zh-Hant":"不用硬撐著裝沒事。別對自己的傷口\n視而不見，好好呵護它。\n累了就休息吧"},
+    {"x":26,"y":445,"width":157,"size":23,"en":"Yeah, thanks.","ja":"うん、ありがと","zh-Hans":"嗯，谢谢","zh-Hant":"嗯，謝謝"},
+    {"x":485,"y":412,"width":390,"size":23,"en":"(Here I am again, giving someone else\nthe comfort I can’t give myself…)","ja":"（今日もまた、自分にはかけられない\n慰めの言葉を人にかけてるな…）","zh-Hans":"（今天又拿连自己都安慰不了的话\n去安慰别人了啊……）","zh-Hant":"（今天又把沒辦法對自己說的安慰話\n說給別人聽了啊……）"},
+    {"x":55,"y":721,"width":384,"size":23,"en":"(Get your own shit together first, asshole.\nWhere do you get the fucking nerve?)","ja":"（自分のこともろくにできねえくせに\n何様だよ。どっからくるんだその自信）","zh-Hans":"（先管好你自己吧，装什么逼呢。\n哪儿来的自信啊）","zh-Hant":"（先管好你自己吧，囂張個屁啊。\n哪來的自信）"}
+  ]},
+  "1102": {height:900,mask:"masks/1102.png",
+    original:"자리에서 일어날 힘도 없을 땐 누군가에게 일으켜 달라고 도움을 청해 그래도 될까? 폐를 끼치는 거 같아서 무서워 안 그래도 떠나갈까 조심스러운데 너의 고통을 귀찮아하는 사람은 니 옆에 없는 게 나아 그럼... 헉헉",
+    lines:[
+    {"x":23,"y":179,"width":415,"size":24,"en":"When you can’t even get to your feet,\nask someone to help you up.","ja":"立ち上がる力もない時は、誰かに\n起こしてって頼めばいいよ","zh-Hans":"连站起来的力气都没有时，\n就开口请人拉你一把吧","zh-Hant":"連站起來的力氣都沒有時，\n就開口請人拉你一把吧"},
+    {"x":463,"y":178,"width":412,"size":23,"en":"Can I? I’m scared I’ll be a burden.\nI already worry they’ll leave if I’m not careful.","ja":"いいの？　迷惑かけそうで怖いよ。\nただでさえ離れていかないか気を遣うのに","zh-Hans":"可以吗？我怕给人添麻烦。\n本来就怕他们离开，已经够小心翼翼了","zh-Hant":"可以嗎？我怕給人添麻煩。\n本來就怕他們離開，已經夠小心翼翼了"},
+    {"x":23,"y":488,"width":415,"size":23,"en":"If your pain annoys them, you’re better off\nwithout them.","ja":"君の苦しみを面倒がる人なんてそばに\nいない方がいい","zh-Hans":"嫌你的痛苦麻烦的人，\n不在身边更好","zh-Hant":"嫌你的痛苦麻煩的人，\n不在身邊更好"},
+    {"x":474,"y":573,"width":139,"size":25,"en":"Then…","ja":"じゃあ…","zh-Hans":"那……","zh-Hant":"那……"},
+    {"x":782,"y":528,"width":113,"size":21,"align":"end","en":"huff huff","ja":"ハァハァ","zh-Hans":"呼哧呼哧","zh-Hant":"呼、呼"}
+  ]},
+  "1120": {height:900,mask:"masks/1120.png",
+    original:"난 상대의 장점을 찾으려고 노력해 아주 사소한 거라도 아침에 출근할 이유 찾는 것처럼? 부자였으면 안 해도 되는데? 물이 반이나 남았네 같은? ㅋㅋ 농담 니가 뭔데 개인의 특질간에 우열을 매겨서 함부로 장단을 판단해?",
+    lines:[
+    {"x":26,"y":183,"width":410,"size":24,"en":"I try to find the good in people,\nhowever small.","ja":"どんなに小さくても、人のいいところを\n見つけるようにしてるんだ","zh-Hans":"我努力去发现别人的优点，\n再小的也好","zh-Hant":"我會努力找出別人的優點，\n再微小也好"},
+    {"x":464,"y":181,"width":411,"size":23,"en":"Like finding a reason to go to work every morning?\nYou wouldn’t have to if you were rich?\nLike “the glass is half full”?","ja":"朝、会社に行く理由を探すみたいに？\n金持ちならやらなくて済むのに？\n「水がまだ半分もある」的な？","zh-Hans":"就像早上找个理由去上班？\n有钱就不用去了？\n就像说「还剩半杯水呢」？","zh-Hant":"像早上找個理由去上班？\n有錢就不用去了？\n像是說「還有半杯水耶」？"},
+    {"x":436,"y":495,"width":184,"size":23,"align":"end","en":"Kidding lol","ja":"冗談だよ笑","zh-Hans":"哈哈，开玩笑的","zh-Hant":"哈哈，開玩笑的"},
+    {"x":464,"y":493,"width":411,"size":24,"en":"Who are you to rank people’s traits and decide\nwhich are strengths and which are flaws?","ja":"お前、何様？　人の個性に優劣つけて\n勝手に長所だの短所だのって","zh-Hans":"你算老几，凭什么给别人的特质排高低，\n随便断定哪些是优点、哪些是缺点？","zh-Hant":"你哪位啊？憑什麼替別人的特質分高下，\n隨便判斷哪些是優點、哪些是缺點？"}
+  ]},
+  "1237": {height:900,mask:"masks/1237.png",
+    original:"노동소외에 대처하는 꿀벌의 지혜 많은 사람들이 노동소외를 근대 자본주의의 산물이라 생각하지만 1억 2천만 년 전부터 꿀벌은 자신의 노동을 통한 성과물을 소유하지 못하는 삶을 살고 있습니다 왜냐면 넌 자연의 일부니까...",
+    lines:[
+    {"x":34,"y":191,"width":402,"size":33,"en":"The Honeybee’s Guide to","ja":"労働疎外に立ち向かう","zh-Hans":"应对劳动异化的","zh-Hant":"因應勞動異化的"},
+    {"x":439,"y":235,"width":406,"size":33,"align":"end","en":"Alienated Labor","ja":"ミツバチの知恵","zh-Hans":"蜜蜂智慧","zh-Hant":"蜜蜂智慧"},
+    {"x":463,"y":183,"width":401,"size":24,"en":"Many see alienated labor as a product\nof modern capitalism,","ja":"労働疎外は近代資本主義の産物だと\n考える人が多いですが","zh-Hans":"很多人认为劳动异化是\n近代资本主义的产物，","zh-Hant":"許多人認為勞動異化是\n近代資本主義的產物，"},
+    {"x":34,"y":488,"width":402,"size":24,"en":"but for 120 million years, honeybees\nhave lived without owning the fruits\nof their labor.","ja":"ミツバチは１億２千万年前から、自分の\n労働の成果を自分のものにできない\n暮らしを続けています","zh-Hans":"但早在一亿两千万年前，蜜蜂就已经\n过上了无法拥有自己劳动成果的生活","zh-Hant":"但早在一億兩千萬年前，蜜蜂就已經\n過著無法擁有自己勞動成果的生活"},
+    {"x":818,"y":483,"width":91,"size":18,"align":"middle","en":"Because\nyou’re part\nof nature…","ja":"だって君は\n自然の一部\nだから…","zh-Hans":"因为你是\n自然的\n一部分…","zh-Hant":"因為你是\n自然的\n一部分…"}
+  ]},
+  "1318": {height:900,mask:"masks/1318.png",
+    original:"칭찬을 꼬아서 듣는 사람들의 공통점 \"영(靈)\"으로 봄. 보통 사람들의 눈에는 보이지 않는 기운을 느낌 잘한다~ ... 하지만 칭찬을 꼬아서 듣지 않는 사람들은 애초에 칭찬에 별 의미를 두지 않습니다",
+    lines:[
+    {"x":34,"y":181,"width":405,"size":25,"en":"What people who misread praise share","ja":"褒め言葉をひねくれて受け取る人の共通点","zh-Hans":"把夸奖往坏处想的人有什么共同点","zh-Hant":"把稱讚往壞處想的人有什麼共同點"},
+    {"x":465,"y":183,"width":402,"size":24,"en":"They see with their “spirit.” They sense\nenergies invisible to the average person.","ja":"「霊」で見る。普通の人の目には\n見えない気配を感じ取る","zh-Hans":"用「灵」去看。能感受到\n常人看不见的气场","zh-Hant":"用「靈」去看。能感受到\n一般人看不見的氣場"},
+    {"x":79,"y":490,"width":94,"size":21,"align":"middle","en":"Nice job~","ja":"上手〜","zh-Hans":"真棒～","zh-Hant":"好棒～"},
+    {"x":328,"y":498,"width":44,"size":25,"align":"middle","en":"…","ja":"…","zh-Hans":"…","zh-Hant":"…"},
+    {"x":464,"y":486,"width":402,"size":24,"en":"But people who don’t take compliments\nthe wrong way don’t read much into them\nto begin with.","ja":"でも、褒め言葉をひねくれて受け取らない\n人は、そもそも褒め言葉に大した意味を\n見いだしていません","zh-Hans":"不过，不把夸奖往坏处想的人，\n本来就不怎么把夸奖当回事","zh-Hant":"不過，不把稱讚往壞處想的人，\n本來就不太把稱讚當一回事"}
+  ]}
 });
