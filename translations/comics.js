@@ -1168,5 +1168,385 @@ const comicPages = {
     {"x":80,"y":644,"width":94,"size":20,"align":"middle","en":"You must\nsecretly\nlike me.","ja":"ほんとは\n僕のこと\n好きなんだ","zh-Hans":"原来你\n心里还是\n喜欢我的","zh-Hant":"原來你\n心裡還是\n喜歡我的"},
     {"x":641,"y":526,"width":104,"size":29,"weight":700,"en":"BAM","ja":"バン","zh-Hans":"砰","zh-Hant":"砰"},
     {"x":497,"y":652,"width":63,"size":20,"angle":0,"en":"Crunch","ja":"サクッ","zh-Hans":"咔嚓","zh-Hant":"喀嚓"}
+  ]},
+  "0032": {height:900,mask:"masks/0032.png",
+    original:"그럼 니가 가진 이런 독특함이란 게 겨우, 단지, 오래전 실수로 떨어트려서 생긴 찌그러짐에 불과하다는 거야? 왜 그렇지? 가끔은 전부 이해할 수 있을 것 같기도 해 결국 모두 찌그러진 것들끼리 서로 쓰다듬어주는 거고, 그걸 바라보는 안 찌그러진 애들의 이해할 수 없다는 표정인 거",
+    lines:[
+    {"x":28,"y":180,"width":411,"size":25,"en":"So all that makes you unique\nis just, just a dent from when\nsomebody dropped you by\naccident a long time ago?","ja":"じゃあ、君のその個性って、\nただの、ほんの、昔うっかり\n落としたときについた\nへこみにすぎないってこと？","zh-Hans":"所以你身上这点独特之处，\n就只是，仅仅是，很久以前\n不小心摔了一下留下的\n一个凹痕？","zh-Hant":"所以你身上這點與眾不同的地方，\n就只是、僅僅是，很久以前\n不小心摔了一下留下的\n一個凹痕？"},
+    {"x":467,"y":180,"width":165,"size":25,"en":"How come?","ja":"なんでだろう？","zh-Hans":"怎么回事？","zh-Hant":"怎麼回事？"},
+    {"x":464,"y":397,"width":409,"size":25,"en":"Sometimes I feel like I can\nalmost make sense of it all.","ja":"たまに、何もかもわかりそうな\n気がする","zh-Hans":"有时候我觉得，差一点就能\n全想明白了","zh-Hant":"有時候我覺得，好像差一點就能\n全想通了"},
+    {"x":28,"y":489,"width":409,"size":25,"en":"In the end it’s just us dented things\ngently patting each other,","ja":"結局、へこんだもの同士で\nお互いをなでてるだけで、","zh-Hans":"说到底，就是一群磕凹了的东西\n在互相轻抚，","zh-Hant":"說穿了，就是一群撞凹了的東西\n在互相輕撫，"},
+    {"x":466,"y":489,"width":408,"size":25,"en":"and the ones without a dent\nwatching us with that look on\ntheir faces like they just don’t get it.","ja":"それを見てるへこんでない連中が\nわけがわからないって顔を\nしてるってこと","zh-Hans":"那些没磕凹的家伙看着我们，\n一脸搞不懂我们在干吗的表情","zh-Hant":"而那些沒撞凹的傢伙看著我們，\n一臉搞不懂我們在幹嘛的表情"}
+  ]},
+  "0050": {height:651.78082,mask:"masks/0050.png",
+    original:"애정결핍인 사람들을 보면서 나도 조금만 삐끗했으면 저렇게 됐을 거란 생각을 한다 아직도 그럴 기회들은 많고, 지금 이미 그러는지도 모르지 그치만 그럴 수가 없다. 소변대변 화장실 가서 몰래 보는 것처럼 방에서 혼자 끙끙거려야 하는 거 아닌가 애정을 갈구한다고 한푼씩 던져주는 사람은 없으니까 흑흑흐규",
+    lines:[
+    {"x":22,"y":47,"width":415,"size":24,"en":"When I see people starved for love,\nI think, one little slip and I’d have\nended up just like them.","ja":"愛情に飢えた人を見ると、\n自分もちょっと足を踏み外せば\nああなってたんだろうなと思う","zh-Hans":"看到那些缺爱的人，我就想，\n我要是稍微走错一步，\n也会变成那样吧","zh-Hant":"看到那些缺愛的人，我就想，\n我要是稍微走錯一步，\n也會變成那樣吧"},
+    {"x":465,"y":49,"width":412,"size":24,"en":"Still plenty of chances. Hell,\nmaybe I’m doing it already.","ja":"まだまだチャンスはあるし、\nもうそうなってるのかもしれない","zh-Hans":"机会还多得是，\n没准我现在就已经是了","zh-Hant":"機會還多得是，\n搞不好我現在就已經是了"},
+    {"x":22,"y":358,"width":416,"size":23,"en":"But I just can’t. You piss and shit\nin private, in the bathroom. Shouldn’t\nyou go strain alone in your room, too?","ja":"でも無理だ。小も大もトイレで\nこっそり済ますように、部屋で一人\nうんうん唸るもんじゃないのか","zh-Hans":"可我做不到。就像大小便都得躲进\n厕所里解决一样，这种事不也得\n一个人躲在房间里使劲哼哼吗","zh-Hant":"可是我辦不到。就像大小便都得躲進\n廁所裡解決一樣，這種事不也該\n自己躲在房裡用力哼哼嗎"},
+    {"x":464,"y":358,"width":413,"size":23,"en":"Nobody’s gonna toss you a penny’s\nworth of love just ’cause you beg for it.\nSob, sob, sobbb…","ja":"愛を乞うたって、小銭みたいに\n恵んでくれる人なんていないんだし\nぐすっ、ぐすっ、ぐしゅっ","zh-Hans":"毕竟你就算讨爱，也没人会一毛\n一毛地扔给你啊 呜呜呜呜","zh-Hant":"畢竟就算你伸手討愛，也沒人會\n一塊一塊丟給你啊 嗚嗚嗚嗚"}
+  ]},
+  "0075": {height:900,mask:"masks/0075.png",
+    original:"니가 사랑 받지 못한 건 못나서가 아냐 상대가 건강한 애착구조를 형성하지 못했기 때문이지 물론 좀 잘났으면 애정을 줄 정도로는 애착구조를 형성한 사람도 있긴 했겠지 모두가 양극단에서 놀진 않을 테니까 하지만! 니가 잘났어도 사랑을 주지 않았을 만큼 건강하지 못한 사람도 있었을 걸? 아마?",
+    lines:[
+    {"x":24,"y":179,"width":413,"size":23,"en":"You weren’t unloved because you\nweren’t good enough. They just never\ndeveloped a healthy attachment style.","ja":"愛されなかったのは君がダメだから\nじゃない。相手が健全な愛着を\n形成できてなかったからだよ","zh-Hans":"你没得到爱，不是因为你不够好，\n是因为对方没能形成\n健康的依恋模式","zh-Hant":"你沒得到愛，不是因為你不夠好，\n是因為對方沒能形成\n健康的依附模式"},
+    {"x":464,"y":179,"width":412,"size":23,"en":"Sure, some were probably healthy enough\nto love you if you’d been a little better.\nPeople don’t all fall at either extreme.","ja":"そりゃ君がもう少しデキる子なら\n愛せる程度には健全な人もいただろうね。\nみんなが両極端なわけじゃないし","zh-Hans":"当然，有些人的依恋模式大概也健康到\n只要你再优秀点，就能给你爱了。\n毕竟也不是人人都走极端嘛","zh-Hant":"當然，有些人的依附模式大概也健康到\n只要你再優秀點，就能給你愛了。\n畢竟也不是每個人都走極端嘛"},
+    {"x":24,"y":488,"width":413,"size":23,"en":"But! I bet some were so messed up\nthey wouldn’t have loved you even\nif you’d been great!","ja":"でも！ 君がどんなにデキる子でも\n愛せないほど不健全な人だって\nいたんじゃないかな？","zh-Hans":"但是！肯定也有人不健康到\n就算你很优秀，也不会爱你吧？","zh-Hant":"可是！一定也有人不健康到\n就算你很優秀，也不會愛你吧？"},
+    {"x":876,"y":493,"width":170,"size":26,"align":"end","en":"Probably?","ja":"たぶん？","zh-Hans":"大概吧？","zh-Hant":"大概吧？"}
+  ]},
+  "0135": {height:900,mask:"masks/0135.png",
+    original:"친구에게 하지 않을 거친 말은 너 스스로에게도 하지마 친구한테 안 할라고 나한테 하는 건데 씨발아 그럼 존나 누구한테 할까 불특정다수에게 분노를 쏟아? 막 씨발 걍 다 죽여? 어!!!!! 그리고 친구 없는 사람은 걍 뒤져도 된다는 말이냐? 친구 없으면 개존나 자살해도 되냐고 씨발롬아!!!!",
+    lines:[
+    {"x":28,"y":187,"width":410,"size":24,"en":"If you wouldn’t say something cruel\nto a friend, don’t say it to yourself.","ja":"友達には言わないようなひどいこと、\n自分にも言っちゃダメだよ","zh-Hans":"那些你不会对朋友说的狠话，\n也别对自己说","zh-Hant":"那些你不會對朋友說的狠話，\n也別對自己說"},
+    {"x":466,"y":186,"width":409,"size":23,"en":"I say it to myself so I WON’T say it\nto my friends, asshole. Who the fuck\nelse am I supposed to say it to?","ja":"友達に言わねえために自分に言ってんだよ\nクソが。じゃあ他にどこのどいつに\n言やいいんだよ","zh-Hans":"老子就是为了不对朋友说才对自己说的，\n傻逼。那你他妈倒说说我该骂谁啊","zh-Hant":"幹你娘，老子就是為了不罵朋友\n才罵自己的啊，不然他媽的要罵誰啦"},
+    {"x":29,"y":498,"width":408,"size":24,"en":"Take it out on random strangers?\nJust fucking kill ’em all?","ja":"そこらの他人に当たり散らせってか？\nもうクソ、皆殺しにすっか？","zh-Hans":"逮谁冲谁撒气？\n干脆他妈的全杀了？","zh-Hant":"隨便抓個路人出氣？\n乾脆他媽的全殺了？"},
+    {"x":305,"y":549,"width":131,"size":36,"weight":700,"en":"HUH!!!!!","ja":"ああ!!!!!","zh-Hans":"啊!!!!!","zh-Hant":"蛤!!!!!"},
+    {"x":465,"y":498,"width":411,"size":24,"en":"And what, people with no friends can\njust drop dead? Can I fucking kill myself\nif I have no friends, you piece of shit!!!!","ja":"あと友達いねえ奴はくたばっていいのか？\n友達いなきゃ自殺しちまっても\nいいのかっつってんだよクソ野郎!!!!","zh-Hans":"还有，没朋友的就活该去死是吧？\n老子问你，没朋友就他妈能自杀了\n是吧，狗杂种!!!!","zh-Hant":"還有，沒朋友的就可以去死了是嗎？\n老子問你，沒朋友就他媽的可以\n自殺了是不是，幹你娘!!!!"}
+  ]},
+  "0161": {height:900,mask:"masks/0161.png",
+    original:"내 인생.. 망하면 어떡하지 잠깐! 심각하고 부정적인 고민은 이제 그만 그런 고민을 할 시기는 이미 옛날에 지나갔습니다 인생이 망한 것은 확정이고요 지금은 그 결과가 언제, 어떤 식으로 나타날 것이냐. 나는 거기에 어떻게 대처를 할 것이냐를 고민해야 하는 시기입니다 덜 어두운 미래를!",
+    lines:[
+    {"x":26,"y":190,"width":329,"size":24,"en":"What if my life… goes to hell?","ja":"人生…詰んだらどうしよう","zh-Hans":"我的人生……要是毁了怎么办","zh-Hant":"我的人生……要是毀了怎麼辦"},
+    {"x":430,"y":239,"width":205,"size":54,"align":"end","weight":700,"en":"HOLD IT!","ja":"待った！","zh-Hans":"等等！","zh-Hant":"等等！"},
+    {"x":465,"y":188,"width":412,"size":26,"en":"Enough of these dark,\nheavy thoughts.","ja":"深刻でネガティブな悩みは\nもうおしまい","zh-Hans":"别再想这些沉重又消极的\n问题了","zh-Hant":"別再想這些沉重又負面的\n問題了"},
+    {"x":27,"y":496,"width":410,"size":25,"en":"The time to worry about that\nis long past. Your life has already\ngone to hell. That’s a given.","ja":"そんなことで悩む時期は\nとっくに過ぎました。\n人生が詰んだのはもう確定です","zh-Hans":"操心这个的阶段早就过去了。\n你的人生已经毁了，\n这是板上钉钉的事。","zh-Hant":"煩惱這個的階段早就過了。\n你的人生已經毀了，\n這是確定的事。"},
+    {"x":464,"y":496,"width":412,"size":25,"en":"What you should be worrying about\nnow is when and how the effects\nwill kick in, and what you’re going\nto do about it.","ja":"今はその結果がいつ、どんな形で\n現れるか。自分はそれにどう\n対処するかを悩む時期です","zh-Hans":"你现在该操心的是，后果会在\n什么时候、以什么形式显现，\n到时候自己又该怎么应对。","zh-Hant":"你現在該煩惱的是，後果會在\n什麼時候、以什麼形式出現，\n到時候自己又該怎麼應付。"},
+    {"x":680,"y":645,"width":379,"size":29,"align":"middle","weight":700,"en":"To a less bleak future!","ja":"より暗くない未来を！","zh-Hans":"为了不那么黑暗的未来！","zh-Hant":"為了沒那麼黑暗的未來！"}
+  ]},
+  "0206": {height:958.75,mask:"masks/0206.png",
+    original:"구원 받고 천국 간다 삶에는 의미가 없다 둘 다 어차피 눈앞을 똑바로 마주하지 못한다는 건 똑같은데 걍 천국 가는 게 낫지 않을까.. 게다가 하나님은 얌전히 있는 좆밥 99마리보다 다시 찾은 한 마리의 양을 더 기뻐하신댔어 꺅~! 잠깐, 그럼 삶을 똑바로 마주한다는 선택지는?",
+    lines:[
+    {"x":26,"y":50,"width":411,"size":26,"en":"Get saved and go to heaven.","ja":"救われて天国に行く","zh-Hans":"得救，上天堂","zh-Hant":"得救，上天堂"},
+    {"x":464,"y":50,"width":304,"size":26,"en":"Life has no meaning.","ja":"人生に意味はない","zh-Hans":"人生毫无意义","zh-Hant":"人生毫無意義"},
+    {"x":26,"y":360,"width":412,"size":24,"en":"Either way I can’t face what’s\nright in front of me, so…","ja":"どっちみち目の前のものを直視\nできないのは同じだし","zh-Hans":"反正两种都一样，都是没法\n正视眼前的事，","zh-Hant":"反正兩種都一樣，都是沒辦法\n正視眼前的事，"},
+    {"x":466,"y":355,"width":410,"size":21,"en":"Might as well go to heaven… Besides,\nGod’s happier to get one lost sheep back\nthan to have 99 little shits who stayed put.","ja":"どうせなら天国行くほうがよくないか…\nそれに神様は、おとなしくしてるザコ99匹より\n見つかった迷子の羊1匹のほうが嬉しいって","zh-Hans":"还不如上天堂呢……再说了，比起那99只\n安分守己的废物，上帝更为找回来的\n那一只羊高兴呢","zh-Hant":"那還不如上天堂……而且比起那99隻\n乖乖待著的廢物，上帝更為找回來的\n那一隻羊高興呢"},
+    {"x":610,"y":469,"width":77,"size":22,"align":"middle","weight":700,"en":"Eee~!","ja":"きゃ〜！","zh-Hans":"呀～！","zh-Hant":"呀～！"},
+    {"x":26,"y":667,"width":413,"size":23,"en":"Wait, what about the option of actually\nfacing life head-on?","ja":"待って、人生を直視するっていう\n選択肢は？","zh-Hans":"等等，那正视人生这个选项呢？","zh-Hant":"等等，那正視人生這個選項呢？"}
+  ]},
+  "0208": {height:900,mask:"masks/0208.png",
+    original:"너무 쉬고 싶어... 그럼 쉬어 가끔은 아무것도 안 해도 괜찮아 그럼 월세는? 월세만 벌어 식비는? 전기세랑 공과금이랑 생활비는... 그럼 딱 그 정도만 벌어 이미 그러고 있는걸 뭐야 그럼 이미 쉬고 있었잖아 얼마나 더 쉬려고 밥도 안 먹고 숨도 안 쉬고 그냥 아예 쉬게? 그러든가 그럼",
+    lines:[
+    {"x":26,"y":188,"width":205,"size":25,"en":"I need a break…","ja":"ああ、休みたい…","zh-Hans":"好想歇一歇……","zh-Hant":"好想休息喔……"},
+    {"x":437,"y":187,"width":201,"size":24,"align":"end","en":"Then take one.\nIt’s okay to do\nnothing sometimes.","ja":"じゃあ休みなよ。\nたまには何も\nしなくていいよ","zh-Hans":"那就歇啊，\n偶尔什么都不做\n也没关系","zh-Hant":"那就休息啊，\n偶爾什麼都不做\n也沒關係"},
+    {"x":466,"y":189,"width":256,"size":25,"en":"What about rent?","ja":"じゃあ家賃は？","zh-Hans":"那房租呢？","zh-Hant":"那房租呢？"},
+    {"x":874,"y":200,"width":199,"size":23,"align":"end","en":"Just earn rent.","ja":"家賃分だけ稼げば","zh-Hans":"就挣个房租呗","zh-Hant":"就賺房租啊"},
+    {"x":468,"y":245,"width":315,"size":24,"en":"Food? The electric bill?\nUtilities, living expenses…","ja":"食費は？ 電気代とか\n公共料金とか生活費は…","zh-Hans":"饭钱呢？电费呢？\n水电煤气、生活费……","zh-Hant":"伙食費呢？電費呢？\n水電瓦斯、生活費……"},
+    {"x":874,"y":306,"width":205,"size":24,"align":"end","en":"Then earn just\nenough for that.","ja":"じゃあその分だけ\n稼ぎなよ","zh-Hans":"那就挣够这些\n就行了","zh-Hant":"那就賺夠付這些的\n錢就好啦"},
+    {"x":27,"y":498,"width":219,"size":24,"en":"I already do.","ja":"もうそうしてるよ","zh-Hans":"我现在就是啊","zh-Hant":"我現在就是啊"},
+    {"x":437,"y":498,"width":202,"size":23,"align":"end","en":"Oh. So you’re\nalready taking\na break.","ja":"なんだ、じゃあ\nもう休んでる\nじゃん","zh-Hans":"什么嘛，那你\n这不已经在歇了嘛","zh-Hant":"搞什麼，那你\n已經在休息啦"},
+    {"x":465,"y":495,"width":409,"size":22,"en":"How much more of a break do you need?\nStop eating, stop breathing, just take a\nbreak for good? Fine by me.","ja":"まだ休み足りないの？ 飯も食わずに\n息もせずに、もう永遠にお休みする？\nじゃあそうすれば","zh-Hans":"你还想怎么歇？饭也不吃了，气也\n不喘了，干脆一歇就不起来了？\n那随你呗","zh-Hant":"你還想休息到什麼程度？飯也不吃，\n氣也不喘，乾脆直接安息？\n那就隨你啊"}
+  ]},
+  "0245": {height:900,mask:"masks/0245.png",
+    original:"일을 미루는 건 실패에 대한 두려움 때문이래 자신의 가치가 평가된다는 두려움에 대응하려는 시도라는 거야 그럼 게으른 게 아니고 겁쟁이인 거야? 아니 성취를 이루는 사람들은 용기를 가지고 두려움에 당당히 맞서는 멋진 사람들인 것이지... 그리고 세상은 바로 그 진정한 영웅들을 위해 존재하는 것이고 말야...",
+    lines:[
+    {"x":26,"y":183,"width":411,"size":23,"en":"They say we put things off for fear\nof failure. It’s a way of coping with\nthe fear of having our worth judged.","ja":"先延ばしするのは失敗が怖いからだって。\n自分の価値を評価される怖さに\nなんとか対処しようとしてるんだよ","zh-Hans":"听说拖延是因为害怕失败，\n是为了应对那种自身价值\n要被人评判的恐惧","zh-Hant":"聽說會拖延是因為害怕失敗，\n是在試著因應那種自身價值\n要被人評斷的恐懼"},
+    {"x":465,"y":185,"width":410,"size":25,"en":"So I’m a coward instead of lazy?","ja":"じゃあ怠け者じゃなくて臆病者ってこと？","zh-Hans":"所以我不是懒，是怂？","zh-Hant":"所以我不是懶，是俗辣？"},
+    {"x":26,"y":491,"width":411,"size":24,"en":"No. People who get things done are\namazing people with the courage\nto face their fears head-on…","ja":"いや、何かを成し遂げる人たちが、\n勇気を持って堂々と恐怖に立ち向かう\nかっこいい人たちなんだよ…","zh-Hans":"不，是那些有所成就的人特别了不起，\n他们能鼓起勇气，堂堂正正地\n直面恐惧……","zh-Hant":"不，是那些有所成就的人特別了不起，\n有勇氣堂堂正正地面對恐懼……"},
+    {"x":465,"y":495,"width":410,"size":25,"en":"And the world exists for those\ntrue heroes, you see…","ja":"そして世界は、まさにその真の英雄たちの\nために存在するってわけさ…","zh-Hans":"而这世界正是为了这些真正的英雄\n才存在的啊……","zh-Hant":"而這世界正是為了這些真正的英雄\n才存在的啊……"}
+  ]},
+  "0314": {height:900,mask:"masks/0314.png",
+    original:"어떤 사람도 그 존재를 두세 개의 핵심 요소로 설명할 수 있을 만큼 그렇게 단순하지 않아 하지만 그 이상의 설명은 필요하지도 않지 삶은 본능과 정신 같은 두 개의 극단 사이에서 흔들리는 것이 아니라, 수천의, 무수한 쌍의 극단 사이에서 진동하는 것이다 하지만 그 사이에서 진동하는 것은 어차피 너니까",
+    lines:[
+    {"x":26,"y":181,"width":411,"size":25,"en":"Nobody’s so simple you can explain\ntheir whole existence in terms of\ntwo or three key elements.","ja":"人間は誰一人、二つ三つの要素で\nその存在を説明しきれるほど\n単純じゃない","zh-Hans":"没有谁简单到只用两三个核心要素\n就能解释他整个人的存在","zh-Hant":"沒有人單純到只用兩三個核心要素\n就能解釋他整個人的存在"},
+    {"x":465,"y":181,"width":410,"size":25,"en":"But then, who needs any more\nexplanation than that?","ja":"でも、それ以上の説明は\n必要でもない","zh-Hans":"不过也用不着解释得更多","zh-Hant":"不過也用不著解釋得更多"},
+    {"x":26,"y":488,"width":410,"size":24,"en":"Life doesn’t just swing between two\nextremes like instinct and spirit.\nIt oscillates between thousands,\ncountless pairs of extremes.","ja":"生は本能と精神のような二つの極の\n間を揺れ動くのではなく、\n何千もの、無数の対をなす極の間で\n振動するのだ","zh-Hans":"人生并非在本能与精神这样的\n两个极端之间摇摆，而是在\n数千对、无数对极端之间振荡","zh-Hant":"人生並非在本能與精神這樣的\n兩個極端之間搖擺，而是在\n數千對、無數對極端之間振盪"},
+    {"x":464,"y":490,"width":411,"size":25,"en":"But it’s still you oscillating\nbetween them, after all.","ja":"でも、その間で振動してるのは\nどうせ君だからね","zh-Hans":"可反正，在这中间振荡的\n还是你嘛","zh-Hant":"可是反正，在這之間振盪的\n還是你嘛"}
+  ]},
+  "0337": {height:900,mask:"masks/0337.png",
+    original:"타인에 대한 사랑이 자기애의 한 스펙트럼으로 전락한 것이 아니라 애초부터 사람은 자기애밖에 몰랐으나 그걸 몇 가지로 쪼갤 수 있게 됐던 것이 아닌가 그리고 그것이 원래부터 자기애에 지나지 않았다는 것을 다시 기억해낸 거고 이제 다시 뗐다 붙였다 말이 뗐다지 떨어져본 적이 없겠지만",
+    lines:[
+    {"x":26,"y":180,"width":409,"size":24,"en":"Maybe love for others hasn’t been\nreduced to just one shade on the\nspectrum of self-love.","ja":"他人への愛が、自己愛のスペクトルの\n一部に成り下がったんじゃなくて","zh-Hans":"也许，并非对他人的爱沦为了\n自爱光谱中的一抹颜色，","zh-Hant":"也許，並非對他人的愛淪為了\n自愛光譜裡的一抹顏色，"},
+    {"x":466,"y":180,"width":410,"size":24,"en":"Maybe self-love was all we ever knew,\nand at some point we learned to\nsplit it into a few different kinds.","ja":"そもそも人は自己愛しか知らなかったのが、\nそれをいくつかに分けられるように\nなったんじゃないか","zh-Hans":"而是人从一开始就只懂得自爱，\n后来才学会把它细分成几种，\n不是吗","zh-Hant":"而是人打從一開始就只懂得自愛，\n後來才學會把它細分成幾種，\n不是嗎"},
+    {"x":26,"y":491,"width":411,"size":24,"en":"Then we remembered it was all just\nself-love to begin with.","ja":"で、もともと自己愛にすぎなかったって\nことを、また思い出したわけで","zh-Hans":"然后又想起来，原来那些从头到尾\n都不过是自爱","zh-Hant":"然後又想了起來，原來那些從頭到尾\n都不過是自愛"},
+    {"x":466,"y":490,"width":411,"size":23,"en":"Now it’s pull apart, stick together, repeat.\nI say “apart.” I doubt they were ever\napart at all.","ja":"で、また離したりくっつけたり。\n離すなんて言っても、離れたことなんか\nないんだろうけど","zh-Hans":"现在又是拆开又是粘上。说是拆开，\n大概就没分开过吧","zh-Hant":"現在又拆開又黏回去。說是拆開，\n大概根本沒分開過吧"}
+  ]},
+  "0359": {height:900,mask:"masks/0359.png",
+    original:"가진 게 없지만 인내와 끈기로 성취를 이뤄낸 사람들은 남들도 그만큼 끈기를 가졌으면 지금 그 자리에 있지도 못했을 텐데 남들한테 끈기를 가지라고 하면 안 되는 거 아닌가? 여러분, 끈기를 가지지 마십시오. 전우의 시체를 밟고 서라 가진 게 끈기밖에 없는 저같은 사람은 그럼 이제 굶어죽으란 말입니까!",
+    lines:[
+    {"x":25,"y":172,"width":412,"size":24,"en":"Those who started with nothing and\nmade it on sheer grit and perseverance…","ja":"何も持たずに忍耐と根気だけで\n成功を収めた人たちって、","zh-Hans":"那些一无所有，凭着忍耐和毅力\n取得成功的人，","zh-Hant":"那些一無所有，靠著耐心和毅力\n有所成就的人，"},
+    {"x":463,"y":171,"width":414,"size":24,"en":"If everyone else had stuck it out too,\nthey wouldn’t be where they are now.\nSo shouldn’t they quit telling people\nto stick it out?","ja":"他の人も同じくらい粘ってたら今の地位に\nいられなかっただろうに、人に根気を\n持てなんて言っちゃダメじゃないか？","zh-Hans":"要是别人也有那份毅力，哪还有他们\n今天的位置？那他们是不是就不该\n劝别人要有毅力啊？","zh-Hant":"要是別人也有那份毅力，哪還有他們\n今天的位置？那他們是不是就不該\n勸別人要有毅力啊？"},
+    {"x":26,"y":485,"width":386,"size":24,"en":"Folks, please don’t stick it out.","ja":"皆さん、根気は持たないでください。","zh-Hans":"各位，请不要有毅力。","zh-Hant":"各位，請不要有毅力。"},
+    {"x":36,"y":596,"width":186,"size":24,"en":"Stand on the\ncorpses of your\ncomrades.","ja":"戦友の屍を\n踏みしめて立て","zh-Hans":"踩在战友的\n尸体上站起来","zh-Hant":"踩在戰友的\n屍體上站起來"},
+    {"x":463,"y":482,"width":413,"size":23,"en":"What about people like me who’ve got\nnothing but grit? Are we supposed to starve!","ja":"根気しか取り柄のない私みたいな人間は、\nじゃあもう飢え死にしろって言うんですか！","zh-Hans":"那像我这种除了毅力什么都没有的人，\n您是要我活活饿死吗！","zh-Hant":"那像我這種除了毅力什麼都沒有的人，\n您是要我活活餓死嗎！"}
+  ]},
+  "0373": {height:675.61644,mask:"masks/0373.png",
+    original:"여러분도 아무리 열악한 환경에서라도 저와같이 치열하게 노력한다면, 그런다고 성공할 수 있었으면 제가 여기에 서있지도 않았겠죠. 특별할 것도 없었을 테니까 여러분은 그저 제가 이뤄낸 것에 감탄하고 저를 존경의 눈빛으로 바라보며 찬양하면 됩니다. ...뭐 그래도 희망은 가지세요. 짝짝짝짝",
+    lines:[
+    {"x":24,"y":60,"width":414,"size":24,"en":"No matter how bad your circumstances,\nif you, too, work as hard as I did,","ja":"皆さんもどんなに恵まれない環境であれ、\n私と同じくらい必死に努力すれば、","zh-Hans":"无论处境多么艰难，各位只要\n像我一样拼命努力，","zh-Hant":"無論環境多麼惡劣，各位只要\n像我一樣拚命努力，"},
+    {"x":465,"y":63,"width":411,"size":24,"en":"Well, if that were enough to succeed,\nI wouldn’t be up here, would I?\nThere’d be nothing special about me.","ja":"それで成功できるなら、私がここに\n立ってるわけないですよね。\n何も特別なことじゃなくなるんだから","zh-Hans":"要是这样就能成功，那我也不会\n站在这儿了吧。那我还有什么\n特别的呢","zh-Hant":"要是這樣就能成功，那我也不會\n站在這裡了吧。那我還有什麼\n特別的呢"},
+    {"x":24,"y":374,"width":409,"size":24,"en":"All you need to do is marvel at what\nI’ve accomplished, gaze up at me\nin awe and sing my praises.","ja":"皆さんはただ私の成し遂げたことに感嘆し、\n尊敬のまなざしで私を見つめ、\nたたえてくださればいいんです。","zh-Hans":"各位只要惊叹于我的成就，\n用崇敬的目光注视我，\n再为我歌功颂德就行了。","zh-Hant":"各位只要讚嘆我的成就，\n用崇敬的眼神望著我，\n再歌頌我一番就行了。"},
+    {"x":465,"y":374,"width":324,"size":23,"en":"…Still, don’t give up hope.","ja":"…まあ、希望は持ってください。","zh-Hans":"……不过，还是要有希望嘛。","zh-Hant":"……不過，還是要抱有希望啦。"},
+    {"x":872,"y":633,"width":203,"size":22,"align":"end","weight":700,"en":"clap clap clap clap","ja":"パチパチパチパチ","zh-Hans":"啪啪啪啪","zh-Hant":"啪啪啪啪"}
+  ]},
+  "0387": {height:900,mask:"masks/0387.png",
+    original:"그때, 아기 뻐꾸기는 생각했어요 열정과 끈기가 재능을 이긴다. 반짝이는 재능도 꾸준한 성실 앞에서는 무릎을 꿇는다. 재능보다 결국 그런 것들이 성공을 결정 짓는 요소가 되는 것은 사람들은 재능과 끈기를 구별할 능력이 없기 때문이다 재능 있는 놈이 살아남는 게 아니라 살아남는 놈이 재능 있는 것이다",
+    lines:[
+    {"x":26,"y":194,"width":410,"size":25,"en":"And then the little cuckoo thought…","ja":"その時、カッコウのひなは思いました","zh-Hans":"这时，小杜鹃心想","zh-Hant":"這時，小杜鵑心想"},
+    {"x":465,"y":192,"width":410,"size":24,"en":"Passion and perseverance beat talent.\nEven the brightest talent bows\nbefore steady, diligent effort.","ja":"情熱と根気は才能に勝る。\nきらめく才能も、たゆまぬ努力の前には\nひざまずく。","zh-Hans":"热情和毅力胜过天赋。\n再耀眼的天赋，也得在日复一日的\n勤奋面前俯首称臣。","zh-Hant":"熱情和毅力勝過天分。\n再耀眼的天分，也得在持之以恆的\n勤奮面前俯首稱臣。"},
+    {"x":26,"y":502,"width":411,"size":24,"en":"In the end, those things count for more\nthan talent in deciding who succeeds\nbecause people can’t tell talent\nfrom perseverance.","ja":"結局、才能よりもそうしたものが\n成功を左右するのは、人間には\n才能と根気を見分ける能力が\nないからだ","zh-Hans":"这些东西之所以比天赋更能决定\n一个人能否成功，是因为人们\n根本没有能力分辨天赋和毅力","zh-Hant":"這些東西之所以比天分更能決定\n一個人能否成功，是因為人們\n根本沒能力分辨天分和毅力"},
+    {"x":466,"y":503,"width":410,"size":25,"en":"It’s not the talented ones who survive.\nIt’s the ones who survive who’re talented.","ja":"才能のある奴が生き残るんじゃない。\n生き残った奴に才能があるんだ","zh-Hans":"不是有天赋的家伙才能活下来，\n是活下来的家伙才有天赋","zh-Hant":"不是有天分的傢伙才能活下來，\n是活下來的傢伙才有天分"}
+  ]},
+  "0416": {height:900,mask:"masks/0416.png",
+    original:"'경쟁력을 잃고 안주하게 되는 것이 두려워서' 자기자비를 실천하지 못한다고 하는 A씨 하지만 그런 마음가짐이야말로 자신이 경쟁력을 잃게 하는 주요 요인이라는 것은 A씨만 빼고 다 아는 사실입니다 이제 더 이상 신자유주의의 무한경쟁체제가 인간을 병들게 한다는 변명은 통하지 않게 되었습니다 현재 건강한 마음은 경쟁에 뛰어들기 전에 챙겨야 하는 가장 기본적인 준비물이 되었기 때문입니다",
+    lines:[
+    {"x":26,"y":171,"width":412,"size":23,"en":"A says, “I can’t be kind to myself.\nI’m afraid I’ll get complacent and lose\nmy competitive edge.”","ja":"「現状に甘んじて競争力を失うのが怖い」\nから、自分に思いやりを持てないと\n話すＡさん","zh-Hans":"小A说自己没法善待自己，\n「怕就此安于现状，\n失去竞争力」","zh-Hant":"小A說自己沒辦法善待自己，\n「怕就這樣安於現狀，\n失去競爭力」"},
+    {"x":465,"y":171,"width":411,"size":24,"en":"But everyone except A knows that\nthis very mindset is one of the main\nreasons A is losing that edge.","ja":"ですが、まさにその心構えこそが\n競争力を失わせる大きな要因だと、\nＡさん以外はみんな知っています","zh-Hans":"可恰恰是这种心态让小A丧失竞争力。\n这是主要原因之一，除了小A自己，\n大家都知道","zh-Hant":"但這種心態正是讓小A失去競爭力的\n主因之一。這件事除了小A以外，\n大家都知道"},
+    {"x":26,"y":482,"width":411,"size":24,"en":"The old excuse that neoliberalism’s\nendless competition makes people sick\nno longer holds up.","ja":"新自由主義の無限競争が人を病ませる\nなんて言い訳は、もう通用しなく\nなりました","zh-Hans":"如今再拿新自由主义的无限竞争体制\n把人逼出病来当借口，\n已经行不通了","zh-Hant":"如今再拿新自由主義的無限競爭體制\n把人逼出病來當藉口，\n已經行不通了"},
+    {"x":464,"y":482,"width":411,"size":24,"en":"Good mental health is now the bare\nminimum you’re expected to bring\nwith you to the competition.","ja":"今や健全な心は、競争に参加する前に\n各自で用意する最も基本的な\n持ち物になったからです","zh-Hans":"因为现在，健康的心态已经成了\n参加竞争前必须自备的\n最基本的用品","zh-Hant":"因為現在，健康的心理已經成了\n投入競爭之前必須自備的\n最基本用品"}
+  ]},
+  "0419": {height:900,mask:"masks/0419.png",
+    original:"나는... 사실 너희와 같은 노동자계급이 아니다... 큭... 나는야 고급취향을 가진 노동자 보아라 나의 취향을— (자본가들이 원숭이 서커스 묘기 보듯 웃으며 박수를 친다) 뿌듯함에 취한 노동자는 취향에 더욱 매진하여 노동자계급 내의 지속적인 분열을 유지하였습니다",
+    lines:[
+    {"x":28,"y":166,"width":410,"size":24,"en":"I’m… actually not working class\nlike you lot…","ja":"俺は…実はお前らと同じ労働者階級\nじゃないんだ…","zh-Hans":"我……其实跟你们不一样，\n我不是工人阶级……","zh-Hant":"我……其實跟你們不一樣，\n我不是勞工階級……"},
+    {"x":322,"y":257,"width":76,"size":23,"en":"Heh…","ja":"ククッ…","zh-Hans":"噗……","zh-Hant":"噗……"},
+    {"x":466,"y":166,"width":409,"size":24,"en":"I’m a worker with exquisite taste!","ja":"俺は高尚な趣味を持つ労働者！","zh-Hans":"我是个有高雅品位的工人！","zh-Hant":"我是個品味高雅的勞工！"},
+    {"x":875,"y":421,"width":264,"size":25,"align":"end","en":"Behold my taste—","ja":"見よ、俺の趣味を―","zh-Hans":"看吧，我的品位——","zh-Hant":"瞧瞧我的品味——"},
+    {"x":27,"y":479,"width":411,"size":24,"en":"(The capitalists laugh and clap as if\nwatching monkeys do circus tricks.)","ja":"（資本家たちがサーカスの猿の芸を\n見るように笑って拍手する）","zh-Hans":"（资本家们像看马戏团猴子耍把戏\n一样，又笑又鼓掌）","zh-Hant":"（資本家們就像在看馬戲團的猴子\n耍把戲一樣，又笑又鼓掌）"},
+    {"x":464,"y":475,"width":413,"size":23,"en":"Drunk on pride, the worker devoted\nhimself all the more to refining his taste,\nkeeping the working class divided.","ja":"得意満面の労働者はますます趣味に励み、\nこうして労働者階級内の分断は\nめでたく維持されました","zh-Hans":"陶醉在自豪感中的工人越发醉心于\n提升自己的品位，让工人阶级内部的\n分裂一直维持了下去","zh-Hant":"洋洋得意的勞工更加致力於提升\n自己的品味，讓勞工階級內部的\n分裂得以持續下去"}
+  ]},
+  "0446": {height:900,mask:"masks/0446.png",
+    original:"크게 쓴 곳도 없는데 늘 부족한 월급, 대체 무엇이 문제일까? 월급이 문제가 아니라, 돈이 어디로 새는 지 제대로 모르는 당신이 문제! 새는 돈을 파악해야 월급 관리도 잘 할 수 있습니다 그렇담 줄줄 새는 내 돈, 과연 어디서 새고 있을까요? 바로바로 자본가 계급에 의해 전유된 잉여가치에서!",
+    lines:[
+    {"x":26,"y":181,"width":410,"size":24,"en":"No big purchases, yet your paycheck\nnever stretches far enough. Why?","ja":"大きな買い物もしてないのに、いつも\n給料が足りない。一体何が問題？","zh-Hans":"没花什么大钱，工资却总不够用，\n到底是哪儿出了问题？","zh-Hant":"明明沒花什麼大錢，薪水卻老是不夠用，\n到底是哪裡出了問題？"},
+    {"x":465,"y":180,"width":411,"size":24,"en":"Your paycheck’s fine. The problem is YOU!\nYou have no idea where the money goes!","ja":"給料じゃなく、どこからお金が漏れてるか\nわかってないあなたが問題！","zh-Hans":"问题不在工资，在你！\n你压根不知道钱从哪儿漏掉了！","zh-Hant":"問題不在薪水，在你！\n你根本不知道錢從哪裡漏掉了！"},
+    {"x":466,"y":405,"width":411,"size":24,"en":"Find the leak and you’ll be able\nto manage your paycheck better.","ja":"給料を上手にやりくりするには、\nお金の漏れを把握しましょう","zh-Hans":"只有找出漏钱的地方，才能\n管好自己的工资","zh-Hant":"找出漏財的地方，才能\n妥善管理薪水"},
+    {"x":25,"y":492,"width":412,"size":24,"en":"So where exactly is all my money\nleaking out?","ja":"では、私のお金、いったいどこから\nじゃぶじゃぶ漏れているのでしょう？","zh-Hans":"那么，我的钱究竟是从哪儿\n哗哗往外漏的呢？","zh-Hant":"那麼，我的錢究竟是從哪裡\n嘩啦嘩啦漏掉的呢？"},
+    {"x":465,"y":492,"width":411,"size":24,"en":"Why, from the surplus value\nappropriated by the capitalist class!","ja":"ずばり、資本家階級に横取りされた\n剰余価値からです！","zh-Hans":"就是从被资产阶级占有的\n剩余价值里！","zh-Hant":"就在被資本家階級占有的\n剩餘價值裡！"}
+  ]},
+  "0474": {height:900,mask:"masks/0474.png",
+    original:"우리는 자신의 의지로 태어난 게 아니라고 하지만 그럼 조상들은 그들의 의지로 자식을 낳았을까? 그들은 단지 구조의 피해자가 아닐까? 거대한 집단 속의 나약한 개체였을 뿐 아닐까? 태어난 사람에게는? 얌전히 태어나서 체제를 구성하는 우리에겐 잘못이 없을까? (ㅋㅋ 없음 전부 조상탓)",
+    lines:[
+    {"x":25,"y":170,"width":414,"size":23,"en":"We say we never chose to be born.\nBut did our ancestors choose\nto have children?","ja":"僕らは自分の意志で生まれたんじゃない\nって言うけど、じゃあご先祖様は自分の\n意志で子供を産んだのかな？","zh-Hans":"我们说，出生又不是我们自己选的。\n那祖先生孩子就是他们自己选的吗？","zh-Hant":"我們都說，出生又不是我們自己選的。\n那祖先生小孩就是他們自己選的嗎？"},
+    {"x":465,"y":172,"width":410,"size":24,"en":"Were they just victims of the system?","ja":"ただの社会構造の犠牲者じゃないのか？","zh-Hans":"他们会不会也只是社会结构的受害者？","zh-Hant":"他們會不會也只是社會結構的受害者？"},
+    {"x":27,"y":483,"width":411,"size":24,"en":"Just frail individuals in a vast collective?","ja":"巨大な集団の中の弱い個体に\nすぎなかったんじゃないか？","zh-Hans":"会不会只是庞大群体中\n一个个弱小的个体？","zh-Hant":"會不會只是龐大群體中\n一個個弱小的個體？"},
+    {"x":465,"y":482,"width":411,"size":23,"en":"And the ones who got born? Don’t we\nshare the blame for being born without\na fuss and making up that very system?","ja":"生まれた側は？ おとなしく生まれてきて\n体制の一部になってる僕らには\n何の落ち度もないのか？","zh-Hans":"那被生下来的人呢？我们乖乖出生，\n成了体制的一部分，就没有错吗？","zh-Hant":"那被生下來的人呢？我們乖乖出生，\n成了體制的一部分，就沒有錯嗎？"},
+    {"x":873,"y":738,"width":385,"size":22,"align":"end","en":"(lol nope. all our ancestors’ fault)","ja":"（笑 ない。全部ご先祖様のせい）","zh-Hans":"（哈哈 没有 全怪祖宗）","zh-Hant":"（笑死 沒有 全怪祖先）"}
+  ]},
+  "0492": {height:900,mask:"masks/0492.png",
+    original:"너 가요는 싫어해? 멜론차트에 올라오는 그런 거 ㅎㅎ어 나 그런 건 좀... 이 ‘상징폭력’ 가해자새끼 퍽 퍽 퍽 상징폭력은 피지배계급들이 사회적 불평등을 인지하지 못하고 자연스럽게 받아들일 수 있게 만드는 것이며, 지배계급의 논리에 따르게 만드는 문화적 권력작용이라 할 수 있다",
+    lines:[
+    {"x":28,"y":178,"width":239,"size":23,"en":"You don’t like K-pop?\nLike, the stuff on\nthe Melon charts?","ja":"韓国のポップス嫌い？\nMelonのランキングに\n入ってるようなやつ","zh-Hans":"你不喜欢韩国流行歌？\n就Melon榜上\n那些","zh-Hant":"你不愛聽韓國流行歌？\n就Melon排行榜上\n那些"},
+    {"x":436,"y":178,"width":169,"size":23,"align":"end","en":"Heh, yeah.\nThat stuff’s a bit…","ja":"ふふ、うん。\nあれはちょっと…","zh-Hans":"呵呵，是啊，\n那种歌有点……","zh-Hant":"呵呵，對啊，\n那種歌有點……"},
+    {"x":467,"y":177,"width":409,"size":24,"en":"You “symbolic violence”–inflicting prick.","ja":"この「象徴暴力」の加害者野郎","zh-Hans":"你个搞“符号暴力”的混蛋","zh-Hant":"你這個搞「象徵暴力」的混蛋"},
+    {"x":618,"y":502,"width":46,"size":17,"align":"middle","weight":700,"angle":-23,"en":"BAM","ja":"バキ","zh-Hans":"砰","zh-Hant":"碰"},
+    {"x":705,"y":501,"width":45,"size":17,"align":"middle","weight":700,"angle":12,"en":"BAM","ja":"バキ","zh-Hans":"砰","zh-Hant":"碰"},
+    {"x":716,"y":556,"width":45,"size":17,"align":"middle","weight":700,"angle":12,"en":"BAM","ja":"バキ","zh-Hans":"砰","zh-Hant":"碰"},
+    {"x":466,"y":607,"width":409,"size":22,"en":"Symbolic violence is an exercise of cultural\npower that leads subordinate classes to\naccept social inequality as natural, without\neven recognizing it as such, and to adopt\nthe logic of the ruling class.","ja":"象徴暴力とは、被支配階級に社会的不平等を\nそれと気づかせず、当然のこととして\n受け入れさせ、支配階級の論理に従わせる\n文化的な権力の作用であるといえる","zh-Hans":"符号暴力使被统治阶级意识不到社会的\n不平等，将其视为理所当然而接受，\n可以说是一种使其服从统治阶级逻辑的\n文化权力运作方式","zh-Hant":"象徵暴力使被統治階級察覺不到社會的\n不平等，視之為理所當然而接受，\n可說是一種讓他們遵從統治階級邏輯的\n文化權力運作方式"}
+  ]},
+  "0555": {height:900,mask:"masks/0555.png",
+    original:"왜 작업물에 대한 평가를 너라는 사람 자체에 대한 비난으로 받아들이는 거야 작업물과 자신을 너무 동일시하지 마 작업물에 대한 사소한 공격을 허용하는 그런 나약함이 언젠간 나 자신에 대한 공격을 허용하게 될 것이기 때문이다 그 작은 객관화가 결국엔 나를 향한 거대한 화살로 돌아올 것이다",
+    lines:[
+    {"x":26,"y":168,"width":412,"size":23,"en":"Why take a critique of your work as\nan attack on you as a person?\nDon’t identify so closely with your work.","ja":"どうして作品への評価を自分自身への\n非難と受け取るの？ そんなに作品と\n自分を同一視しちゃダメだよ","zh-Hans":"为什么一评价你的作品，你就觉得\n是在指责你这个人？别把自己和\n作品看得那么密不可分。","zh-Hant":"為什麼一評論你的作品，你就覺得\n是在批評你這個人？別把自己跟\n作品畫上等號。"},
+    {"x":464,"y":169,"width":412,"size":23,"en":"Because the weakness that lets even a\nminor attack on my work slide will one\nday let an attack on me slide, too.","ja":"作品へのささいな攻撃を許すような\n弱さは、いつか私自身への攻撃をも\n許すことになるからだ","zh-Hans":"因为那种容许作品受到一丁点攻击的\n软弱，迟早也会容许我本人\n受到攻击","zh-Hant":"因為那種容許作品受到一丁點攻擊的\n軟弱，總有一天也會容許我本人\n受到攻擊"},
+    {"x":26,"y":480,"width":413,"size":23,"en":"That little bit of objectivity will come\nback as a giant arrow aimed right at me.","ja":"その小さな客観視が、やがて私を狙う\n巨大な矢となって返ってくるのだ","zh-Hans":"那一点点客观，最终会化成一支\n巨箭，掉头向我射来","zh-Hant":"那一點點客觀，最後會化成一支\n巨箭，掉頭朝我射來"}
+  ]},
+  "0607": {height:900,mask:"masks/0607.png",
+    original:"예술가를 격려해줘야 하는 이유. 안 그럼 지가 어릴 때 칭찬을 못 받아서 이 모양인 줄 알고 전부 환경탓으로 돌려버리기 때문 그래서 피해의식에 시달리고 반사회적 성향을 띠게 되기 때문 날 비추는 새로운 보았습니 ㅋㅋ농담이구요 격려하지 마세요. 당신의 격려는 필요없기 때문",
+    lines:[
+    {"x":26,"y":182,"width":409,"size":24,"en":"Why you should encourage artists.","ja":"芸術家を励ますべき理由。","zh-Hans":"为什么要鼓励艺术家。","zh-Hant":"為什麼要鼓勵藝術家。"},
+    {"x":465,"y":181,"width":411,"size":23,"en":"Otherwise they’ll think they turned out\nlike this because nobody praised them\nas kids, and blame it all on their upbringing.","ja":"でないと、自分がこんななのは子供の頃に\n褒めてもらえなかったせいだと思い込んで、\n何もかも環境のせいにするから","zh-Hans":"不然他们就会以为自己长成这副德行，\n是因为小时候没人夸，然后把一切\n都怪到成长环境头上","zh-Hant":"不然他們就會以為自己會變成這副德性，\n是因為小時候沒人誇，然後把一切\n都怪到成長環境頭上"},
+    {"x":26,"y":495,"width":410,"size":24,"en":"Then they’ll develop a victim complex\nand start showing antisocial tendencies.","ja":"それで被害者意識にさいなまれ、\n反社会的な傾向が出てくるから","zh-Hans":"然后就会整天觉得自己是受害者，\n表现出反社会倾向","zh-Hant":"然後就會整天覺得自己是受害者，\n出現反社會傾向"},
+    {"x":395,"y":578,"width":91,"size":31,"align":"middle","angle":4,"en":"I saw…\na new…\nshine\non me…","ja":"僕を照…\n新たな…\n見まし…","zh-Hans":"照着我…\n崭新的…\n我看见…","zh-Hant":"照著我…\n嶄新的…\n我看見…"},
+    {"x":465,"y":495,"width":411,"size":24,"en":"Haha, kidding. Don’t encourage me.\nI don’t need your encouragement.","ja":"笑　冗談です。励まさないでください。\nあなたの励ましは必要ないので","zh-Hans":"哈哈开玩笑的，请别鼓励我。\n因为我不需要你的鼓励","zh-Hant":"哈哈開玩笑的，請別鼓勵我。\n因為我不需要你的鼓勵"}
+  ]},
+  "0660": {height:900,mask:"masks/0660.png",
+    original:"자존감을 키우고 싶으면 스스로의 장점을 자꾸 칭찬해줘 하지만 나는 장점이 없는걸 그래 씹새야 있었으면 이미 남들이 칭찬해줘서 이 지경은 아니었겠지 그러니까 니가 대충 비스무리한 거 아무거나 찾아서 하라고 씨발 말귀 존나 못 알아처먹네 그럼 씨발아 너도 못 찾는 장점을 내가 찾아줘? 어?",
+    lines:[
+    {"x":27,"y":176,"width":409,"size":25,"en":"Want better self-esteem? Keep praising\nyourself for your good points.","ja":"自己肯定感を高めたいなら、自分の\n長所を何度も褒めてあげなよ","zh-Hans":"想提高自尊心，就多夸夸\n自己的优点","zh-Hant":"想提升自尊，就多誇誇\n自己的優點"},
+    {"x":467,"y":177,"width":410,"size":25,"en":"But I don’t have any.","ja":"でも僕、長所なんかないよ","zh-Hans":"可我没有优点啊","zh-Hant":"可是我沒有優點啊"},
+    {"x":26,"y":482,"width":412,"size":24,"en":"No shit, asshole. If you did, people\nwould’ve praised you already and you\nwouldn’t be this much of a mess. So find\nsomething close enough and fucking do it.","ja":"そうだよクソ野郎。あったらとっくに\n人に褒められて、こんなザマにはなって\nねえだろ。だからそれっぽいもんを\n適当に見つけて褒めろっつってんだよクソ","zh-Hans":"废话，傻逼。真有的话别人早夸你了，\n你还能混成这德行？所以才让你随便\n找个差不多的，自己他妈的夸啊。","zh-Hant":"廢話，白癡。真有的話別人早就誇你了，\n你還會搞成這副德性？所以才叫你隨便\n找個像樣的，自己他媽的誇啊，幹。"},
+    {"x":505,"y":483,"width":368,"size":24,"en":"Are you fucking deaf? You can’t even\nfind your own good points and I’m\nsupposed to find ’em for you? Huh?","ja":"ほんっと話が通じねえな。じゃあてめえ、\n自分でも見つけらんねえ長所を俺が\n探してやれってか？ あ？","zh-Hans":"你他妈怎么就听不懂人话呢？\n你自己都找不到的优点，还他妈\n要我帮你找？啊？","zh-Hant":"你他媽的聽不懂人話是不是？\n連你自己都找不到的優點，\n還要我幫你找？蛤？"}
+  ]},
+  "1069": {height:900,mask:"masks/1069.png",
+    original:"자존감이 낮아서 내 자신이 별 볼 일 없는 것처럼 느껴져 헉 그럼 애들이 너 별 볼 일 없는 애 취급하는 게 실제로 그런 사람이기 때문이 아니라 자존감이 낮아서 그런 거였다구? 그것도 모르고 애들은 니 뒷담 존나 깠었네... 당장 알려줘야겠다 시발 모두 쟤한테서 멀리 떨어져 뇌를 조종당한다!!!",
+    lines:[
+    {"x":25,"y":160,"width":412,"size":24,"en":"My self-esteem’s so low it makes me\nfeel like a nobody.","ja":"自己肯定感が低くて、自分がなんの\n取り柄もない人間みたいに思えるんだ","zh-Hans":"我太自卑了，总觉得自己\n什么都不是","zh-Hant":"我太自卑了，總覺得自己\n什麼都不是"},
+    {"x":320,"y":264,"width":75,"size":23,"align":"middle","en":"Gasp","ja":"はっ","zh-Hans":"啊","zh-Hant":"啊"},
+    {"x":466,"y":160,"width":410,"size":24,"en":"Wait, so everyone treats you like a\nnobody because you have low self-esteem,\nnot because you really are one?","ja":"じゃあみんなが君を取り柄のない奴扱い\nするのは、本当に取り柄がないからじゃ\nなくて、君の自己肯定感が低いから\nだったの？","zh-Hans":"那大家都不拿你当回事，是因为\n你自卑，不是因为你真的\n什么都不是？","zh-Hant":"所以大家都不把你當一回事，是因為\n你自卑，不是因為你真的\n什麼都不是？"},
+    {"x":27,"y":471,"width":410,"size":24,"en":"And here they’ve been talking all that shit\nbehind your back… I gotta tell ’em now.","ja":"みんな知らずに君の陰口めちゃくちゃ\n叩いてたよ…今すぐ教えてこなきゃ","zh-Hans":"大家还不知道呢，背地里把你骂得\n狗血淋头……我得赶紧告诉他们","zh-Hant":"大家都不知道耶，還在背後把你罵翻了……\n我得趕快去告訴他們"},
+    {"x":465,"y":471,"width":409,"size":25,"en":"SHIT! EVERYBODY GET AWAY!\nIT’S MIND CONTROL!!!","ja":"やべえ、みんなあいつから離れろ！\n脳を操られるぞ！！！","zh-Hans":"卧槽，大家快离那家伙远点！\n脑子会被控制的！！！","zh-Hant":"幹，大家快離那傢伙遠一點！\n大腦會被操控！！！"}
+  ]},
+  "1101": {height:900,mask:"masks/1101.png",
+    original:"시간도 없고 돈도 없어서 제대로 된 작업을 할 수가 없지? 응... 괜찮아 아무리 많은 사람들이 자기 무능의 책임을 시간과 돈의 어깨에 지워도 그들은 절대 무너지지 않고 굳건히 버티니까 마치 혼자서 모든 죄를 짊어진 어린 양 예수처럼 그래 맞아 천국은 바로 시간과 돈을 믿는 너의 마음 속에 있어",
+    lines:[
+    {"x":439,"y":180,"width":407,"size":23,"align":"end","en":"Can’t do any decent work ’cause you’re\nshort on time and money, right?","ja":"時間もお金もなくて、まともな作品が\n作れないんだよね？","zh-Hans":"你是因为没时间又没钱，\n才做不出像样的作品，对吧？","zh-Hant":"你是因為沒時間又沒錢，\n才做不出像樣的作品，對吧？"},
+    {"x":25,"y":276,"width":77,"size":22,"en":"Yeah…","ja":"うん…","zh-Hans":"嗯……","zh-Hant":"嗯……"},
+    {"x":464,"y":180,"width":413,"size":23,"en":"It’s okay. No matter how many people lay\nthe blame for their own incompetence on\nthe shoulders of Time and Money, they’ll\nnever buckle. Just like Jesus, the Lamb\nwho bore all our sins alone.","ja":"大丈夫。どれだけ大勢が自分の無能の責任を\n時間とお金の肩に負わせても、あの二人は\n決して倒れず、しっかり踏ん張ってくれる。\nたった一人ですべての罪を背負った\n子羊イエスのように","zh-Hans":"没关系。无论多少人把自己无能的责任\n推到时间和金钱肩上，它们都绝不会\n倒下，一定会稳稳扛住。\n就像独自背负一切罪孽的羔羊耶稣一样","zh-Hant":"沒關係。無論多少人把自己無能的責任\n推到時間和金錢肩上，它們都絕不會\n倒下，一定會穩穩扛住。\n就像獨自背負一切罪孽的羔羊耶穌一樣"},
+    {"x":44,"y":493,"width":393,"size":23,"en":"Yes. Heaven’s in your heart, right where\nyou put your faith in Time and Money.","ja":"そう、天国はまさに、時間とお金を信じる\n君の心の中にあるんだ","zh-Hans":"没错，天国就在你那颗信奉时间\n与金钱的心里","zh-Hant":"沒錯，天國就在你那顆信奉時間\n與金錢的心裡"}
+  ]},
+  "1114": {height:900,mask:"masks/1114.png",
+    original:"원래 부모는 자식 낳은 죄로 사형을 당해야 되는 것을 지 인생 반납하는 조건으로 그것만은 면해준 것인데 그걸 그새 까먹고들 당당히 고개를 들고 다니네 세상이 망하려고 그러나 에잇! 끌끌끌 어디 부모가 자식들 앞에서 목소리를 높이고 노후가 어딨어 노후가 에끼! 이놈",
+    lines:[
+    {"x":26,"y":177,"width":410,"size":23,"en":"Parents deserve death for the crime of\nhaving kids. We only spared them on\ncondition they give up their own lives.","ja":"本来、親は子を産んだ罪で死刑のところ、\n自分の人生を差し出すことを条件に\n命だけは助けてやったというのに","zh-Hans":"当父母的犯了生孩子的罪，本该处死，\n只因答应交出自己的人生，\n这才饶了他们一命，","zh-Hant":"當父母的犯了生小孩的罪，本該處死，\n是看在他們答應交出自己的人生，\n才饒他們一命的，"},
+    {"x":465,"y":178,"width":410,"size":23,"en":"Already they’ve forgotten, strutting around\nwith heads held high. What’s the world coming to?","ja":"もう忘れて堂々と顔を上げて歩いてる。\n世も末だな","zh-Hans":"这就忘了，一个个还敢昂首挺胸地\n走在路上。世道要完了吧","zh-Hant":"這麼快就忘了，一個個還敢抬頭挺胸地\n走在路上。這世道要完了嗎"},
+    {"x":875,"y":293,"width":69,"size":17,"align":"end","en":"Hmph!\nTsk tsk!","ja":"えいっ！\nちっちっ","zh-Hans":"哼！\n啧啧啧","zh-Hant":"哼！\n嘖嘖嘖"},
+    {"x":26,"y":489,"width":412,"size":23,"en":"How dare parents raise their voices at their kids!\nRetirement? What retirement?","ja":"親の分際で子供に声を荒らげるとは。\n老後だと？ 何が老後だ","zh-Hans":"当父母的也敢在孩子面前大声说话？\n养老？还想养什么老","zh-Hant":"做父母的竟敢對小孩大小聲？\n養老？還養什麼老"},
+    {"x":465,"y":491,"width":385,"size":27,"en":"Why, you little brat!","ja":"こらっ！ このガキめ","zh-Hans":"呔！你个小兔崽子","zh-Hant":"喝！你這小兔崽子"}
+  ]},
+  "1119": {height:900,mask:"masks/1119.png",
+    original:"야 멋지지 않고 잘하는 것 없어도 괜찮아 니 자존감은 그딴 거랑 관련 없이 높을 수 있어 응.. 고마워 근데 내 친구는 돈 많고 멋있고 잘나갔으면 좋겠는 거ㅋㅋ 뭔지 알지 ㅆㅇㅈㅋㅋ ㅋㅋㄱㄱㅋㅋㄱㅋㄱㅋㄱㄱㄱㅋㄱㄱㅋ 그럼 우린 서로 친구 못 하는 거?ㅋㄱㅋ ㅋㄱㅋㄱㅋㅋㄱㅋㄱㄱㄱㄱㄱㅋㄱㅋㅣ 진심ㄹㅇㅋㅋㅋㅋㅋ",
+    lines:[
+    {"x":24,"y":182,"width":413,"size":23,"en":"Hey, it’s fine if you’re not cool or good\nat anything. You can still feel great about\nyourself. None of that crap matters.","ja":"なあ、かっこよくもないし何の取り柄も\nなくたっていいんだよ。自己肯定感なんて\nそんなの関係なく高くていいんだ","zh-Hans":"哎，不帅也没什么擅长的都没关系。\n你照样可以很有自信，\n跟那些破事儿没关系","zh-Hant":"欸，不帥也沒什麼專長都沒關係。\n你照樣可以很有自信，\n跟那些有的沒的無關"},
+    {"x":429,"y":389,"width":168,"size":24,"align":"end","en":"Yeah… Thanks.","ja":"うん…ありがと","zh-Hans":"嗯……谢谢","zh-Hant":"嗯……謝啦"},
+    {"x":464,"y":185,"width":413,"size":24,"en":"But I do want my friends to be rich, cool\nand successful lol you know what I mean?","ja":"でも友達は金持ちでかっこよくて\nイケてる奴がいいじゃん笑 わかるっしょ","zh-Hans":"不过我希望我朋友又有钱又帅还混得好\n哈哈 你懂吧","zh-Hant":"但我希望朋友有錢又帥又混得好\n哈哈 你懂吧"},
+    {"x":866,"y":420,"width":198,"size":24,"align":"end","en":"so fucking true lol","ja":"それなすぎるｗｗ","zh-Hans":"太他妈对了哈哈","zh-Hant":"幹超認同哈哈"},
+    {"x":869,"y":445,"width":397,"size":21,"align":"end","en":"HAHAHAHAHAHAAAHAHHAHAHA","ja":"ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ","zh-Hans":"哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈","zh-Hant":"哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈"},
+    {"x":435,"y":493,"width":397,"size":22,"align":"end","en":"So we can’t be friends then? lolol\nHAHAHAHAHAHAHAAHAHHA","ja":"じゃあ俺ら友達になれなくね？ｗｗｗ\nｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ","zh-Hans":"那咱俩岂不是做不成朋友了？哈哈哈\n哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈","zh-Hant":"那我們不就當不成朋友了？哈哈哈\n哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈"},
+    {"x":33,"y":703,"width":285,"size":27,"en":"no fr lmaoooo","ja":"マジそれなｗｗｗｗｗ","zh-Hans":"真的 笑死哈哈哈哈哈","zh-Hant":"真的欸 笑死哈哈哈哈哈"}
+  ]},
+  "1176": {height:900,mask:"masks/1176.png",
+    original:"좋은 음악을 듣다보면 마음이 정화가 된다고 할까 나는 왜 이렇게 병든 생각만 하나 슬퍼질 때가 있다 내가 사람들에게 안 좋은 영향을 끼치는 거 아닐까 무서워 나도 이제 이런 폭력적인 만화 말고 사람들의 마음을 따뜻하게 어루만져주는 아름다운 것들을 만들고 싶다고 생각했다 아주 오래 전에",
+    lines:[
+    {"x":26,"y":194,"width":411,"size":23,"en":"Good music kind of cleanses my soul.\nSometimes it makes me sad. Why do I\nonly ever think such sick thoughts?","ja":"いい音楽を聴くと心が洗われるというか、\nなんで自分はこんなに病んだことばかり\n考えてるんだろうって悲しくなる時がある","zh-Hans":"听好音乐的时候，怎么说呢，像是心灵\n被净化了。有时会很难过，为什么我\n满脑子都是这么病态的想法","zh-Hant":"聽到好音樂的時候，該怎麼說，好像\n心靈都被洗滌了。有時會覺得好難過，\n為什麼我滿腦子都是這麼病態的念頭"},
+    {"x":465,"y":194,"width":410,"size":23,"en":"I’m scared I might be a bad influence.\nI thought, instead of making these\nviolent comics, I’d like to start","ja":"人に悪い影響を与えてるんじゃないかって\n怖い。僕ももう、こんな暴力的な漫画は\nやめて","zh-Hans":"我怕自己会给别人带来不好的影响。\n我也想，以后别再画这种暴力漫画了，","zh-Hant":"我怕自己會帶給別人不好的影響。\n我也想，以後別再畫這種暴力的漫畫了，"},
+    {"x":26,"y":506,"width":411,"size":24,"en":"making beautiful things that gently\nwarm people’s hearts.","ja":"人の心を優しく温めてくれるような\n美しいものを作りたいと思った","zh-Hans":"去创作一些美好的东西，\n温柔地抚慰人心。我是这么想的。","zh-Hant":"去創作一些美好的東西，\n溫柔地撫慰人心。我是這麼想的。"},
+    {"x":465,"y":507,"width":410,"size":26,"en":"A very long time ago.","ja":"ずっと昔にね","zh-Hans":"在很久很久以前。","zh-Hant":"在很久很久以前。"}
+  ]},
+  "1189": {height:900,mask:"masks/1189.png",
+    original:"평범한 인간들은 있는 그대로의 자신을 좋아하지 에잇! 쯧쯧쯔 영리한 인간들은 자신을 혐오하는 자신을 좋아해 헉! 파편처럼 흩어지는 자아 나를 혐오하는 나를 좋아하는 나를 혐오하는 나를 좋아하는 나를 혐오하는 나를 좋아하는 나를 혐오하는 나를 좋아하는 통하지 않는 공격 피융 피융 피융 피융",
+    lines:[
+    {"x":28,"y":188,"width":409,"size":24,"en":"Ordinary people like themselves\njust as they are.","ja":"凡人はありのままの自分が好き","zh-Hans":"普通人喜欢本来的自己","zh-Hant":"一般人喜歡原本的自己"},
+    {"x":382,"y":394,"width":64,"size":22,"align":"middle","en":"Ugh!","ja":"えいっ！","zh-Hans":"哎！","zh-Hant":"唉！"},
+    {"x":387,"y":423,"width":78,"size":20,"align":"middle","en":"Tsk tsk…","ja":"ちっちっち","zh-Hans":"啧啧啧","zh-Hant":"嘖嘖嘖"},
+    {"x":464,"y":188,"width":412,"size":24,"en":"Clever people like the part of themselves\nthat hates them.","ja":"賢い人間は、自分を嫌悪する\n自分が好き","zh-Hans":"聪明人喜欢那个讨厌自己的自己","zh-Hant":"聰明人喜歡那個厭惡自己的自己"},
+    {"x":845,"y":428,"width":39,"size":19,"align":"middle","en":"Oh!","ja":"はっ!","zh-Hans":"啊！","zh-Hant":"啊！"},
+    {"x":26,"y":499,"width":409,"size":25,"en":"The self scatters into shards","ja":"破片のように飛び散る自我","zh-Hans":"碎片般四散的自我","zh-Hant":"如碎片般四散的自我"},
+    {"x":24,"y":692,"width":415,"size":23,"en":"…I like the me who hates the me who likes\nthe me who hates the me who likes the me\nwho hates the me who likes the me who hates me…","ja":"…私を嫌う私を好きな私を嫌う\n私を好きな私を嫌う私を好きな\n私を嫌う私を好きな…","zh-Hans":"……喜欢那个讨厌那个喜欢那个讨厌\n那个喜欢那个讨厌那个喜欢那个讨厌\n我的我的我的我的我的我的我的我……","zh-Hant":"……喜歡那個討厭那個喜歡那個討厭\n那個喜歡那個討厭那個喜歡那個討厭\n我的我的我的我的我的我的我的我……"},
+    {"x":464,"y":499,"width":410,"size":25,"en":"Attacks have no effect","ja":"通じない攻撃","zh-Hans":"攻击无效","zh-Hant":"攻擊無效"},
+    {"x":466,"y":533,"width":88,"size":17,"angle":17,"en":"pew pew","ja":"ピュンピュン","zh-Hans":"咻 咻","zh-Hant":"咻 咻"},
+    {"x":788,"y":533,"width":86,"size":17,"angle":-9,"en":"pew pew","ja":"ピュンピュン","zh-Hans":"咻 咻","zh-Hant":"咻 咻"}
+  ]},
+  "1193": {height:900,mask:"masks/1193.png",
+    original:"현대인의 낮은 자존감 원인 1위 비대한 자아. 최근 이 비대한 자아를 위한 자아흡입수술이 성행하고 있는데요 먼저 각종 창작수업을 들으며 작업물에 자아를 투영합니다 완성된 작품 속에는 나에게서 떨어져 나간 자아가 단단하게 들어차있지요 독립출판 시집 뿌숩니다 쾅!!쾅!!쾅!!",
+    lines:[
+    {"x":26,"y":178,"width":412,"size":23,"en":"The #1 cause of low self-esteem today?\nAn inflated ego. A procedure called\nego-suction is all the rage these days.","ja":"現代人の自己肯定感が低い原因第１位、\n肥大した自我。最近、この肥大した自我の\nための「自我吸引手術」が大流行です","zh-Hans":"现代人自尊心低下的头号原因，\n自我过度膨胀。近来，针对这种症状的\n「自我抽吸术」正大行其道","zh-Hant":"現代人自尊心低落的頭號原因，\n自我過度膨脹。最近，專治這種症狀的\n「自我抽吸手術」正蔚為風潮"},
+    {"x":465,"y":178,"width":411,"size":24,"en":"First, take a bunch of creative workshops\nand project your ego onto your work.","ja":"まずは色々な創作講座に通って、\n作品に自我を投影します","zh-Hans":"首先，参加各种创作课，\n把自我投射到作品里","zh-Hant":"首先，參加各種創作課程，\n把自我投射到作品裡"},
+    {"x":26,"y":489,"width":411,"size":23,"en":"The finished work is now packed tight\nwith the ego you’ve shed.","ja":"完成した作品には、自分から抜け落ちた\n自我がぎっしり詰まっています","zh-Hans":"完成的作品里已经塞满了\n从你身上剥离出来的自我","zh-Hant":"完成的作品裡已經塞滿了\n從你身上剝離出來的自我"},
+    {"x":436,"y":747,"width":144,"size":17,"align":"end","en":"Self-published poetry","ja":"自主出版の詩集","zh-Hans":"自费出版的诗集","zh-Hant":"獨立出版詩集"},
+    {"x":464,"y":487,"width":164,"size":24,"en":"Smash it.","ja":"ぶっ壊します","zh-Hans":"砸烂它","zh-Hant":"砸爛它"},
+    {"x":650,"y":494,"width":208,"size":29,"angle":14,"weight":700,"en":"BAM!! BAM!! BAM!!","ja":"ドン!!ドン!!ドン!!","zh-Hans":"砰!!砰!!砰!!","zh-Hant":"砰!!砰!!砰!!"}
+  ]},
+  "1196": {height:900,mask:"masks/1196.png",
+    original:"속으로 나는 지금으로도 충분하다고 되뇌세요 나는 지금으로도 충분하다 나는 지금으로도 충분하다 나는 지금으로도 충… …금으로도 충 그리고 그만 되뇌세요. ※너무 많이 하면 무의식이 눈치챌 수 있기 때문 ※반대로 만약 무의식까지 속여넘어간다면 그것은 돌이킬 수 없는 결과를 불러오게 됩니다.",
+    lines:[
+    {"x":27,"y":179,"width":411,"size":24,"en":"Repeat to yourself, “I am enough\njust as I am.”","ja":"「今のままの私で十分」と\n心の中で繰り返しましょう","zh-Hans":"在心里默念「现在的我已经够好了」","zh-Hant":"在心裡默念「現在的我已經夠好了」"},
+    {"x":327,"y":249,"width":103,"size":22,"en":"I am\nenough just\nas I am.","ja":"今のままの\n私で十分","zh-Hans":"现在的我\n已经够\n好了","zh-Hant":"現在的我\n已經夠\n好了"},
+    {"x":464,"y":180,"width":412,"size":23,"en":"I am enough just as I am. I am enough","ja":"今のままの私で十分　今のままの私で十分","zh-Hans":"现在的我已经够好了 现在的我已经","zh-Hant":"現在的我已經夠好了 現在的我已經"},
+    {"x":464,"y":211,"width":111,"size":22,"en":"just as I…","ja":"今のまま…","zh-Hans":"够好了 现…","zh-Hant":"夠好了 現…"},
+    {"x":878,"y":211,"width":121,"size":22,"align":"end","en":"…enough…","ja":"…私で十分…","zh-Hans":"…的我已经…","zh-Hant":"…的我已經…"},
+    {"x":27,"y":489,"width":407,"size":24,"en":"Now stop repeating it.","ja":"では、繰り返すのをやめてください。","zh-Hans":"然后就别再念了。","zh-Hant":"然後就別再念了。"},
+    {"x":27,"y":716,"width":411,"size":23,"en":"※ Too many times and your subconscious\nmight catch on.","ja":"※やりすぎると無意識に勘づかれる\nおそれがあるため","zh-Hans":"※因为念太多遍，潜意识可能会察觉","zh-Hant":"※因為唸太多遍，潛意識可能會起疑"},
+    {"x":466,"y":491,"width":408,"size":24,"en":"※ On the other hand, if you manage to\nfool even your subconscious, the\nconsequences will be irreversible.","ja":"※逆に、もし無意識まで騙しおおせたら、\n取り返しのつかない結果を招くことに\nなります。","zh-Hans":"※反过来，万一连潜意识都骗过去了，\n将会造成无法挽回的后果。","zh-Hant":"※反過來說，萬一連潛意識都騙過了，\n將會造成無法挽回的後果。"}
+  ]},
+  "1215": {height:900,mask:"masks/1215.png",
+    original:"재능을 이야기할 때 노력을 강조하는 사람은 누군가는 무언가의 혜택을 본다는 사실 자체를 은폐하려는 의도가 있다고 볼 수 있지 재… 재능을 이야기하는 것은 곧 사회의 불공평함에 대한 논의의 도화선이 될 수 있으니 말이야 불공평함으로 민중들의 시선이 몰리는 것을 두려워하는 사람인 거야 …공평",
+    lines:[
+    {"x":24,"y":194,"width":414,"size":24,"en":"People who insist on talking about effort\nwhen the subject is talent…","ja":"才能の話をしてるのに努力を強調する\n人って、","zh-Hans":"一说到天赋就非要强调努力的人，","zh-Hant":"一講到天分就愛強調努力的人，"},
+    {"x":462,"y":193,"width":415,"size":23,"en":"You could say they’re trying to hide the\nvery fact that some people get a head start.","ja":"誰かが何かの恩恵を受けているという事実\nそのものを隠そうとしてるとも言えるよね","zh-Hans":"可以说，他们就是想掩盖这样一个事实，\n有些人确实占了某种便宜","zh-Hant":"可以說，他們就是想掩蓋這個事實，\n有些人確實占了某種優勢"},
+    {"x":590,"y":272,"width":58,"size":38,"weight":700,"en":"TA…","ja":"才…","zh-Hans":"天…","zh-Hant":"天…"},
+    {"x":24,"y":505,"width":413,"size":24,"en":"Because talking about talent can light\nthe fuse on a debate about how unfair\nsociety is.","ja":"才能の話は、そのまま社会の不公平さを\nめぐる議論の火種になりかねないからね","zh-Hans":"因为谈论天赋，可能就成了引发社会\n不公问题大讨论的导火索","zh-Hant":"因為談天分，可能就成了引發大家\n討論社會不公的導火線"},
+    {"x":462,"y":505,"width":414,"size":24,"en":"They’re afraid people will start looking\nright at that unfairness.","ja":"民衆の目が不公平さに向くのが\n怖いんだよ","zh-Hans":"他们害怕民众的目光都集中到\n这种不公平上","zh-Hant":"他們害怕民眾的目光都集中在\n這種不公平上"},
+    {"x":634,"y":705,"width":181,"size":50,"weight":700,"en":"…FAIR","ja":"…公平","zh-Hans":"…公平","zh-Hant":"…公平"}
+  ]},
+  "1232": {height:900,mask:"masks/1232.png",
+    original:"최근 한국의 사회문제로 대두되는 청년들의 우울증은, 자신이 특별하지 않다는 일종의 박탈감에서 연유한다고 하는데요 조선도 후기에 청년들의 박탈감이 얼마나 심했는지 서얼들의 허통 운동이 일어나기도 했었죠 그리고 멸망했습니다 정신건강이란・・・・・・・・ 사회질서(계급재생산)다",
+    lines:[
+    {"x":25,"y":193,"width":413,"size":23,"en":"Depression among young Koreans has\nbecome a social issue. We’re told it stems\nfrom a sense of deprivation on realizing\nthey’re nothing special.","ja":"最近、韓国で社会問題になっている若者の\nうつ病は、自分が特別な存在ではないという\n一種の剥奪感から来るそうです","zh-Hans":"近来，韩国年轻人的抑郁症成了社会问题。\n据说是因为觉得自己并不特别，\n从而产生了一种被剥夺感","zh-Hant":"最近，韓國年輕人的憂鬱症成了社會問題。\n據說是因為覺得自己並不特別，\n因而產生了一種被剝奪感"},
+    {"x":464,"y":193,"width":412,"size":23,"en":"In late Joseon, young people felt so\ndeprived that the children of concubines\neven launched a movement to open\npublic office to them.","ja":"朝鮮王朝末期にも若者の剥奪感は相当で、\n庶孼たちが官職への道を開けと\n許通運動まで起こしましたよね","zh-Hans":"朝鲜王朝后期的年轻人被剥夺感有多强呢？\n庶孽们甚至掀起了争取入仕的\n「许通运动」","zh-Hant":"朝鮮王朝後期的年輕人被剝奪感有多強呢？\n庶孽們甚至發起了爭取入仕的\n「許通運動」"},
+    {"x":27,"y":507,"width":409,"size":26,"en":"And the dynasty fell.","ja":"そして滅びました","zh-Hans":"然后就亡国了。","zh-Hant":"然後就亡國了。"},
+    {"x":465,"y":507,"width":411,"size":26,"en":"Mental health is . . . . . . . .","ja":"メンタルヘルスとは・・・・・・・・","zh-Hans":"心理健康就是・・・・・・・・","zh-Hant":"心理健康就是・・・・・・・・"},
+    {"x":876,"y":548,"width":409,"size":24,"align":"end","en":"social order (class reproduction).","ja":"社会秩序（階級の再生産）だ","zh-Hans":"社会秩序（阶级再生产）","zh-Hant":"社會秩序（階級再製）"}
+  ]},
+  "1277": {height:900,mask:"masks/1277.png",
+    original:"불교에서 신(神)을 내세우지 않는 이유 마치 현대 신자유주의 사회에서는 모두가 평등한 것과 같은 이유입니다 지배계급의 점점 자신의 모습을 숨기고 싶은 맘 왜냐면 뒤지고 싶지 않기에 그리고 마지막 한 방은 미리 알고 정하신 하나님을 위하여...",
+    lines:[
+    {"x":35,"y":180,"width":400,"size":24,"en":"Why doesn’t Buddhism put a god\nfront and center?","ja":"仏教が神を前面に出さない理由","zh-Hans":"佛教为什么不把神推到台前？","zh-Hant":"佛教為什麼不把神推到檯面上？"},
+    {"x":464,"y":180,"width":402,"size":24,"en":"For the very same reason everyone’s\nequal in today’s neoliberal society.","ja":"現代の新自由主義社会でみんなが\n平等なのと同じ理由です","zh-Hans":"原因跟当今新自由主义社会里\n人人平等的原因一样","zh-Hant":"原因就跟當今新自由主義社會裡\n人人平等的原因一樣"},
+    {"x":35,"y":485,"width":402,"size":24,"en":"The ruling class would increasingly\nlike to make itself invisible.","ja":"支配階級の、どんどん自分の姿を\n隠したくなる気持ち","zh-Hans":"统治阶级越来越想把自己藏起来的\n那份心思","zh-Hant":"統治階級越來越想把自己藏起來的\n那份心思"},
+    {"x":465,"y":484,"width":405,"size":24,"en":"’Cause they don’t wanna get whacked.","ja":"なぜなら、くたばりたくないから","zh-Hans":"因为他们不想嗝屁","zh-Hant":"因為他們不想掛掉"},
+    {"x":699,"y":525,"width":168,"size":19,"en":"And this last one’s\nfor God, who knew\nand ordained it all\nin advance…","ja":"そして最後の一撃は\nあらかじめ知り、\n定めたもうた\n神のために…","zh-Hans":"这最后一下，\n献给那位早已\n预知并预定一切的\n上帝……","zh-Hant":"而這最後一下，\n獻給那位早已\n預知並預定一切的\n上帝……"}
+  ]},
+  "1311": {height:900,mask:"masks/1311.png",
+    original:"헤엑! 뭐? 출근해서 돈을 번다고??? (너무 대단해서 기절함) 철푸닥 헤헹 그렇게까지 대단하게 생각해주다니 출근할 힘이 나는걸 심지어 15분 일찍 출근해주지ㅋ (택시타고ㅋ) 커헉 컥 부들부들 쿵 쾅 쿵 쾅 칭찬은 고래도 조출하게 한다",
+    lines:[
+    {"x":33,"y":184,"width":406,"size":24,"en":"WHAT?! You go to WORK and earn MONEY???","ja":"ええっ！ 何？ 出勤してお金を稼ぐの？？？","zh-Hans":"天哪！什么？你居然上班挣钱？？？","zh-Hant":"天啊！什麼？你居然去上班賺錢？？？"},
+    {"x":465,"y":186,"width":208,"size":24,"en":"(Faints from\nsheer admiration)","ja":"（すごすぎて\n気絶）","zh-Hans":"（太了不起了，\n当场晕倒）","zh-Hant":"（太了不起了，\n當場昏倒）"},
+    {"x":560,"y":294,"width":88,"size":23,"en":"FLOP","ja":"バタッ","zh-Hans":"扑通","zh-Hant":"撲通"},
+    {"x":34,"y":488,"width":405,"size":24,"en":"Hehe. If you’re THAT impressed,\nI think I can get myself to work today.","ja":"えへへ、そんなにすごいと思ってくれる\nなんて、出勤する元気が湧いてきたよ","zh-Hans":"嘿嘿，你这么看得起我，\n我都有劲儿去上班了","zh-Hant":"嘿嘿，你這麼看得起我，\n我都有力氣去上班了"},
+    {"x":465,"y":489,"width":402,"size":25,"en":"I’ll even clock in 15 minutes early lol","ja":"なんなら15分早く出勤しちゃうぞｗ","zh-Hans":"我甚至可以提前15分钟到岗哈哈","zh-Hant":"我乾脆提早15分鐘到班好了哈"},
+    {"x":868,"y":515,"width":170,"size":19,"align":"end","en":"(I’ll take a cab lol)","ja":"（タクシーでｗ）","zh-Hans":"（打车去哈哈）","zh-Hant":"（搭計程車去哈）"},
+    {"x":788,"y":569,"width":76,"size":16,"en":"Ghk! Ack","ja":"ぐはっ ゲホ","zh-Hans":"咳 嗬","zh-Hant":"咳 呃"},
+    {"x":865,"y":630,"width":65,"size":14,"align":"end","en":"twitch twitch","ja":"ブルブル","zh-Hans":"抖抖","zh-Hant":"抖抖"},
+    {"x":861,"y":735,"width":155,"size":18,"align":"end","en":"THUD THUD THUD THUD","ja":"ドス ドス ドス ドス","zh-Hans":"咚 隆 咚 隆","zh-Hant":"咚 隆 咚 隆"},
+    {"x":875,"y":780,"width":478,"size":25,"align":"end","en":"Praise can make even a whale clock in early.","ja":"褒めればクジラだって早出する","zh-Hans":"夸两句，连鲸鱼都会提前上班","zh-Hant":"誇個兩句，連鯨魚都會提早上班"}
+  ]},
+  "1333": {height:900,mask:"masks/1333.png",
+    original:"라파엘로처럼 그리는 데는 4년이 걸렸지만, 어린아이처럼 그리는 데는 평생이 걸렸다. 그래 시발놈아 다 가져가라 어린아이 \"어린아이처럼 그린 그림(하지만 어른이 그린)Yes Kids, but No Kids\" 1973년 피카소는 어린아이 사칭으로 사형을 당한다",
+    lines:[
+    {"x":34,"y":183,"width":403,"size":24,"en":"It took me four years to paint like\nRaphael, but a lifetime to paint\nlike a child.","ja":"ラファエロのように描くのに４年かかったが、\n子供のように描くには一生かかった。","zh-Hans":"我花了四年才画得像拉斐尔，\n却花了一辈子才画得像个孩子。","zh-Hant":"我花了四年才畫得像拉斐爾，\n卻花了一輩子才畫得像個孩子。"},
+    {"x":464,"y":181,"width":403,"size":25,"en":"Sure, asshole. Take fucking everything.","ja":"ああクソ野郎、全部持ってけよ","zh-Hans":"行啊，王八蛋，全他妈拿去吧","zh-Hant":"好啊，王八蛋，全都他媽拿去啊"},
+    {"x":632,"y":423,"width":98,"size":22,"align":"middle","en":"A child","ja":"子供","zh-Hans":"小孩","zh-Hant":"小孩"},
+    {"x":236,"y":701,"width":406,"size":23,"align":"middle","en":"“Painted Like a Child (But by an Adult)\nYes Kids, but No Kids”","ja":"「子供のように描いた絵（ただし大人が描いた）\nYes Kids, but No Kids」","zh-Hans":"《画得像小孩画的画（但由大人画）\nYes Kids, but No Kids》","zh-Hant":"《畫得像小孩畫的畫（但由大人畫）\nYes Kids, but No Kids》"},
+    {"x":666,"y":607,"width":373,"size":21,"align":"middle","fill":"#fff","stroke":"#000","en":"In 1973, Picasso is executed\nfor impersonating a child.","ja":"1973年、ピカソは子供をかたった罪で\n死刑に処される","zh-Hans":"1973年，毕加索因冒充儿童\n被处以死刑","zh-Hant":"1973年，畢卡索因冒充兒童\n被處以死刑"}
+  ]},
+  "1361": {height:900,mask:"masks/1361.png",
+    original:"인류가 스스로 개발하고 직접 인간 의식에 꽂아넣은 선의(善意) 증폭 회로라고 생각하면 비록 조잡하지만은 종교에 대한 애틋한 맘을 가질 수 있을 듯 예수 천국 불신지옥 눈이 나쁘면 안경 쓰면 되는 것처럼 인간이 싸가지 없으면 교정시키면 된다는 순수함 다 죽일 것이 아니라",
+    lines:[
+    {"x":36,"y":182,"width":400,"size":23,"en":"Think of it as a circuit for amplifying\ngoodwill, built by humanity and wired\nstraight into human consciousness.","ja":"人類が自ら開発し、人間の意識に\n直接差し込んだ善意の増幅回路だと\n考えれば","zh-Hans":"如果把它看成人类自己开发、\n直接插进人类意识里的\n善意放大电路，","zh-Hant":"如果把它看成人類自己研發、\n直接插進人類意識裡的\n善意放大電路，"},
+    {"x":464,"y":183,"width":402,"size":23,"en":"Crude as it is, I could almost\ngrow fond of religion.","ja":"ちゃちなものではあるけど、宗教にも\n愛着が湧きそう","zh-Hans":"虽说粗糙了点，倒也能对宗教\n生出几分怜爱来","zh-Hant":"雖然粗糙了點，倒也能對宗教\n生出幾分憐愛"},
+    {"x":771,"y":234,"width":85,"size":15,"align":"middle","angle":26,"weight":700,"en":"JESUS = HEAVEN\nUNBELIEF = HELL","ja":"イエスで天国\n不信で地獄","zh-Hans":"信耶稣上天堂\n不信下地狱","zh-Hant":"信耶穌上天堂\n不信下地獄"},
+    {"x":35,"y":487,"width":402,"size":23,"en":"That sweet, simple idea that you can\ncorrect an asshole’s behavior just like\nyou correct bad eyesight with glasses.","ja":"目が悪けりゃ眼鏡をかければいいように、\n人間の性根が悪けりゃ矯正すればいい\nという純粋さ","zh-Hans":"那份天真，以为就像视力不好可以\n戴眼镜一样，人要是混账，\n矫正一下就好","zh-Hant":"那份天真，覺得就像視力不好可以\n戴眼鏡一樣，人要是太機車，\n矯正一下就好"},
+    {"x":466,"y":488,"width":400,"size":25,"en":"Instead of killing them all.","ja":"皆殺しにするんじゃなくて","zh-Hans":"而不是把他们全杀了","zh-Hant":"而不是把他們全殺了"}
+  ]},
+  "1399": {height:900,mask:"masks/1399.png",
+    original:"계급 갈등을 해소한 것은 평등 사회가 아니라 나도 노력하면 남들 위에 올라탈 수 있다는 작은 희망이었던 것처럼 세상을 바꾸는 작은 아이디어 종 갈등 해결의 열쇠는 바로 그런 작은 희망에 있다 ☆♧세계 최초♧☆ 인권을 보장 받는 '바퀴벌레' \"기회는 공평해\"",
+    lines:[
+    {"x":35,"y":191,"width":403,"size":25,"en":"It wasn’t an equal society that put\nan end to class conflict.","ja":"階級間の対立を解消したのは\n平等な社会じゃなく、","zh-Hans":"消除阶级矛盾的并不是平等的社会，","zh-Hant":"化解階級衝突的並不是平等的社會，"},
+    {"x":465,"y":192,"width":401,"size":24,"en":"It was that glimmer of hope that if I work\nhard, I too can climb on top of others.","ja":"自分も努力すれば人の上に乗っかれる\nという、ささやかな希望だったように","zh-Hans":"而是那一丝希望，只要努力，\n我也能骑到别人头上。","zh-Hant":"而是那一點希望，只要努力，\n我也能騎到別人頭上。"},
+    {"x":34,"y":495,"width":402,"size":24,"en":"A little idea to change the world","ja":"世界を変える小さなアイデア","zh-Hans":"改变世界的小点子","zh-Hant":"改變世界的小點子"},
+    {"x":463,"y":494,"width":405,"size":24,"en":"That same glimmer of hope is the key\nto ending conflict between species.","ja":"種を超えた対立を解く鍵も、まさに\nそんなささやかな希望にある","zh-Hans":"解决物种间冲突的关键，\n也就在于这样一丝希望","zh-Hant":"化解物種間衝突的關鍵，\n也就在這一點希望"},
+    {"x":765,"y":649,"width":207,"size":21,"align":"middle","en":"☆♧ WORLD FIRST ♧☆","ja":"☆♧世界初♧☆","zh-Hans":"☆♧全球首例♧☆","zh-Hant":"☆♧全球首例♧☆"},
+    {"x":765,"y":680,"width":205,"size":23,"align":"middle","en":"A “cockroach” with\nguaranteed human rights","ja":"人権を保障された\n「ゴキブリ」","zh-Hans":"人权得到保障的\n「蟑螂」","zh-Hant":"人權受到保障的\n「蟑螂」"},
+    {"x":766,"y":745,"width":206,"size":24,"align":"middle","weight":700,"en":"“Everyone’s got a shot.”","ja":"「機会は平等」","zh-Hans":"“机会是平等的”","zh-Hant":"「機會是平等的」"}
+  ]},
+  "1407": {height:900,mask:"masks/1407.png",
+    original:"\"내가 죽으면 사람들에게서 잊혀질 거라는 사실이 내 맘을 편안하게 합니다.\" RIP (죽음까지 갈 것도 없이 애진작에 잊혀진 사회적 약자들) \"지구는 우주에 떠있는 보잘 것 없는 존재에 불과함을 사람들에게 가르쳐주고 싶었다.\" Earth (실제로 집단에서 보잘 것 없는 취급 당하는 사람들)",
+    lines:[
+    {"x":32,"y":188,"width":406,"size":24,"en":"“It comforts me to know that people\nwill forget me when I die.”","ja":"「死んだら人々に忘れられると思うと、\n心が安らぎます」","zh-Hans":"“想到我死后人们就会忘了我，\n我心里就很平静。”","zh-Hant":"「想到我死後人們就會忘了我，\n我就覺得很安心。」"},
+    {"x":463,"y":190,"width":403,"size":24,"en":"(The marginalized, forgotten long ago\nwithout even having to die first)","ja":"（死ぬまでもなく、とっくに\n忘れ去られた社会的弱者たち）","zh-Hans":"（根本不用等到死，早就被遗忘了的\n社会弱势群体）","zh-Hant":"（根本等不到死，早就被遺忘的\n社會弱勢族群）"},
+    {"x":33,"y":494,"width":402,"size":24,"en":"“I wanted to show people that Earth\nis just an insignificant speck floating\nin space.”","ja":"「地球なんて宇宙に浮かぶちっぽけな\n存在にすぎないと、人々に\n教えたかったのです」","zh-Hans":"“我想让人们明白，地球不过是\n飘在宇宙中一个微不足道的存在。”","zh-Hant":"「我想讓大家知道，地球不過是\n飄浮在宇宙中一個微不足道的存在。」"},
+    {"x":144,"y":621,"width":60,"size":22,"en":"Earth","ja":"地球","zh-Hans":"地球","zh-Hant":"地球"},
+    {"x":464,"y":495,"width":402,"size":24,"en":"(People who actually get treated like\ninsignificant specks in their groups)","ja":"（実際に集団の中でちっぽけな存在として\n扱われている人々）","zh-Hans":"（在集体里真的被当成微不足道的\n存在的人们）","zh-Hant":"（在群體中真的被當成微不足道的\n存在的人們）"}
+  ]},
+  "1431": {height:900,mask:"masks/1431.png",
+    original:"지상의 생명들이 불쌍하다고 나의 전능한 힘으로 도와줘도 되는 걸까? 나의 개입이 그들을 더 혼란하고 힘들게 만들 수도 있는 것을... 하지만 만약 내가 지상의 생명이 되어서 그들의 일부로서 돕는다면... 인간으로 태어남 헤헤.. 다 도와벌여~ 배고픈데 열매 없는 나무 발견 갈!!! !!!!!!",
+    lines:[
+    {"x":35,"y":192,"width":397,"size":23,"en":"Just because I pity the creatures of Earth,\nis it right to use my almighty power to\nhelp them? My intervention could bring\nthem even more confusion and suffering…\nBut if I became a creature of Earth and\nhelped them as one of their own…","ja":"地上の生き物が哀れだからといって、\n全能の力で助けていいものか？\n私が介入すれば、かえって彼らを混乱させ、\n苦しめるかもしれないのに…\nだが私も地上の生き物となり、\n仲間として助けるなら…","zh-Hans":"仅仅因为地上的生灵可怜，我就可以\n动用我全能的力量去帮他们吗？\n我的干预反而可能让他们更加迷茫，\n更加痛苦……可如果我也成为地上的\n生灵，以他们中一员的身份\n去帮他们……","zh-Hant":"只因為地上的生靈可憐，我就可以\n動用我全能的力量去幫他們嗎？\n我的介入反而可能讓他們更困惑、\n更痛苦……可是如果我也成為地上的\n生靈，以他們之中一員的身分\n去幫他們……"},
+    {"x":466,"y":191,"width":196,"size":23,"en":"Born human","ja":"人間に生まれる","zh-Hans":"降生为人","zh-Hant":"降生為人"},
+    {"x":729,"y":375,"width":137,"size":23,"en":"Hehe… I’ll\nhelp ’em all~","ja":"えへへ…みんな\n助けちゃうぞ〜","zh-Hans":"嘿嘿……全都\n帮个遍～","zh-Hant":"嘿嘿……通通\n幫一遍～"},
+    {"x":36,"y":494,"width":401,"size":23,"en":"Hungry. Spots a tree with no fruit.","ja":"空腹時に実のない木を発見","zh-Hans":"饿着肚子，发现一棵没结果子的树","zh-Hant":"餓著肚子，發現一棵沒結果子的樹"},
+    {"x":794,"y":562,"width":137,"size":36,"align":"middle","weight":900,"en":"HOW DARE","ja":"喝!!!","zh-Hans":"大胆!!!","zh-Hant":"大膽!!!"},
+    {"x":794,"y":660,"width":134,"size":53,"align":"middle","weight":900,"en":"YOU!!!","ja":"!!!!!!","zh-Hans":"!!!!!!","zh-Hant":"!!!!!!"}
+  ]},
+  "1439": {height:900,mask:"masks/1439.png",
+    original:"내가 평등한 사회를 꿈꾸는 이유 내 경쟁자가 나를 망상 속에 빠져 허우적거리다가 경쟁에 뒤쳐져서 낙오하게 하려고 발동시킨 환술에 걸렸기 때문 에잇!ㅋ 그걸 간파할 수 있었던 이유 해(解)!! 척 생각해보니까 나도 부자 되고 싶음 바퀴벌레도 걍 죽임 역시 상당한 실력자",
+    lines:[
+    {"x":35,"y":184,"width":400,"size":24,"en":"Why I dream of an equal society","ja":"僕が平等な社会を夢見る理由","zh-Hans":"我为什么梦想一个平等的社会","zh-Hant":"我為什麼夢想一個平等的社會"},
+    {"x":462,"y":182,"width":405,"size":24,"en":"My rival put me under an illusion spell\nso I’d flounder around in my delusions,\nfall behind and drop out of the race.","ja":"ライバルが僕を妄想の中でもがかせて、\n競争に後れを取らせ、脱落させるために\n発動した幻術にかかったから","zh-Hans":"因为我中了竞争对手施的幻术，\n他想让我深陷妄想，苦苦挣扎，\n在竞争中落后，最终出局","zh-Hant":"因為我中了競爭對手施的幻術，\n他想讓我在妄想中掙扎，\n在競爭中落後，最後出局"},
+    {"x":735,"y":409,"width":92,"size":22,"en":"Ha! lol","ja":"えいっｗ","zh-Hans":"嘿！哈","zh-Hant":"嘿！哈"},
+    {"x":35,"y":486,"width":364,"size":24,"en":"How I saw through it","ja":"それを見破れた理由","zh-Hans":"我为什么能识破","zh-Hant":"我怎麼看穿的"},
+    {"x":85,"y":555,"width":76,"size":23,"align":"middle","en":"Release!!","ja":"解!!","zh-Hans":"解!!","zh-Hant":"解!!"},
+    {"x":137,"y":558,"width":65,"size":37,"weight":700,"en":"FWIP","ja":"サッ","zh-Hans":"唰","zh-Hant":"唰"},
+    {"x":463,"y":484,"width":404,"size":24,"en":"Come to think of it, I wanna be rich too.\nI kill roaches without a second thought.","ja":"考えてみたら僕も金持ちになりたいし、\nゴキブリも普通に殺す","zh-Hans":"仔细一想，我也想当有钱人。\n看见蟑螂也照杀不误","zh-Hant":"想想我也想當有錢人，\n看到蟑螂也照殺不誤"},
+    {"x":788,"y":685,"width":100,"size":19,"align":"middle","en":"I knew it.\nA real pro.","ja":"さすがの\n腕前だ","zh-Hans":"果然是个\n高手","zh-Hant":"果然是個\n高手"}
+  ]},
+  "1480": {height:900,mask:"masks/1480.png",
+    original:"자 여러분 누군가를 사랑하고 싶은데 핑계가 없어서 불편하고 답답하셨죠? 제가 그럴 줄 알고 저를 사랑할 이유를 이만큼만큼 많이 가져왔습니다 아골 라골 라 아무거나골 라 아줌마도골 라 아저씨도골 라 아무때나 오는 기회가 아닙니다 나는 왜 자존감이 낮을까",
+    lines:[
+    {"x":34,"y":181,"width":405,"size":24,"en":"Folks, don’t you hate it when you want\nto love somebody but have no excuse?","ja":"皆さん、人を愛したいのに口実がなくて、\n歯がゆい思いをしてきましたよね？","zh-Hans":"各位，想爱个人却找不到借口，\n一直很憋屈、很闹心吧？","zh-Hant":"各位，想愛個人卻找不到藉口，\n很不方便、很鬱悶吧？"},
+    {"x":464,"y":183,"width":403,"size":24,"en":"I had a feeling! So I brought you this\nbig ol’ pile of reasons to love ME!","ja":"そうだと思って、私を愛する理由を\nこ〜んなにたくさん持ってきました！","zh-Hans":"我就知道！所以我带来了这——么多\n爱我的理由！","zh-Hant":"我就知道！所以我帶來了這～～麼多\n愛我的理由！"},
+    {"x":751,"y":359,"width":118,"size":20,"en":"Pick one!\nAny one!\nYou too, ma’am!\nYou too, sir!","ja":"さあ選んで！\nどれでもどうぞ！\n奥さんも！\n旦那さんも！","zh-Hans":"挑一挑嘞！\n随便挑嘞！\n大姐也来挑！\n大哥也来挑！","zh-Hant":"來喔挑喔！\n隨你挑喔！\n大姊也來挑！\n大哥也來挑！"},
+    {"x":257,"y":656,"width":137,"size":17,"align":"middle","angle":10,"en":"Offers like this\ndon’t come often!","ja":"めったにない\nチャンスです","zh-Hans":"机会难得\n别错过","zh-Hant":"機會難得\n別錯過"},
+    {"x":465,"y":486,"width":403,"size":24,"en":"Why is my self-esteem so low?","ja":"なんで僕はこんなに自己肯定感が低いんだろ","zh-Hans":"我为什么这么自卑呢","zh-Hant":"我為什麼這麼自卑呢"}
   ]}
 };
