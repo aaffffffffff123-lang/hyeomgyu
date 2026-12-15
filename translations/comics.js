@@ -1945,5 +1945,321 @@ const comicPages = {
     {"x":555,"y":562,"width":63,"size":31,"weight":700,"en":"GET!","ja":"かッ！","zh-Hans":"吗！","zh-Hant":"嗎！"},
     {"x":482,"y":708,"width":155,"size":23,"en":"T_T No, sir!","ja":"(泣) 違います！","zh-Hans":"T_T 报告，不是！","zh-Hant":"T_T 報告，不是！"},
     {"x":870,"y":741,"width":218,"size":23,"align":"end","en":"punishment drills.","ja":"懲罰訓練","zh-Hans":"罚操","zh-Hant":"罰操"}
+  ]},
+  "0006": {height:724.375,mask:"masks/0006.png",
+    original:"오글거린다는 건 무슨 말일까 남의 소중한 감정을 오글거린다는 말로 폄하하지 맛!! 남들 다 거쳐간 걸 뒤늦게 경험하면서 뭐지 이 감정...? 난 아픈 것일까...? 아니, 혹시 난 특별한 것...? 동네방네 자기 기분이 어떤지 떠들고 다닐 때 보통 오글거린다고 합니다 내 특별한 감정 좀 보고 감탄해주세요 씨발새끼들아",
+    lines:[
+    {"x":438,"y":82,"width":402,"size":27,"align":"end","en":"What does “cringe” mean?","ja":"「イタい」ってどういうこと？","zh-Hans":"什么叫“尬”？","zh-Hant":"什麼叫「尷尬」？"},
+    {"x":234,"y":273,"width":204,"size":23,"en":"Don’t call someone’s\nprecious feelings\n“cringe”!!","ja":"人の大切な気持ちを\nイタいの一言で\n片づけるなよ！！","zh-Hans":"别用一个“尬”字\n来贬低别人珍贵的\n感情啊！！","zh-Hant":"別用「尷尬」兩個字\n貶低別人珍貴的\n感情啊！！"},
+    {"x":464,"y":79,"width":411,"size":24,"en":"When you finally feel something everyone\nelse went through ages ago…","ja":"みんながとっくに通った道を今さら通って","zh-Hans":"当你终于体验到别人早就经历过的事，","zh-Hant":"當你終於體驗到別人早就經歷過的事，"},
+    {"x":23,"y":389,"width":415,"size":25,"en":"What is this feeling…? Am I hurting…?\nNo, wait. Could I be… special…?","ja":"何だろう、この気持ち…？ 苦しいのかな…？\nいや、もしかして僕って特別…？","zh-Hans":"这是什么感觉…？我是在痛苦吗…？\n不，难道我很特别…？","zh-Hant":"這是什麼感覺…？我在痛苦嗎…？\n不，難道我很特別…？"},
+    {"x":876,"y":389,"width":410,"size":24,"align":"end","en":"…and tell the whole damn world how you\nfeel, that’s usually what we call “cringe.”","ja":"自分が今どんな気分かをそこら中に\n言いふらすことを、普通イタいと言います","zh-Hans":"还到处嚷嚷自己是什么感受，\n这一般就叫“尬”。","zh-Hant":"還到處嚷嚷自己是什麼感受，\n這通常就叫「尷尬」。"},
+    {"x":878,"y":464,"width":184,"size":22,"align":"end","en":"Please marvel at\nmy special feelings,\nyou fuckers.","ja":"僕の特別な感情に\n感心してくださいよ\nクソ野郎ども","zh-Hans":"请各位欣赏一下\n我这特别的感情，\n你们这帮傻逼","zh-Hant":"請各位讚嘆一下\n我這特別的感情，\n你們這群混蛋"}
+  ]},
+  "0045": {height:958.125,mask:"masks/0045.png",
+    original:"고통 없이 죽었을까요? 원래 죽음엔 고통이 없소 고통이 아닌 달콤함이지 독약이나 상처로 생긴 고통은 삶의 잔여물인 거요 아 죄송합니다 제가 지금 당신의 그 좆 같은 인생철학에 대해 물었었나요? 뒤질 때 아팠겠냐고 안 아팠겠냐고 이 씨발로마 아 존나 빡치네 이런 새끼들 왜케 죽이고 싶지 삶의 잔여물 존나 남겨벌라 씨발",
+    lines:[
+    {"x":26,"y":52,"width":405,"size":25,"en":"Do you think it was painless?","ja":"苦しまずに死ねたんでしょうか？","zh-Hans":"死的时候没受苦吧？","zh-Hant":"死的時候沒受苦吧？"},
+    {"x":465,"y":51,"width":405,"size":23,"en":"Death itself is quite painless.\nSweet, in fact.","ja":"死そのものに苦痛はないよ。\n苦痛どころか甘美なものだ","zh-Hans":"死亡本身并无痛苦。\n非但不痛苦，反而甘甜","zh-Hant":"死亡本身並無痛苦。\n非但不痛苦，反而甘甜"},
+    {"x":26,"y":364,"width":409,"size":24,"en":"The pain of poison or injury\nis merely the residue of life.","ja":"毒や傷による苦痛は生の\n残りかすにすぎんのだよ","zh-Hans":"毒药或伤口带来的痛苦，\n不过是生命的残渣罢了","zh-Hant":"毒藥或傷口帶來的痛苦，\n不過是生命的殘渣罷了"},
+    {"x":26,"y":668,"width":409,"size":23,"en":"Oh, I’m sorry. Did I ask for your\nbullshit philosophy of life?\nDid it fucking hurt to die or not,\nasshole?","ja":"あ、すみません。今あんたのクソみたいな\n人生哲学の話、聞きましたっけ？\nくたばる時痛かったかどうか\n聞いてんだよクソ野郎","zh-Hans":"啊，不好意思。我刚才问的是你那套\n狗屁人生哲学吗？我他妈问你，\n咽气的时候到底疼不疼，\n傻逼","zh-Hant":"啊，不好意思。我剛才問的是你那套\n狗屁人生哲學嗎？我他媽是問你\n嚥氣的時候到底痛不痛，\n幹你娘"},
+    {"x":465,"y":668,"width":411,"size":23,"en":"Fuck, why do I always wanna kill\npricks like this? I’ll leave him a\nshitload of fucking residue.","ja":"あー腹立つ。こういう奴見るとなんで\nぶっ殺したくなるんだろうな。生の\n残りかす山ほど残してやろうかクソが","zh-Hans":"妈的气死我了，怎么一见这种傻逼\n就想弄死他呢。老子非给他留下\n一大堆生命的残渣不可，操","zh-Hant":"幹，氣死我了。怎麼一看到這種白痴\n就想弄死他啊。老子給他留一大堆\n生命的殘渣好了，幹"}
+  ]},
+  "0057": {height:966.25,mask:"masks/0057.png",
+    original:"그래 자살이 해결방안의 하나가 될 수 있다는 점은 나도 인정해 하지만 아마 유일한 해결책은 아닐거야 같이 한번 찾아보자 로또당첨.. 초능력.. 살인.. 하하... 그럴듯하네 쫌 더 현실적인 방안은 없을까? 나를 돌봐야 할 도덕적 의무 때문에 떠날 수 없는 주변 사람들 정신피폐하게 만들어서 병들게 하기... 처절하게",
+    lines:[
+    {"x":24,"y":52,"width":414,"size":23,"en":"Okay, I’ll admit suicide could be one\nsolution. But it’s probably not the only\none. Let’s look for another one together.","ja":"うん、自殺も解決策の一つだってことは\n僕も認めるよ。でも、それしかないって\nわけじゃないと思う。一緒に探してみよう","zh-Hans":"好吧，我承认自杀也算一种解决办法。\n但这应该不是唯一的办法，\n我们一起想想别的吧","zh-Hant":"好吧，我承認自殺也算一種解決辦法。\n但這應該不是唯一的辦法，\n我們一起想想別的吧"},
+    {"x":876,"y":57,"width":405,"size":24,"align":"end","en":"Win the lottery… Get superpowers… Murder…","ja":"宝くじに当たる… 超能力… 殺人…","zh-Hans":"中彩票… 超能力… 杀人…","zh-Hant":"中樂透… 超能力… 殺人…"},
+    {"x":25,"y":363,"width":411,"size":24,"en":"Haha… Sure. Anything a little more\nrealistic?","ja":"はは… なるほどね。もうちょっと現実的な\n方法はないかな？","zh-Hans":"哈哈… 有道理。有没有稍微现实一点的\n办法？","zh-Hant":"哈哈… 有道理。有沒有稍微實際一點的\n辦法？"},
+    {"x":874,"y":364,"width":406,"size":23,"align":"end","en":"Mentally exhaust the people who can’t leave\nbecause they feel morally obliged to care for me\nuntil I make them sick…","ja":"僕の面倒を見るのが道義的な義務だと思って\n離れられない周りの人たちの心をすり減らして\n病気にする…","zh-Hans":"身边的人觉得照顾我是道义上的责任，\n没法离开我，那就把他们的精神耗垮，\n折磨到生病…","zh-Hant":"身邊的人覺得照顧我是道義上的責任，\n沒辦法離開我，那就把他們的精神耗垮，\n折磨到生病…"},
+    {"x":466,"y":677,"width":405,"size":25,"en":"Severely.","ja":"それはもう、悲惨なほどに","zh-Hans":"病得很惨很惨","zh-Hant":"病得很慘很慘"}
+  ]},
+  "0117": {height:969.375,mask:"masks/0117.png",
+    original:"친구따위 필요없어 씨발!! 인생은 혼자 사는 거야 평생 고독에서 도망칠 수 없어!! 힘들지? 다 알아... 많이 외로웠을거야 혼자서 꿋꿋이 버티느라고 지쳐있는 게 느껴져... 와락 왈칵 흑흑 사실 너무 힘들었어 ㅠㅠ 나의 이 의도적인 우울과 냉소는 상처를 가리기 위한 가면이었나봐 ㅠ 우엥~ 알아. 그래서 존나 좆밥 같았어",
+    lines:[
+    {"x":27,"y":64,"width":407,"size":28,"en":"Fuck friends!! You’re on your own\nin this life! You’ll never escape\nthe loneliness!!","ja":"友達なんかいらねえよクソが！！\n人生は一人で生きるもんだ\n一生孤独からは逃げられないんだ！！","zh-Hans":"老子才他妈不需要朋友！！\n人生就是一个人过的\n这辈子都逃不掉孤独！！","zh-Hant":"老子才他媽不需要朋友！！\n人生就是一個人過的\n這輩子都逃不掉孤獨！！"},
+    {"x":464,"y":62,"width":411,"size":27,"en":"It’s hard, huh? I know… You must’ve\nbeen so lonely. I can tell how tired\nyou are of being strong all alone…","ja":"つらいよね。わかるよ… 寂しかったよね\nずっと一人で踏ん張ってきて、もう\nくたくたなの、伝わってくるよ…","zh-Hans":"很辛苦吧？我都懂… 一定很孤单吧\n我能感觉到，你一个人硬撑到现在，\n已经累坏了…","zh-Hant":"很辛苦吧？我都懂… 一定很孤單吧\n我感覺得到，你一個人硬撐到現在，\n已經累壞了…"},
+    {"x":231,"y":398,"width":71,"size":22,"align":"middle","en":"HUG","ja":"ぎゅっ","zh-Hans":"抱紧","zh-Hant":"抱緊"},
+    {"x":725,"y":382,"width":78,"size":22,"align":"middle","en":"GUSH","ja":"ぶわっ","zh-Hans":"哗","zh-Hant":"嘩"},
+    {"x":26,"y":675,"width":411,"size":24,"en":"*sob* It’s been so hard ㅠㅠ I guess\nall that gloom and cynicism I put on\nwas just a mask to hide how much\nI hurt ㅠ Waaaah","ja":"ぐすっ 本当はすごくつらかったんだ ㅠㅠ\nわざと暗くして何でも冷めた目で見てたのは\n傷ついた自分を隠すための仮面だったのかも\nㅠ うえ〜ん","zh-Hans":"呜呜，其实我真的好辛苦 ㅠㅠ\n我故意装得那么忧郁、那么愤世嫉俗，\n大概只是戴了张面具，好遮住自己的伤吧\nㅠ 呜哇～","zh-Hant":"嗚嗚，其實我真的好辛苦 ㅠㅠ\n我故意裝得那麼憂鬱、那麼憤世嫉俗，\n大概只是戴了張面具，好遮住自己的傷吧\nㅠ 嗚哇～"},
+    {"x":465,"y":678,"width":411,"size":25,"en":"I know. That’s why you looked so fucking pathetic.","ja":"知ってる。だからクッソ雑魚っぽかった","zh-Hans":"知道啊。所以你看着才他妈那么窝囊","zh-Hant":"我知道啊。所以你看起來才他媽那麼廢"}
+  ]},
+  "0384": {height:900,mask:"masks/0384.png",
+    original:"이세계(異世界) 생물 도감 *기부악마* 사회구조개혁을 통해 다뤄야 할 문제를 개개인의 양심에 떠맡기는 행정기법인 기부 문화에 적극 가담함으로써 순간적이고 휘발성 강한 자아충족감에 사회발전의 기회를 팔아넘기는 세력 현상의 본질을 돈으로 덮어 시민의 눈을 가리는 역할을 하는, 후기자본주의 사회의 가장 충직한 부역자들이다",
+    lines:[
+    {"x":25,"y":190,"width":415,"size":32,"en":"A Field Guide to Otherworldly Creatures","ja":"異世界生物図鑑","zh-Hans":"异世界生物图鉴","zh-Hant":"異世界生物圖鑑"},
+    {"x":469,"y":206,"width":315,"size":39,"weight":700,"en":"*Charity Demons*","ja":"＊寄付の悪魔＊","zh-Hans":"＊捐款恶魔＊","zh-Hant":"＊捐款惡魔＊"},
+    {"x":465,"y":273,"width":409,"size":22,"en":"Eager proponents of charity, a government\ntechnique for foisting problems that call for\nstructural reform onto individual consciences.\nThey sell out society’s chance at progress\nfor a brief, rapidly evaporating sense of\npersonal fulfillment.","ja":"社会構造の改革で解決すべき問題を個人の\n良心に丸投げする行政手法、それが寄付文化。\nこれに積極的に加担し、たちまち消え失せる\n一瞬の自己満足と引き換えに、社会が前進する\n機会を売り渡す勢力。","zh-Hans":"捐款文化是一种行政手段，它把本该通过\n社会结构改革来解决的问题推给个人良心。\n这群恶魔积极参与其中，为了换取\n转瞬即逝的自我满足，不惜出卖\n社会进步的机会。","zh-Hant":"捐款文化是一種行政手段，把本該透過\n社會結構改革來解決的問題推給個人良心。\n這群惡魔積極參與其中，為了換取\n轉瞬即逝的自我滿足，不惜出賣\n社會進步的機會。"},
+    {"x":463,"y":495,"width":410,"size":24,"en":"They bury the truth under money, blinding\nthe public to what’s really going on.\nLate capitalism has no more loyal\ncollaborators.","ja":"物事の本質を金で覆い、市民の目を\nくらませる役目を担う、後期資本主義社会の\n最も忠実な協力者たちである。","zh-Hans":"他们用金钱掩盖现象的本质，蒙蔽民众的\n双眼，是晚期资本主义社会\n最忠实的帮凶。","zh-Hant":"他們用金錢掩蓋現象的本質，蒙蔽民眾的\n雙眼，是晚期資本主義社會\n最忠實的幫凶。"}
+  ]},
+  "0424": {height:900,mask:"masks/0424.png",
+    original:"다시 말하자면 내면이란 개체들을 방호복처럼 두르고 세계를 마주하는 인류라는 하나의 거대한 흐름. 그 흐름의 일부로서의 나를 말하는 것이고 진짜 나는 피상에 머물 뿐 세계와 내면(인류) 사이에서 갈리고 너덜너덜해져 없어지는 것입니다 드득 드득 흔히 말하는 내면의 갈등이란 결국 전체를 위한 개인의 희생을 유도하는 과정에 불과했던 것이죠",
+    lines:[
+    {"x":26,"y":176,"width":245,"size":24,"en":"To put it another way,\nwhat we call the inner self","ja":"言い換えれば、内面とは","zh-Hans":"换句话说，所谓的内在","zh-Hant":"換句話說，所謂的內在"},
+    {"x":464,"y":174,"width":410,"size":23,"en":"is the part of me that belongs to a vast\ncurrent called humanity, which faces\nthe world clad in a protective suit\nof individuals.","ja":"個々人を防護服のようにまとって\n世界と向き合う、人類という巨大な流れ。\nその流れの一部としての私のことであり","zh-Hans":"就是那个身为洪流一部分的我。\n这股名为人类的洪流，\n把一个个个体当作防护服穿在身上，\n面对世界","zh-Hant":"就是那個身為洪流一部分的我。\n這股名為人類的洪流，\n把一個個個體當成防護衣穿在身上，\n面對世界"},
+    {"x":27,"y":484,"width":408,"size":23,"en":"The real me is only skin-deep. The world\nand my inner self (humanity) grind me\nbetween them until I’m torn to shreds and gone.","ja":"本当の私は表面にしか存在せず、\n世界と内面（人類）の間ですり潰され、\nぼろぼろになって消えていくのです","zh-Hans":"真正的我只停留在表面，\n夹在世界和内在（人类）之间，\n被磨得破破烂烂，直至消失","zh-Hant":"真正的我只停留在表面，\n夾在世界和內在（人類）之間，\n被磨得破破爛爛，直到消失"},
+    {"x":259,"y":666,"width":115,"size":20,"angle":21,"en":"GRRND GRRND","ja":"ギリ ギリ","zh-Hans":"嘎吱 嘎吱","zh-Hant":"嘎吱 嘎吱"},
+    {"x":464,"y":484,"width":410,"size":23,"en":"So what we call inner conflict is really\njust the process of getting individuals\nto sacrifice themselves for the whole.","ja":"いわゆる内面の葛藤とは、結局のところ\n全体のために個人が自らを犠牲にするよう\n仕向ける過程にすぎなかったのです","zh-Hans":"所以，所谓的内心冲突，\n归根结底不过是引导个体\n为整体牺牲自己的过程","zh-Hant":"所以，所謂的內心衝突，\n說到底不過是引導個人\n為全體犧牲自己的過程"}
+  ]},
+  "0425": {height:900,mask:"masks/0425.png",
+    original:"괜찮아문학을 싸구려라고 욕할 게 아니라 그들이 현 사회체제의 안정을 위해 쏟고 있는 노고를 치하하는 게 맞지 않나요? 괜찮아, 괜찮아 만약 지금 이대로도 괜찮다고 말해주는 사람이 있었다면 동학농민혁명이 일어났을까요? 와 정말 위로가 되네요 혁명은 다음 세대로 넘기겠습니다 만약 작가님 감사합니다!!! 위로가 됐어요",
+    lines:[
+    {"x":23,"y":174,"width":415,"size":24,"en":"Why call “It’s Okay” literature cheap trash?\nShouldn’t we applaud these writers for\nall the work they do to keep the current\nsocial order stable?","ja":"「大丈夫」文学を安っぽいとけなすより、\n今の社会体制の安定のために尽くしている\n彼らの労をねぎらうべきでは\nありませんか？","zh-Hans":"与其骂“没关系”文学廉价，\n我们难道不该表扬这些作者\n为了维持现有社会体制的稳定\n所付出的辛劳吗？","zh-Hant":"與其罵「沒關係」文學廉價，\n我們難道不該表揚這些作者\n為了維持現有社會體制的穩定\n所付出的辛勞嗎？"},
+    {"x":136,"y":345,"width":187,"size":42,"angle":-9,"en":"It’s okay,\nit’s okay","ja":"大丈夫、\n大丈夫","zh-Hans":"没关系，\n没关系","zh-Hant":"沒關係，\n沒關係"},
+    {"x":465,"y":174,"width":409,"size":24,"en":"Would the Donghak Peasant Revolution\nhave happened if someone had told them\nit was okay to leave things as they were?","ja":"もし今のままでも大丈夫だと言ってくれる人が\nいたら、東学農民革命は起きたでしょうか？","zh-Hans":"要是当年有人告诉他们，维持现状也\n没关系，还会有东学农民革命吗？","zh-Hant":"要是當年有人告訴他們，維持現狀也\n沒關係，還會有東學農民革命嗎？"},
+    {"x":664,"y":369,"width":211,"size":20,"en":"Wow, that’s such a comfort.\nI’ll leave the revolution\nto the next generation.","ja":"いやあ、救われました。\n革命は次の世代に\nお任せします","zh-Hans":"哇，真是太治愈了。\n革命就交给\n下一代吧","zh-Hant":"哇，真是太療癒了。\n革命就交給\n下一代吧"},
+    {"x":25,"y":486,"width":250,"size":26,"en":"What if","ja":"もし","zh-Hans":"如果","zh-Hant":"如果"},
+    {"x":465,"y":507,"width":157,"size":41,"weight":700,"en":"THANK YOU\nFOR YOUR\nBOOK!!!","ja":"先生、\nありがとう\nございます!!!","zh-Hans":"谢谢\n作者\n大大！！！","zh-Hant":"謝謝\n作者\n大大！！！"},
+    {"x":465,"y":663,"width":176,"size":22,"en":"It was such a comfort.","ja":"救われました","zh-Hans":"我被治愈了","zh-Hant":"我被療癒了"}
+  ]},
+  "0472": {height:674.79452,mask:"masks/0472.png",
+    original:"'자살'을 거꾸로 읽으면 \"살자\" 殺自",
+    lines:[
+    {"x":26,"y":69,"width":402,"size":33,"en":"Read the Korean for suicide","ja":"韓国語で自殺は","zh-Hans":"韩语里的“自杀”","zh-Hant":"韓文的「自殺」"},
+    {"x":28,"y":143,"width":199,"size":71,"weight":700,"en":"자살","ja":"자살","zh-Hans":"자살","zh-Hant":"자살"},
+    {"x":430,"y":150,"width":210,"size":29,"align":"end","en":"backwards…","ja":"逆から読むと","zh-Hans":"倒过来念就是","zh-Hant":"倒過來唸就是"},
+    {"x":465,"y":419,"width":230,"size":71,"weight":700,"en":"“살자”","ja":"「살자」","zh-Hans":"“살자”","zh-Hant":"「살자」"},
+    {"x":466,"y":459,"width":212,"size":34,"weight":700,"en":"LET’S LIVE","ja":"生きよう","zh-Hans":"活下去吧","zh-Hant":"活下去吧"},
+    {"x":465,"y":503,"width":186,"size":39,"fill":"#b7b7b7","en":"殺自","ja":"殺自","zh-Hans":"殺自","zh-Hant":"殺自"},
+    {"x":466,"y":535,"width":180,"size":26,"fill":"#b7b7b7","en":"KILL SELF","ja":"自らを殺す","zh-Hans":"杀死自己","zh-Hant":"殺死自己"}
+  ]},
+  "0479": {height:900,mask:"masks/0479.png",
+    original:"도대체 왜 사람들은 남들이 자살을 못 하게 막는 거죠? 자살자는 조금씩 침식당해서 깎여나가는 사회의 가장자리 같은 거기 때문에 죽고 싶은 사람이 다 죽어버리면 다음 차례는 자기가 될까봐 무서워서 그런 거 아닐까? 으 씨발 역겨운 새끼들 자살하지 마세요!! 자살하지 마세요!! 생명은 소중합니다!! 딸랑 딸랑",
+    lines:[
+    {"x":26,"y":188,"width":405,"size":25,"en":"Why do people even try to stop\nother people from killing themselves?","ja":"なんでみんな他人の自殺を\n止めるんですか？","zh-Hans":"人们到底为什么要阻止别人自杀呢？","zh-Hant":"大家到底為什麼要阻止別人自殺呢？"},
+    {"x":464,"y":188,"width":411,"size":25,"en":"People who kill themselves are like\nthe outer edge of society, slowly\nbeing worn away. Maybe people are\nscared that if everyone who wants\nto die dies, they’ll be next.","ja":"自殺する人たちって、少しずつ侵食されて\n削れていく社会の端っこみたいなもんで、\n死にたい人がみんな死んじゃったら\n次は自分の番になるんじゃないかって\n怖いんじゃないかな？","zh-Hans":"自杀的人就像社会的边缘，\n一点点被侵蚀、被削掉。\n要是想死的人都死光了，\n他们大概是怕下一个\n就轮到自己了吧？","zh-Hant":"自殺的人就像社會的邊緣，\n一點一點被侵蝕、被削掉。\n要是想死的人全死光了，\n他們大概是怕下一個\n就輪到自己了吧？"},
+    {"x":26,"y":499,"width":408,"size":25,"en":"Ugh. Disgusting fuckers.","ja":"うわ、クッソ反吐が出るなそいつら","zh-Hans":"呕，这帮傻逼真他妈恶心","zh-Hant":"噁，這群混蛋真他媽噁心"},
+    {"x":464,"y":500,"width":245,"size":24,"en":"Please don’t kill yourself!!\nPlease don’t kill yourself!!","ja":"自殺しないでください！！\n自殺しないでください！！","zh-Hans":"请不要自杀！！\n请不要自杀！！","zh-Hant":"請不要自殺！！\n請不要自殺！！"},
+    {"x":732,"y":500,"width":143,"size":24,"en":"Life is\nprecious!!","ja":"命は\n大切です！！","zh-Hans":"生命是\n宝贵的！！","zh-Hant":"生命是\n寶貴的！！"},
+    {"x":877,"y":626,"width":123,"size":21,"align":"end","en":"DING DING","ja":"チリン チリン","zh-Hans":"叮铃 叮铃","zh-Hant":"叮鈴 叮鈴"}
+  ]},
+  "0529": {height:900,mask:"masks/0529.png",
+    original:"\"장담하건데, 분명 기회는 올거야. 하지만 적어도 그 기회를 잡으려면 준비가 되어 있어야 한다네.\" 교수님의 그때 그 말씀이 지금껏 저를 붙잡아주었습니다. 덕분에 중간에 포기하지 않고 기회를 기다릴 수 있었어요 허허... 그저 학생들에게 낙담하지 말라고 항상 하는 이야기였을 뿐이라네 씨발 난 진짜 기다리고 있었다고!!!",
+    lines:[
+    {"x":30,"y":180,"width":402,"size":28,"en":"“Mark my words, your chance will come.\nBut if you want to seize it,\nyou’ll have to be ready.”","ja":"「必ずチャンスは来る。私が保証するよ。\nただ、それをつかむには、せめて\n準備だけはしておかないとね」","zh-Hans":"“我敢保证，机会一定会来的。\n但要抓住那个机会，\n你至少得先做好准备。”","zh-Hant":"「我敢保證，機會一定會來的。\n但要把握那個機會，\n你至少得先做好準備。」"},
+    {"x":467,"y":181,"width":405,"size":27,"en":"Professor, what you told me that day\nhas kept me going all this time.\nIt’s thanks to you I never gave up\nwaiting for my chance.","ja":"先生、あの時のお言葉がずっと\n僕の支えでした。おかげで\n途中で諦めずにチャンスを\n待ち続けられました","zh-Hans":"教授，您当年那番话\n一直支撑着我走到今天。\n多亏了您，我才能一直等着\n那个机会，没在半路放弃","zh-Hant":"教授，您當年那番話\n一直支撐著我走到今天。\n多虧了您，我才能一直等著\n那個機會，沒在半路放棄"},
+    {"x":30,"y":489,"width":402,"size":26,"en":"Heh heh… I just say that to all my\nstudents to keep their spirits up.","ja":"ほっほっ… 学生が気を落とさんように\nいつもみんなに言ってるだけだよ","zh-Hans":"呵呵… 那只是我怕学生们灰心，\n总挂在嘴边的一句话罢了","zh-Hant":"呵呵… 那只是我怕學生們灰心，\n常掛在嘴邊的一句話罷了"},
+    {"x":467,"y":493,"width":402,"size":34,"weight":700,"en":"I WAS ACTUALLY\nFUCKING WAITING!!!","ja":"こっちはマジで待ってたんだぞ\nクソが！！！","zh-Hans":"老子他妈的\n真在等啊！！！","zh-Hant":"幹，老子真的\n在等耶！！！"}
+  ]},
+  "0562": {height:900,mask:"masks/0562.png",
+    original:"머릿속에서 희미하게 부유하던 생각 누가 명확하게 표현해놓은 것을 발견했을 때의 희열 그건 바로 고유성이 파괴되면서 느끼는 고통이 피학성을 만나 쾌감으로 전환된 것입니다 의존과 종속을 통해 고독과 불안으로부터 도망치려 하는 노예본능이 여전히 우리의 삶을 지배하는 것이죠 오늘도 내면은 포착되지 않기 위해 덜덜 떨고 있습니다",
+    lines:[
+    {"x":28,"y":186,"width":407,"size":25,"en":"That rush when you find someone’s put\ninto words, perfectly, a thought that’s\nbeen floating hazily around your head.","ja":"頭の中をぼんやり漂っていた考えを\n誰かがはっきりと言葉にしているのを\n見つけたときのあの喜び","zh-Hans":"当你发现有人把你脑海里\n隐隐约约飘着的念头说得清清楚楚，\n那一瞬间的狂喜","zh-Hant":"當你發現有人把你腦海裡\n隱隱約約飄著的念頭說得清清楚楚，\n那一瞬間的狂喜"},
+    {"x":466,"y":183,"width":410,"size":24,"en":"That’s the pain of having your uniqueness\ndestroyed, turned into pleasure by\nyour masochistic streak.","ja":"あれは自分の独自性を破壊された痛みが\n被虐性と出会い、快感に変わったもの\nなのです","zh-Hans":"那是你的独特性遭到摧毁时的痛苦，\n碰上了你的受虐倾向，\n转化成了快感","zh-Hant":"那是你的獨特性遭到摧毀時的痛苦，\n碰上了你的受虐傾向，\n轉化成了快感"},
+    {"x":27,"y":496,"width":410,"size":25,"en":"The slave instinct still rules our lives.\nWe seek dependence and submission\nto escape loneliness and anxiety.","ja":"依存と従属によって孤独と不安から\n逃れようとする奴隷の本能が、今もなお\n私たちの人生を支配しているのです","zh-Hans":"想靠依赖和服从来逃避孤独与不安，\n这种奴隶本能至今仍支配着\n我们的生活","zh-Hant":"想靠依賴與服從來逃避孤獨和不安，\n這種奴隸本能至今仍支配著\n我們的生活"},
+    {"x":464,"y":494,"width":410,"size":25,"en":"Today, once again, the inner self trembles,\ntrying not to be caught.","ja":"今日も内面は捕まるまいと\nぶるぶる震えています","zh-Hans":"今天，内心依旧为了不被捕获\n而瑟瑟发抖","zh-Hant":"今天，內心依舊為了不被捕捉\n而瑟瑟發抖"}
+  ]},
+  "0702": {height:900,mask:"masks/0702.png",
+    original:"죽고 싶어... 인생에 무슨 의미가 있겠어 죽고 싶으면 죽어야지... 나는 널 존중하니까 니가 어떤 선택을 해도 받아들일거야. 그리고 나도 자주 죽고 싶어서 너에게 차마 죽지 말란 말은 못 하겠다ㅎ.. 삶이란 덧 없는 것... 죽고 싶어... 시발 안돼!! 죽지 마ㅠㅠ 죽지 마 시발 차라리 날 죽여!!!!",
+    lines:[
+    {"x":26,"y":178,"width":402,"size":26,"en":"I wanna die…","ja":"死にたい…","zh-Hans":"好想死…","zh-Hant":"好想死…"},
+    {"x":464,"y":176,"width":411,"size":24,"en":"What’s the point of living, anyway?\nIf you wanna die, you might as well…\nI respect you. Whatever you choose,\nI’ll accept it. Besides, I wanna die\npretty often myself, so I can hardly\ntell you not to, heh…","ja":"人生に何の意味があるってんだろうな。\n死にたいなら死ぬしかないよな…\nお前のこと尊重してるから、どんな選択を\nしても受け入れるよ。俺もよく死にたく\nなるし、お前に死ぬななんて\nとても言えないよ、はは…","zh-Hans":"人生能有什么意义呢，想死就死吧…\n我尊重你，无论你做什么选择，\n我都会接受的。再说我自己也\n常常想死，实在没法开口\n叫你别死啊，呵…","zh-Hant":"人生能有什麼意義呢，想死就死吧…\n我尊重你，無論你做什麼選擇，\n我都會接受的。再說我自己也\n常常想死，實在說不出口\n叫你別死啊，呵…"},
+    {"x":464,"y":382,"width":230,"size":24,"en":"Life is so fleeting…","ja":"命とは儚いもの…","zh-Hans":"人生无常啊…","zh-Hant":"人生無常啊…"},
+    {"x":436,"y":489,"width":223,"size":26,"align":"end","en":"I wanna die…","ja":"死にたい…","zh-Hans":"好想死…","zh-Hant":"好想死…"},
+    {"x":469,"y":485,"width":406,"size":24,"en":"FUCK, NO!! Don’t die ㅠㅠ Don’t die!\nFuck, kill me instead!!!!","ja":"クソッ、ダメだ！！ 死ぬなよ ㅠㅠ 死ぬな！\nちくしょう、いっそ俺を殺せ！！！！","zh-Hans":"操，不行！！别死啊 ㅠㅠ 别死啊！\n妈的，还不如杀了我！！！！","zh-Hant":"幹，不行！！別死啊 ㅠㅠ 別死啊！\n幹，乾脆殺了我好了！！！！"}
+  ]},
+  "1068": {height:900,mask:"masks/1068.png",
+    original:"회피애착유형인 애들은 무조건 걸러 개들은 툭하면 전에 만났던 사람들을 머릿속에서 이상화해 그리워하면서 현실 관계에서 도피한대 아니야 그렇지 않아 그렇다면 반대로 회피애착유형과 만났던 사람들은 그들의 맘속에 오랫동안 애틋하고 이상적인 사람으로 남게 된다는 거잖아 헉 정말 그렇네 그렇담 여기 회피애착유형 100명이요~! 좌르륵",
+    lines:[
+    {"x":26,"y":184,"width":409,"size":24,"en":"Never date an avoidant. I hear they’re\nalways putting their exes on a pedestal\nand pining for them to escape the\nrelationship they’re actually in.","ja":"回避型の奴は絶対やめとけ。何かあると\nすぐ昔の恋人を頭の中で美化して、\n懐かしんでは今の相手との関係から\n逃げるんだって","zh-Hans":"谈恋爱千万别找回避型依恋的人。\n听说他们动不动就在脑子里美化前任，\n靠着怀念前任来逃避\n眼前的感情","zh-Hant":"談戀愛千萬別找逃避型依附的人。\n聽說他們動不動就在腦中美化前任，\n靠著懷念前任來逃避\n眼前的感情"},
+    {"x":463,"y":184,"width":413,"size":24,"en":"No, no. Look at it the other way.\nIf you date an avoidant, you’ll live on\nin their heart for years as the perfect\none who got away.","ja":"いや違うよ。逆に言えば、回避型と\n付き合った人は、いつまでも相手の\n心の中に、愛しくて理想的な人として\n残るってことじゃん","zh-Hans":"不对啊，反过来想，跟回避型谈过恋爱，\n不就能在对方心里当很久很久的\n白月光了吗","zh-Hant":"不對啊，反過來想，跟逃避型交往過，\n不就能在對方心裡當很久很久的\n白月光了嗎"},
+    {"x":877,"y":444,"width":227,"size":24,"align":"end","en":"Oh shit, you’re right.","ja":"はっ 確かに","zh-Hans":"啊，还真是","zh-Hant":"啊，真的耶"},
+    {"x":26,"y":497,"width":405,"size":27,"en":"In that case, I’ll take\na hundred avoidants, please~!","ja":"じゃあこっちに回避型の人\n100人お願いしま〜す！","zh-Hans":"那这边来一百个回避型的～！","zh-Hant":"那這邊來一百個逃避型的～！"},
+    {"x":778,"y":546,"width":106,"size":23,"align":"middle","en":"FWRRRP","ja":"ずら〜っ","zh-Hans":"唰啦啦","zh-Hant":"唰啦啦"}
+  ]},
+  "1097": {height:900,mask:"masks/1097.png",
+    original:"일할 때 기모후드집업 기모깔깔이 잠바 입고 후드 두 번 쓰고 장갑 두 개 끼고 잠바주머니 터진 거 테이프로 대충 붙여놓고 추워서 턱에 힘주느라 관자놀이까지 아프고 발시려서 밤에 잘 때 발가락 뒤꿈치 간지럽고 엄지발가락 멍든 것처럼 아프고 아침 조회시간에 단체로 인사할 때 땡큐 외쳐야 되고 이상한 구호 선창후창",
+    lines:[
+    {"x":27,"y":169,"width":409,"size":22,"en":"At work I wear a fleece-lined zip-up hoodie,\na lined quilted jacket and a coat, both hoods\nup, two pairs of gloves on,","ja":"仕事中は裏起毛のパーカーに裏起毛のキルティング\nジャケットにジャンパー、フードを二重に\nかぶって手袋も二枚重ねで","zh-Hans":"上班穿加绒拉链卫衣、加绒棉服，\n外面再套件夹克，两层帽子都戴上，\n手套也戴两副，","zh-Hant":"上班穿刷毛連帽外套、刷毛鋪棉外套，\n外面再套件夾克，兩層帽子都戴上，\n手套也戴兩雙，"},
+    {"x":464,"y":169,"width":412,"size":22,"en":"the torn pocket on my coat patched up with\ntape, clenching my jaw so hard from the cold\neven my temples hurt,","ja":"破れたポケットを適当にテープでふさいで、\n寒くて歯を食いしばってるからこめかみまで\n痛くて","zh-Hans":"外套口袋破了，随便拿胶带粘上，\n冷得咬紧牙关，咬到太阳穴都疼，","zh-Hant":"外套口袋破了，隨便拿膠帶黏起來，\n冷得咬緊牙關，咬到太陽穴都痛，"},
+    {"x":28,"y":478,"width":406,"size":21,"en":"my feet get so cold my toes and heels itch at night\nin bed and my big toe aches like it’s bruised,","ja":"足が冷え切って夜寝る時につま先とかかとがかゆくて、\n足の親指は打ち身みたいに痛くて","zh-Hans":"脚冻得晚上睡觉时脚趾脚跟都发痒，\n大脚趾疼得像是撞青了，","zh-Hant":"腳冷到晚上睡覺時腳趾和腳跟都發癢，\n大腳趾痛得像瘀青一樣，"},
+    {"x":464,"y":481,"width":408,"size":22,"en":"and we all have to yell “THANK YOU!” at roll call\nevery morning and repeat weird slogans back","ja":"朝礼でみんなで挨拶する時「サンキュー！」って\n叫ばなきゃいけなくて、変なスローガンの復唱","zh-Hans":"早会上还得一起喊“THANK YOU！”打招呼，\n再跟着领喊的人复诵些奇怪的口号","zh-Hant":"早會還得一起喊「THANK YOU！」打招呼，\n再跟著領喊的人複誦一些奇怪的口號"}
+  ]},
+  "1118": {height:900,mask:"masks/1118.png",
+    original:"이렇게 주기적으로 똥물을 퍼내는 행동이 나를 이만큼이라도 건강하게 해주는 걸까 아니면 이 행위가 똥물을 더 빨리 차오르게 하는 것일까 혐규1·2 (문의DM)",
+    lines:[
+    {"x":27,"y":188,"width":409,"size":25,"en":"Is bailing out all this liquid shit every\nso often what keeps me even this sane?","ja":"こうやって定期的にクソまみれの汚水を\nかき出すことで、かろうじてこの程度の\n健康を保てているんだろうか","zh-Hans":"我这样定期把粪水舀出去，\n是不是才勉强维持住了\n这点儿身心健康","zh-Hant":"我這樣定期把糞水舀出去，\n是不是才勉強維持住了\n這麼一點身心健康"},
+    {"x":464,"y":188,"width":410,"size":25,"en":"Or does bailing it out just make it\nfill up with shit even faster?","ja":"それとも、かき出すからこそ\nもっと早くクソが溜まるのか","zh-Hans":"还是说，越往外舀，\n粪水反而涨得越快呢","zh-Hant":"還是說，越往外舀，\n糞水反而漲得越快呢"},
+    {"x":648,"y":532,"width":315,"size":27,"align":"middle","en":"Hyeomgyu Vols. 1 & 2","ja":"ヒョムギュ 1・2巻","zh-Hans":"Hyeomgyu 第1、2卷","zh-Hant":"Hyeomgyu 第1、2集"},
+    {"x":878,"y":758,"width":211,"size":21,"align":"end","en":"(DM for details)","ja":"（お問い合わせはDMで）","zh-Hans":"（详情请私信）","zh-Hant":"（詳情請私訊）"}
+  ]},
+  "1164": {height:900,mask:"masks/1164.png",
+    original:"Liquid Modernity란, 인간을 제약하던 옛 가치들에 내성을 가진 세대가 등장하여 이제 무슨 새로운 가치로도 약해지지 않는 교차내성까지 획득한 인간은 치이이이이이익ㅡ 치이이이이이익ㅡ 어떤 원리도 장시간 형태를 유지하지 못하고 흐물거리게 만들어버린다는 뜻입니다 즉, \"인간이 풀려났다.\"라는 말입니다",
+    lines:[
+    {"x":27,"y":183,"width":409,"size":23,"en":"Liquid modernity means a generation\nhas emerged with a resistance to the old\nvalues that kept us in check.","ja":"「液状化する近代」とは、人間を縛ってきた\n古い価値観に耐性を持つ世代が\n現れたことで","zh-Hans":"所谓“液态现代性”，是说新一代人\n对过去束缚人类的旧观念\n产生了抗性","zh-Hant":"所謂「液態現代性」，是指新一代人\n對過去束縛人類的舊價值觀\n產生了抗性"},
+    {"x":465,"y":183,"width":409,"size":23,"en":"We’ve even developed cross-resistance.\nNo new values can weaken us now.","ja":"今やどんな新しい価値観にも屈しない\n交差耐性まで獲得した人間が","zh-Hans":"如今人类甚至有了交叉抗性，\n再怎么换新观念也削弱不了我们","zh-Hant":"如今人類甚至有了交叉抗性，\n再怎麼換新觀念也削弱不了我們"},
+    {"x":475,"y":299,"width":148,"size":21,"angle":28,"en":"PSSSSSSHT—","ja":"シューーーッ","zh-Hans":"呲————","zh-Hant":"嘶————"},
+    {"x":785,"y":384,"width":111,"size":20,"angle":-37,"en":"PSSSSSHT—","ja":"シューーッ","zh-Hans":"呲———","zh-Hant":"嘶———"},
+    {"x":26,"y":494,"width":406,"size":24,"en":"We reduce every principle to mush\nbefore it can hold its shape for long.","ja":"どんな原理も長くは形を保てないほど\nぐにゃぐにゃにしてしまう、という意味です","zh-Hans":"任何原则到了人类手上都维持不了多久，\n很快就会化成一摊烂泥","zh-Hant":"任何原則到了人類手上都維持不了多久，\n很快就會化成一攤爛泥"},
+    {"x":465,"y":498,"width":409,"size":25,"weight":700,"en":"In short, “Humans are on the loose.”","ja":"つまり「人間が野に放たれた」のです","zh-Hans":"也就是说，“人类被放出来了。”","zh-Hant":"也就是說，「人類被放出來了。」"}
+  ]},
+  "1178": {height:900,mask:"masks/1178.png",
+    original:"아무리 가까워져도 벽이 느껴질 때는 상대방 등 뒤의 벽을 보는 거라고 생각하세요 아 넌 이게 전부였구나 너무 희미한 자아라서 그런 거구나 아니야!!! 쿠헉 우웩! 봑- 후두둑 잘하네",
+    lines:[
+    {"x":24,"y":181,"width":414,"size":24,"en":"If you still feel a wall no matter how close\nyou get, just think of it as the wall\nbehind the other person.","ja":"どんなに近づいても壁を感じるときは、\n相手の背後の壁が見えているのだと\n思いましょう","zh-Hans":"无论走得多近都觉得隔着一堵墙时，\n你就当自己看到的是\n对方身后的墙吧","zh-Hant":"無論靠得多近都覺得隔著一道牆時，\n就當你看到的是\n對方身後的牆吧"},
+    {"x":463,"y":183,"width":242,"size":23,"en":"Oh, so that’s all there is to you.\nYour sense of self is just\nthat faint.","ja":"あ、これで全部なんだ。\n自我が薄すぎて\n透けてたんだね","zh-Hans":"啊，原来这就是你的全部了。\n是因为你的自我\n太淡薄了啊","zh-Hant":"啊，原來這就是你的全部了。\n是因為你的自我\n太淡薄了啊"},
+    {"x":476,"y":504,"width":133,"size":30,"weight":700,"en":"IT’S NOT!!!","ja":"違う！！！","zh-Hans":"才不是！！！","zh-Hant":"才不是！！！"},
+    {"x":733,"y":520,"width":55,"size":21,"angle":25,"en":"OOF","ja":"ぐはっ","zh-Hans":"呃啊","zh-Hant":"呃啊"},
+    {"x":791,"y":528,"width":65,"size":20,"en":"BLECH!","ja":"オエッ！","zh-Hans":"呕！","zh-Hant":"嘔！"},
+    {"x":747,"y":655,"width":76,"size":25,"weight":700,"en":"WHAM","ja":"バキッ","zh-Hans":"砰—","zh-Hant":"砰—"},
+    {"x":748,"y":714,"width":96,"size":19,"angle":12,"en":"PATTER","ja":"バラバラ","zh-Hans":"啪嗒嗒","zh-Hant":"啪嗒嗒"},
+    {"x":501,"y":611,"width":73,"size":20,"align":"middle","en":"Nice job.","ja":"やるね","zh-Hans":"挺行啊","zh-Hant":"挺行嘛"}
+  ]},
+  "1188": {height:900,mask:"masks/1188.png",
+    original:"슬프지만, 생명이란 늘 자신보다 약자를 잡아먹고 경쟁자를 제거함으로써 살아가는 것이 섭리다 이것을 깨달은 인류(집단지성)는 생각했지. 좋아 그것이 이 자연의 섭리(circle of life)라면... 이따위 섭리 파.괴.해주지!!!!! 그리고는 단숨에 기후변화 티핑포인트를 뛰어넘었어 황!! 다시 쓰는 자연의 섭리 1화 -끝-",
+    lines:[
+    {"x":26,"y":179,"width":410,"size":24,"en":"Sad but true. To survive, every living\nthing eats those weaker than itself and\neliminates its rivals. That’s nature’s law.","ja":"悲しいけど、生き物は自分より弱い者を食べ、\n競争相手を排除して生きていく。\nそれが自然の摂理だ","zh-Hans":"很悲哀，但生物总是靠吞食弱者、\n消灭竞争对手活下去的。\n这就是自然法则","zh-Hant":"很悲哀，但生物總是靠吞食弱者、\n消滅競爭對手活下去的。\n這就是自然法則"},
+    {"x":464,"y":178,"width":409,"size":24,"en":"Realizing this, humanity (the hive mind)\nhad a thought.","ja":"これに気づいた人類（集合知）は考えた。","zh-Hans":"意识到这一点的人类（集体智慧）心想。","zh-Hant":"意識到這一點的人類（集體智慧）心想。"},
+    {"x":701,"y":232,"width":174,"size":23,"en":"Fine. If that’s\nnature’s law,\nthe circle of life…","ja":"よし、それが\n自然の摂理\n（命の循環）\nだってんなら…","zh-Hans":"好，既然这就是\n自然法则\n（生命循环）\n的话…","zh-Hant":"好，既然這就是\n自然法則\n（生命循環）\n的話…"},
+    {"x":25,"y":484,"width":404,"size":23,"en":"That law of yours? I’ll","ja":"そんな摂理、","zh-Hans":"这种破法则，看我","zh-Hant":"這種爛法則，看我"},
+    {"x":24,"y":538,"width":416,"size":53,"weight":900,"en":"SMASH. IT. TO. BITS!!!!!","ja":"ぶっ・壊・す！！！！！","zh-Hans":"砸·个·稀·烂！！！！！","zh-Hant":"砸・個・稀・爛！！！！！"},
+    {"x":464,"y":488,"width":405,"size":24,"en":"And over the climate tipping point\nwe went, in a single bound.","ja":"そうして一気に気候変動の転換点を\n飛び越えたんだ","zh-Hans":"于是，人类一跃就跨过了\n气候变化的临界点","zh-Hant":"於是，人類一躍就跨過了\n氣候變遷的臨界點"},
+    {"x":504,"y":732,"width":70,"size":28,"align":"middle","weight":700,"en":"HUP!!","ja":"とぉっ!!","zh-Hans":"嘿!!","zh-Hant":"嘿!!"},
+    {"x":880,"y":780,"width":474,"size":22,"align":"end","en":"Rewriting the Laws of Nature, Ep. 1 — END","ja":"自然の摂理を書き換える 第1話 ー完ー","zh-Hans":"重写自然法则 第1话 －完－","zh-Hant":"改寫自然法則 第1話 －完－"}
+  ]},
+  "1220": {height:900,mask:"masks/1220.png",
+    original:"의사소통 도구로 따지면 시(詩)는 신석기시대 간석기쯤 될까 미래에서 우리를 보면 철장에 갇혀 살던 사람들 같겠지 서로에 대해 거의 아무것도 주고받지 못한 사람들은 어떻게 그런 고립감을 참고 견디며 살아갔을지 평생 타인은 물론 자기 자신에 대해서조차 아무것도 모르고 죽을 때 느끼는 공허함은 얼마나 끔찍할지 궁금하겠지",
+    lines:[
+    {"x":24,"y":185,"width":413,"size":23,"en":"As communication tools go, is poetry about\non par with a Neolithic stone axe?","ja":"コミュニケーションの道具として、詩は\n新石器時代の磨製石器くらいだろうか","zh-Hans":"论沟通工具，诗大概相当于\n新石器时代的磨制石器吧","zh-Hant":"論溝通工具，詩大概相當於\n新石器時代的磨製石器吧"},
+    {"x":463,"y":187,"width":413,"size":24,"en":"To people in the future, we’ll look like\nwe spent our lives in cages.","ja":"未来の人から見れば、僕らは鉄格子の中で\n暮らしていたように見えるんだろうな","zh-Hans":"未来的人看我们，大概会觉得\n我们一辈子都被关在铁笼里吧","zh-Hant":"未來的人看我們，大概會覺得\n我們一輩子都被關在鐵籠裡吧"},
+    {"x":24,"y":495,"width":410,"size":24,"en":"How did people who could tell each other\nso little about themselves endure that\nkind of isolation?","ja":"自分のことを互いにほとんど伝えられない\n人たちは、どうやってあんな孤独に耐えて\n生きていけたんだろう","zh-Hans":"一群几乎无法向彼此传达自身感受的人，\n是怎么熬过那样的孤独，\n活下来的呢","zh-Hant":"一群幾乎無法向彼此傳達自身感受的人，\n是怎麼熬過那樣的孤獨，\n活下來的呢"},
+    {"x":462,"y":495,"width":411,"size":24,"en":"How awful was the emptiness they felt\nas they died, never having known a thing\nabout anyone, even themselves?","ja":"他人はおろか自分のことすら何もわからずに\n一生を終えるとき、その虚しさは\nどれほど恐ろしいものだったんだろう","zh-Hans":"一辈子不了解别人，甚至对自己也\n一无所知，临死时的那种空虚\n该有多可怕呢","zh-Hant":"一輩子不瞭解別人，甚至對自己也\n一無所知，臨死時的那種空虛\n該有多可怕呢"},
+    {"x":877,"y":754,"width":240,"size":24,"align":"end","en":"They’ll wonder.","ja":"って、思うんだろうな","zh-Hans":"他们会好奇吧","zh-Hant":"他們會好奇吧"}
+  ]},
+  "1222": {height:900,mask:"masks/1222.png",
+    original:"추상충동은 인간과 세계가 대립적일 때 형성되는 부조화의 감정이고 그 이원적 대립상태가 야기하는 불안에서 벗어나려는 욕구이며 정신적 활동이라고 한다면 틱 틱 추상예술이란, 불안한 현실을 개인수준에서만 극복하고 사회는 건드리지 않는 비겁함이 새어나와 형태를 갖춘 구조재생산에 일조겠다는 무의식의 선언이다",
+    lines:[
+    {"x":26,"y":181,"width":408,"size":23,"en":"If the urge to abstract is the sense of\ndiscord we feel when we find ourselves\nat odds with the world,","ja":"抽象衝動が、人間と世界が対立する時に\n生じる不調和の感情であり、","zh-Hans":"如果说，抽象冲动是人与世界\n相互对立时产生的不协调感，","zh-Hant":"如果說，抽象衝動是人與世界\n相互對立時產生的不協調感，"},
+    {"x":464,"y":180,"width":412,"size":23,"en":"and both the desire and the mental effort\nto escape the anxiety that this opposition\nbetween the two brings on,","ja":"その二項対立が引き起こす不安から\n逃れようとする欲求であり、精神の\n営みでもあるのなら","zh-Hans":"也是为了摆脱这种二元对立引发的\n不安而产生的欲望和精神活动，","zh-Hant":"也是為了擺脫這種二元對立引發的\n不安而產生的欲望和精神活動，"},
+    {"x":809,"y":302,"width":45,"size":19,"align":"middle","en":"tik","ja":"コツ","zh-Hans":"嗒","zh-Hant":"嗒"},
+    {"x":565,"y":358,"width":45,"size":19,"align":"middle","en":"tik","ja":"コツ","zh-Hans":"嗒","zh-Hant":"嗒"},
+    {"x":25,"y":489,"width":411,"size":22,"en":"then abstract art is cowardice seeping out\nand taking shape. The cowardice of facing\nan unsettling reality only as individuals,\nleaving society untouched.","ja":"抽象芸術とは、不安な現実を個人の次元でだけ\n克服し、社会には手をつけないという卑怯さが\n漏れ出して形をとった、","zh-Hans":"那么抽象艺术，就是只在个人层面\n克服令人不安的现实、对社会却不动分毫\n的那份怯懦，渗出来成了形，","zh-Hant":"那麼抽象藝術，就是只在個人層面\n克服令人不安的現實、對社會卻分毫不動\n的那份怯懦，滲出來有了形體，"},
+    {"x":463,"y":489,"width":408,"size":23,"en":"An unconscious declaration that we’ll\ndo our bit to reproduce the very same\nsocial structure.","ja":"構造の再生産に一役買おうという\n無意識の宣言である","zh-Hans":"成了一份无意识的宣言，\n要为社会结构的再生产出一份力。","zh-Hant":"成了一份無意識的宣言，\n要為社會結構的再生產出一份力。"}
+  ]},
+  "1223": {height:900,mask:"masks/1223.png",
+    original:"우리가 반복되는 일상에서 의미와 행복을 찾아야 하는 이유는 불평등에서 눈을 돌려 기득권층의 기회독점을 위한 사회적 배제를 방조함으로써 <상상력 차단> 소득계층 세습의 고착화를 통한 체제의 안정을 이루기 위해서예요 사회의 안정은 매일 같은 듯 다르게 반복되는 일상의 꾸준함에서 나오는 것이니까 말이죠 내일은 내일의 톱니바퀴가 돈다",
+    lines:[
+    {"x":23,"y":178,"width":413,"size":24,"en":"Why should we find meaning and happiness\nin the same old daily routine?","ja":"私たちが繰り返す日々の中に\n意味と幸せを見いだすべき理由は、","zh-Hans":"为什么我们要在日复一日的生活中\n寻找意义和幸福呢？","zh-Hant":"為什麼我們要在日復一日的生活中\n尋找意義和幸福呢？"},
+    {"x":464,"y":176,"width":411,"size":22,"en":"So we’ll ignore inequality and let the elite\nshut others out and hog every opportunity.","ja":"不平等から目をそらし、既得権益層が機会を\n独占するための社会的排除を\n黙認して、","zh-Hans":"为了让我们对不平等视而不见，\n纵容既得利益者排挤他人，独占机会，","zh-Hant":"為了讓我們對不平等視而不見，\n縱容既得利益者排擠他人，獨占機會，"},
+    {"x":650,"y":391,"width":223,"size":22,"en":"〈Imagination blocked〉","ja":"〈想像力を遮断〉","zh-Hans":"〈屏蔽想象力〉","zh-Hant":"〈阻斷想像力〉"},
+    {"x":25,"y":488,"width":410,"size":22,"en":"That keeps the system stable by making sure\nyou inherit your parents’ income bracket.","ja":"所得階層の世襲を定着させることで\n体制の安定を図るためです","zh-Hans":"从而让收入阶层世袭成为定局，\n维持体制稳定呀","zh-Hant":"讓所得階層世襲成為定局，\n好維持體制穩定呀"},
+    {"x":463,"y":489,"width":411,"size":23,"en":"After all, social stability comes from the\nsteady rhythm of our days, each a little\ndifferent, each much the same.","ja":"社会の安定は、同じようで少しずつ違う\n毎日を、こつこつ繰り返すことから\n生まれるのですから","zh-Hans":"毕竟，社会的稳定就来自日常生活的\n持之以恒，每天看似一样，\n又有点不一样。","zh-Hant":"畢竟，社會的穩定就來自日常生活的\n持之以恆，每天看似一樣，\n又有點不一樣。"},
+    {"x":877,"y":748,"width":398,"size":23,"align":"end","en":"Tomorrow is another turn of the gears.","ja":"明日は明日の歯車が回る","zh-Hans":"明天自有明天的齿轮转动","zh-Hant":"明天自有明天的齒輪轉動"}
+  ]},
+  "1247": {height:900,mask:"masks/1247.png",
+    original:"교회의 일요일 예배가 본래 미트라교의 성일에서 유래되었고 최대의 명절인 성탄절 역시 원래 태양신의 탄생일이라는 것이 함의하는 바는 일반 대중들의 인식과는 달리 기독교는 전혀 경직된 종교가 아니라 예수천국 불신지옥 엄마 아빠가 사랑해서 나를 낳았어요!♡ 포용과 화합의 종교라는 것이다",
+    lines:[
+    {"x":34,"y":184,"width":404,"size":23,"en":"That Sunday worship in church originated\nin the holy day of Mithraism,","ja":"教会の日曜礼拝がもともとミトラ教の\n聖日に由来すること、","zh-Hans":"教会的星期日礼拜源自密特拉教的圣日，","zh-Hant":"教會的星期日禮拜源自密特拉教的聖日，"},
+    {"x":461,"y":184,"width":408,"size":23,"en":"and that Christmas, its greatest feast,\nwas originally the birthday of the sun god,\nsuggests that","ja":"そして最大の祝日であるクリスマスも\n本来は太陽神の誕生日だったことが\n意味するのは、","zh-Hans":"而最盛大的节日圣诞节，\n原本也是太阳神的诞辰。\n这些都意味着，","zh-Hant":"而最盛大的節日聖誕節，\n原本也是太陽神的誕辰。\n這些都意味著，"},
+    {"x":32,"y":490,"width":406,"size":23,"en":"contrary to popular belief, Christianity\nis far from rigid.","ja":"世間一般の認識とは裏腹に、キリスト教は\n決して堅苦しい宗教などではなく、","zh-Hans":"与大众的印象相反，基督教\n绝非一个僵化的宗教，","zh-Hant":"與大眾的印象相反，基督教\n絕非一個僵化的宗教，"},
+    {"x":278,"y":688,"width":91,"size":17,"angle":-54,"weight":700,"en":"JESUS → HEAVEN\nNO FAITH → HELL","ja":"イエスで天国\n不信仰は地獄","zh-Hans":"信耶稣上天堂\n不信下地狱","zh-Hant":"信耶穌上天堂\n不信下地獄"},
+    {"x":391,"y":566,"width":78,"size":14,"align":"middle","angle":-9,"en":"Mom and Dad\nloved each other\nso here I am! ♡","ja":"パパとママが\n愛し合って僕が\n生まれたよ！♡","zh-Hans":"爸爸妈妈\n相爱才有了\n我！♡","zh-Hant":"爸爸媽媽\n相愛才有了\n我！♡"},
+    {"x":462,"y":489,"width":403,"size":25,"en":"It’s a religion of tolerance and harmony.","ja":"包容と調和の宗教だということだ。","zh-Hans":"而是一个讲求包容与和谐的宗教。","zh-Hant":"而是一個講求包容與和諧的宗教。"}
+  ]},
+  "1256": {height:900,mask:"masks/1256.png",
+    original:"실러캔스가 4억 년 동안 거의 진화하지 않은 비결은 환경에 적응하는 데 불리한 유전형질이 사라지지 않는 다시 말해 약자가 외면 받지 않는 사회입니다 진화란 부끄러움인 것입니다 [과학] 인간은 지금도 진화 중 “수명 단축 유전자 변이…",
+    lines:[
+    {"x":33,"y":188,"width":403,"size":25,"en":"The secret to how coelacanths have\nbarely evolved in 400 million years","ja":"シーラカンスが４億年もの間\nほとんど進化しなかった秘訣は","zh-Hans":"腔棘鱼四亿年来几乎没有进化的秘诀","zh-Hant":"腔棘魚四億年來幾乎沒有演化的祕訣"},
+    {"x":463,"y":188,"width":405,"size":24,"en":"is a society where even inherited traits\nthat hinder adaptation don’t die out.","ja":"環境への適応に不利な遺伝形質が\n消えない社会、","zh-Hans":"是一个连不利于适应环境的遗传特征\n都不会消失的社会","zh-Hant":"是一個連不利於適應環境的遺傳特徵\n都不會消失的社會"},
+    {"x":33,"y":491,"width":402,"size":24,"en":"In other words, a society that doesn’t\nturn its back on the weak.","ja":"言い換えれば、弱者に背を向けない\n社会です","zh-Hans":"换句话说，就是一个不会对弱者\n视而不见的社会","zh-Hant":"換句話說，就是一個不會對弱者\n視而不見的社會"},
+    {"x":463,"y":493,"width":405,"size":26,"en":"Evolution is something to be ashamed of.","ja":"進化とは恥ずべきことなのです","zh-Hans":"进化是件可耻的事","zh-Hant":"演化是件可恥的事"},
+    {"x":756,"y":575,"width":106,"size":13,"angle":-14,"weight":700,"en":"[Science]","ja":"【科学】","zh-Hans":"【科学】","zh-Hant":"【科學】"},
+    {"x":762,"y":593,"width":110,"size":14,"angle":-14,"weight":700,"en":"Humans still evolving","ja":"人類は今も進化中","zh-Hans":"人类仍在进化","zh-Hant":"人類仍在演化"},
+    {"x":767,"y":611,"width":104,"size":13,"angle":-14,"weight":700,"en":"“Life-cutting mutation…","ja":"「寿命を縮める変異…","zh-Hans":"“缩短寿命的基因变异…","zh-Hant":"「縮短壽命的基因變異…"}
+  ]},
+  "1260": {height:900,mask:"masks/1260.png",
+    original:"성격유형시리즈 주변에 한 명씩 꼭 있는 남에게 싫은 소리 못 하는 사람 특징 ❶상대방이 조언만 해도 죽여버리고 싶어짐 그래서 못 함. 남들도 자기처럼 생각하는 줄 알고 살해당하기 싫어서 근데 자신은 연륜이 쌓이고 지혜로워져서 살인충동을 억누를 수 있음 殺! 근데 사실 제일 위험한 범죄자유형임",
+    lines:[
+    {"x":27,"y":153,"width":331,"size":17,"en":"Personality Types","ja":"性格タイプシリーズ","zh-Hans":"性格类型系列","zh-Hant":"性格類型系列"},
+    {"x":36,"y":193,"width":398,"size":31,"en":"We all know someone like this","ja":"身近に一人は必ずいる","zh-Hans":"身边总有这样一个人","zh-Hant":"身邊總有這樣一個人"},
+    {"x":33,"y":264,"width":142,"size":32,"en":"The type\nwho can’t say\na harsh word\nto anyone","ja":"人に\nきついことを\n言えない人の\n特徴","zh-Hans":"说不出\n半句重话\n的人有个\n特点","zh-Hant":"說不出\n半句重話\n的人有個\n特徵"},
+    {"x":463,"y":188,"width":404,"size":23,"en":"❶ Offer them advice and they want\nto kill you.","ja":"❶ ちょっと助言されただけで相手を\nぶっ殺したくなる","zh-Hans":"❶ 别人光是提个建议，\n就想把对方弄死","zh-Hant":"❶ 別人光是給個建議，\n就想把對方弄死"},
+    {"x":31,"y":492,"width":405,"size":23,"en":"That’s why. They think everyone’s like them,\nand they don’t want to get murdered.","ja":"だから言えない。みんな自分と同じだと\n思ってるし、殺されたくないから","zh-Hans":"所以才不敢说。以为别人也跟自己一样，\n又不想被杀","zh-Hant":"所以才不敢說。以為別人也跟自己一樣，\n又不想被殺"},
+    {"x":463,"y":492,"width":401,"size":23,"en":"They’ve grown older and wiser, though.\nThey can control their murderous urges.","ja":"でも本人は年を重ねて賢くなったので\n殺意を抑えることができる","zh-Hans":"不过自己年纪大了，智慧也增长了，\n已经能克制杀人的冲动了","zh-Hant":"不過自己年紀大了，智慧也增長了，\n已經能克制殺人的衝動了"},
+    {"x":670,"y":623,"width":74,"size":29,"align":"middle","en":"KILL!","ja":"殺！","zh-Hans":"杀！","zh-Hant":"殺！"},
+    {"x":462,"y":742,"width":405,"size":23,"en":"Actually the most dangerous kind of criminal.","ja":"でも実は一番危険なタイプの犯罪者","zh-Hans":"但其实是最危险的那类罪犯","zh-Hant":"但其實是最危險的那類罪犯"}
+  ]},
+  "1272": {height:900,mask:"masks/1272.png",
+    original:"\"자살\"을 거꾸로 읽어보세요 자살 다음은 \"내힘들다\"를 거꾸로 읽어보세요 내힘들다 이제 출근하세요 출근 끝",
+    transcript:{"en":"Read “자살” (suicide) backwards. 살자 — Let’s live. Now try “내힘들다” (I’m struggling). 다들힘내 — Hang in there, everyone. Now go to work. WORK END","ja":"韓国語の「자살」（自殺）を逆から読むと？ 살자 ＝ 生きよう 次は「내힘들다」（しんどい）を逆から。 다들힘내 ＝ みんな頑張れ では出勤してください 出勤 終","zh-Hans":"请把韩语的“자살”（自杀）倒过来念 살자，活下去吧 接着把“내힘들다”（我好累）倒过来念 다들힘내，大家加油 现在请去上班 上班 完","zh-Hant":"請把韓文的「자살」（自殺）倒過來唸 살자，活下去吧 接著把「내힘들다」（我好累）倒過來唸 다들힘내，大家加油 現在請去上班 上班 完"},
+    lines:[
+    {"x":33,"y":183,"width":405,"size":22,"en":"Read “자살” (suicide) backwards.","ja":"韓国語の「자살」（自殺）を逆から読むと？","zh-Hans":"请把韩语的“자살”（自杀）倒过来念","zh-Hant":"請把韓文的「자살」（自殺）倒過來唸"},
+    {"x":33,"y":212,"width":404,"size":22,"en":"살자 — Let’s live.","ja":"살자 ＝ 生きよう","zh-Hans":"살자，活下去吧","zh-Hant":"살자，活下去吧"},
+    {"x":100,"y":362,"width":140,"size":133,"align":"middle","weight":700,"en":"자","ja":"자","zh-Hans":"자","zh-Hant":"자"},
+    {"x":371,"y":362,"width":140,"size":133,"align":"middle","weight":700,"en":"살","ja":"살","zh-Hans":"살","zh-Hant":"살"},
+    {"x":463,"y":183,"width":405,"size":22,"en":"Now try “내힘들다” (I’m struggling).","ja":"次は「내힘들다」（しんどい）を逆から。","zh-Hans":"接着把“내힘들다”（我好累）倒过来念","zh-Hant":"接著把「내힘들다」（我好累）倒過來唸"},
+    {"x":463,"y":212,"width":405,"size":22,"en":"다들힘내 — Hang in there, everyone.","ja":"다들힘내 ＝ みんな頑張れ","zh-Hans":"다들힘내，大家加油","zh-Hant":"다들힘내，大家加油"},
+    {"x":573,"y":433,"width":141,"size":71,"align":"middle","weight":700,"en":"내힘","ja":"내힘","zh-Hans":"내힘","zh-Hant":"내힘"},
+    {"x":797,"y":433,"width":146,"size":71,"align":"middle","weight":700,"en":"들다","ja":"들다","zh-Hans":"들다","zh-Hant":"들다"},
+    {"x":34,"y":493,"width":405,"size":26,"en":"Now go to work.","ja":"では出勤してください","zh-Hans":"现在请去上班","zh-Hant":"現在請去上班"},
+    {"x":94,"y":658,"width":129,"size":101,"align":"middle","weight":700,"en":"WO","ja":"出","zh-Hans":"上","zh-Hant":"上"},
+    {"x":374,"y":658,"width":128,"size":101,"align":"middle","weight":700,"en":"RK","ja":"勤","zh-Hans":"班","zh-Hant":"班"},
+    {"x":801,"y":712,"width":132,"size":93,"align":"middle","weight":700,"en":"END","ja":"終","zh-Hans":"完","zh-Hant":"完"}
+  ]},
+  "1298": {height:900,mask:"masks/1298.png",
+    original:"집값이 천정부지로 치솟는 이유 지구의 대지는 원래 인간의 소유물이 아니기 때문 하지만 많은 사람들이 내 집이 주어지지 않음을 통하여 따끔~ 여기에 내 자리는 없어.. 내 삶이 주어지지 않는다는 사실을 견뎌냅니다 삶은 내 것이 아니구나... 항체 이놈들! 다 대비하고 있었다! 으악! 기억세포",
+    lines:[
+    {"x":33,"y":184,"width":402,"size":25,"en":"Why housing prices keep skyrocketing","ja":"住宅価格が青天井で上がり続ける理由","zh-Hans":"为什么房价一路飙升","zh-Hant":"為什麼房價一路飆漲"},
+    {"x":464,"y":184,"width":402,"size":25,"en":"Because the land on Earth was never\nours to own.","ja":"地球の大地はそもそも人間の\n所有物じゃないから","zh-Hans":"因为地球上的土地本来就不属于人类","zh-Hant":"因為地球上的土地本來就不屬於人類"},
+    {"x":33,"y":489,"width":402,"size":24,"en":"But for many of us, being denied\na home of our own","ja":"でも多くの人は、自分の家を\n与えられないことで","zh-Hans":"然而对很多人来说，得不到\n属于自己的房子，","zh-Hant":"然而對很多人來說，得不到\n屬於自己的房子，"},
+    {"x":367,"y":576,"width":64,"size":18,"align":"middle","en":"Prick~","ja":"チクッ","zh-Hans":"扎～","zh-Hant":"刺～"},
+    {"x":258,"y":679,"width":107,"size":17,"align":"middle","en":"There’s no place\nfor me here…","ja":"ここに僕の\n居場所はない…","zh-Hans":"这里没有\n我的位置…","zh-Hant":"這裡沒有\n我的位置…"},
+    {"x":463,"y":488,"width":406,"size":23,"en":"helps us bear being denied a life of our own.","ja":"自分の人生すら与えられないという事実に\n耐えているのです","zh-Hans":"反而让他们得以承受连人生都不属于\n自己这个事实","zh-Hant":"反而讓他們得以承受連人生都不屬於\n自己這個事實"},
+    {"x":575,"y":556,"width":107,"size":17,"align":"middle","en":"So my life\nisn’t mine…","ja":"人生は僕のもの\nじゃないんだ…","zh-Hans":"原来人生\n不属于我…","zh-Hant":"原來人生\n不屬於我…"},
+    {"x":664,"y":578,"width":58,"size":14,"align":"middle","en":"Antibody","ja":"抗体","zh-Hans":"抗体","zh-Hant":"抗體"},
+    {"x":786,"y":548,"width":123,"size":17,"align":"middle","en":"You punks! I was\nready for you!","ja":"こいつらめ！\n全部お見通しだ！","zh-Hans":"小样！我早就\n准备好了！","zh-Hant":"小樣！我早就\n準備好了！"},
+    {"x":661,"y":706,"width":76,"size":21,"en":"Aagh!","ja":"うわっ！","zh-Hans":"啊！","zh-Hant":"啊！"},
+    {"x":788,"y":739,"width":123,"size":17,"align":"middle","en":"Memory cell","ja":"記憶細胞","zh-Hans":"记忆细胞","zh-Hant":"記憶細胞"}
+  ]},
+  "1307": {height:900,mask:"masks/1307.png",
+    original:"어린 시절 나에게 해주고 싶은 말 잘하고 있어 쓰담쓰담 옳지옳지 쓰담쓰담 News 자기위로를 하려고 시간여행까지 한 남자 \"ㅁㅁ는 크면 이런 거 하는 거야?\" 덕분에 어린 시절의 남자는 반에서 왕따",
+    lines:[
+    {"x":34,"y":195,"width":403,"size":25,"en":"What I’d like to tell my younger self","ja":"子供の頃の自分にかけてあげたい言葉","zh-Hans":"想对小时候的自己说的话","zh-Hant":"想對小時候的自己說的話"},
+    {"x":463,"y":195,"width":404,"size":26,"en":"You’re doing great.","ja":"よくやってるよ","zh-Hans":"你做得很好","zh-Hant":"你做得很好"},
+    {"x":605,"y":287,"width":44,"size":12,"angle":-24,"en":"pat pat","ja":"なでなで","zh-Hans":"摸摸头","zh-Hant":"摸摸頭"},
+    {"x":34,"y":500,"width":155,"size":24,"en":"There, there.","ja":"よしよし","zh-Hans":"乖，乖","zh-Hant":"乖，乖"},
+    {"x":201,"y":511,"width":25,"size":8,"angle":-16,"en":"pat pat","ja":"なでなで","zh-Hans":"摸摸头","zh-Hant":"摸摸頭"},
+    {"x":552,"y":592,"width":196,"size":46,"angle":-18,"en":"News","ja":"ニュース","zh-Hans":"新闻","zh-Hant":"新聞"},
+    {"x":611,"y":621,"width":145,"size":18,"angle":-18,"weight":700,"en":"Man Travels Through\nTime to Comfort","ja":"自分を慰めるために\nタイムトラベル","zh-Hans":"男子为安慰自己\n竟穿越时空","zh-Hant":"男子為安慰自己\n竟穿越時空"},
+    {"x":721,"y":639,"width":50,"size":19,"angle":-18,"weight":700,"en":"Himself","ja":"した男","zh-Hans":"回到过去","zh-Hant":"回到過去"},
+    {"x":570,"y":706,"width":216,"size":15,"angle":-18,"en":"“So this is what □□ does when he grows up?”","ja":"「□□って大きくなったらこんなことするの？」","zh-Hans":"“□□长大以后就干这种事啊？”","zh-Hant":"「□□長大以後就做這種事喔？」"},
+    {"x":575,"y":725,"width":182,"size":15,"angle":-18,"en":"Classmates now shun\nhis younger self","ja":"おかげで幼い頃の彼はクラスで\n仲間外れに","zh-Hans":"害得童年的他在班里\n被孤立","zh-Hant":"害得小時候的他在班上\n被排擠"}
+  ]},
+  "1379": {height:900,mask:"masks/1379.png",
+    original:"지금 부동산에 투자하면 좆되는 이유 근미래에 동물권도 헌법으로 보장할 건데 헌법 법 인간이 다른 동식물들 다 내쫓고 땅 차지한 다음에 다른 동물종 배제하고 지들끼리만 임의로 한 계약들이 그때도 유효할 리가;; 존나 빻음 국가인권위원회 나쁜 동물권보장법 반대 착한 인권 절대 지켜 나쁜 동물권보장법 반대",
+    lines:[
+    {"x":33,"y":192,"width":403,"size":24,"en":"Why buying real estate now will fuck you over","ja":"今、不動産に投資するとクソほど詰む理由","zh-Hans":"为什么现在投资房地产就他妈完了","zh-Hant":"為什麼現在投資房地產就他媽完了"},
+    {"x":464,"y":193,"width":402,"size":24,"en":"Soon the constitution will protect\nanimal rights, too.","ja":"近い将来、動物の権利も憲法で\n保障されるわけで","zh-Hans":"不久的将来，动物权利也会受到\n宪法保障","zh-Hant":"不久的將來，動物權利也會受到\n憲法保障"},
+    {"x":608,"y":348,"width":121,"size":31,"align":"middle","weight":700,"en":"Constitution","ja":"憲法","zh-Hans":"宪法","zh-Hant":"憲法"},
+    {"x":778,"y":391,"width":43,"size":20,"align":"middle","angle":10,"en":"Law","ja":"法","zh-Hans":"法","zh-Hant":"法"},
+    {"x":32,"y":493,"width":401,"size":23,"en":"Humans kicked out every other animal\nand plant, grabbed the land and drew up\ncontracts among themselves, leaving every\nother species out. Like those’ll still hold up…","ja":"人間が他の動植物を全部追い出して\n土地をぶん取って、他の動物を締め出して\n自分らだけで勝手に結んだ契約が\nその時も有効なわけないじゃん…","zh-Hans":"人类赶走了其他动植物，霸占了土地，\n把其他动物都排除在外，\n自说自话签的那些合同，\n到时候怎么可能还有效啊……","zh-Hant":"人類趕走了其他動植物，霸占了土地，\n把其他動物都排除在外，\n自作主張簽的那些合約，\n到時候怎麼可能還有效啊……"},
+    {"x":412,"y":648,"width":55,"size":18,"align":"middle","en":"Fucked\nup.","ja":"クソ\nすぎ","zh-Hans":"真他妈\n离谱","zh-Hant":"有夠\n靠北"},
+    {"x":621,"y":550,"width":115,"size":15,"angle":-8,"weight":700,"en":"National Human\nRights Commission","ja":"国家人権委員会","zh-Hans":"国家人权委员会","zh-Hant":"國家人權委員會"},
+    {"x":495,"y":584,"width":62,"size":12,"align":"middle","weight":700,"en":"NO TO THE EVIL\nANIMAL RIGHTS\nACT","ja":"悪法・動物権\n保障法に\n反対","zh-Hans":"反对恶法\n动物权益\n保障法","zh-Hant":"反對惡法\n動物權益\n保障法"},
+    {"x":599,"y":657,"width":55,"size":13,"align":"middle","angle":-12,"weight":700,"en":"PROTECT\nGOOD HUMAN\nRIGHTS!","ja":"善き人権\n絶対に\n守れ","zh-Hans":"誓死捍卫\n善良的\n人权","zh-Hant":"誓死捍衛\n善良的\n人權"},
+    {"x":767,"y":633,"width":157,"size":26,"align":"middle","angle":3,"weight":700,"en":"NO TO THE EVIL\nANIMAL RIGHTS\nACT","ja":"悪法\n動物権保障法\n反対","zh-Hans":"反对恶法\n动物权益\n保障法","zh-Hant":"反對惡法\n動物權益\n保障法"}
+  ]},
+  "1420": {height:900,mask:"masks/1420.png",
+    original:"착상품화(着-) 노동자로서의 자신과 예술가로서의 자신을 구분한 후에 노동자로 번 돈을 예술가 자신에게 지불함으로써 본인 예술 노동의 상품으로서의 가치를 강제로 인정해버린다 척- 챙그랑- 그 다음 분리된 두 자아를 하나로 합치면 착상품화(着-)의 1단계 이렇게 또 예술가들에게 한방 먹어버리는 자본주의",
+    lines:[
+    {"x":32,"y":142,"width":610,"size":31,"en":"Recommodification (putting it on)","ja":"着商品化","zh-Hans":"着商品化（穿上）","zh-Hant":"著商品化（穿上）"},
+    {"x":33,"y":185,"width":396,"size":23,"en":"First, separate your working self\nfrom your artist self.","ja":"まず労働者としての自分と芸術家としての\n自分を切り分ける","zh-Hans":"先把身为劳动者的自己和\n身为艺术家的自己分开","zh-Hant":"先把身為勞工的自己和\n身為藝術家的自己分開"},
+    {"x":464,"y":185,"width":403,"size":23,"en":"Pay your artist self the money\nyou earned as a worker.","ja":"労働者として稼いだ金を\n芸術家の自分に支払うことで","zh-Hans":"把自己当劳动者赚的钱，\n付给身为艺术家的自己，","zh-Hant":"把自己當勞工賺的錢，\n付給身為藝術家的自己，"},
+    {"x":33,"y":488,"width":401,"size":23,"en":"There. You’ve forced recognition of your\nartistic labor’s value as a commodity.","ja":"自分の芸術労働の商品としての価値を\n強引に認めてしまう","zh-Hans":"强行承认自己的艺术劳动\n具有商品价值","zh-Hant":"強行承認自己的藝術勞動\n具有商品價值"},
+    {"x":99,"y":622,"width":70,"size":27,"angle":-15,"weight":700,"en":"SNAP","ja":"サッ","zh-Hans":"唰—","zh-Hant":"唰—"},
+    {"x":129,"y":731,"width":62,"size":17,"align":"middle","en":"Clink","ja":"チャリン","zh-Hans":"叮当","zh-Hant":"叮噹"},
+    {"x":463,"y":488,"width":406,"size":23,"en":"Now merge your two selves back into one.\nThat’s step one of recommodification.","ja":"あとは分けた二つの自我を一つに戻せば\n着商品化の第１段階","zh-Hans":"再把分开的两个自我合二为一，\n这就是着商品化的第一步","zh-Hant":"再把分開的兩個自我合而為一，\n這就是著商品化的第一步"},
+    {"x":592,"y":707,"width":275,"size":23,"en":"And once again, artists land\na blow on capitalism.","ja":"こうしてまたも芸術家に\n一杯食わされる資本主義","zh-Hans":"资本主义就这样又挨了\n艺术家们一拳","zh-Hant":"資本主義就這樣又挨了\n藝術家們一拳"}
+  ]},
+  "1434": {height:900,mask:"masks/1434.png",
+    original:"체제예술 또는 체제 미술이란 사회 체제에 어떤 형상을 디자인하여 시스템 내에 작품을 만들어내는 예술이다 대표 작품; 예술인복지재단 나 창작지원금 탔어! 쓰담쓰담 오구 그래또요? 예술가 비하하지 마세요! ^^/",
+    lines:[
+    {"x":32,"y":185,"width":405,"size":24,"en":"System art, or systems art, creates works\nwithin a social system by designing forms\nin the very fabric of that system.","ja":"体制芸術、または体制美術とは、社会体制に\nある形をデザインすることで、システムの\n中に作品を生み出す芸術である","zh-Hans":"体制艺术，又称体制美术，是通过\n在社会体制中设计某种形态，\n从而在系统内部创造作品的艺术","zh-Hant":"體制藝術，又稱體制美術，是透過\n在社會體制中設計某種形態，\n進而在系統內部創造作品的藝術"},
+    {"x":464,"y":185,"width":404,"size":23,"en":"Notable work — Artists Welfare Foundation","ja":"代表作「芸術家福祉財団」","zh-Hans":"代表作《艺术家福利基金会》","zh-Hant":"代表作《藝術家福利基金會》"},
+    {"x":33,"y":490,"width":335,"size":24,"en":"I got an arts grant!","ja":"創作助成金もらったよ！","zh-Hans":"我拿到创作补助金了！","zh-Hant":"我拿到創作補助了！"},
+    {"x":102,"y":545,"width":100,"size":20,"align":"middle","en":"pat pat","ja":"なでなで","zh-Hans":"摸摸头","zh-Hant":"摸摸頭"},
+    {"x":191,"y":542,"width":170,"size":22,"en":"Awww, did youuu?","ja":"あら〜そうでちゅか？","zh-Hans":"哎哟，真的呀宝宝？","zh-Hant":"哎唷，真的呀寶寶？"},
+    {"x":463,"y":489,"width":404,"size":25,"en":"Please don’t belittle artists!","ja":"芸術家をバカにしないでください！","zh-Hans":"请不要贬低艺术家！","zh-Hant":"請不要貶低藝術家！"},
+    {"x":864,"y":739,"width":89,"size":46,"align":"end","weight":700,"en":"^^/","ja":"^^/","zh-Hans":"^^/","zh-Hant":"^^/"}
   ]}
 };
