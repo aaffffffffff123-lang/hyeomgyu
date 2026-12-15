@@ -1926,5 +1926,24 @@ const comicPages = {
     {"x":464,"y":480,"width":404,"size":21,"en":"You’ve passed the Automation Equipment\nTechnician exam.","ja":"自動化設備技能士、合格です。","zh-Hans":"自动化设备技能士考试，您通过了。","zh-Hant":"自動化設備技術士考試，您合格了。"},
     {"x":550,"y":614,"width":83,"size":11,"angle":-16,"en":"National Skills\nCertificate","ja":"国家技術資格証","zh-Hans":"国家技术资格证","zh-Hant":"國家技術資格證"},
     {"x":589,"y":704,"width":61,"size":10,"angle":-16,"en":"Republic of Korea","ja":"大韓民国","zh-Hans":"大韩民国","zh-Hant":"大韓民國"}
+  ]},
+  "1257": {height:900,mask:"masks/1257.png",
+    original:"해탈의 경지에 도달하지 못한 사람은 그 깨달음, 경지 또는 구원된 상태에 도달할 때까지 계속하여 이 세상으로 재탄생한다. 마치 태어나 태어나! 죽어 죽어! 죽어! 다시, 태어나 태어나!! 동작봐라 목소리 그것밖에 안 나옵니깟! ㅠ아닙니다! 얼차려",
+    transcript:{"en":"Those who have yet to attain liberation are reborn into this world again and again until they reach that state of enlightenment or salvation. Just like Be born Be born! Die Die! Die! Again, be born Be born!! Look alive! Is that as loud as you GET! T_T No, sir! punishment drills.","ja":"解脱に至らぬ者は、その悟りの境地、あるいは救われた状態に至るまで、何度でもこの世に生まれ変わる。まるで 生まれろ 生まれろ！ 死ね 死ね！ 死ね！ もう一度、生まれろ 生まれろ!! なんだその動き！声はそれしか出ないのかッ！ (泣) 違います！ 懲罰訓練","zh-Hans":"尚未解脱的人，会一遍遍地重生于这个世界，直到达到觉悟的境界或获得救赎。就像 出生 出生！ 死 死！ 死！ 再来，出生 出生!! 看看这动作！你们的声音就这么小吗！ T_T 报告，不是！ 罚操","zh-Hant":"尚未解脫的人，會一次又一次重生於這個世上，直到達到覺悟的境界或獲得救贖。就像 出生 出生！ 死 死！ 死！ 再來，出生 出生!! 看看這動作！你們的聲音就這麼小嗎！ T_T 報告，不是！ 罰操"},
+    lines:[
+    {"x":34,"y":183,"width":403,"size":21,"en":"Those who have yet to attain liberation are\nreborn into this world again and again until\nthey reach that state of enlightenment or\nsalvation. Just like","ja":"解脱に至らぬ者は、その悟りの境地、\nあるいは救われた状態に至るまで、\n何度でもこの世に生まれ変わる。\nまるで","zh-Hans":"尚未解脱的人，会一遍遍地\n重生于这个世界，直到达到\n觉悟的境界或获得救赎。\n就像","zh-Hant":"尚未解脫的人，會一次又一次\n重生於這個世上，直到達到\n覺悟的境界或獲得救贖。\n就像"},
+    {"x":194,"y":332,"width":84,"size":22,"align":"middle","en":"Be born","ja":"生まれろ","zh-Hans":"出生","zh-Hant":"出生"},
+    {"x":157,"y":431,"width":105,"size":24,"align":"middle","en":"Be born!","ja":"生まれろ！","zh-Hans":"出生！","zh-Hant":"出生！"},
+    {"x":526,"y":194,"width":65,"size":25,"align":"middle","en":"Die","ja":"死ね","zh-Hans":"死","zh-Hant":"死"},
+    {"x":669,"y":219,"width":83,"size":26,"align":"middle","en":"Die!","ja":"死ね！","zh-Hans":"死！","zh-Hant":"死！"},
+    {"x":595,"y":421,"width":83,"size":26,"align":"middle","en":"Die!","ja":"死ね！","zh-Hans":"死！","zh-Hant":"死！"},
+    {"x":373,"y":503,"width":74,"size":21,"align":"middle","en":"Again,\nbe born","ja":"もう一度、\n生まれろ","zh-Hans":"再来，\n出生","zh-Hant":"再來，\n出生"},
+    {"x":231,"y":692,"width":114,"size":25,"align":"middle","en":"Be born!!","ja":"生まれろ!!","zh-Hans":"出生!!","zh-Hant":"出生!!"},
+    {"x":463,"y":488,"width":180,"size":25,"en":"Look alive!\nIs that as loud","ja":"なんだその動き！\n声はそれしか","zh-Hans":"看看这动作！\n你们的声音","zh-Hant":"看看這動作！\n你們的聲音"},
+    {"x":463,"y":556,"width":87,"size":25,"en":"as you","ja":"出ないの","zh-Hans":"就这么小","zh-Hant":"就這麼小"},
+    {"x":550,"y":553,"width":52,"size":24,"stroke":"none","en":"GET!","ja":"かッ！","zh-Hans":"吗！","zh-Hant":"嗎！"},
+    {"x":555,"y":562,"width":63,"size":31,"weight":700,"en":"GET!","ja":"かッ！","zh-Hans":"吗！","zh-Hant":"嗎！"},
+    {"x":482,"y":708,"width":155,"size":23,"en":"T_T No, sir!","ja":"(泣) 違います！","zh-Hans":"T_T 报告，不是！","zh-Hant":"T_T 報告，不是！"},
+    {"x":870,"y":741,"width":218,"size":23,"align":"end","en":"punishment drills.","ja":"懲罰訓練","zh-Hans":"罚操","zh-Hant":"罰操"}
   ]}
 };
