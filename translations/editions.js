@@ -6216,5 +6216,30 @@ Object.assign(comicPages, {
       {"x": 29, "y": 501, "width": 402, "size": 26, "en": "’Cause I fucking hate it.", "ja": "俺、これ大っ嫌いだから。", "zh-Hans": "因为我他妈最讨厌这个了。", "zh-Hant": "因為我他媽超討厭這個。"},
       {"x": 678, "y": 708, "width": 346, "size": 34, "align": "middle", "en": "Hyeomgyu in Three Panels,", "ja": "ヒョムギュの３コマ、", "zh-Hans": "Hyeomgyu 三格漫画，", "zh-Hant": "Hyeomgyu 三格漫畫，"}
     ]
+  },
+  "0499": {
+    height: 900,
+    mask: "masks/0499.png",
+    original: "바퀴벌레가 징그러운 이유는 살려고 발버둥 치기 때문이야 버둥버둥 스스로 죽는 법도 몰라서 비굴하게 마냥 버티기만 하니까 퍽 3억 년 동안 발전이 없지 퍽퍽",
+    lines: [
+      {"x": 27, "y": 175, "width": 411, "size": 22, "en": "What makes roaches so disgusting\nis how hard they fight to stay alive.", "ja": "ゴキブリが気持ち悪いのは、\n生きようと必死にもがくからだよ。", "zh-Hans": "蟑螂之所以恶心，\n就是因为它们为了活命拼命挣扎。", "zh-Hant": "蟑螂之所以噁心，\n就是因為牠們為了活命拚命掙扎。"},
+      {"x": 314, "y": 374, "width": 108, "size": 22, "align": "middle", "angle": -24, "en": "flail flail", "ja": "ジタバタ", "zh-Hans": "扑腾扑腾", "zh-Hant": "撲騰撲騰"},
+      {"x": 466, "y": 175, "width": 412, "size": 22, "en": "They don’t even know how to die.\nThey just cling to life. Pathetic.", "ja": "自分で死ぬことも知らず、\nみっともなく生にしがみつくばかりでさ。", "zh-Hans": "连怎么自己去死都不知道，\n只会一个劲儿地苟且偷生。", "zh-Hant": "連怎麼自己去死都不知道，\n只會一味地苟且偷生。"},
+      {"x": 788, "y": 402, "width": 125, "size": 40, "align": "middle", "weight": 700, "angle": -10, "en": "THUD", "ja": "ドン", "zh-Hans": "砰", "zh-Hant": "砰"},
+      {"x": 28, "y": 486, "width": 408, "size": 22, "en": "300 million years and still no progress.", "ja": "３億年たっても進歩がない。", "zh-Hans": "三亿年了，一点长进都没有。", "zh-Hant": "三億年了，一點長進都沒有。"},
+      {"x": 789, "y": 697, "width": 172, "size": 35, "align": "middle", "weight": 700, "angle": -16, "en": "THUD THUD", "ja": "ドンドン", "zh-Hans": "砰砰", "zh-Hant": "砰砰"}
+    ]
+  },
+  "0588": {
+    height: 900,
+    mask: "masks/0588.png",
+    original: "니 작업 구려 장르 간의 경계도 해체된 세상에서 좋은 작업과 그렇지 않은 작업을 나누다니 넌 아직도 과거의 굴레에서 벗어나지 못했구나 니 작업 구려 구별은 폭력이다",
+    lines: [
+      {"x": 27, "y": 185, "width": 295, "size": 27, "en": "Your work sucks.", "ja": "お前の作品、ダサいな。", "zh-Hans": "你这作品真烂。", "zh-Hant": "你這作品真爛。"},
+      {"x": 465, "y": 177, "width": 409, "size": 21, "en": "In a world where even the boundaries\nbetween genres have been dismantled,\nyou still divide art into good and bad?", "ja": "ジャンルの垣根すら取り払われた\nこの時代に、作品を良いものと\nそうでないものに分けるなんて。", "zh-Hans": "在这个连类型的界限都已被解构的\n世界里，你居然还要把作品\n分出个好坏来。", "zh-Hant": "在這個連類型的界線都已經解構的\n世界裡，你居然還要把作品\n分出個好壞來。"},
+      {"x": 438, "y": 493, "width": 409, "size": 23, "align": "end", "en": "You’re still shackled to the past, I see.", "ja": "まだ過去のしがらみから抜け出せないんだな。", "zh-Hans": "看来你还没能挣脱过去的枷锁啊。", "zh-Hant": "看來你還是擺脫不了過去的枷鎖啊。"},
+      {"x": 27, "y": 751, "width": 280, "size": 27, "en": "Your work sucks.", "ja": "お前の作品、ダサいな。", "zh-Hans": "你这作品真烂。", "zh-Hant": "你這作品真爛。"},
+      {"x": 464, "y": 505, "width": 295, "size": 37, "en": "Distinction is violence.", "ja": "区別は暴力だ。", "zh-Hans": "区分就是暴力。", "zh-Hant": "區分就是暴力。"}
+    ]
   }
 });
