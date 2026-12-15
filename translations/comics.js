@@ -2261,5 +2261,35 @@ const comicPages = {
     {"x":191,"y":542,"width":170,"size":22,"en":"Awww, did youuu?","ja":"あら〜そうでちゅか？","zh-Hans":"哎哟，真的呀宝宝？","zh-Hant":"哎唷，真的呀寶寶？"},
     {"x":463,"y":489,"width":404,"size":25,"en":"Please don’t belittle artists!","ja":"芸術家をバカにしないでください！","zh-Hans":"请不要贬低艺术家！","zh-Hant":"請不要貶低藝術家！"},
     {"x":864,"y":739,"width":89,"size":46,"align":"end","weight":700,"en":"^^/","ja":"^^/","zh-Hans":"^^/","zh-Hant":"^^/"}
+  ]},
+  "0531": {height:900,mask:"masks/0531.png",
+    original:"아 외롭네 관심이나 받아야겠다 관심 줄 사람 와 개쿨하다 내 관파할래? 존나 힙해",
+    lines:[
+    {"x":27,"y":182,"width":406,"size":25,"en":"Man, I’m lonely. Think I’ll get some attention.","ja":"あー寂しい。誰かにかまってもらお","zh-Hans":"唉，好孤单。去求个关注吧","zh-Hant":"唉，好寂寞。去討點關注好了"},
+    {"x":466,"y":182,"width":142,"size":23,"en":"Who’ll give me\nsome?","ja":"かまってくれる人","zh-Hans":"谁来关注我","zh-Hant":"誰要關注我"},
+    {"x":864,"y":327,"width":166,"size":22,"align":"end","en":"Whoa. Cool as hell.","ja":"うわ、超クール","zh-Hans":"哇，酷毙了","zh-Hant":"哇，超酷耶"},
+    {"x":27,"y":493,"width":403,"size":25,"en":"Wanna be my attention buddy?","ja":"俺のかまフレにならない？","zh-Hans":"要不要当我的关注搭子？","zh-Hant":"要不要當我的關注搭檔？"},
+    {"x":48,"y":677,"width":144,"size":23,"en":"Hip as fuck.","ja":"クソおしゃれ","zh-Hans":"真他妈潮","zh-Hant":"幹，潮爆了"}
+  ]},
+  "0618": {height:900,mask:"masks/0618.png",
+    original:"언어 속에 갇힌 형태가 없어야 할 조각난 휘발하는 　　　들을 자유롭게 풀어주려던 그의 망치질은 　　　들을 언어랑 같이 죽여버렸습니다 올롤롤 알랄라",
+    lines:[
+    {"x":27,"y":181,"width":397,"size":24,"en":"Trapped in language","ja":"言葉に閉じ込められた","zh-Hans":"被困在语言里的","zh-Hant":"被困在語言裡的"},
+    {"x":438,"y":443,"width":195,"size":21,"align":"end","en":"meant to be formless","ja":"形を持たぬはずの","zh-Hans":"本不该有形的","zh-Hant":"本不該有形的"},
+    {"x":485,"y":331,"width":84,"size":21,"angle":-45,"en":"shattered","ja":"砕け散った","zh-Hans":"破碎的","zh-Hant":"破碎的"},
+    {"x":594,"y":399,"width":125,"size":21,"angle":23,"en":"evaporating","ja":"揮発する","zh-Hans":"挥发着的","zh-Hant":"揮發著的"},
+    {"x":27,"y":493,"width":410,"size":24,"en":"His hammer, meant to set the　　　s free,","ja":"　　　たちを解き放とうと彼が\n振り下ろしたハンマーは","zh-Hans":"为了让　　　们重获自由，\n他挥下了锤子","zh-Hant":"為了讓　　　們重獲自由，\n他揮下了錘子"},
+    {"x":464,"y":493,"width":412,"size":24,"en":"killed the　　　s along with language.","ja":"　　　たちを言葉もろとも殺してしまいました","zh-Hans":"却把　　　们和语言一起杀死了。","zh-Hant":"卻把　　　們和語言一起殺死了。"},
+    {"x":617,"y":654,"width":77,"size":16,"angle":-12,"fill":"#525252","en":"Ollollol","ja":"オルロルロル","zh-Hans":"哦啰啰","zh-Hant":"喔囉囉"},
+    {"x":736,"y":629,"width":88,"size":19,"angle":-12,"fill":"#525252","en":"Allalla","ja":"アルラルラ","zh-Hans":"啊啦啦","zh-Hant":"啊啦啦"}
+  ]},
+  "1154": {height:900,mask:"masks/1154.png",
+    original:"지구에서 3억5천만년을 살아온 바퀴벌레가 느닷없이 등장한 인간들에게 학살을 당했을 때 슈퍼 바퀴벌레는 인간을 원망하거나 복수를 생각하지 않았어요 다만 서로를 더 사랑했을 뿐... 하지만 인간은 마침내 그 사랑의 열매들을 박멸하는 것에 성공했지요. 사랑은 모든 것을 이겼지만, 인간의 적수가 되기엔 너무나, 너무나도 나약했답니다",
+    lines:[
+    {"x":26,"y":191,"width":408,"size":25,"en":"Cockroaches lived on Earth for 350 million\nyears. Humans appeared out of nowhere\nand slaughtered them.","ja":"地球で３億５千万年も生きてきた\nゴキブリが、突然現れた人間たちに\n虐殺されたとき、","zh-Hans":"蟑螂已经在地球上生活了三亿五千万年。\n有一天，人类突然出现，\n开始大肆屠杀它们。","zh-Hant":"蟑螂已經在地球上生活了三億五千萬年。\n有一天，人類突然出現，\n開始大肆屠殺牠們。"},
+    {"x":265,"y":352,"width":68,"size":19,"angle":-33,"weight":700,"fill":"#414141","en":"SUPER","ja":"スーパー","zh-Hans":"超级","zh-Hant":"超級"},
+    {"x":464,"y":188,"width":410,"size":22,"en":"The roaches didn’t resent the humans\nor even think of revenge.","ja":"ゴキブリたちは人間を恨みもせず、\n復讐も考えませんでした。","zh-Hans":"蟑螂们没有怨恨人类，\n也没想过要报仇。","zh-Hant":"蟑螂們沒有怨恨人類，\n也沒想過要報仇。"},
+    {"x":26,"y":500,"width":408,"size":24,"en":"They just loved each other a little more…","ja":"ただ、もっと愛し合っただけ…","zh-Hans":"它们只是更加相爱了……","zh-Hant":"牠們只是更加相愛了……"},
+    {"x":462,"y":498,"width":407,"size":23,"en":"But in the end, humans managed to wipe out\nthe fruits of that love.\nLove conquered all, but it was far,\nfar too weak to be a match for humankind.","ja":"でも人間はついに、その愛の結晶を\n根絶やしにすることに成功しました。\n愛はすべてに打ち勝ちましたが、\n人間と渡り合うにはあまりに、\nあまりにも弱かったのです。","zh-Hans":"可人类最终还是成功地把那些爱的结晶\n消灭得一干二净。\n爱战胜了一切，可要跟人类抗衡，\n爱实在是太、太脆弱了。","zh-Hant":"可是人類最後還是成功地把那些愛的結晶\n消滅得一乾二淨。\n愛戰勝了一切，可要跟人類抗衡，\n愛實在是太、太脆弱了。"}
   ]}
 };
