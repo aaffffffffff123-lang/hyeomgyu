@@ -6545,5 +6545,318 @@ Object.assign(comicPages, {
       {"x": 387, "y": 567, "width": 153, "size": 24, "align": "end", "en": "Aha.", "ja": "なるほど。", "zh-Hans": "啊，懂了。", "zh-Hant": "喔，懂了。"},
       {"x": 616, "y": 738, "width": 97, "size": 13, "en": "Kill the\nrich.", "ja": "金持ちを\n殺してください。", "zh-Hans": "请杀掉\n有钱人。", "zh-Hant": "請殺掉\n有錢人。"}
     ]
+  },
+  "0056": {
+    height: 900,
+    mask: "masks/0056.png",
+    original: "윤리적으로 정신건강한 사람은 아픈 사람 한 명 이상 친구해줘요 아픈 사람끼리 사귀면 결국 서로를 증오하고 있으니까 ㅋㅋ알잖아요 건강해서 모르나? 공감능력 개빻았나? (친구탈락)",
+    lines: [
+      {"x": 27, "y": 174, "width": 412, "size": 24, "en": "If you’re mentally healthy, it’s your moral\nduty to befriend at least one of us who isn’t.", "ja": "心が健康な人は人道上の配慮から、心を病んだ人を\n一人は友達にしてあげてください。", "zh-Hans": "心理健康的人，出于道义，\n请至少跟一个心理有问题的人交朋友。", "zh-Hant": "心理健康的人，基於道義，\n請至少跟一個心理有狀況的人交朋友。"},
+      {"x": 466, "y": 173, "width": 410, "size": 24, "en": "When we make friends with each other,\nwe end up hating each other. Haha, you know.", "ja": "病んでる者同士で友達になると、結局\n憎み合うじゃないですか。ほら、わかるでしょ笑", "zh-Hans": "我们这种人互相交朋友，到头来\n只会互相恨。哈哈，你懂的。", "zh-Hant": "我們這種人互相交朋友，到頭來\n只會互相怨恨。哈哈，你懂的。"},
+      {"x": 467, "y": 483, "width": 392, "size": 25, "en": "What, too healthy to get it?", "ja": "健康だからわかんないの？", "zh-Hans": "怎么，太健康了，不懂？", "zh-Hant": "怎樣，太健康了，不懂？"},
+      {"x": 874, "y": 519, "width": 332, "size": 23, "align": "end", "en": "Where’s your fucking empathy?", "ja": "共感力クソすぎない？", "zh-Hans": "你他妈一点共情能力都没有吗？", "zh-Hant": "你他媽一點同理心都沒有嗎？"},
+      {"x": 874, "y": 734, "width": 224, "size": 23, "align": "end", "en": "(Friendship denied)", "ja": "（友達失格）", "zh-Hans": "（朋友资格取消）", "zh-Hant": "（朋友資格取消）"}
+    ]
+  },
+  "0068": {
+    height: 900,
+    mask: "masks/0068.png",
+    original: "당신은 사랑을 받기보단 주는 사람이군요 사람들도 당신에게 사랑을 주고 싶지 않아하니 당신의 적성에 딱 맞네요 더 좋은 점은, 받는 건 싫어하지 않는다는 것입니다. 맘껏 주세요! 야호! 짝짝짝",
+    lines: [
+      {"x": 26, "y": 177, "width": 412, "size": 25, "en": "You’re more inclined to give love\nthan receive it.", "ja": "あなたは愛されるより愛するほうの\n人なんですね。", "zh-Hans": "比起被爱，你更擅长\n去爱别人。", "zh-Hant": "比起被愛，你更擅長\n去愛別人。"},
+      {"x": 464, "y": 176, "width": 413, "size": 24, "en": "Nobody wants to give you any love either,\nso you’re a perfect fit for the job.", "ja": "みんなもあなたに愛をあげたくないので、\nまさに適材適所ですね。", "zh-Hans": "正好大家也不想给你爱，\n这活儿再适合你不过了。", "zh-Hant": "剛好大家也不想給你愛，\n這份差事再適合你不過了。"},
+      {"x": 28, "y": 485, "width": 409, "size": 24, "en": "Better yet, they don’t mind receiving it.\nGive them all you want!", "ja": "さらにいいことに、みんなもらうのは嫌いじゃ\nないんです。存分にあげてください！", "zh-Hans": "更好的是，他们倒不讨厌被爱。\n你就尽管给吧！", "zh-Hant": "更棒的是，他們倒不討厭被愛。\n你就儘管給吧！"},
+      {"x": 470, "y": 490, "width": 106, "size": 25, "en": "Yay!", "ja": "やった！", "zh-Hans": "好耶！", "zh-Hant": "耶！"},
+      {"x": 858, "y": 724, "width": 195, "size": 22, "align": "end", "en": "CLAP CLAP CLAP", "ja": "パチパチパチ", "zh-Hans": "啪啪啪", "zh-Hant": "啪啪啪"}
+    ]
+  },
+  "0095": {
+    height: 900,
+    mask: "masks/0095.png",
+    original: "나... 회피애착유형이래... 헉... 그럼 그 동안 좆같이 군 것들이 전부 어릴 적 제대로 사랑 받지 못하고 힘겨운 시절을 보냈기 때문이었다는 말이야? 응... 그렇담 너의 죄를 사하노라~",
+    lines: [
+      {"x": 26, "y": 181, "width": 413, "size": 23, "en": "I... apparently I have an avoidant attachment style...", "ja": "私…愛着スタイルが回避型なんだって…", "zh-Hans": "我……听说我是回避型依恋……", "zh-Hant": "我……聽說我是逃避型依附……"},
+      {"x": 464, "y": 180, "width": 411, "size": 23, "en": "Oh my god... You mean the whole reason\nyou’ve been such an asshole is that you had\na rough childhood and didn’t get enough love?", "ja": "えっ…じゃあ今までずっとクソみたいな態度を\n取ってたのは全部、子供の頃にちゃんと\n愛されなくて、つらい思いをしたせいだったの？", "zh-Hans": "天啊……所以你一直以来那么混蛋，\n全是因为你小时候没得到足够的爱，\n过得太苦了？", "zh-Hant": "天啊……所以你一直以來那麼混蛋，\n全是因為你小時候沒得到足夠的愛，\n日子過得太苦了？"},
+      {"x": 672, "y": 377, "width": 83, "size": 23, "align": "middle", "en": "Yeah...", "ja": "うん…", "zh-Hans": "嗯……", "zh-Hant": "嗯……"},
+      {"x": 437, "y": 493, "width": 409, "size": 24, "align": "end", "en": "Then I absolve you of your sins~", "ja": "ならば汝の罪を赦そう〜", "zh-Hans": "那我就赦免你的罪吧～", "zh-Hant": "那我就赦免你的罪吧～"}
+    ]
+  },
+  "0108": {
+    height: 900,
+    mask: "masks/0108.png",
+    original: "난 이제 행복한 사람이 좋아 개씹좆밥나약한 새끼들은 도저히 참고 봐줄 수가 없거든 ㅋㅋ 아~ 동감이라구~ 험난한 세상이니까 말야... ㅋ... ㅋ... 적응하는 자만이 살아남는다구ㅋ",
+    lines: [
+      {"x": 26, "y": 171, "width": 406, "size": 26, "en": "I like happy people now.", "ja": "最近は幸せな人が好きだな。", "zh-Hans": "我现在喜欢幸福的人。", "zh-Hant": "我現在喜歡幸福的人。"},
+      {"x": 464, "y": 171, "width": 412, "size": 25, "en": "I just can’t fucking stand the sight of\nthose pathetic little pussies anymore lol", "ja": "ああいうクソザコの根性なしども、\nもう見てらんないんだよね笑", "zh-Hans": "那帮他妈的窝囊废，\n我现在看一眼都受不了哈哈", "zh-Hant": "那群他媽的廢物軟腳蝦，\n我現在看一眼都受不了哈哈"},
+      {"x": 33, "y": 481, "width": 404, "size": 24, "en": "Oh, totally~\nIt’s a tough world out there... heh... heh...", "ja": "あ〜わかる〜\n世知辛い世の中だもんね…は…はは…", "zh-Hans": "啊～我也这么想～\n毕竟这世道这么艰难……哈……哈……", "zh-Hant": "啊～我也這麼想～\n畢竟這年頭日子不好過……哈……哈……"},
+      {"x": 465, "y": 480, "width": 409, "size": 23, "en": "Only the ones who adapt survive lol", "ja": "適応した奴だけが生き残るんだよね笑", "zh-Hans": "只有适应环境的人才能活下来嘛哈哈", "zh-Hant": "只有適應環境的人才能活下來嘛哈哈"}
+    ]
+  },
+  "0128": {
+    height: 900,
+    mask: "masks/0128.png",
+    original: "아 이제 충분히 징징거린 거 같으니까 나도 지금부터는 들어주기를 해볼까 내가 받은 만큼 사회에 환원해야지 히히~ 음~ 아 저런ㅠㅠ 그렇군요 많이 힘드셨군요.. 하하호호",
+    lines: [
+      {"x": 26, "y": 173, "width": 411, "size": 23, "en": "Okay, I think I’ve whined enough.\nMaybe it’s my turn to listen now.", "ja": "あー、もう十分愚痴ったし、\nそろそろ私も聞く側に回ろうかな。", "zh-Hans": "唉，我也抱怨够了，\n接下来换我听别人诉苦吧。", "zh-Hant": "唉，我也抱怨夠了，\n接下來換我聽別人訴苦吧。"},
+      {"x": 464, "y": 174, "width": 410, "size": 24, "en": "Time to give society as much as it’s given me.\nHee hee~", "ja": "もらった分は社会に還元しなきゃ。\nえへへ〜", "zh-Hans": "从社会得到了多少，就得回报多少。\n嘿嘿～", "zh-Hant": "從社會得到多少，就得回饋多少。\n嘿嘿～"},
+      {"x": 25, "y": 482, "width": 411, "size": 22, "en": "Mmm... Oh no, I see T_T That must’ve been\nso hard...", "ja": "うんうん、あらら…（泣）そうですか、大変でした\nねえ…", "zh-Hans": "嗯～哎呀，原来是这样啊呜呜，真是辛苦\n你了……", "zh-Hant": "嗯～哎呀，原來是這樣啊嗚嗚，真是辛苦\n你了……"},
+      {"x": 669, "y": 541, "width": 400, "size": 88, "align": "middle", "weight": 600, "en": "HAHA HOHO", "ja": "あはは うふふ", "zh-Hans": "哈哈呵呵", "zh-Hant": "哈哈呵呵"}
+    ]
+  },
+  "0147": {
+    height: 900,
+    mask: "masks/0147.png",
+    original: "나이가 들어보니 그 동안 다른 사람이 나를 어떻게 생각하는지 너무 신경썼던 것을 후회하게 되더랍니다 신경쓴 결과가 고작 그 모양이라서요 아님 신경만 쓰고 좆도 아무것도 안 하면서 스트레스만 받아서요?",
+    lines: [
+      {"x": 27, "y": 179, "width": 410, "size": 24, "en": "Now that I’m older, I regret spending\nso much of my life worrying about\nwhat other people thought of me.", "ja": "歳を取ってみると、今まで人から\nどう思われるかを気にしすぎてきたことを\n後悔するようになりましてね。", "zh-Hans": "上了年纪才开始后悔，\n这么多年来，我实在太在意\n别人怎么看我了。", "zh-Hant": "上了年紀才開始後悔，\n這些年來，我實在太在意\n別人怎麼看我了。"},
+      {"x": 464, "y": 178, "width": 413, "size": 24, "en": "Because you worried all that time and still\nturned out like this? Or because you just\nstressed over it and did fuck all?", "ja": "あれだけ気にしてそのザマだからですか？\nそれとも気にするばかりで何ひとつしやがらず、\nストレスだけ溜めてたからですか？", "zh-Hans": "是因为在意了半天，结果就这德行？\n还是因为光顾着在意，屁事没干，\n净给自己添堵了？", "zh-Hant": "是因為在意了老半天，結果就這副德性？\n還是因為光顧著在意，屁事都沒做，\n只會給自己壓力？"}
+    ]
+  },
+  "0151": {
+    height: 900,
+    mask: "masks/0151.png",
+    original: "힙스터를 까는 것도 구리다 요즘 힙은 힙스터를 격려하는 것- 와우 정말 멋진 취향인걸~ 누구야? 아냐. 아냐! 너의 힙함을 오염시키고 싶지 않아!! 악!!!!",
+    lines: [
+      {"x": 28, "y": 181, "width": 403, "size": 25, "en": "Even hating on hipsters is lame.", "ja": "ヒップスターを叩くのもダサい。", "zh-Hans": "连嘲讽潮人都很土。", "zh-Hant": "連酸潮人都很遜。"},
+      {"x": 466, "y": 180, "width": 406, "size": 24, "en": "These days it’s hip to cheer them on—", "ja": "今ヒップなのは、ヒップスターを励ますこと―", "zh-Hans": "现在最潮的事，是给潮人打气——", "zh-Hant": "現在最潮的事，就是幫潮人打氣——"},
+      {"x": 705, "y": 247, "width": 166, "size": 23, "en": "Wow, you’ve got\ngreat taste~", "ja": "わあ、すごく\nいいセンス〜", "zh-Hans": "哇，你真有\n品位啊～", "zh-Hant": "哇，你真有\n品味耶～"},
+      {"x": 59, "y": 532, "width": 126, "size": 23, "en": "Who’s that?", "ja": "誰？", "zh-Hans": "谁啊？", "zh-Hant": "誰啊？"},
+      {"x": 438, "y": 487, "width": 267, "size": 22, "align": "end", "en": "No. No! I don’t want to\ncontaminate your hipness!!", "ja": "いや、ダメだ！君のヒップさを\n汚したくないんだ！！", "zh-Hans": "不行。不行！我不想\n污染你这身潮范儿！！", "zh-Hant": "不行。不行！我不想\n汙染你的潮度！！"},
+      {"x": 737, "y": 516, "width": 128, "size": 55, "angle": 10, "weight": 700, "en": "AAH!!!!", "ja": "ギャッ!!!!", "zh-Hans": "啊!!!!", "zh-Hant": "啊!!!!"}
+    ]
+  },
+  "0176": {
+    height: 900,
+    mask: "masks/0176.png",
+    original: "내가 잘하는 건, 뭔가를 싫어하기 (으 존나 구려...) 였다 이제 그런 게 너무 역겹다 그런 식의 노골적인 열등감의 표출 이젠 좋아하기를 해야지 우와 좋다 아주 쪼끔",
+    lines: [
+      {"x": 26, "y": 168, "width": 410, "size": 25, "en": "What I’m good at is hating things.", "ja": "得意なことは、何かを嫌うこと。", "zh-Hans": "我最拿手的就是讨厌东西。", "zh-Hant": "我最擅長的就是討厭東西。"},
+      {"x": 226, "y": 227, "width": 174, "size": 19, "en": "(Ugh, so fucking\nlame...)", "ja": "（うわ、クソ\nダサい…）", "zh-Hans": "（呃，真他妈\n土……）", "zh-Hant": "（幹，有夠\n俗……）"},
+      {"x": 464, "y": 168, "width": 412, "size": 23, "en": "Was. Now it makes me sick,\nflaunting my inferiority complex like that.", "ja": "だった。今はもうああいうのが気持ち悪くて仕方ない。\nあんな露骨に劣等感をさらけ出すなんて。", "zh-Hans": "以前是。现在我觉得那样真恶心，\n那么赤裸裸地把自卑感摆出来。", "zh-Hant": "以前是。現在我覺得那樣好噁心，\n那麼赤裸裸地把自卑感攤出來。"},
+      {"x": 26, "y": 480, "width": 410, "size": 26, "en": "Time to start liking things.", "ja": "これからは好きになる練習をしよう。", "zh-Hans": "以后我要试着喜欢点什么。", "zh-Hant": "以後我要試著喜歡點什麼。"},
+      {"x": 254, "y": 540, "width": 184, "size": 22, "en": "Wow, I like it.", "ja": "わあ、いいね。", "zh-Hans": "哇，真不错。", "zh-Hant": "哇，真不錯。"},
+      {"x": 466, "y": 480, "width": 323, "size": 26, "en": "A teeny little bit.", "ja": "ほんのちょびっと。", "zh-Hans": "就这么一丢丢。", "zh-Hant": "就這麼一咪咪。"}
+    ]
+  },
+  "0177": {
+    height: 900,
+    mask: "masks/0177.png",
+    original: "문득문득 내가 쥐고 있는 모든 것이 부질없게 느껴질 때 그 순간들을 위해 인생 자체가 전부 의미 없는 걸까 고를 필요가 없지 이걸 내가 왜 해야 되지? 맞아 안 해도 돼",
+    lines: [
+      {"x": 27, "y": 174, "width": 410, "size": 25, "en": "Every so often, everything I’m holding\non to suddenly seems pointless.", "ja": "ふと、手にしているものすべてが\nむなしく思える時がある。", "zh-Hans": "有时候，手里攥着的一切\n突然都显得毫无意义。", "zh-Hant": "有時候，手裡握著的一切\n突然都顯得毫無意義。"},
+      {"x": 465, "y": 174, "width": 410, "size": 25, "en": "Is that why all of life is meaningless?\nFor moments like these?", "ja": "人生まるごと無意味なのは、\nそんな時のためなんだろうか。", "zh-Hans": "难道人生从头到尾都没有意义，\n就是为了这种时候吗？", "zh-Hant": "難道人生從頭到尾都沒有意義，\n就是為了這種時候嗎？"},
+      {"x": 735, "y": 388, "width": 139, "size": 23, "en": "Saves me\nchoosing.", "ja": "選ばずに\n済むし。", "zh-Hans": "省得\n挑了。", "zh-Hant": "這樣就\n不用挑了。"},
+      {"x": 30, "y": 485, "width": 406, "size": 25, "en": "Why do I have to do this?", "ja": "なんでこれ、やらなきゃいけないんだ？", "zh-Hans": "我干吗非得做这个？", "zh-Hant": "我幹嘛非得做這個？"},
+      {"x": 466, "y": 485, "width": 402, "size": 25, "en": "Oh, right. I don’t.", "ja": "そうだ、やらなくていいんだ。", "zh-Hans": "对哦，我不用做。", "zh-Hant": "對喔，我又不用做。"}
+    ]
+  },
+  "0178": {
+    height: 900,
+    mask: "masks/0178.png",
+    original: "아웃사이더가 멋진 이유 그들의 잘못이 아니기 때문입니다 오직 아싸 가해자들의 잘못이 있을 뿐 (부재함으로써 존재하는 가해자들) 당신은 정말로 멋지고 소중한 사람입니다",
+    lines: [
+      {"x": 26, "y": 180, "width": 410, "size": 26, "en": "Why outsiders are cool", "ja": "はみ出し者がかっこいい理由", "zh-Hans": "为什么不合群的人很酷", "zh-Hant": "為什麼不合群的人很酷"},
+      {"x": 466, "y": 181, "width": 410, "size": 25, "en": "Because it’s not their fault.", "ja": "本人のせいじゃないからです。", "zh-Hans": "因为这不是他们的错。", "zh-Hant": "因為這不是他們的錯。"},
+      {"x": 28, "y": 492, "width": 408, "size": 24, "en": "Only the people who leave them out\nare to blame.", "ja": "悪いのは、彼らをのけ者にした\n加害者だけ。", "zh-Hans": "错的只有那些排挤他们的人。", "zh-Hant": "有錯的只有那些排擠他們的人。"},
+      {"x": 232, "y": 742, "width": 413, "size": 22, "align": "middle", "en": "(Perpetrators who exist by being absent.)", "ja": "（不在によって存在する加害者たち）", "zh-Hans": "（因缺席而存在的加害者们）", "zh-Hant": "（因缺席而存在的加害者們）"},
+      {"x": 463, "y": 491, "width": 413, "size": 23, "en": "You’re truly wonderful and precious.", "ja": "あなたは本当に素敵で大切な人です。", "zh-Hans": "你真的很棒，很值得珍惜。", "zh-Hant": "你真的很棒，很值得珍惜。"}
+    ]
+  },
+  "0180": {
+    height: 658.35616,
+    mask: "masks/0180.png",
+    original: "대단하네 그런 상황에서 버텨내고 극복까지 하다니 말야 내가 너라면 그냥 자살했을 거야 헤헷... 대단한 것까지야... 쪼르륵 환경은 극복하면 된다지만 너는 여전히 너잖아",
+    lines: [
+      {"x": 22, "y": 55, "width": 417, "size": 26, "en": "You’re amazing. You went through all that\nand even managed to overcome it.", "ja": "すごいね。あんな状況に耐えて、\nしかも乗り越えたんだから。", "zh-Hans": "你真厉害，那样的处境你不光撑住了，\n居然还挺过来了。", "zh-Hant": "你真厲害，那種處境你不但撐住了，\n居然還克服了。"},
+      {"x": 466, "y": 54, "width": 410, "size": 24, "en": "If I were you, I’d have just killed myself.", "ja": "私が君だったら、さっさと自殺してたよ。", "zh-Hans": "我要是你，早就自杀了。", "zh-Hant": "我要是你，早就自殺了。"},
+      {"x": 25, "y": 368, "width": 409, "size": 25, "en": "Heh heh... I’m not that amazing...", "ja": "えへへ…すごいだなんて…", "zh-Hans": "嘿嘿……哪有那么厉害……", "zh-Hant": "嘿嘿……哪有那麼厲害……"},
+      {"x": 291, "y": 544, "width": 100, "size": 23, "angle": 15, "en": "SLURP", "ja": "ズズズ", "zh-Hans": "吸溜", "zh-Hant": "吸溜"},
+      {"x": 465, "y": 368, "width": 410, "size": 26, "en": "You can overcome your circumstances,\nbut you’re still you.", "ja": "環境は乗り越えられても、\n君は相変わらず君じゃん。", "zh-Hans": "处境是可以克服，\n可你还是你啊。", "zh-Hant": "環境是可以克服，\n可是你還是你啊。"}
+    ]
+  },
+  "0200": {
+    height: 685.625,
+    mask: "masks/0200.png",
+    original: "움찔거린다 느닷없이 맞는 일은 없도록 으익 내가 여기 계속 서있어도 되는지 아무에게나 물어보고 싶다 아 그럴 줄 알고 한 발만 대고 있었어요 제가 알아서 갈게요 밀지 마세요 넘어지니까",
+    lines: [
+      {"x": 25, "y": 74, "width": 398, "size": 26, "en": "I keep flinching\nso I never get hit out of the blue.", "ja": "ビクビクしている。\nいきなり殴られずに済むように。", "zh-Hans": "我总是一惊一乍的，\n免得冷不丁挨上一下。", "zh-Hant": "我總是一驚一乍的，\n免得冷不防挨上一下。"},
+      {"x": 334, "y": 158, "width": 68, "size": 20, "angle": 23, "en": "Eek", "ja": "ひっ", "zh-Hans": "咿", "zh-Hant": "咿"},
+      {"x": 466, "y": 74, "width": 407, "size": 26, "en": "I want to ask someone, anyone,\nif it’s okay to keep standing here.", "ja": "誰でもいいから聞きたい。\nこのままここに立っていてもいいのか。", "zh-Hans": "我想随便找个人问问，\n我能不能继续站在这儿。", "zh-Hant": "我想隨便找個人問問，\n我能不能繼續站在這裡。"},
+      {"x": 28, "y": 382, "width": 402, "size": 26, "en": "Oh, I figured as much.\nThat’s why I only had one foot here.", "ja": "あ、そうだと思って、\n片足しかつけてませんでした。", "zh-Hans": "啊，我就知道，\n所以我只放了一只脚在这儿。", "zh-Hant": "啊，我就知道，\n所以我只放了一隻腳在這裡。"},
+      {"x": 465, "y": 382, "width": 357, "size": 25, "en": "I’ll see myself out.\nPlease don’t push. I’ll fall.", "ja": "自分で出ていきますから。\n押さないでください、転ぶので。", "zh-Hans": "我自己会走的。\n别推我，我会摔倒的。", "zh-Hant": "我自己會走。\n別推我，我會摔倒的。"}
+    ]
+  },
+  "0240": {
+    height: 750,
+    mask: "masks/0240.png",
+    original: "\"괜찮아.. 잠깐 숨어도, 도망쳐도. 회피하고 외면해도 괜찮아... 다음에 두 배로 처맞으면 되니까...\" 어디 얼마나 도망칠 수 있는지 할 수 있는 만큼 해보렴 씹새야",
+    lines: [
+      {"x": 33, "y": 108, "width": 202, "size": 26, "en": "“It’s okay...", "ja": "「いいんだよ…", "zh-Hans": "“没关系……", "zh-Hant": "「沒關係……"},
+      {"x": 33, "y": 180, "width": 213, "size": 24, "en": "Hide for a while.", "ja": "少し隠れても、", "zh-Hans": "躲一会儿也好，", "zh-Hant": "躲一下也好，"},
+      {"x": 470, "y": 155, "width": 345, "size": 26, "en": "Run away.", "ja": "逃げ出しても。", "zh-Hans": "逃跑也好。", "zh-Hant": "逃跑也好。"},
+      {"x": 35, "y": 435, "width": 400, "size": 24, "en": "It’s okay to dodge it, to look away...", "ja": "避けても、目をそらしてもいいんだよ…", "zh-Hans": "逃避也好，视而不见也好，都没关系……", "zh-Hant": "逃避也好，視而不見也好，都沒關係……"},
+      {"x": 463, "y": 420, "width": 415, "size": 23, "en": "Just get your ass kicked twice as hard next time...”", "ja": "次に倍ボコられればいいだけだから…」", "zh-Hans": "反正下次挨双倍的揍就行了……”", "zh-Hant": "反正下次挨兩倍的揍就好了……」"},
+      {"x": 875, "y": 635, "width": 401, "size": 24, "align": "end", "en": "Go on, run as far as you can.\nLet’s see how far you get, you little shit.", "ja": "さあ、逃げられるだけ逃げてごらん。\nどこまで逃げられるかな、クソ野郎。", "zh-Hans": "来，使劲逃吧，小畜生，\n我倒要看看你能逃多远。", "zh-Hant": "來啊，儘管逃啊，\n我倒要看看你能逃多遠，死混蛋。"}
+    ]
+  },
+  "0266": {
+    height: 900,
+    mask: "masks/0266.png",
+    original: "난 탈경계에의 의지의 표명으로써 밥도 믹서기로 갈아먹어 잉 피아노를 연주할 땐 88건반을 한 번에 눌러 내 이름을 부르지 마 그건 내 존재의 경계를 공고히 하는 행위니까",
+    lines: [
+      {"x": 29, "y": 175, "width": 410, "size": 23, "en": "As a declaration of my will to transcend\nboundaries, I even put my meals in a blender.", "ja": "境界を超えようという意志の表明として、\n食事までミキサーにかけてるんだ。", "zh-Hans": "为了表明我打破界限的决心，\n我连饭都要用搅拌机打碎了再吃。", "zh-Hant": "為了表明我跨越界線的決心，\n我連飯都要用果汁機打碎了再吃。"},
+      {"x": 293, "y": 305, "width": 95, "size": 19, "angle": -17, "en": "WHIRR", "ja": "ウィーン", "zh-Hans": "嗡", "zh-Hant": "嗡"},
+      {"x": 466, "y": 175, "width": 406, "size": 23, "en": "When I play the piano, I press all 88 keys\nat once.", "ja": "ピアノを弾く時は、88個の鍵盤を一度に\n押す。", "zh-Hans": "弹钢琴的时候，我会一口气按下\n全部88个键。", "zh-Hant": "彈鋼琴的時候，我會一口氣按下\n全部88個琴鍵。"},
+      {"x": 466, "y": 489, "width": 408, "size": 23, "en": "Don’t call me by my name. That only\nreinforces the boundaries of my existence.", "ja": "名前を呼ばないでくれ。それは私という存在の\n境界を強固にする行為だから。", "zh-Hans": "别叫我的名字。\n那只会巩固我存在的边界。", "zh-Hant": "別叫我的名字。\n那只會鞏固我存在的界線。"}
+    ]
+  },
+  "0300": {
+    height: 900,
+    mask: "masks/0300.png",
+    original: "삶이 위태롭게 느껴지는 이유를 알았다 그건 아직 남은 게 있다는 착각에서 오는 뇌의 속임수였어 화장실 바닥에 떨어진 지 얼마 안 된 페이퍼타올처럼 눈치채기엔 아직 너무 어려서",
+    lines: [
+      {"x": 24, "y": 170, "width": 413, "size": 23, "en": "I figured out why life feels so precarious.", "ja": "人生が危うく感じられる理由がわかった。", "zh-Hans": "我知道为什么总觉得人生岌岌可危了。", "zh-Hant": "我知道為什麼總覺得人生岌岌可危了。"},
+      {"x": 465, "y": 172, "width": 409, "size": 24, "en": "My brain was playing a trick on me,\nmaking me think I still had something left.", "ja": "まだ何かが残っていると思い込んで、\n脳にだまされていたんだ。", "zh-Hans": "原来是大脑在骗我，\n让我以为自己还剩下点什么。", "zh-Hant": "原來是大腦在騙我，\n讓我以為自己還剩下些什麼。"},
+      {"x": 27, "y": 480, "width": 408, "size": 24, "en": "Like a paper towel that’s just fallen\non the bathroom floor,", "ja": "トイレの床に落ちたばかりの\nペーパータオルみたいに、", "zh-Hans": "就像一张刚掉在\n厕所地上的擦手纸，", "zh-Hant": "就像一張才剛掉在\n廁所地上的擦手紙，"},
+      {"x": 464, "y": 480, "width": 408, "size": 24, "en": "I was still too young to notice.", "ja": "気づくにはまだ若すぎて。", "zh-Hans": "我还太年轻，没察觉。", "zh-Hant": "我還太年輕，沒察覺。"}
+    ]
+  },
+  "0307": {
+    height: 900,
+    mask: "masks/0307.png",
+    original: "부정적인 사고들을 하나둘 흘러넘기다 보면 어느새 그것들을 회피하는 기술이 생깁니다 욥! ㅎ 욥! ㅎ 그리고 어느날. 한번에 처맞죠 왜냐면 진실은 언제나 가슴 속에 살아있기에",
+    lines: [
+      {"x": 28, "y": 175, "width": 408, "size": 24, "en": "Keep letting negative thoughts slide,\none by one,", "ja": "ネガティブな考えを一つずつ\n受け流しているうちに、", "zh-Hans": "负面念头冒出一个，你就躲过一个，", "zh-Hant": "負面念頭冒出一個，你就閃過一個，"},
+      {"x": 465, "y": 175, "width": 410, "size": 24, "en": "and before you know it, you’ve mastered\nthe art of dodging them.", "ja": "いつの間にか、かわす技が身につきます。", "zh-Hans": "不知不觉间，\n你就练就了躲开它们的本事。", "zh-Hant": "不知不覺間，\n你就練就了閃避它們的本事。"},
+      {"x": 519, "y": 352, "width": 87, "size": 21, "en": "Hup! Heh", "ja": "ほっ！ふっ", "zh-Hans": "嘿！哈", "zh-Hant": "嘿！哈"},
+      {"x": 701, "y": 270, "width": 85, "size": 21, "en": "Hup! Heh", "ja": "ほっ！ふっ", "zh-Hans": "嘿！哈", "zh-Hant": "嘿！哈"},
+      {"x": 28, "y": 486, "width": 405, "size": 24, "en": "Then one day. They all hit you at once.", "ja": "そしてある日。まとめて食らいます。", "zh-Hans": "然后有一天。你一次全挨上了。", "zh-Hant": "然後有一天。你一次全挨上了。"},
+      {"x": 465, "y": 485, "width": 411, "size": 24, "en": "Because the truth is always alive\nin your heart.", "ja": "だって真実はいつも心の中で\n生きているから。", "zh-Hans": "因为真相始终活在你心里。", "zh-Hant": "因為真相始終活在你心裡。"}
+    ]
+  },
+  "0360": {
+    height: 900,
+    mask: "masks/0360.png",
+    original: "20대는 좁밥같은 격려를 들어도 닥치고 앉아서 박수나 쳐야 하는 시기예요 인생에는 정답이 없거든요 왜냐면 다 틀려서 아무도 몰라요 그럼 30대는요? 탕",
+    lines: [
+      {"x": 27, "y": 175, "width": 410, "size": 24, "en": "In your twenties, even if the pep talk is utter\ncrap, you’re supposed to sit down, shut up\nand clap.", "ja": "20代ってのは、クソみたいな励ましの言葉にも\n黙って座って拍手しなきゃいけない\n時期なんです。", "zh-Hans": "二十多岁，就是哪怕听着狗屁不通的鼓励，\n也得闭上嘴，乖乖坐好，\n鼓掌的年纪。", "zh-Hant": "二十幾歲，哪怕聽到狗屁不通的鼓勵，\n也得閉上嘴，乖乖坐好，\n拍手。"},
+      {"x": 465, "y": 178, "width": 410, "size": 25, "en": "There’s no right answer in life.", "ja": "人生に正解はありませんからね。", "zh-Hans": "因为人生没有标准答案。", "zh-Hant": "因為人生沒有標準答案。"},
+      {"x": 27, "y": 491, "width": 410, "size": 23, "en": "Nobody knows it. Everyone got it wrong.", "ja": "全員不正解で、誰も知らないんです。", "zh-Hans": "因为全都答错了，没人知道。", "zh-Hant": "因為大家都答錯了，沒人知道。"},
+      {"x": 752, "y": 489, "width": 278, "size": 26, "align": "end", "en": "What about your thirties?", "ja": "じゃあ30代は？", "zh-Hans": "那三十多岁呢？", "zh-Hant": "那三十幾歲呢？"},
+      {"x": 724, "y": 530, "width": 149, "size": 74, "weight": 700, "stroke": "none", "en": "BANG", "ja": "パンッ", "zh-Hans": "砰", "zh-Hant": "砰"}
+    ]
+  },
+  "0421": {
+    height: 900,
+    mask: "masks/0421.png",
+    original: "중년 남성들을 벼랑 끝으로 내모는 사회적 완벽주의 겉으로는 훌륭한 가장이 되려고 노력하지만 가정 내에서는 개좆창이다. 왜냐면 사회적 압박 때문 (가정은 압박 안 함) 괜찮아.",
+    lines: [
+      {"x": 30, "y": 211, "width": 325, "size": 48, "en": "How society’s\ndemand for\nperfection", "ja": "中年男性を\n崖っぷちに\n追い込む", "zh-Hans": "把中年男人\n逼到\n悬崖边的", "zh-Hant": "把中年男人\n逼到\n懸崖邊的"},
+      {"x": 29, "y": 386, "width": 387, "size": 39, "en": "drives middle-aged\nmen to the brink", "ja": "社会的完璧主義", "zh-Hans": "社会完美主义", "zh-Hant": "社會完美主義"},
+      {"x": 465, "y": 178, "width": 412, "size": 24, "en": "In public they strive to be model family men.\nAt home they’re a fucking disaster.", "ja": "表向きは立派な一家の大黒柱を目指すが、\n家の中ではクソもいいとこだ。", "zh-Hans": "在外面努力当个模范家长，\n在家里却他妈一塌糊涂。", "zh-Hant": "在外頭努力當個模範一家之主，\n在家裡卻他媽的爛透了。"},
+      {"x": 26, "y": 489, "width": 407, "size": 23, "en": "It’s the social pressure.", "ja": "なぜって、社会的な圧力のせい。", "zh-Hans": "因为有社会压力。", "zh-Hant": "因為有社會壓力。"},
+      {"x": 439, "y": 741, "width": 364, "size": 23, "align": "end", "en": "(No pressure from the family.)", "ja": "（家族は圧力をかけない）", "zh-Hans": "（家里不给压力）", "zh-Hant": "（家人不會施壓）"},
+      {"x": 679, "y": 501, "width": 318, "size": 36, "align": "middle", "en": "It’s okay.", "ja": "大丈夫。", "zh-Hans": "没关系。", "zh-Hant": "沒關係。"}
+    ]
+  },
+  "0457": {
+    height: 900,
+    mask: "masks/0457.png",
+    original: "일 좀 한다고 계속 엄살 부린 거 같아서 갑자기 부끄럽다 나보다 힘든 사람들이 얼마나 많을지 그들은 왜 엄살도 피우지 않는 걸까 눈치 보이게 씨발놈들이 죽고 싶나? 엄살 피워라 빡치게 하지 말고",
+    lines: [
+      {"x": 28, "y": 173, "width": 409, "size": 24, "en": "Suddenly I’m embarrassed. All that whining\njust because I had to do a little work.", "ja": "ちょっと働いたくらいで大げさに騒いでばかりで、\n急に恥ずかしくなった。", "zh-Hans": "就干了那么点活儿，我好像一直在叫苦，\n突然觉得挺丢人的。", "zh-Hant": "才做了那麼一點事就一直喊累，\n突然覺得好丟臉。"},
+      {"x": 465, "y": 170, "width": 410, "size": 23, "en": "So many people have it harder than I do.", "ja": "私より大変な人がどれだけいることか。", "zh-Hans": "比我辛苦的人得有多少啊。", "zh-Hant": "比我辛苦的人不知道有多少。"},
+      {"x": 35, "y": 482, "width": 398, "size": 24, "en": "Why don’t they ever whine about it?", "ja": "あの人たちはなんで弱音ひとつ吐かないんだろう。", "zh-Hans": "他们怎么连苦都不叫一声呢？", "zh-Hant": "他們怎麼連一聲苦都不喊呢？"},
+      {"x": 465, "y": 483, "width": 411, "size": 23, "en": "You fuckers are making me look bad. Wanna die?\nStart whining already. You’re pissing me off.", "ja": "こっちが気まずいだろ、クソども。死にたいのか？\nさっさと弱音吐けよ。イラつかせんな。", "zh-Hans": "搞得我这么尴尬，你们他妈的想死吗？\n赶紧给我叫苦，别惹我火大。", "zh-Hant": "害我這麼尷尬，你們他媽的想死嗎？\n快點給我喊累，別惹我火大。"}
+    ]
+  },
+  "0500": {
+    height: 900,
+    mask: "masks/0500.png",
+    original: "모두 각자 분담해서 노력해준 덕분에 300만 년 만에 형기를 마칠 수 있었지 뭐야 단 둘이었다면 도저히 할 수 없었을 거야ㅋ 축하해. 이제 너희의 죄를 사하노라 얍",
+    lines: [
+      {"x": 25, "y": 175, "width": 412, "size": 23, "en": "With everyone pitching in, the sentence\nwas up in just three million years!", "ja": "みんなで手分けして頑張ったおかげで、\nたった300万年で刑期を終えられたって\nわけさ。", "zh-Hans": "多亏大家一起分担，共同努力，\n才三百万年，刑期就满了。", "zh-Hant": "多虧大家一起分擔、共同努力，\n才三百萬年，刑期就滿了。"},
+      {"x": 463, "y": 174, "width": 410, "size": 23, "en": "With just two people? No chance lol", "ja": "二人きりじゃとても無理だったよね笑", "zh-Hans": "要是只有两个人，绝对办不到哈哈", "zh-Hant": "只有兩個人的話，哪有辦法啊哈哈"},
+      {"x": 28, "y": 487, "width": 408, "size": 22, "en": "Congrats. I hereby absolve you of your sins.", "ja": "おめでとう。今こそ汝らの罪を赦そう。", "zh-Hans": "恭喜。现在我赦免你们的罪。", "zh-Hant": "恭喜。現在我赦免你們的罪。"},
+      {"x": 25, "y": 595, "width": 52, "size": 20, "en": "Poof!", "ja": "えいっ", "zh-Hans": "变！", "zh-Hant": "變！"}
+    ]
+  },
+  "0614": {
+    height: 900,
+    mask: "masks/0614.png",
+    original: "대 앓는소리만화 시대 大 時代 이 우울만화의 홍수 속에서 내가 가야할 길은 어딜까 슬프다 이제 여기도 레드오션이라는 사실이",
+    lines: [
+      {"x": 27, "y": 184, "width": 306, "size": 23, "en": "The Great Age of Whining in Comics", "ja": "大・泣き言漫画時代", "zh-Hans": "大诉苦漫画时代", "zh-Hant": "大訴苦漫畫時代"},
+      {"x": 465, "y": 185, "width": 410, "size": 24, "en": "In this flood of depression comics,\nwhich way do I go?", "ja": "この鬱漫画の洪水の中、\n私はどこへ進めばいいんだろう。", "zh-Hans": "面对这铺天盖地的抑郁漫画，\n我该往哪儿走？", "zh-Hant": "面對這鋪天蓋地的憂鬱漫畫，\n我該往哪裡走？"},
+      {"x": 26, "y": 496, "width": 409, "size": 24, "en": "It’s depressing how crowded even this\nmarket’s gotten.", "ja": "ここももうレッドオーシャンだなんて、\n悲しいな。", "zh-Hans": "连这里都成了红海，\n真让人郁闷。", "zh-Hant": "連這裡都變成紅海了，\n真令人憂鬱。"}
+    ]
+  },
+  "0634": {
+    height: 976.43836,
+    mask: "masks/0634.png",
+    original: "예술을 하면 굶어죽는 예술적인 이유를 알아냈다 오 그것은 예술의 몸부림... 이물질을 떨어내려는 면역체계의 발동이라네 예술을 위해 배를 곯는 자들이여 우리는 예술의 병균이다 죽어",
+    lines: [
+      {"x": 25, "y": 65, "width": 396, "size": 26, "en": "I’ve discovered the artistic reason\nartists starve to death.", "ja": "芸術をやると飢え死にする\n芸術的な理由がわかった。", "zh-Hans": "我发现了搞艺术的人会饿死的\n艺术性原因。", "zh-Hant": "我找到了搞藝術的人會餓死的\n藝術性原因。"},
+      {"x": 465, "y": 63, "width": 411, "size": 26, "en": "Oh, it’s Art itself, writhing...", "ja": "ああ、それは芸術のもがき…", "zh-Hans": "啊，那是艺术本身在挣扎……", "zh-Hant": "啊，那是藝術本身在掙扎……"},
+      {"x": 22, "y": 376, "width": 413, "size": 26, "en": "Its immune system kicking in\nto expel a foreign body.", "ja": "異物を排除しようとする免疫機構が\n働いているのだ。", "zh-Hans": "是它的免疫系统启动了，\n要把异物排出去。", "zh-Hant": "是它的免疫系統啟動了，\n要把異物排出去。"},
+      {"x": 466, "y": 377, "width": 408, "size": 26, "en": "O you who go hungry for Art,", "ja": "芸術のために腹をすかせる者たちよ。", "zh-Hans": "为艺术挨饿的人们啊，", "zh-Hant": "為藝術餓肚子的人們啊，"},
+      {"x": 26, "y": 689, "width": 411, "size": 25, "en": "we’re the germs making Art sick.", "ja": "我々は芸術をむしばむ病原菌だ。", "zh-Hans": "我们就是让艺术生病的病菌。", "zh-Hant": "我們就是讓藝術生病的病菌。"},
+      {"x": 466, "y": 689, "width": 209, "size": 29, "en": "Die.", "ja": "死ね。", "zh-Hans": "去死。", "zh-Hant": "去死。"}
+    ]
+  },
+  "0659": {
+    height: 900,
+    mask: "masks/0659.png",
+    original: "야 넌 왜 너한테 그렇게 함부로 대하는 애랑 계속 친구를 하냐? 난 이런 취급에 익숙한걸... 야 익숙하대 이 정도로는 알아서 안 꺼지려나보다 존나 쓸데없는 데서 쎔ㅋㅋ 눈치도 존나 없고ㅋㅋㅋ",
+    lines: [
+      {"x": 29, "y": 179, "width": 406, "size": 25, "en": "Hey, why are you still friends with\nsomeone who treats you like that?", "ja": "なあ、あんなひどい扱いされて、\nなんでまだ友達やってんの？", "zh-Hans": "哎，人家都那么对你了，\n你怎么还跟人家做朋友？", "zh-Hant": "欸，人家都那樣對你了，\n你幹嘛還跟人家當朋友啊？"},
+      {"x": 468, "y": 178, "width": 406, "size": 25, "en": "I’m used to being treated like this...", "ja": "こういう扱い、慣れてるから…", "zh-Hans": "我早就习惯被这么对待了……", "zh-Hant": "我習慣被這樣對待了……"},
+      {"x": 28, "y": 488, "width": 410, "size": 24, "en": "Hey, they’re used to it. Guess it’ll take\nmore than this for them to fuck off.", "ja": "おーい、慣れてるんだってさ。この程度じゃ\n自分からは消えてくれそうにないぞ。", "zh-Hans": "喂，人家说习惯了。看来就这点程度，\n还不够让人家自己滚蛋。", "zh-Hant": "欸，人家說習慣了啦。看來這樣還不夠，\n沒辦法讓人家自己滾蛋。"},
+      {"x": 868, "y": 491, "width": 388, "size": 24, "align": "end", "en": "Tough as hell when it’s no use lol\nCan’t take a fucking hint either lmao", "ja": "クソどうでもいいとこだけ強いな笑\n空気もクッソ読めねえし笑笑", "zh-Hans": "偏在这种破事上这么他妈能扛哈哈\n还他妈一点眼力见都没有哈哈哈", "zh-Hant": "偏偏在這種地方他媽的有夠耐操哈哈\n還他媽的超不會看臉色哈哈哈"}
+    ]
+  },
+  "0711": {
+    height: 900,
+    mask: "masks/0711.png",
+    original: "남의 불행을 너의 위안으로 삼지 마... 얼마나 위안거리가 없으면 ㅠ 남의 행복에 열등감을 느끼지 마!!! 탕 퉤! 어딜 감히...!!",
+    lines: [
+      {"x": 27, "y": 183, "width": 406, "size": 26, "en": "Don’t take comfort in other people’s\nmisery...", "ja": "人の不幸に慰めを求めちゃダメだよ…", "zh-Hans": "别拿别人的不幸来安慰自己……", "zh-Hant": "別拿別人的不幸來安慰自己……"},
+      {"x": 466, "y": 184, "width": 409, "size": 24, "en": "You must have so little else to comfort you T_T", "ja": "よっぽど他に慰めがないんだね（泣）", "zh-Hans": "你得是有多缺安慰啊呜呜", "zh-Hant": "你是有多缺人安慰啊嗚嗚"},
+      {"x": 32, "y": 491, "width": 404, "size": 23, "en": "Don’t feel inferior just because others are happy!!!", "ja": "人の幸せに劣等感を抱くな！！！", "zh-Hans": "别因为别人幸福就自卑！！！", "zh-Hant": "別因為別人幸福就自卑！！！"},
+      {"x": 206, "y": 629, "width": 48, "size": 24, "weight": 700, "en": "BANG", "ja": "パン", "zh-Hans": "砰", "zh-Hant": "砰"},
+      {"x": 464, "y": 498, "width": 101, "size": 33, "weight": 600, "en": "Ptooey!", "ja": "ぺっ！", "zh-Hans": "呸！", "zh-Hant": "呸！"},
+      {"x": 578, "y": 497, "width": 296, "size": 30, "en": "How dare you...!!", "ja": "お前の分際で…！！", "zh-Hans": "你也配……！！", "zh-Hant": "你也配……！！"}
+    ]
+  },
+  "1280": {
+    height: 900,
+    mask: "masks/1280.png",
+    original: "만약 공장식 축산이 사라지면 고기 섭취는 일부 부자들의 전유물이 될 것인 것처럼 출산율이 줄어들면 노동 착취는 일부 자본가들만 가능한 일일 것입니다 Convenience store 24H 보건복지부",
+    lines: [
+      {"x": 32, "y": 192, "width": 406, "size": 25, "en": "If factory farming disappeared,", "ja": "もし工場式畜産がなくなれば、", "zh-Hans": "如果工厂化养殖消失，", "zh-Hant": "如果工廠化畜牧消失，"},
+      {"x": 464, "y": 190, "width": 405, "size": 23, "en": "only a wealthy few would get\nto eat meat.", "ja": "肉を食べられるのは一部の富裕層だけに\nなるでしょう。", "zh-Hans": "吃肉就会成为少数富人\n独享的特权。", "zh-Hant": "吃肉就會成為少數有錢人\n獨享的特權。"},
+      {"x": 31, "y": 495, "width": 406, "size": 24, "en": "Likewise, if the birth rate falls,", "ja": "それと同じように、出生率が下がれば、", "zh-Hans": "同样，如果出生率下降，", "zh-Hant": "同樣地，如果出生率下降，"},
+      {"x": 462, "y": 493, "width": 408, "size": 23, "en": "only a few capitalists will get\nto exploit workers.", "ja": "労働者を搾取できるのは一部の資本家だけに\nなるでしょう。", "zh-Hans": "剥削劳动力也将成为少数资本家\n独享的特权。", "zh-Hant": "剝削勞工也將成為少數資本家\n獨享的特權。"},
+      {"x": 866, "y": 529, "width": 159, "size": 16, "align": "end", "fill": "#505050", "en": "Convenience store 24H", "ja": "コンビニ 24H", "zh-Hans": "便利店 24H", "zh-Hant": "便利商店 24H"},
+      {"x": 743, "y": 789, "width": 147, "size": 17, "en": "Ministry of Health\nand Welfare", "ja": "保健福祉部", "zh-Hans": "保健福祉部", "zh-Hant": "保健福祉部"}
+    ]
+  },
+  "1389": {
+    height: 900,
+    mask: "masks/1389.png",
+    original: "범사에 감사하라 감사의 반대말은 불평이나 불만이 아니라 바로 당연함입니다 …사 당연함 그럼 당연함의 반대말은 뭘까요 감사 당연… 바로바로 문제의식이지요 문제의식 당… 네 당연하게 또 지배계급에게 속았습니다",
+    lines: [
+      {"x": 25, "y": 152, "width": 505, "size": 34, "weight": 700, "en": "Give thanks in all things", "ja": "すべてのことに感謝しなさい", "zh-Hans": "凡事谢恩", "zh-Hant": "凡事謝恩"},
+      {"x": 33, "y": 189, "width": 405, "size": 23, "en": "The opposite of gratitude isn’t complaining\nor discontent. It’s taking things for granted.", "ja": "感謝の反対は、愚痴でも不満でもなく、\n当たり前だと思うことです。", "zh-Hans": "感恩的反义词不是抱怨或不满，\n而是把一切视为理所当然。", "zh-Hant": "感恩的反義詞不是抱怨或不滿，\n而是把一切視為理所當然。"},
+      {"x": 32, "y": 339, "width": 77, "size": 32, "weight": 700, "en": "…tude", "ja": "…謝", "zh-Hans": "…恩", "zh-Hant": "…恩"},
+      {"x": 334, "y": 319, "width": 151, "size": 28, "align": "middle", "weight": 700, "en": "Taking it\nfor granted", "ja": "当たり前と\n思うこと", "zh-Hans": "理所\n当然", "zh-Hant": "理所\n當然"},
+      {"x": 465, "y": 190, "width": 406, "size": 23, "en": "So what’s the opposite of taking things for granted?", "ja": "では、当たり前の反対は何でしょう？", "zh-Hans": "那么，理所当然的反义词是什么？", "zh-Hant": "那麼，理所當然的反義詞是什麼？"},
+      {"x": 527, "y": 329, "width": 96, "size": 37, "weight": 700, "en": "Grati…", "ja": "感謝", "zh-Hans": "感恩", "zh-Hant": "感恩"},
+      {"x": 785, "y": 327, "width": 83, "size": 32, "weight": 700, "en": "Taking…", "ja": "当た…", "zh-Hans": "理所…", "zh-Hant": "理所…"},
+      {"x": 34, "y": 494, "width": 403, "size": 25, "en": "Why, questioning them, of course!", "ja": "それはズバリ、問題意識です。", "zh-Hans": "那就是，问题意识！", "zh-Hant": "答案就是，問題意識！"},
+      {"x": 201, "y": 625, "width": 218, "size": 37, "align": "middle", "weight": 700, "en": "Questioning", "ja": "問題意識", "zh-Hans": "问题意识", "zh-Hant": "問題意識"},
+      {"x": 395, "y": 628, "width": 46, "size": 28, "weight": 700, "en": "Ta…", "ja": "当…", "zh-Hans": "理…", "zh-Hant": "理…"},
+      {"x": 462, "y": 492, "width": 405, "size": 23, "en": "And of course, the ruling class has fooled us\nagain.", "ja": "はい、当たり前のようにまた支配階級に\n騙されました。", "zh-Hans": "没错，我们又理所当然地被统治阶级骗了。", "zh-Hant": "沒錯，我們又理所當然地被統治階級騙了。"}
+    ]
   }
 });
