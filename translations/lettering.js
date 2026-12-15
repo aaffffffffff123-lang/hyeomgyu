@@ -9,7 +9,12 @@ const ComicLettering = (() => {
     return typeof comicPages === 'undefined' ? undefined : comicPages[id];
   }
   function has(id, lang) {
-    const lines = edition(id)?.lines;
+    const page = edition(id);
+    // Wordless pages have localized descriptions but no visible lettering.
+    if (page?.wordless === true && page.lines?.length === 0) {
+      return !page.original && !!page.transcript?.[lang]?.trim();
+    }
+    const lines = page?.lines;
     return !!lines?.length && lines.every(line => typeof line[lang] === 'string' && line[lang].trim());
   }
   function transcript(id, lang) {
@@ -25,7 +30,7 @@ const ComicLettering = (() => {
   }
   function paint(container, id, lang, onError) {
     container.querySelector('.lettering')?.remove();
-    if (lang === 'ko' || !has(id, lang)) return;
+    if (lang === 'ko' || !has(id, lang) || edition(id).wordless) return;
     const data = edition(id);
     const svg = element('svg', {viewBox:'0 0 900 ' + data.height, class:'lettering', 'aria-hidden':'true', lang});
     if (data.mask) {
