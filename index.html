@@ -273,7 +273,7 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 <canvas id="ants" aria-hidden="true"></canvas>
 
 <script src="translations/comics.js"></script>
-<script src="translations/editions.js"></script>
+<script src="translations/editions.js?v=965cfc4932"></script>
 <script src="translations/site-language.js?v=translated-filter"></script>
 <script src="translations/lettering.js"></script>
 <script>
@@ -412,7 +412,7 @@ function parseCSV(text){
   return rows;
 }
 async function load(){
-  const r=await fetch('list.csv');
+  const r=await fetch('list.csv?v=965cfc4932');
   if(!r.ok) throw new Error('list.csv '+r.status);
   const rows=parseCSV(await r.text());
   const h=rows[0].map(s=>s.trim());
