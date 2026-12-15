@@ -5492,5 +5492,164 @@ Object.assign(comicPages, {
       {"x": 27.62, "y": 489.88, "width": 405, "size": 22, "en": "I’m happy with what I have.\nI’m grateful for this bag of snacks\nin my hand right now!", "ja": "今のままで満足してるし、\n今、手に持ってるこのお菓子一袋に\n感謝してるよ！", "zh-Hans": "我对现在的日子很满意。\n我就很感激手里有这包零食！", "zh-Hant": "我對現在的日子很滿意。\n我就很感激手裡有這包零食！"},
       {"x": 875.75, "y": 490.88, "width": 399, "size": 22, "align": "end", "en": "I’M the one who’s uncomfortable, asshole.", "ja": "こっちが困るんだよ、クソが。", "zh-Hans": "是我觉得不舒服，你个混蛋。", "zh-Hant": "是我覺得不舒服，你個混蛋。"}
     ]
+  },
+  "0011": {
+    height: 900.0,
+    mask: "masks/0011.png",
+    original: "난 꿈이 없어 근데? 그래서 뭐 불쌍하다고 남다르다고 어!!!!!!",
+    lines: [
+      {"x": 27.0, "y": 176.75, "width": 245, "size": 22, "en": "I don’t have a dream.", "ja": "僕には夢がない。", "zh-Hans": "我没有梦想。", "zh-Hant": "我沒有夢想。"},
+      {"x": 875.75, "y": 177.75, "width": 128, "size": 23, "align": "end", "en": "So?", "ja": "で？", "zh-Hans": "所以呢？", "zh-Hant": "所以呢？"},
+      {"x": 437.0, "y": 486.38, "width": 405, "size": 21, "align": "end", "en": "So what? That makes you pitiful? Special?", "ja": "だから何？　かわいそうってこと？　人と違うってこと？", "zh-Hans": "所以呢？你很可怜？你很特别？", "zh-Hant": "所以呢？你很可憐？你很特別？"},
+      {"x": 666.75, "y": 536.38, "width": 169, "size": 43, "align": "middle", "weight": 700, "en": "HUH?!!!", "ja": "ああん！？", "zh-Hans": "啊？！！！", "zh-Hant": "蛤？！！！"}
+    ]
+  },
+  "0059": {
+    height: 900.0,
+    mask: "masks/0059.png",
+    original: "현실을 마주하기 두려워 스스로 토해낸 거품 속에 숨어 사는 연약함을 굳이굳이 끄집어내 고통에 신음하도록 하는 잔인한 짓 너무 재밌어~>_<",
+    lines: [
+      {"x": 27.62, "y": 179.12, "width": 405, "size": 20, "en": "Too scared to face reality, they hide\nin bubbles they coughed up themselves.", "ja": "現実に向き合うのが怖くて、自分で吐き出した\n泡の中に隠れて生きている。その弱さを、", "zh-Hans": "不敢面对现实，只能躲在自己吐出的泡沫里。\n就这么一点脆弱，", "zh-Hant": "不敢面對現實，只能躲在自己吐出的泡沫裡。\n就這麼一點脆弱，"},
+      {"x": 465.75, "y": 179.12, "width": 405, "size": 20, "en": "Going out of my way to drag that weakness out\nand make them groan in pain. So cruel.", "ja": "わざわざ引きずり出して、苦痛にうめかせる。\nなんて残酷なこと。", "zh-Hans": "我偏要把它扯出来，让他们痛得直哼哼。\n这么残忍的事，", "zh-Hant": "我偏要把它扯出來，讓他們痛得直哼哼。\n這麼殘忍的事，"},
+      {"x": 465.75, "y": 493.75, "width": 230, "size": 24, "en": "So much fun >_<", "ja": "楽しすぎる〜>_<", "zh-Hans": "太好玩了～>_<", "zh-Hant": "太好玩了～>_<"}
+    ]
+  },
+  "0120": {
+    height: 900.0,
+    mask: "masks/0120.png",
+    original: "상대가 실망하고 귀찮아할까 무서워서 지레 겁먹지 말고 솔직하게 너의 감정을 표현해 감추지 마 그런 건 우리가 알아서 판단할 테니까 건방지게 굴지 말고 걸러내기 힘들잖아",
+    lines: [
+      {"x": 27.62, "y": 175.38, "width": 405, "size": 20, "en": "Don’t hold back just because you’re afraid\nyou’ll disappoint or annoy someone.", "ja": "相手をがっかりさせたり、面倒がられたりするのを\n怖がって、先におじけづくことないよ。", "zh-Hans": "别一想到对方可能会失望、会嫌你烦，\n就先怕了。", "zh-Hant": "別一想到對方可能會失望、會嫌你煩，\n就先怕了。"},
+      {"x": 465.75, "y": 177.38, "width": 405, "size": 22, "en": "Say how you really feel. Don’t hide it.", "ja": "自分の気持ちは正直に言って。隠さずに。", "zh-Hans": "坦白说出你的感受，别藏着。", "zh-Hant": "坦白說出你的感受，別藏著。"},
+      {"x": 30.62, "y": 486.0, "width": 405, "size": 20, "en": "We’ll decide how we feel about it.\nDon’t presume to do that for us.", "ja": "そういうのはこっちで判断するから。\n出過ぎたまねしないで。", "zh-Hans": "那种事我们自己会判断。\n别自作主张。", "zh-Hant": "那種事我們自己會判斷。\n別自作主張。"},
+      {"x": 875.75, "y": 488.0, "width": 344, "size": 22, "align": "end", "en": "Makes it hard to weed people out.", "ja": "選り分けにくくなるじゃん。", "zh-Hans": "不然我们很难把人筛出去啊。", "zh-Hant": "不然我們很難把人篩掉啊。"}
+    ]
+  },
+  "0138": {
+    height: 900.0,
+    mask: "masks/0138.png",
+    original: "우리가 그들에게 더 사랑 받을 수 있는 존재라고 알려줄 수 있을까요? 노력할 수 있단다 좋아... 그렇다면 내가 구원해주지...!!!",
+    lines: [
+      {"x": 27.62, "y": 178.5, "width": 407, "size": 20, "en": "Can we let them know\nthat they could be loved more?", "ja": "「あなたたちはもっと愛されていい」って、\nあの人たちに伝えられるでしょうか？", "zh-Hans": "我们能让他们知道，\n他们也可以得到更多的爱吗？", "zh-Hant": "我們能讓他們知道，\n他們也可以得到更多的愛嗎？"},
+      {"x": 831.75, "y": 188.5, "width": 230, "size": 23, "align": "end", "en": "We can try.", "ja": "努力はできるよ。", "zh-Hans": "我们可以试试。", "zh-Hant": "我們可以試試。"},
+      {"x": 27.62, "y": 491.12, "width": 405, "size": 22, "en": "All right… Then I’ll…", "ja": "よし…それなら僕が、", "zh-Hans": "好……既然这样，就由我……", "zh-Hant": "好……既然這樣，就由我……"},
+      {"x": 465.75, "y": 497.12, "width": 330, "size": 30, "en": "save them…!!!", "ja": "救ってやる…！！！", "zh-Hans": "来拯救他们……！！！", "zh-Hant": "來拯救他們……！！！"}
+    ]
+  },
+  "0145": {
+    height: 900.0,
+    mask: "masks/0145.png",
+    original: "저랑 친하게 지내고 싶으신 분? (난 혼자가 좋단 말이야 나랑 친해지려는 그 마음이 징그러)",
+    lines: [
+      {"x": 27.62, "y": 168.0, "width": 399, "size": 22, "en": "Who wants to be friends with me?", "ja": "僕と仲良くしたい人、いますか？", "zh-Hans": "有谁想跟我交朋友吗？", "zh-Hant": "有誰想跟我交朋友嗎？"},
+      {"x": 466.75, "y": 166.0, "width": 405, "size": 20, "en": "(I like being alone. The very idea of someone\nwanting to get close to me creeps me out.)", "ja": "（ひとりがいいんだよ。僕と仲良くしたいっていう\nその気持ちが気持ち悪い。）", "zh-Hans": "（我就喜欢一个人待着。\n光是有人想亲近我这件事，就让我浑身发毛。）", "zh-Hant": "（我就喜歡一個人待著。\n光是有人想親近我這件事，就讓我渾身發毛。）"}
+    ]
+  },
+  "0238": {
+    height: 900.0,
+    mask: "masks/0238.png",
+    original: "약한 모습 보이지 마... 씨발아!!!!! 약한 모습 보이지 마 씨발아!!!!!!!! 약한 모습 보이지 마 씨발아!!!!!!!!",
+    lines: [
+      {"x": 27.62, "y": 182.88, "width": 385, "size": 25, "en": "Don’t show any weakness…", "ja": "弱いところを見せるな…", "zh-Hans": "别露出软弱的样子……", "zh-Hant": "別露出軟弱的樣子……"},
+      {"x": 465.75, "y": 183.88, "width": 300, "size": 26, "en": "You fucker!!!!!", "ja": "クソ野郎！！！！！", "zh-Hans": "你个混蛋！！！！！", "zh-Hant": "你個混蛋！！！！！"},
+      {"x": 27.62, "y": 493.5, "width": 409, "size": 24, "en": "Don’t show any weakness, you fucker!!!!!!!!", "ja": "弱いところを見せるな、クソ野郎！！！！！！！！", "zh-Hans": "别露怯，你个混蛋！！！！！！！！", "zh-Hant": "別露怯，你個混蛋！！！！！！！！"},
+      {"x": 465.75, "y": 493.5, "width": 409, "size": 24, "en": "Don’t show any weakness, you fucker!!!!!!!!", "ja": "弱いところを見せるな、クソ野郎！！！！！！！！", "zh-Hans": "别露怯，你个混蛋！！！！！！！！", "zh-Hant": "別露怯，你個混蛋！！！！！！！！"}
+    ]
+  },
+  "0308": {
+    height: 900.0,
+    mask: "masks/0308.png",
+    original: "우울한 감정을 깨부셔!",
+    lines: [
+      {"x": 437.0, "y": 177.62, "width": 295, "size": 25, "align": "end", "en": "Those gloomy feelings…", "ja": "その憂うつな気持ちを…", "zh-Hans": "那些低落的情绪……", "zh-Hant": "那些低落的情緒……"},
+      {"x": 470.75, "y": 223.62, "width": 248, "size": 48, "weight": 700, "en": "SMASH ’EM!", "ja": "ぶっ壊せ！", "zh-Hans": "砸个稀烂！", "zh-Hant": "砸個稀爛！"}
+    ]
+  },
+  "0318": {
+    height: 900.0,
+    mask: "masks/0318.png",
+    original: "넌 자신에 대한 평가에 좀 너그러워질 필요가 있어 내가 너무 스스로에 대해 엄격한가? 아니● ㅋㅋ 뭐 엄격하진 않으니 그나마 다행이라고 해야 하나?",
+    lines: [
+      {"x": 27.62, "y": 172.88, "width": 406, "size": 20, "en": "You need to be a little more generous\nin how you judge yourself.", "ja": "自分を評価するとき、\nもう少し甘く見てあげたほうがいいよ。", "zh-Hans": "你评价自己的时候，\n得再宽容一点。", "zh-Hant": "你評價自己的時候，\n得再寬容一點。"},
+      {"x": 874.75, "y": 174.88, "width": 398, "size": 22, "align": "end", "en": "Am I too hard on myself?", "ja": "僕って自分に厳しすぎるのかな？", "zh-Hans": "我对自己太严格了吗？", "zh-Hant": "我對自己太嚴格了嗎？"},
+      {"x": 325.62, "y": 489.5, "width": 103, "size": 25, "align": "end", "en": "No", "ja": "いや", "zh-Hans": "不", "zh-Hant": "不"},
+      {"x": 465.75, "y": 482.5, "width": 407, "size": 20, "en": "Ha ha. Well, I’m not too hard on myself.\nI guess that’s something?", "ja": "はは、まあ、自分に厳しくはないわけだし、\nそこは喜んでいいのかな？", "zh-Hans": "哈哈，怎么说呢，至少我对自己不严格，\n这也算件好事吧？", "zh-Hant": "哈哈，怎麼說呢，至少我對自己不嚴格，\n這也算件好事吧？"}
+    ]
+  },
+  "0371": {
+    height: 703.75,
+    mask: "masks/0371.png",
+    original: "'그것이 바로 인생' 놀이 힘들지? 그것이 바로 인생이다 아이고야! 꺄르르! 꼭 해보세요 아주 재밌습니다.",
+    lines: [
+      {"x": 27.0, "y": 93.75, "width": 405, "size": 31, "en": "The “That’s Life” Game", "ja": "「それが人生だ」ごっこ", "zh-Hans": "“这就是人生”游戏", "zh-Hant": "「這就是人生」遊戲"},
+      {"x": 568.75, "y": 86.75, "width": 204, "size": 24, "en": "Having a hard time?", "ja": "つらいだろ？", "zh-Hans": "挺难受吧？", "zh-Hant": "挺難受吧？"},
+      {"x": 30.0, "y": 416.38, "width": 297, "size": 34, "en": "That’s life.", "ja": "それが人生だ。", "zh-Hans": "这就是人生。", "zh-Hant": "這就是人生。"},
+      {"x": 725.75, "y": 395.38, "width": 166, "size": 27, "align": "middle", "en": "Oh boy!", "ja": "あらまあ！", "zh-Hans": "哎哟！", "zh-Hant": "哎喲！"},
+      {"x": 463.75, "y": 441.38, "width": 176, "size": 37, "en": "Tee hee!", "ja": "キャハハ！", "zh-Hans": "咯咯咯！", "zh-Hant": "咯咯咯！"},
+      {"x": 463.75, "y": 615.38, "width": 211, "size": 22, "en": "Give it a try.\nIt’s great fun.", "ja": "ぜひお試しを。\nとても楽しいですよ。", "zh-Hans": "一定要试试。\n可好玩了。", "zh-Hant": "一定要試試。\n可好玩了。"}
+    ]
+  },
+  "0491": {
+    height: 900.0,
+    mask: "masks/0491.png",
+    original: "헐 야 옛날엔 생식능력만 있으면 부모가 됐대 그리고 자식이 그 부모를 부양했대 웁- 우웩!! 우웩!!",
+    lines: [
+      {"x": 27.62, "y": 173.12, "width": 405, "size": 20, "en": "Whoa, get this. People used to become parents\njust because they could reproduce.", "ja": "ねえ、昔って生殖能力さえあれば\n親になれたんだって。", "zh-Hans": "哇，你听听，以前的人只要能生育，\n就能当父母。", "zh-Hant": "哇，你聽聽，以前的人只要能生育，\n就能當父母。"},
+      {"x": 465.75, "y": 176.12, "width": 406, "size": 21, "en": "And the kids supported their parents.", "ja": "しかも子どもがその親を養ったんだって。", "zh-Hans": "而且还是子女养活父母。", "zh-Hant": "而且還是子女養活父母。"},
+      {"x": 756.75, "y": 260.12, "width": 75, "size": 20, "align": "middle", "en": "Urp—", "ja": "うぷっ", "zh-Hans": "呃——", "zh-Hant": "呃——"},
+      {"x": 332.62, "y": 540.75, "width": 151, "size": 22, "align": "middle", "en": "BLEAARGH!!", "ja": "オエエッ！！", "zh-Hans": "呕——！！", "zh-Hant": "嘔——！！"},
+      {"x": 701.75, "y": 539.75, "width": 151, "size": 22, "align": "middle", "en": "BLEAARGH!!", "ja": "オエエッ！！", "zh-Hans": "呕——！！", "zh-Hant": "嘔——！！"}
+    ]
+  },
+  "0516": {
+    height: 900.0,
+    mask: "masks/0516.png",
+    original: "합평을 할 땐 개선할 점을 지적하기보단 장점을 칭찬하는 것을 위주로 해주세요 장점 3 : 단점 1 왜요?",
+    lines: [
+      {"x": 27.62, "y": 184.12, "width": 405, "size": 22, "en": "During group critiques, please focus on praising\nwhat works rather than pointing out\nwhat needs improvement.", "ja": "合評では、改善点を指摘するよりも、\n長所を褒めることを\n中心にしてください。", "zh-Hans": "集体讲评的时候，请把重点放在称赞优点上，\n少说哪些地方还需要改进。", "zh-Hant": "集體講評的時候，請把重點放在稱讚優點上，\n少說哪些地方還需要改進。"},
+      {"x": 325.62, "y": 394.12, "width": 197, "size": 21, "align": "middle", "en": "3 strengths : 1 weakness", "ja": "長所３：短所１", "zh-Hans": "优点３：缺点１", "zh-Hant": "優點３：缺點１"},
+      {"x": 465.75, "y": 185.12, "width": 160, "size": 26, "en": "Why?", "ja": "どうしてですか？", "zh-Hans": "为什么？", "zh-Hant": "為什麼？"}
+    ]
+  },
+  "0579": {
+    height: 900.0,
+    mask: "masks/0579.png",
+    original: "뭐가 느껴져? 난 사람들이 내 글을 읽고 위로를 받았으면 좋겠거든 불특정 다수에게 영향력을 행사하고 싶어서 키워드로 위로를 고른 뒤틀린 권력욕 케케!",
+    lines: [
+      {"x": 26.0, "y": 184.17, "width": 408, "size": 21, "en": "What do you feel? I want people to find\ncomfort in my writing.", "ja": "何を感じる？　僕の文章を読んで、\nみんなが慰められたらいいなって思ってて。", "zh-Hans": "你感受到了什么？我希望大家读了我的文字，\n能得到一点安慰。", "zh-Hant": "你感受到了什麼？我希望大家讀了我的文字，\n能得到一點安慰。"},
+      {"x": 464.33, "y": 184.17, "width": 407, "size": 20, "en": "A twisted lust for power. You want influence\nover a whole lot of strangers,\nso you picked “comfort” as your keyword.", "ja": "不特定多数の人に影響力を振るいたくて、\nキーワードに「慰め」を選んだ、\nゆがんだ権力欲。", "zh-Hans": "一种扭曲的权力欲。你想对一大群陌生人\n施加影响，所以挑了“安慰”当关键词。", "zh-Hant": "一種扭曲的權力慾。你想對一大群陌生人\n施加影響，所以挑了「安慰」當關鍵字。"},
+      {"x": 465.33, "y": 508.0, "width": 175, "size": 30, "en": "Heh heh!", "ja": "ケケッ！", "zh-Hans": "嘿嘿！", "zh-Hant": "嘿嘿！"}
+    ]
+  },
+  "0635": {
+    height: 900.0,
+    mask: "masks/0635.png",
+    original: "여기봐봐 \"만족은 결과가 아니라 과정에서 온다\" 만족감은 몸의 착각이래",
+    lines: [
+      {"x": 437.0, "y": 184.5, "width": 233, "size": 22, "align": "end", "en": "Look at this.", "ja": "ここ見て。", "zh-Hans": "你看这儿。", "zh-Hant": "你看這裡。"},
+      {"x": 465.75, "y": 185.5, "width": 407, "size": 21, "en": "“Satisfaction is in the process, not the result.”", "ja": "「満足は結果ではなく、過程から生まれる」", "zh-Hans": "“满足感来自过程，而非结果。”", "zh-Hant": "「滿足感來自過程，而非結果。」"},
+      {"x": 875.75, "y": 495.12, "width": 399, "size": 21, "align": "end", "en": "Apparently, satisfaction is just\nyour body fooling you.", "ja": "満足感って、体の勘違いなんだって。", "zh-Hans": "听说满足感是身体的错觉。", "zh-Hant": "聽說滿足感是身體的錯覺。"}
+    ]
+  },
+  "0636": {
+    height: 900.0,
+    mask: "masks/0636.png",
+    original: "그냥 말로는 표현되지 않는 것이 있다고 믿고 싶은 건지도 몰라 애써 미지의 영역을 만들어두고 거기에 의미가 있다고 다시 들어가 씨발아!",
+    lines: [
+      {"x": 27.62, "y": 178.75, "width": 407, "size": 20, "en": "Maybe I just want to believe there are things\nthat words can’t express.", "ja": "言葉では表せないものがあると、\nただ信じたいだけなのかもしれない。", "zh-Hans": "也许我只是想相信，\n有些东西是语言表达不了的。", "zh-Hant": "也許我只是想相信，\n有些東西是語言表達不了的。"},
+      {"x": 465.75, "y": 178.75, "width": 407, "size": 20, "en": "I go to all this trouble to carve out\na bit of the unknown", "ja": "わざわざ未知の領域を作っておいて、", "zh-Hans": "费尽心思留出一片未知的领域，", "zh-Hant": "費盡心思留出一片未知的領域，"},
+      {"x": 27.62, "y": 492.38, "width": 377, "size": 22, "en": "and tell myself there’s meaning in there.", "ja": "そこに意味があるんだって。", "zh-Hans": "再告诉自己，那里藏着意义。", "zh-Hant": "再告訴自己，那裡藏著意義。"},
+      {"x": 802.75, "y": 710.38, "width": 125, "size": 20, "align": "middle", "en": "Get back in,\nasshole!", "ja": "引っ込め、\nクソ野郎！", "zh-Hans": "给我滚回去，\n混蛋！", "zh-Hant": "給我滾回去，\n混蛋！"}
+    ]
+  },
+  "0834": {
+    height: 601.1787819253437,
+    mask: "masks/0834.png",
+    original: "여기봐봐 \"만족은 결과가 아니라 과정에서 온다\" 만족감은 몸의 착각이래",
+    lines: [
+      {"x": 436.52, "y": 32.3, "width": 233, "size": 22, "align": "end", "en": "Look at this.", "ja": "ここ見て。", "zh-Hans": "你看这儿。", "zh-Hant": "你看這裡。"},
+      {"x": 463.07, "y": 32.3, "width": 401, "size": 21, "en": "“Satisfaction is in the process, not the result.”", "ja": "「満足は結果ではなく、過程から生まれる」", "zh-Hans": "“满足感来自过程，而非结果。”", "zh-Hant": "「滿足感來自過程，而非結果。」"},
+      {"x": 866.07, "y": 337.31, "width": 395, "size": 21, "align": "end", "en": "Apparently, satisfaction is just\nyour body fooling you.", "ja": "満足感って、体の勘違いなんだって。", "zh-Hans": "听说满足感是身体的错觉。", "zh-Hant": "聽說滿足感是身體的錯覺。"}
+    ]
   }
 });
