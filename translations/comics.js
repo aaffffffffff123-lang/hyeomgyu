@@ -762,5 +762,15 @@ const comicPages = {
     {"x":438,"y":493,"width":209,"size":22,"align":"end","en":"Okay, hate yourself again.","ja":"はい、また嫌って","zh-Hans":"好，继续恨自己","zh-Hant":"好，繼續恨自己"},
     {"x":343,"y":669,"width":93,"size":19,"en":"Two, three—","ja":"に、さんっ","zh-Hans":"二、三——","zh-Hant":"二、三——"},
     {"x":868,"y":493,"width":251,"size":22,"align":"end","en":"Your rhythm’s too repetitive.","ja":"君、リズムが単調すぎるよ","zh-Hans":"你的节奏太单调了","zh-Hant":"你的節奏太單調了"}
+  ]},
+  "0399": {height:900,mask:"masks/0399.png",
+    original:"불쌍한 사람은 없다 영곤이 배고파요 빵사주세요 각자 자기 역할을 맡은 것뿐이지 영곤이 배고파요 빵사주세요 그렇게 생각하자 그냥 내 자리나 잘 지켜야지",
+    lines:[
+    {"x":27,"y":182,"width":406,"size":28,"en":"There’s no one to feel sorry for.","ja":"かわいそうな人なんていない","zh-Hans":"没有谁是可怜的","zh-Hant":"沒有誰是可憐的"},
+    {"x":230,"y":374,"width":99,"size":18,"align":"middle","angle":-4,"weight":700,"en":"Yeong-gon’s\nhungry.\nPlease buy\nme bread.","ja":"ヨンゴンは\nお腹ぺこぺこ\nパンを買って\nください","zh-Hans":"英坤饿了\n请给我\n买个面包","zh-Hant":"英坤餓了\n請幫我\n買個麵包"},
+    {"x":466,"y":184,"width":409,"size":27,"en":"We’re all just playing our parts.","ja":"みんなそれぞれの役を演じてるだけだ","zh-Hans":"大家不过是在扮演各自的角色罢了","zh-Hant":"大家不過是在扮演各自的角色罷了"},
+    {"x":581,"y":352,"width":51,"size":11.5,"align":"middle","angle":-4,"weight":700,"en":"Yeong-gon’s\nhungry.\nPlease buy\nme bread.","ja":"ヨンゴンは\nお腹ぺこぺこ\nパンを買って\nください","zh-Hans":"英坤饿了\n请给我\n买个面包","zh-Hant":"英坤餓了\n請幫我\n買個麵包"},
+    {"x":30,"y":493,"width":405,"size":28,"en":"I’ll just tell myself that.","ja":"そういうことにしとこう","zh-Hans":"我就这么想好了","zh-Hant":"我就這麼想好了"},
+    {"x":468,"y":493,"width":405,"size":28,"en":"I’d better hold on to my own spot.","ja":"自分の居場所だけは守らなきゃ","zh-Hans":"我还是守好自己的位置吧","zh-Hant":"我還是守好自己的位子吧"}
   ]}
 };
