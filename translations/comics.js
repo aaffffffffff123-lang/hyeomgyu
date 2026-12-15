@@ -1953,7 +1953,7 @@ const comicPages = {
     {"x":234,"y":273,"width":204,"size":23,"en":"Don’t call someone’s\nprecious feelings\n“cringe”!!","ja":"人の大切な気持ちを\nイタいの一言で\n片づけるなよ！！","zh-Hans":"别用一个“尬”字\n来贬低别人珍贵的\n感情啊！！","zh-Hant":"別用「尷尬」兩個字\n貶低別人珍貴的\n感情啊！！"},
     {"x":464,"y":79,"width":411,"size":24,"en":"When you finally feel something everyone\nelse went through ages ago…","ja":"みんながとっくに通った道を今さら通って","zh-Hans":"当你终于体验到别人早就经历过的事，","zh-Hant":"當你終於體驗到別人早就經歷過的事，"},
     {"x":23,"y":389,"width":415,"size":25,"en":"What is this feeling…? Am I hurting…?\nNo, wait. Could I be… special…?","ja":"何だろう、この気持ち…？ 苦しいのかな…？\nいや、もしかして僕って特別…？","zh-Hans":"这是什么感觉…？我是在痛苦吗…？\n不，难道我很特别…？","zh-Hant":"這是什麼感覺…？我在痛苦嗎…？\n不，難道我很特別…？"},
-    {"x":876,"y":389,"width":410,"size":24,"align":"end","en":"…and tell the whole damn world how you\nfeel, that’s usually what we call “cringe.”","ja":"自分が今どんな気分かをそこら中に\n言いふらすことを、普通イタいと言います","zh-Hans":"还到处嚷嚷自己是什么感受，\n这一般就叫“尬”。","zh-Hant":"還到處嚷嚷自己是什麼感受，\n這通常就叫「尷尬」。"},
+    {"x":876,"y":389,"width":410,"size":24,"align":"end","en":"…and tell the world how you feel,\nwe usually call that “cringe.”","ja":"自分が今どんな気分かをそこら中に\n言いふらすことを、普通イタいと言います","zh-Hans":"还到处嚷嚷自己是什么感受，\n这一般就叫“尬”。","zh-Hant":"還到處嚷嚷自己是什麼感受，\n這通常就叫「尷尬」。"},
     {"x":878,"y":464,"width":184,"size":22,"align":"end","en":"Please marvel at\nmy special feelings,\nyou fuckers.","ja":"僕の特別な感情に\n感心してくださいよ\nクソ野郎ども","zh-Hans":"请各位欣赏一下\n我这特别的感情，\n你们这帮傻逼","zh-Hant":"請各位讚嘆一下\n我這特別的感情，\n你們這群混蛋"}
   ]},
   "0045": {height:958.125,mask:"masks/0045.png",
@@ -2473,7 +2473,7 @@ const comicPages = {
   "0004": {height:900,mask:"masks/0004.png",
     original:"인간은 극복되는 게 아니라 거세되는 거랬다 초인(超人)은 상처에 침식당한 사람을 부르는 말이구 왜 우린 돈 내고 남의 상처를 읽을까 짜라짜쨔투스 좆도 쓸모없는 뒤틀린 나뭇가지 같은 것들을",
     lines:[
-    {"x":27,"y":169,"width":412,"size":25,"en":"Man, they said, is to be castrated,\nnot overcome.","ja":"人間とは、乗り越えられるものではなく\n去勢されるものだそうだ","zh-Hans":"听说人这种东西，不是用来超越的，\n是用来阉割的","zh-Hant":"聽說人這種東西，不是用來超越的，\n是用來閹割的"},
+    {"x":27,"y":169,"width":412,"size":25,"en":"They say man is not to be overcome,\nbut castrated.","ja":"人間とは、乗り越えられるものではなく\n去勢されるものだそうだ","zh-Hans":"听说人这种东西，不是用来超越的，\n是用来阉割的","zh-Hant":"聽說人這種東西，不是用來超越的，\n是用來閹割的"},
     {"x":465,"y":169,"width":409,"size":25,"en":"And an Übermensch is someone\nwhose wounds have eaten them away.","ja":"で、傷に蝕まれた人のことを\n超人と呼ぶんだってさ","zh-Hans":"而所谓超人，就是被伤痛\n一点点蚕食掉的人","zh-Hant":"而所謂超人，就是被傷痛\n一點一點蠶食掉的人"},
     {"x":25,"y":480,"width":413,"size":25,"en":"Why do we pay good money\nto read about other people’s wounds?","ja":"なんで金を払ってまで\n他人の傷を読むんだろう","zh-Hans":"我们干吗要花钱\n去读别人的伤痛呢","zh-Hant":"我們幹嘛要花錢\n去讀別人的傷痛呢"},
     {"x":320,"y":677,"width":119,"size":16,"en":"Zara-cha-cha-\nthustra","ja":"ツァラチャチャ\nトゥス","zh-Hans":"查拉恰恰图斯","zh-Hant":"查拉恰恰圖斯"},
