@@ -77,7 +77,7 @@ Object.assign(comicPages, {
   "0023": {
     height: 900.0,
     mask: "masks/0023.png",
-    original: "남들은 느끼는 어떤 감정을 못 느끼는 것은 전혀 이상한 게 아니에요 그저 어울리기 싫은 것입니다",
+    original: "남들은 느끼는 어떤 감정 을 못 느끼는 것 은 전혀 이상한 게 아니에요 그저 어울리기 싫은 것입니다",
     lines: [
       {"x": 28.76, "y": 179.8, "width": 406.38, "size": 31.91, "en": "That feeling everyone else has…", "ja": "みんなが感じているあの気持ちを", "zh-Hans": "别人都有的那种感觉，", "zh-Hant": "別人都有的那種感覺，"},
       {"x": 469.02, "y": 179.8, "width": 404.26, "size": 31.91, "en": "if you don’t feel it,", "ja": "自分だけ感じられなくても、", "zh-Hans": "你却感觉不到，", "zh-Hant": "你卻感覺不到，"},
@@ -206,10 +206,10 @@ Object.assign(comicPages, {
     mask: "masks/0113.png",
     original: "평소에 좆밥이라고 생각했던 사람이 뜻밖에 뭔가를 잘할 때 헐... 그것마저 좆밥으로 보이는 마법",
     lines: [
-      {"x": 28.76, "y": 182.05, "width": 408.51, "size": 29.79, "en": "When someone you thought\nwas a total scrub", "ja": "普段ザコだと思ってる奴が", "zh-Hans": "当你一直当作菜鸡的那个人", "zh-Hant": "當你一直當成小廢物的那個人"},
+      {"x": 28.76, "y": 182.05, "width": 408.51, "size": 29.79, "en": "When someone you always thought\nwas a fucking joke", "ja": "普段クソザコだと思ってる奴が", "zh-Hans": "当你一直当作菜鸡的那个人", "zh-Hant": "當你一直當成小廢物的那個人"},
       {"x": 466.89, "y": 182.05, "width": 406.38, "size": 28.72, "en": "is unexpectedly good at something…", "ja": "意外と何かがうまかった時。", "zh-Hans": "居然有一样东西很拿手……", "zh-Hant": "居然有一樣東西很拿手……"},
       {"x": 375.57, "y": 501.18, "width": 112.77, "size": 34.04, "align": "end", "en": "Whoa…", "ja": "マジか…", "zh-Hans": "我去……", "zh-Hant": "哇靠……"},
-      {"x": 466.89, "y": 492.67, "width": 406.38, "size": 28.72, "en": "somehow, that skill looks lame too.", "ja": "それまでショボく見えてくる魔法。", "zh-Hans": "神奇的是，连那本事都显得很菜了。", "zh-Hant": "神奇的是，連那本事都顯得很廢了。"}
+      {"x": 466.89, "y": 492.67, "width": 406.38, "size": 28.72, "en": "like magic, that skill’s a fucking joke too.", "ja": "それまでクソザコに見える魔法。", "zh-Hans": "神奇的是，连那本事都显得很菜了。", "zh-Hant": "神奇的是，連那本事都顯得很廢了。"}
     ]
   },
   "0119": {
