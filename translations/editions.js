@@ -357,8 +357,8 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.62, "y": 182.5, "width": 403, "size": 26, "en": "Fuck, all those days I ran.", "ja": "くそ、ひた走ってきた日々", "zh-Hans": "操，一路拼命跑过来的那些日子", "zh-Hant": "幹，一路拚命跑過來的那些日子"},
       {"x": 465.75, "y": 182.5, "width": 403, "size": 26, "en": "No regrets.", "ja": "後悔はない", "zh-Hans": "我不后悔", "zh-Hant": "我不後悔"},
-      {"x": 27.62, "y": 489.12, "width": 406, "size": 23, "en": "Just enough fucking frustration\nto fill the void.", "ja": "その空白を埋めるほどの挫折があるだけ", "zh-Hans": "空出来多少，就有他妈多少挫败感", "zh-Hant": "空出來多少，就有他媽多少挫敗感"},
-      {"x": 869.75, "y": 493.12, "width": 389, "size": 26, "align": "end", "en": "Why did you make me like this?", "ja": "なんでこんなふうに産んだんですか", "zh-Hans": "为什么把我生成这样？", "zh-Hant": "為什麼把我生成這樣？"}
+      {"x": 27.62, "y": 489.12, "width": 406, "size": 23, "en": "Just enough fucking frustration\nto fill the void.", "ja": "その空白を埋めるほどのクソでかい挫折があるだけ", "zh-Hans": "空出来多少，就有他妈多少挫败感", "zh-Hant": "空出來多少，就有他媽多少挫敗感"},
+      {"x": 869.75, "y": 493.12, "width": 389, "size": 26, "align": "end", "en": "Why’d you bring me into the world like this?", "ja": "なんでこんなふうに産んだんですか", "zh-Hans": "为什么把我生成这样？", "zh-Hant": "為什麼把我生成這樣？"}
     ]
   },
   "0179": {
@@ -1146,7 +1146,7 @@ Object.assign(comicPages, {
   "0553": {
     height: 900.0,
     mask: "masks/0553.png",
-    original: "방황하고 실패해도 포기하지 않고 끈질기게 버티다보면 사람들이 너의 그 처절함과 비참함을 소비해줄 거야",
+    original: "방황하고 실패해도 포기하지 않고 끈 질기게 버티다보면 사람들이 너의 그 처절함과 비참함을 소비해줄 거야",
     lines: [
       {"x": 27.0, "y": 169.67, "width": 403, "size": 25, "en": "Lose your way, fail, but don’t give up. Just…", "ja": "迷っても失敗してもあきらめず、しぶ…", "zh-Hans": "迷了路，失败了，也别放弃，再坚……", "zh-Hant": "迷了路，失敗了，也別放棄，再堅……"},
       {"x": 465.33, "y": 169.67, "width": 403, "size": 25, "en": "…keep hanging in there,", "ja": "…とく踏ん張っていれば、", "zh-Hans": "……持下去，", "zh-Hant": "……持下去，"},
