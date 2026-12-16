@@ -305,7 +305,7 @@ Object.assign(comicPages, {
     original: "알았다 좆도 아닌 감정을 징그럽게 증폭시키는 거 그거야 넌 예민한 게 아니었어 그냥 존나 쓸데없이 시끄러운거야 알겠냐?",
     lines: [
       {"x": 401.0, "y": 175.5, "width": 280, "size": 26, "align": "end", "en": "I get it.", "ja": "わかった", "zh-Hans": "我懂了", "zh-Hant": "我懂了"},
-      {"x": 465.75, "y": 172.5, "width": 403, "size": 26, "en": "You take a pissy little feeling\nand crank it way the fuck up.", "ja": "クソほどでもない感情を\n気色悪いほど増幅させる。", "zh-Hans": "屁大点情绪，你都能放大到\n让人起鸡皮疙瘩。", "zh-Hant": "屁大點情緒，你都能放大到\n讓人起雞皮疙瘩。"},
+      {"x": 465.75, "y": 172.5, "width": 403, "size": 26, "en": "You take some bullshit feeling\nand blow it up till it’s sickening.", "ja": "クソほどでもない感情を\n気色悪いほど増幅させる。", "zh-Hans": "屁大点情绪，你都能放大到\n让人起鸡皮疙瘩。", "zh-Hant": "屁大點情緒，你都能放大到\n讓人起雞皮疙瘩。"},
       {"x": 27.0, "y": 483.75, "width": 403, "size": 25, "en": "That’s it. You’re not sensitive.\nJust fucking loud for no reason.", "ja": "それだ。繊細なわけじゃない。\n無駄にクソうるさいだけだ。", "zh-Hans": "就是这个。你不是敏感，\n你就是他妈瞎嚷嚷。", "zh-Hant": "就是這個。你不是敏感，\n你就是他媽瞎嚷嚷。"},
       {"x": 877.75, "y": 482.75, "width": 200, "size": 26, "align": "end", "en": "Got it?", "ja": "わかったか？", "zh-Hans": "懂了吗？", "zh-Hant": "懂了嗎？"}
     ]
@@ -1771,8 +1771,8 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.0, "y": 166.0, "width": 403, "size": 24, "en": "If you laugh at other people's misery,", "ja": "他人の不幸を笑う人は、", "zh-Hans": "把别人的不幸当笑话的人，", "zh-Hant": "把別人的不幸當笑話的人，"},
       {"x": 465.75, "y": 166.0, "width": 403, "size": 24, "en": "you must find laughs every day.", "ja": "毎日、笑いの種に困らないだろうね。", "zh-Hans": "想必天天都有笑料吧。", "zh-Hant": "想必天天都有笑料吧。"},
-      {"x": 27.0, "y": 476.62, "width": 403, "size": 24, "en": "Like a sad mosquito larva in Grade V water.", "ja": "５級の水にすむ哀れなボウフラみたいに。", "zh-Hans": "像住在五类污水里的可悲孑孓。", "zh-Hant": "像住在五級汙水裡的可悲孑孓。"},
-      {"x": 874.75, "y": 479.62, "width": 243, "size": 27, "align": "end", "en": "Clap clap clap clap\nclap clap clap clap", "ja": "パチパチパチパチ\nパチパチパチパチ", "zh-Hans": "啪啪啪啪啪啪啪啪\n啪啪啪啪啪啪啪啪", "zh-Hant": "啪啪啪啪啪啪啪啪\n啪啪啪啪啪啪啪啪"}
+      {"x": 27.0, "y": 476.62, "width": 353, "size": 24, "en": "Like a sad mosquito larva in Grade V water.", "ja": "５級の水にすむ哀れなボウフラみたいに。", "zh-Hans": "像住在五类污水里的可悲孑孓。", "zh-Hant": "像住在五級汙水裡的可悲孑孓。"},
+      {"x": 874.75, "y": 476.62, "width": 282, "size": 23, "align": "end", "en": "Clap clap clap clap clap clap clap clap\nclap clap clap clap clap clap clap clap", "ja": "パチパチパチパチパチパチパチパチ\nパチパチパチパチパチパチパチパチ", "zh-Hans": "啪啪啪啪啪啪啪啪\n啪啪啪啪啪啪啪啪", "zh-Hant": "啪啪啪啪啪啪啪啪\n啪啪啪啪啪啪啪啪"}
     ]
   },
   "0261": {
@@ -3348,8 +3348,8 @@ Object.assign(comicPages, {
     lines: [
       {"x": 35.12, "y": 177.25, "width": 400, "size": 23, "en": "People who treasure the little things in life\nhave something in common.", "ja": "人生のささやかなものを大事にする人の特徴。", "zh-Hans": "珍惜生活中小事的人有个共同点。", "zh-Hant": "珍惜生活中小事的人有個共同點。"},
       {"x": 464.5, "y": 177.25, "width": 398, "size": 21, "en": "Judgmental as fuck about what matters.", "ja": "何にどんだけ価値があるか、クソほど決めつける。", "zh-Hans": "可他妈爱评判什么值不值了。", "zh-Hant": "可他媽愛評判什麼值不值了。"},
-      {"x": 35.12, "y": 481.62, "width": 400, "size": 23, "en": "There’s nothing little about that.", "ja": "それ、ちっともささやかじゃありません。", "zh-Hans": "那一点都不小。", "zh-Hant": "那一點都不小。"},
-      {"x": 464.5, "y": 481.62, "width": 400, "size": 23, "en": "You’re the little thing here.", "ja": "ささやかなのは、あなたのほう。", "zh-Hans": "小的是你。", "zh-Hant": "小的是你。"}
+      {"x": 35.12, "y": 481.62, "width": 400, "size": 23, "en": "There’s nothing little about that.", "ja": "それ、ちっともささやかじゃありません。", "zh-Hans": "那些事才不是小事。", "zh-Hant": "那些事才不是小事。"},
+      {"x": 464.5, "y": 481.62, "width": 400, "size": 23, "en": "You’re the little thing here.", "ja": "ささやかなのは、あなたのほう。", "zh-Hans": "微不足道的是你。", "zh-Hant": "微不足道的是你。"}
     ]
   },
   "1382": {
@@ -3980,7 +3980,7 @@ Object.assign(comicPages, {
       {"x": 464.82, "y": 191.11, "width": 400, "size": 23, "en": "The system pays you back.", "ja": "報酬がもらえる仕組み。", "zh-Hans": "这套机制就会给你回报。", "zh-Hant": "這套機制就會給你回報。"},
       {"x": 35.14, "y": 495.7, "width": 400, "size": 23, "en": "A chain of capital builds up on top of that.", "ja": "その上にできた資本の連鎖。", "zh-Hans": "在这之上形成了资本的链条，", "zh-Hant": "在這之上形成了資本的鏈條，"},
       {"x": 464.82, "y": 495.7, "width": 400, "size": 23, "en": "That sparks a revolution in nature.", "ja": "それが引き起こす自然の革命。", "zh-Hans": "由此引爆了一场自然的革命。", "zh-Hant": "由此引爆了一場自然的革命。"},
-      {"x": 522.82, "y": 572.7, "width": 119, "size": 17, "align": "middle", "angle": 5, "en": "A world like this\nhas to go.", "ja": "こんな世界は\n壊さなきゃ。", "zh-Hans": "这样的世界\n必须毁掉。", "zh-Hant": "這樣的世界\n必須毀掉。"}
+      {"x": 522.82, "y": 572.7, "width": 119, "size": 17, "align": "middle", "angle": 5, "en": "This world must\nbe destroyed.", "ja": "こんな世界は\n壊さなきゃ。", "zh-Hans": "这样的世界\n必须毁掉。", "zh-Hant": "這樣的世界\n必須毀掉。"}
     ]
   },
   "1484": {
