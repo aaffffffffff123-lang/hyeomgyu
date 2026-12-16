@@ -24,6 +24,7 @@ const ArchiveLanguage = (() => {
     '하기.': ['Yes.','する。','支持。','支持。'],
     '안 하기.': ['No.','しない。','不了。','不用。'],
     '후원 방법 선택': ['Choose how to support','応援方法を選ぶ','选择赞助方式','選擇贊助方式'],
+    '위챗페이 · 알리페이': ['WeChat Pay · Alipay','WeChat Pay・Alipay','微信支付 · 支付宝','微信支付 · 支付寶'],
     '카카오페이': ['Kakao Pay','Kakao Pay','Kakao Pay','Kakao Pay'],
     '닫기': ['Close','閉じる','关闭','關閉'],
     '한국어 원본': ['Korean original','韓国語原版','韩语原版','韓文原版'],

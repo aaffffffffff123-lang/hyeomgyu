@@ -120,13 +120,15 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 
 .support-modal[open]{display:grid}
 .support-modal [hidden]{display:none}
-.support-card:has(#supportPicker:not([hidden])){width:min(100%,336px)}
+.support-card:has(#supportPicker:not([hidden])){width:min(100%,336px);max-height:100%;overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:360px),(max-height:360px){.support-card:has(#supportPicker:not([hidden])){padding:15px 14px}.support-card .support-methods{gap:9px}.support-card .support-method-header{margin-bottom:6px}}
 .support-method-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-8px -6px 12px 0;text-align:left}
 .support-method-header h2{margin:0;font-size:20px;line-height:1.25}
 .support-close{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:0;background:transparent;color:inherit;font:inherit;font-size:27px;cursor:pointer}
 .support-methods{display:grid;gap:12px}
 .support-method{display:flex;align-items:center;justify-content:flex-start;gap:12px;min-height:54px;padding:8px 12px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:var(--white);color:var(--ink);font-size:15px;font-weight:700;line-height:1.2;text-decoration:none;text-align:left}
 .support-method svg{flex:none;width:32px;height:32px}
+.support-method small{display:block;margin-top:3px;font-size:12px;font-weight:600;color:#465365}
 .support-arrow{margin-left:auto;font-size:18px}
 @media (hover:hover){.support-method:hover{background:var(--paper)}}
 .support-method:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
@@ -134,7 +136,10 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 /* ---------- lists ---------- */
 #list{display:none;padding:calc(var(--top) + var(--sat) + 8px) 12px calc(40px + var(--sab));max-width:1180px;margin:0 auto}
 #list.show{display:block}
-#lhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+#lhead{display:contents}
+#afdian{margin-left:auto;padding:7px 0;font-size:13px;font-weight:700;line-height:18px;text-underline-offset:3px}
+#afdian:focus-visible{outline-color:var(--ink)}
+#listTools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
 #lhead .t{font-weight:700;font-size:15px;margin-right:4px}
 #lhead .n{color:var(--mute);font-size:13px}
 .chip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;background:var(--white);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font-size:13px;font-weight:700;transition:transform .06s}
@@ -215,7 +220,12 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 
 <div id="list">
   <div id="search"><input id="q" type="search" placeholder="대사나 낱말" autocomplete="off" enterkeyhint="search"></div>
-  <div id="lhead"></div>
+  <div id="listTools">
+    <div id="lhead"></div>
+    <a hidden id="afdian" href="https://afdian.com/a/aaffffffffff123" target="_blank" rel="noopener noreferrer">
+      <span lang="zh-Hans">爱发电</span> · @aaffffffffff123 <span aria-hidden="true">↗</span>
+    </a>
+  </div>
   <div id="grid"></div>
   <div id="empty" hidden></div>
   <button id="more" hidden>더 보기</button>
@@ -264,6 +274,11 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
           <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#FFDD00"/><g stroke="#202020" stroke-width="1.8" stroke-linejoin="round"><path d="m9.5 12 1.9 14h9.2l1.9-14Z" fill="#fff"/><path d="m10 15.5.9 6.5h10.2l.9-6.5Z" fill="#FFDD00"/><path d="m10 10 1-3.6h10l1 3.6M8.4 10h15.2v2.8H8.4Z" fill="#fff"/></g></svg>
           <span lang="en">Buy Me a Coffee</span><span class="support-arrow" aria-hidden="true">↗</span>
         </a>
+        <a class="support-choice support-method" id="supportAfdian" href="https://afdian.com/order/create?user_id=80200852f99511f1a39252540083324c&amp;remark=&amp;affiliate_code=" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#8758DF"/><path d="M18 5 8 18h7l-1 9 10-14h-7Z" fill="#fff" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span><span lang="zh-Hans">爱发电</span> Afdian<small id="supportAfdianLabel">위챗페이 · 알리페이</small></span>
+          <span class="support-arrow" aria-hidden="true">↗</span>
+        </a>
       </div>
     </div>
   </div>
@@ -274,7 +289,7 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 
 <script src="translations/comics.js?v=110e6abd86"></script>
 <script src="translations/editions.js?v=9f8178f56a"></script>
-<script src="translations/site-language.js?v=translated-filter"></script>
+<script src="translations/site-language.js?v=afdian-1"></script>
 <script src="translations/lettering.js?v=426eb6f02d"></script>
 <script>
 (function(){
@@ -302,6 +317,7 @@ function updateInterface(){
   el.supportYes.textContent=tr('하기.');el.supportNo.textContent=tr('안 하기.');
   $('#supportMethodTitle').textContent=tr('후원 방법 선택');
   $('#supportKakaoLabel').textContent=tr('카카오페이');
+  $('#supportAfdianLabel').textContent=tr('위챗페이 · 알리페이');
   $('#supportClose').setAttribute('aria-label',tr('닫기'));
 }
 updateInterface();
@@ -579,6 +595,7 @@ function chip(label,on,cb){
 }
 function listHead(){
   const c=ctx, h=el.lhead; h.innerHTML='';
+  $('#afdian').hidden=c.kind!=='browse';
   const t=document.createElement('span');t.className='t';t.textContent=c.kind==='bm'&&ArchiveLanguage.current!=='ko'?tr('북마크 목록'):tr(c.title);h.appendChild(t);
   const n=document.createElement('span');n.className='n';n.textContent=c.ids.length?tr(c.kind==='videos'?'{n}개':'{n}편',{n:c.ids.length}):'';h.appendChild(n);
   if(c.kind==='browse'){
@@ -823,12 +840,14 @@ el.supportCoin.addEventListener('click',()=>{
 el.supportCoin.addEventListener('animationend',()=>el.supportCoin.classList.remove('wobble'));
 const supportMethods=$('#supportMethods');
 el.supportYes.addEventListener('click',()=>{
-  const first=$(ArchiveLanguage.current==='ko'?'#supportKakao':'#supportCoffee');
-  supportMethods.prepend(first);
+  const kakao=$('#supportKakao'), coffee=$('#supportCoffee'), afdian=$('#supportAfdian');
+  const lang=ArchiveLanguage.current;
+  const order=lang==='zh-Hans'?[afdian,coffee,kakao]:lang==='ko'?[kakao,coffee,afdian]:[coffee,kakao,afdian];
+  supportMethods.append(...order);
   $('#supportIntro').hidden=true;
   $('#supportPicker').hidden=false;
   el.supportModal.setAttribute('aria-labelledby','supportMethodTitle');
-  first.focus();
+  order[0].focus();
 });
 supportMethods.addEventListener('click',e=>{if(e.target.closest('a')) closeSupport();});
 $('#supportClose').addEventListener('click',()=>closeSupport());
