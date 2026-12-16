@@ -1448,7 +1448,7 @@ Object.assign(comicPages, {
     mask: "masks/0033.png",
     original: "타인에게도 전염되는 무기력과 우울 전시를 하는 사람이 있습니다. 막으시겠습니까? 당신은 방금 다자이 오사무를 죽였습니다...",
     lines: [
-      {"x": 27.0, "y": 182.83, "width": 403, "size": 23, "en": "Someone is putting their apathy and\ndepression on display. It's contagious.\nWould you like to stop them?", "ja": "無気力と憂鬱をさらけ出している人がいます。\n他の人にもうつります。\n止めますか？", "zh-Hans": "有人在展示自己的无力感和抑郁，\n这些情绪会传染给别人。\n要阻止吗？", "zh-Hant": "有人在展示自己的無力感和憂鬱，\n這些情緒會傳染給別人。\n要阻止嗎？"},
+      {"x": 27.0, "y": 182.83, "width": 403, "size": 23, "en": "Someone is putting their apathy and\ndepression on display. It's contagious.\nStop them?", "ja": "無気力と憂鬱をさらけ出している人がいます。\n他の人にもうつります。\n止めますか？", "zh-Hans": "有人在展示自己的无力感和抑郁，\n这些情绪会传染给别人。\n要阻止吗？", "zh-Hant": "有人在展示自己的無力感和憂鬱，\n這些情緒會傳染給別人。\n要阻止嗎？"},
       {"x": 465.33, "y": 182.83, "width": 403, "size": 24, "en": "You just killed Osamu Dazai...", "ja": "あなたは今、太宰治を殺しました……", "zh-Hans": "你刚刚杀死了太宰治……", "zh-Hant": "你剛剛殺死了太宰治……"}
     ]
   },
@@ -1688,7 +1688,7 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 499.38, "width": 202, "size": 26, "en": "I'll do art literature.", "ja": "俺は芸術文学。", "zh-Hans": "我搞艺术文学。", "zh-Hant": "我搞藝術文學。"},
       {"x": 436.0, "y": 500.38, "width": 195, "size": 26, "align": "end", "en": "I'll do art art.", "ja": "俺は芸術美術。", "zh-Hans": "我搞艺术美术。", "zh-Hant": "我搞藝術美術。"},
       {"x": 693.75, "y": 498.38, "width": 205, "size": 24, "align": "middle", "en": "Art art.", "ja": "芸術芸術。", "zh-Hans": "艺术艺术。", "zh-Hant": "藝術藝術。"},
-      {"x": 470.75, "y": 687.38, "width": 147, "size": 19, "en": "Clap clap clap clap", "ja": "パチパチパチパチ", "zh-Hans": "啪啪啪啪", "zh-Hant": "啪啪啪啪"}
+      {"x": 470.75, "y": 712.0, "width": 218, "size": 24, "en": "Clap clap clap clap", "ja": "パチパチパチパチ", "zh-Hans": "啪啪啪啪", "zh-Hant": "啪啪啪啪"}
     ]
   },
   "0661": {
@@ -2276,8 +2276,8 @@ Object.assign(comicPages, {
     original: "이제보니 도망치던 게 아니고 구석에 몰려서 더 깊숙이 쳐박히는 중인가보다 더 좁은 틈새로 숨으려고 하나씩 떼서 버리지만",
     lines: [
       {"x": 27.0, "y": 176.0, "width": 403, "size": 24, "en": "Turns out I wasn't running away.", "ja": "今思えば、逃げてたんじゃない。", "zh-Hans": "现在看来，我并不是在逃跑。", "zh-Hant": "現在看來，我並不是在逃跑。"},
-      {"x": 465.75, "y": 176.0, "width": 403, "size": 24, "en": "I'd been cornered. I was just wedging\nmyself deeper into that corner.", "ja": "隅に追い詰められて、もっと奥に\nめり込んでるところらしい。", "zh-Hans": "是被逼到了墙角，\n还在往更深处挤。", "zh-Hant": "是被逼到了牆角，\n還在往更深處擠。"},
-      {"x": 27.0, "y": 486.62, "width": 403, "size": 24, "en": "I pull bits of myself off to squeeze into\nan even narrower crack, but…", "ja": "もっと狭い隙間に隠れたくて、\nひとつずつちぎって捨てるけど。", "zh-Hans": "为了躲进更窄的缝里，\n我把自己一块块扯下来扔掉，可……", "zh-Hant": "為了躲進更窄的縫裡，\n我把自己一塊塊扯下來丟掉，可是……"}
+      {"x": 465.75, "y": 176.0, "width": 200, "size": 24, "en": "Seems I’m cornered,\nwedging myself\ndeeper in.", "ja": "隅に追い詰められ、\nさらに奥へめり込む\nところらしい。", "zh-Hans": "是被逼到了墙角，\n还在往更深处挤。", "zh-Hant": "是被逼到了牆角，\n還在往更深處擠。"},
+      {"x": 27.0, "y": 486.62, "width": 242, "size": 24, "en": "I tear off bits of myself\nand toss them away to hide\nin a narrower crack, but…", "ja": "もっと狭い隙間に\n隠れたくて、一つずつ\nちぎって捨てるけど…", "zh-Hans": "为了躲进更窄的缝里，\n我把自己一块块\n扯下来扔掉，可……", "zh-Hant": "為了躲進更窄的縫裡，\n我把自己一塊塊\n扯下來丟掉，可是……"}
     ]
   },
   "0347": {
@@ -3427,7 +3427,7 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 186.0, "width": 400, "size": 23, "en": "What God taught us", "ja": "神様が教えてくれたこと", "zh-Hans": "上帝教会我们的事", "zh-Hant": "上帝教會我們的事"},
       {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "I can dump my sins on somebody else.", "ja": "自分の罪をよそのやつに丸投げできる。", "zh-Hans": "自己的罪可以甩给别人。", "zh-Hant": "自己的罪可以甩給別人。"},
       {"x": 35.12, "y": 490.38, "width": 400, "size": 23, "en": "Just pin it all on them and kill them.\nProblem solved.", "ja": "罪を着せて殺せば解決。", "zh-Hans": "全栽到对方头上，再把人杀了，就解决了。", "zh-Hant": "全栽到對方頭上，再把人殺了，就解決了。"},
-      {"x": 464.5, "y": 490.38, "width": 400, "size": 23, "en": "Go on, humans. Kill ’em all.", "ja": "人間よ、みんな殺せ。", "zh-Hans": "人类啊，都杀了吧。", "zh-Hant": "人類啊，都殺了吧。"}
+      {"x": 464.5, "y": 490.38, "width": 400, "size": 23, "en": "Humans,\nkill ’em all!", "ja": "人間よ、みんな殺せ。", "zh-Hans": "人类啊，全杀光！", "zh-Hant": "人類啊，全殺光！"}
     ]
   },
   "1394": {
@@ -3470,7 +3470,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 35.12, "y": 187.88, "width": 400, "size": 23, "en": "People used to believe there were\ngood people and bad people.", "ja": "昔の人は、善い人と悪い人がいるって\n信じてたんだ。", "zh-Hans": "从前的人相信，世上有好人也有坏人。", "zh-Hant": "從前的人相信，世上有好人也有壞人。"},
       {"x": 464.5, "y": 187.88, "width": 400, "size": 23, "en": "Why?", "ja": "どうして？", "zh-Hans": "为什么？", "zh-Hant": "為什麼？"},
-      {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "The world was boring back then.", "ja": "あの頃は世の中が退屈だったからね。", "zh-Hans": "那时候世界太无聊了。", "zh-Hant": "那時候世界太無聊了。"},
+      {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "The world was boring back then.", "ja": "当時は世の中が退屈でね。", "zh-Hans": "那时候世界太无聊了。", "zh-Hant": "那時候世界太無聊了。"},
       {"x": 464.5, "y": 492.25, "width": 400, "size": 23, "en": "Hating each other was all they had for fun.", "ja": "お互いを憎むのだけが生きる楽しみだった。", "zh-Hans": "他们活着就图个互相憎恨的乐子。", "zh-Hant": "他們活著就圖個互相憎恨的樂子。"}
     ]
   },
