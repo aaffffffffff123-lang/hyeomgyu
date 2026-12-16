@@ -3329,5 +3329,25 @@ const comicPages = {
       {"x":24,"y":611,"width":414,"size":23,"en":"You didn’t really think I’d still like this\nstuff, did you? I grow as a person too lol","ja":"まさか俺がまだこういうの好きだと\n思ってなかったよな？ 俺だって成長するわww","zh-Hans":"你不会真以为我现在还喜欢这种东西吧？\n我也是会成长的啊哈哈","zh-Hant":"你不會真以為我現在還喜歡這種東西吧？\n我也是會成長的啊哈哈"},
       {"x":476,"y":386,"width":399,"size":25,"en":"Man! Me, into THIS? Hahahaha","ja":"いやはや！ 俺がこんなのをwwwwwww","zh-Hans":"哎哟！我居然会喜欢这种哈哈哈哈哈哈哈","zh-Hant":"哎唷！我居然會喜歡這種哈哈哈哈哈哈哈"},
       {"x":495,"y":609,"width":382,"size":24,"en":"Fuck, get a time machine, go back\nand shoot my past self dead lol","ja":"クソッ、タイムマシンで戻って\nあの頃の俺を撃ち殺してくれよww","zh-Hans":"妈的，坐时光机回去\n一枪崩了那时候的我吧哈哈","zh-Hant":"幹，搭時光機回去\n一槍斃了那時候的我吧哈哈"}
+  ]},
+  "0674": {"height":685.0,"mask":"masks/0674.png","original":"울고 싶으면 맘껏 울어도 돼 너네 집에 가서 랄라랄라랄라 랄라랄라랄라 랄라랄라라 랄라랄라라 랄라랄","lines":[
+      {"x":435,"y":77,"width":401,"size":30,"align":"end","en":"If you feel like crying, let it all out.","ja":"泣きたいなら思いっきり泣いていいよ","zh-Hans":"想哭就尽情哭吧","zh-Hant":"想哭就盡情哭吧"},
+      {"x":875,"y":78,"width":206,"size":32,"align":"end","en":"At your place.","ja":"自分んちでね","zh-Hans":"回你自己家哭","zh-Hant":"回你自己家哭"},
+      {"x":29,"y":390,"width":403,"size":33,"en":"La la la la la la  La la la la la la","ja":"ララララララ ララララララ","zh-Hans":"啦啦啦啦啦啦 啦啦啦啦啦啦","zh-Hant":"啦啦啦啦啦啦 啦啦啦啦啦啦"},
+      {"x":468,"y":390,"width":432,"size":35,"en":"La la la la la  La la la la la  La la la","ja":"ラララララ ラララララ ラララ","zh-Hans":"啦啦啦啦啦 啦啦啦啦啦 啦啦啦","zh-Hant":"啦啦啦啦啦 啦啦啦啦啦 啦啦啦"}
+  ]},
+  "0155": {"height":900.0,"mask":"masks/0155.png","original":"작은 장점이라도 찾아내 매일 스스로에게 칭찬 한마디를 해봐. 칭찬 한마디가 하나씩 쌓여 언젠가는 네가 원하는 가치 있는 사람이 되어있을 거야 그것도 저에겐 별로 효과가 없는 거 같아요... 뭐 얼마나 대단한 사람이 되고 싶은건데 그럼 그 정도가 니 최대인 건가보지 트집 잡냐 씹새야? 무슨 밥 먹는 상상한다고 배가 불러지는 소리 하고 있어 뒤질라고ㅋㅋ 아 이새끼 웃기네","lines":[
+      {"x":28,"y":180,"width":406,"size":24,"en":"Find one good thing about yourself, however\nsmall, and praise yourself for it every day.\nThose little compliments add up. One day\nyou’ll be the person of worth you want to be.","ja":"どんな小さな長所でもいいから見つけて、\n毎日ひと言、自分を褒めてみなよ。\nそのひと言が積み重なって、いつか君が\nなりたいと思う価値ある人間になれるよ","zh-Hans":"找找自己的优点，再小也行，\n每天夸自己一句。这样一句句积累下来，\n总有一天，你就能成为你想成为的那种\n有价值的人。","zh-Hant":"找找自己的優點，再小也行，\n每天誇自己一句。這樣一句句累積下來，\n總有一天，你就能成為你想成為的那種\n有價值的人。"},
+      {"x":466,"y":181,"width":408,"size":25,"en":"That doesn’t seem to do much for me\neither…","ja":"それも僕にはあまり効果がない\nみたいです…","zh-Hans":"那个对我好像也不怎么管用……","zh-Hant":"那個對我好像也沒什麼用……"},
+      {"x":27,"y":491,"width":407,"size":25,"en":"Well, how fucking great do you want to be?\nMaybe that’s as good as you get, then.\nYou picking a fight, asshole?","ja":"どんだけご立派な人間になりてえんだよ。\nじゃあその程度がお前の限界なんだろ。\nイチャモンつけてんのか、クソ野郎？","zh-Hans":"你是想当多了不起的人啊？\n那看来你顶多也就这样了呗。\n找碴是吧，傻逼？","zh-Hant":"你是想當多了不起的人啊？\n那看來你頂多也就這樣了嘛。\n找碴是不是，混帳東西？"},
+      {"x":466,"y":491,"width":408,"size":24,"en":"That’s like saying you’ll get full just imagining\na meal. You got a fucking death wish? Haha,\nthis asshole cracks me up.","ja":"飯食うとこ想像したら腹が膨れるみてえな\nこと言ってんじゃねえよ。死にてえのかよww\nあーこいつウケるわ","zh-Hans":"说什么屁话呢，光想象自己在吃饭就能饱啊？\n找死是吧哈哈，\n妈的这货真逗。","zh-Hant":"講什麼屁話，光想像自己在吃飯就會飽喔？\n找死是不是哈哈，\n幹，這傢伙真好笑。"}
+  ]},
+  "0458": {"height":900.0,"mask":"masks/0458.png","original":"와 어쩜 쟤는 딱 보면 정말 사랑 받고 자란 티가 나 지네 집 화목하다고 자랑하는 것도 아니고 씨발로미 건강한 정신 뽐내냐고 좆 같은 새끼가 어릴 때부터 사랑을 너무 많이 받아서 소중한 줄도 모르고 아무데나 펑펑 쓸 수 있는 거지 우린 우리 쓸 것도 없는데 누군 사랑 받기 싫어서 안 받고 자란 줄 아나 일부러 우리 상대적 박탈감 느끼라고 그러는 거지 저 씹새끼 죽이자","lines":[
+      {"x":30,"y":174,"width":405,"size":26,"en":"Wow, one look and you can tell they\ngrew up loved.","ja":"わあ、あの子って見るからに愛されて\n育ったって感じだね","zh-Hans":"哇，那人真是一看就知道\n是被爱着长大的","zh-Hant":"哇，那個人真是一看就知道\n是被愛著長大的"},
+      {"x":465,"y":174,"width":398,"size":25,"en":"Showing off that happy family\nor what? Asshole.","ja":"家庭円満アピールかよ、\nあのクソ野郎","zh-Hans":"搞得跟炫耀自己家庭和睦似的，\n狗日的","zh-Hant":"是在炫耀自己家庭和樂喔，\n他媽的"},
+      {"x":740,"y":243,"width":137,"size":24,"en":"Flaunting that\nmental health,\nthe fucking prick.","ja":"メンタルの健康\n自慢かよ、\nクソが","zh-Hans":"显摆自己\n心理健康呢，\n狗东西","zh-Hant":"在臭屁自己\n心理健康喔，\n死王八蛋"},
+      {"x":28,"y":485,"width":402,"size":25,"en":"They got so much love growing up they don’t\nknow how precious it is. They can throw it\naround like it’s nothing. We don’t even have\nenough for ourselves.","ja":"ガキの頃から愛されすぎて、愛のありがたみも\nわからず、どこにでも惜しげもなく\nばらまけるんだよ。こっちは自分の分も\nないのに","zh-Hans":"从小得到的爱太多，不知道有多珍贵，\n才能随便到处挥霍啊。\n我们连自己用的都没有。","zh-Hant":"從小得到的愛太多，不知道有多珍貴，\n才能隨便到處揮霍啊。\n我們連自己用的都沒有。"},
+      {"x":466,"y":485,"width":408,"size":25,"en":"Like we grew up unloved by choice. That\nasshole’s deliberately making us feel a\nsense of relative deprivation.","ja":"こっちは愛されたくなくて愛されずに育ったと\nでも思ってんのか。わざと俺らに相対的\n剥奪感を味わわせてんだよ、あのクソ野郎","zh-Hans":"以为我们从小没人爱是因为不想被爱吗？\n那狗东西就是故意要让我们\n产生相对剥夺感。","zh-Hant":"以為我們從小沒人愛是因為不想被愛嗎？\n那個渾蛋就是故意要讓我們\n產生相對剝奪感。"},
+      {"x":838,"y":699,"width":78,"size":20,"align":"middle","en":"Let’s kill\nthem.","ja":"殺そうぜ","zh-Hans":"弄死他","zh-Hant":"宰了他"}
   ]}
 };

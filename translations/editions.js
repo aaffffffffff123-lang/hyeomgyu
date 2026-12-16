@@ -2175,8 +2175,8 @@ Object.assign(comicPages, {
     mask: "masks/1115.png",
     original: "신기하게 너랑은 정말 말이 잘 통하는 거 같아ㅎ 왤까? ㅎㅎ 그런 소리 자주 들어 씨발아!",
     lines: [
-      {"x": 27.0, "y": 180.12, "width": 403, "size": 24, "en": "Funny how easy it is to talk to you.\nI wonder why. Heh.", "ja": "不思議だな。君とはほんとに話が合うね。\nふふ、なんでだろ？", "zh-Hans": "真奇怪，跟你特别聊得来。\n嘿嘿，为什么呢？", "zh-Hant": "真奇怪，跟你特別聊得來。\n嘿嘿，為什麼呢？"},
-      {"x": 874.75, "y": 181.12, "width": 305, "size": 24, "align": "end", "en": "Heh, I get that a lot.", "ja": "へへ、それよく言われる。", "zh-Hans": "嘿嘿，经常有人这么说。", "zh-Hant": "嘿嘿，常有人這麼說。"},
+      {"x": 27.0, "y": 180.12, "width": 403, "size": 24, "en": "Funny how easy it is to talk to you.\nHeh. I wonder why?", "ja": "不思議だな。君とはほんとに話が合うね。\nふふ、なんでだろ？", "zh-Hans": "真奇怪，跟你特别聊得来。\n嘿嘿，为什么呢？", "zh-Hant": "真奇怪，跟你特別聊得來。\n嘿嘿，為什麼呢？"},
+      {"x": 874.75, "y": 181.12, "width": 305, "size": 24, "align": "end", "en": "Hehe, I get that a lot.", "ja": "へへ、それよく言われる。", "zh-Hans": "嘿嘿，经常有人这么说。", "zh-Hant": "嘿嘿，常有人這麼說。"},
       {"x": 558.75, "y": 493.38, "width": 225, "size": 25, "en": "Fuck you!", "ja": "クソ野郎！", "zh-Hans": "操你妈！", "zh-Hant": "幹你娘！"}
     ]
   },
