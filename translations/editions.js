@@ -2516,7 +2516,7 @@ Object.assign(comicPages, {
   "0682": {
     height: 720.625,
     mask: "masks/0682.png",
-    original: "자세히 보아야 예쁘다 오래 보아야 사랑스럽다 좀만 쉴게",
+    original: "자세히 보아야 예쁘다 오래 보아야 사랑스럽다 쫌만 쉴게",
     lines: [
       {"x": 27.62, "y": 79.75, "width": 403, "size": 27, "en": "Look closely and you’ll see beauty.", "ja": "よく見てこそ、美しい。", "zh-Hans": "要细看，才见其美。", "zh-Hant": "要細看，才見其美。"},
       {"x": 465.75, "y": 79.75, "width": 403, "size": 27, "en": "Look long enough and you’ll feel love.", "ja": "長く見てこそ、愛おしい。", "zh-Hans": "要久看，才觉可爱。", "zh-Hant": "要久看，才覺可愛。"},

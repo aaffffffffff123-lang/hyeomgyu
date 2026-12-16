@@ -3019,5 +3019,56 @@ const comicPages = {
     {"x":33,"y":487,"width":159,"size":20,"en":"I was good. I got\ninto heaven. Why\nshould I feel bad?\nHaha～","ja":"善い行いをして\n天国に来たのに\nなんで俺が謝るの？\nハハッ〜","zh-Hans":"我一辈子行善\n才上了天堂，\n我凭什么要内疚？\n哈哈～","zh-Hant":"我一輩子行善\n才上了天堂，\n憑什麼要內疚？\n哈哈～"},
     {"x":282,"y":484,"width":154,"size":19,"en":"Been there, kid.\nYou call that life\nthese days? It’s\nsummer camp! Ha!","ja":"俺も経験済みだよ〜\n今のが人生かよ？\nあんなのキャンプだろ\nハハッ","zh-Hans":"嘿，我也都熬过来啦～\n现在那也叫人生？\n那叫夏令营，\n哈哈","zh-Hant":"欸，我也都熬過來啦～\n現在那也叫人生？\n那叫夏令營，\n哈哈"},
     {"x":464,"y":489,"width":392,"size":25,"en":"Hell, though? Probably real.","ja":"地獄はありそう。","zh-Hans":"地狱倒是很可能有。","zh-Hant":"地獄倒是很可能有。"}
+  ]},
+  "0288": {height:900,
+    original:"나 자존감이 너무 낮아서 걱정이야 니가 자존감 높아서 뭐하게 악ㄱㄱㄱㄱㅋㄱㄱㅋㅋㄱ끼ㄱㄱㅋ ㄱㄱㅋㅋㅋㅋㅋㄲㄲ니ㅑ캬컬ㅋㅑ 갿ㅋㄷㄱㄴㅋㄱㄲ ㅍㅈㅂㅈㅂㄷㄱ 아니 진짜로 뭐하게?",
+    masks:["M28.13 155H438.13V185H28.13Z","M554.38 154.38H876.25V185.63H554.38Z","M28.13 463.13H432.5V529.38H28.13Z","M28.75 533H57V563H28.75Z","M57 538H440V557H57Z","M626.25 465H879.38V495.63H626.25Z"],
+    lines:[
+      {"x":29,"y":181,"width":408,"size":25,"en":"I’m worried my self-esteem’s too low.","ja":"自己肯定感が低すぎて悩んでるんだ。","zh-Hans":"我担心自己的自尊水平太低了。","zh-Hant":"我擔心自己的自尊程度太低了。"},
+      {"x":874,"y":181,"width":405,"size":25,"align":"end","en":"What would YOU do with high self-esteem?","ja":"お前が自己肯定感高くてどうすんの？","zh-Hans":"你要那么高的自尊干嘛？","zh-Hant":"你要那麼高的自尊幹嘛？"},
+      {"x":31,"y":486,"width":405,"size":25,"en":"AHAHAHAHHAHAAHEEHAH\nHAHAHAHHKKKNYAKYAKHLKYA\nGAAKHKDGNKHK PJBJBDG","ja":"アハハハハハッハハハッヒヒッ\nハハハハッッキッニャキャギャッ\nギャッカッガッゲッ プッブッゴッ","zh-Hans":"啊哈哈哈哈哈哈哈哈哈嘻哈哈哈\n哈哈哈哈哈哈咔咔咿呀咔咯呀\n嘎咔哒咯呐咔咯噗叽吧叽吧哒咯","zh-Hant":"啊哈哈哈哈哈哈哈哈哈嘻哈哈哈\n哈哈哈哈哈哈咔咔咿呀咔咯呀\n嘎咔噠咯吶咔咯噗嘰吧嘰吧噠咯"},
+      {"x":875,"y":491,"width":395,"size":25,"align":"end","en":"No, seriously. What for?","ja":"いや、マジでどうすんの？","zh-Hans":"不是，说真的，你要来干嘛？","zh-Hant":"不是，說真的，你要來幹嘛？"}
+  ]},
+  "0295": {height:900,
+    original:"진정한 나를 찾아라 찾아서 죽여라 그리고 그만 찾아라 타당탕타ㄷㅌ 탕탕ㅌㅇ타 ㅌㄱ",
+    masks:["M25 152.5H260.63V181.25H25Z","M463.75 152.5H640V184.38H463.75Z","M26.88 463.13H266.88V495H26.88Z","M591 662.5H717.5V697.5H591Z","M717.5 668.75H779.38V697.5H717.5Z","M590 703.75H819.38V740H590Z"],
+    lines:[
+      {"x":28,"y":177,"width":319,"size":25,"en":"Find your true self.","ja":"本当の自分を探せ","zh-Hans":"找到真正的自己","zh-Hant":"找到真正的自己"},
+      {"x":467,"y":179,"width":398,"size":26,"en":"Find it and kill it.","ja":"見つけて殺せ","zh-Hans":"找到了就杀掉","zh-Hant":"找到了就殺掉"},
+      {"x":31,"y":490,"width":399,"size":26,"en":"Then stop looking.","ja":"そしてもう探すな","zh-Hans":"然后就别再找了","zh-Hant":"然後就別再找了"},
+      {"x":591,"y":692,"width":243,"size":28,"en":"BA-DANG-BANG BA D T\nBANG BANG TNG BA TK","ja":"タダンタンタッダッ\nタンタンッンタ ッカッ","zh-Hans":"哒当砰哒咚嗒\n砰砰嗒嗯哒 嗒咔","zh-Hant":"噠當砰噠咚嗒\n砰砰嗒嗯噠 嗒咔"}
+  ]},
+  "0413": {height:900,
+    original:"사회에서 끈기가 중요한 덕목으로 강조되는 것은 이 버티기 게임에 유리한 사람들, 민중들이 참고 견딜 때 이득을 보는 사람들이 누구인가를 생각해봤을 때 아주 당연한 일이라고 할 수 있죠 이렇게 주입된 지배계급의 사상은 개인을 다른 개인에 대한 지배수단으로 사용되게 합니다 \"한 시대의 지배사상은 늘 지배계급의 사상이다.\" 이차돈 순교의 결과가 신라의 왕권 강화였던 것처럼 말입니다",
+    masks:["M23.33 165H440.83V195H23.33Z","M23.33 197.5H161.67V229.17H23.33Z","M462.5 165H878.33V262.5H462.5Z","M461.67 264.17H575.83V295.83H461.67Z","M643.33 264.17H873.33V295.83H643.33Z","M25 475.83H437.5V538.33H25Z","M25 541.67H214.17V571.67H25Z","M40 659.17H428.33V748.33H40Z","M464.17 475H865V508.33H464.17Z","M465.83 510H771.67V539.17H465.83Z"],
+    lines:[
+      {"x":27,"y":191,"width":409,"size":24,"en":"It makes perfect sense that society\nputs such a premium on perseverance","ja":"社会で忍耐が大事な美徳として\n強調されるのは、","zh-Hans":"社会为什么这么强调坚忍这项美德？","zh-Hant":"社會為什麼這麼強調堅忍這項美德？"},
+      {"x":465,"y":190,"width":410,"size":23,"en":"when you think about who has the edge\nin this game of endurance. Who profits\nwhen the masses grit their teeth and bear it?","ja":"この我慢比べで有利なのは誰か、\n民衆がじっと耐えることで得をするのは\n誰かを考えれば、ごく当然のことですよね。","zh-Hans":"想想看，这场比谁更能熬的游戏里谁占优势？\n老百姓咬牙忍耐，谁能从中得利？\n这么一想，就再自然不过了。","zh-Hant":"想想看，這場比誰更能撐的遊戲裡誰佔優勢？\n老百姓咬牙忍耐，誰能從中得利？\n這麼一想，就再自然不過了。"},
+      {"x":28,"y":498,"width":406,"size":23,"en":"Drill the ruling class’s ideas into people\nlike this, and one person becomes a tool\nfor keeping another in line.","ja":"こうして植えつけられた支配階級の思想は、\n個人を、別の個人を支配するための\n道具にするんです。","zh-Hans":"统治阶级的思想就这样被灌输给人们，\n让一个人成了统治另一个人的工具。","zh-Hant":"統治階級的思想就這樣被灌輸給人們，\n讓一個人成了統治另一個人的工具。"},
+      {"x":43,"y":694,"width":385,"size":25,"en":"“The ruling ideas of any age\nare always those of the ruling class.”","ja":"「ある時代の支配的な思想は、\n常に支配階級の思想である。」","zh-Hans":"“一个时代的统治思想，\n始终是统治阶级的思想。”","zh-Hant":"「一個時代的統治思想，\n始終是統治階級的思想。」"},
+      {"x":467,"y":496,"width":406,"size":22,"en":"Just as Ichadon’s martyrdom ended up\nstrengthening the royal authority of Silla.","ja":"異次頓の殉教が、結果として新羅の王権を\n強めたようにね。","zh-Hans":"就像异次顿的殉教，结果却加强了\n新罗的王权一样。","zh-Hant":"就像異次頓的殉教，結果卻強化了\n新羅的王權一樣。"}
+  ]},
+  "0431": {height:900,
+    original:"자살은 죄라는 말 맞는 거 같다 난 자유로워질거야 기껏 인생 좆같이 만들어놨는데 그걸 쉽게 탈출하게 해줬을 리가 없지 (신에게 이입해봄) 내가 신이라면, 이제 이 끔찍한 고통을 끝내려고 스스로 목숨을 끊었는데 끄... 알고보니 그것이 사실 바로바로 진정한 고통을 불러일으키는 방아쇠였다....... 지옥불 이런 극적 장치를 해놨을 거 같다",
+    masks:["M28.13 143.75H347.5V171.88H28.13Z","M206.88 205.63H406.25V234.38H206.88Z","M464.38 141.88H846.88V200.63H464.38Z","M683.75 208.75H874.38V241.88H683.75Z","M26.88 454.38H436.88V514.38H26.88Z","M26.25 516.25H200.63V545H26.25Z","M271.25 622.5H316.25V648.13H271.25Z","M462.5 453.13H869.38V513.75H462.5Z","M678.75 551.88H770.63V585.63H678.75Z","M535 704.38H876.88V736.25H535Z"],
+    lines:[
+      {"x":30,"y":166,"width":407,"size":23,"en":"I guess suicide really is a sin.","ja":"自殺は罪だっていうの、当たってる気がする。","zh-Hans":"说自杀是罪，好像还真没说错。","zh-Hant":"說自殺是罪，好像還真沒說錯。"},
+      {"x":402,"y":230,"width":240,"size":25,"align":"end","en":"I’m gonna be free","ja":"僕は自由になるんだ","zh-Hans":"我要自由了","zh-Hant":"我要自由了"},
+      {"x":468,"y":166,"width":403,"size":22,"en":"I went to all that trouble to make life hell.\nLike I’d give them an easy way out.","ja":"せっかく人生をクソみたいにしてやったのに、\nそう簡単に逃がすわけないだろ。","zh-Hans":"我好不容易才把人生搞得这么操蛋，\n哪能让人轻轻松松就逃出去。","zh-Hant":"我好不容易才把人生搞得這麼爛，\n哪能讓人輕輕鬆鬆就逃出去。"},
+      {"x":873,"y":234,"width":374,"size":22,"align":"end","en":"(Putting myself in God’s shoes)","ja":"（神の気持ちになってみた）","zh-Hans":"（代入了一下上帝的视角）","zh-Hant":"（試著代入了一下上帝的視角）"},
+      {"x":29,"y":476,"width":407,"size":23,"en":"If I were God,\nyou’d take your own life to put an end\nto this horrible pain once and for all…","ja":"僕が神なら、\nもうこのひどい苦しみを終わらせようと\n自ら命を絶ったら、","zh-Hans":"我要是上帝，\n你为了结束这可怕的痛苦，\n终于了结了自己的生命，结果……","zh-Hant":"我要是上帝，\n你為了結束這可怕的痛苦，\n終於了結了自己的生命，結果……"},
+      {"x":274,"y":643,"width":125,"size":24,"en":"Ghh…","ja":"ぐっ…","zh-Hans":"呃……","zh-Hant":"呃……"},
+      {"x":465,"y":476,"width":407,"size":22,"en":"only to find out that was the very trigger\nthat set off the REAL pain.......","ja":"なんとそれこそが、本当の苦しみの\n引き金だったという.......","zh-Hans":"没想到，正是这一举动，\n才扣响了真正痛苦的扳机.......","zh-Hant":"沒想到，正是這一舉動，\n才扣下了真正痛苦的扳機......."},
+      {"x":681,"y":581,"width":174,"size":28,"en":"Hellfire","ja":"地獄の業火","zh-Hans":"地狱之火","zh-Hant":"地獄之火"},
+      {"x":874,"y":731,"width":402,"size":22,"align":"end","en":"I’d probably rig up a plot twist like that.","ja":"そういう劇的な仕掛けを用意すると思う。","zh-Hans":"我大概会安排这么个戏剧性的反转。","zh-Hant":"我大概會安排這麼個戲劇性的反轉。"}
+  ]},
+  "0453": {height:900,
+    original:"타인의 눈치를 보지 말고 있는 그대로의 나에 집중하라는 위로를 받는 대중은 구조를 벗어나 존재하는 개인이 있다는 환상 속에 빠져 구조 자체를 조망하는 것에 방해를 받게 되고 결국 무력한 개인으로서 구조에 종속된 채로 남아있게 된다 체제는 개체의 고유성이라는 환영 뒤에 숨고 개인은 허공에 주먹을 휘두르며, 그 주먹에 맞는 것은 우연히 그 자리에 서있던 다른 개인이 되는 것이다",
+    masks:["M24.17 155H420.83V216.67H24.17Z","M24.17 222.5H104.17V253.33H24.17Z","M461.67 155H879.17V218.33H461.67Z","M461.67 222.5H776.67V250.83H461.67Z","M25 465H439.17V495.83H25Z","M25 498.33H278.33V528.33H25Z","M463.33 465H877.5V497.5H463.33Z","M463.33 499.17H859.17V530H463.33Z","M463.33 533.33H873.33V563.33H463.33Z","M462.5 566.67H799.17V597.5H462.5Z","M462.5 600.83H517.5V633.33H462.5Z","M800 567.5H824.17V585.83H800Z","M802.5 585.83H808.33V594.17H802.5Z","M801.67 591.67H823.33V595H801.67Z","M831.67 568.33H857.5V582.5H831.67Z","M832.5 581.67H840.83V586.67H832.5Z","M850.83 581.67H855.83V587.5H850.83Z","M844 584H849V589L856 596H851L847 591L840 596H835L843 588Z"],
+    lines:[
+      {"x":27,"y":179,"width":405,"size":22,"en":"People are told, for comfort, “Forget what\nothers think. Focus on yourself as you are.”","ja":"「人の目を気にせず、ありのままの自分に\n目を向けて」と慰められた人々は、","zh-Hans":"人们听着这样的安慰：“别在意别人的眼光，\n把注意力放在真实的自己身上。”","zh-Hant":"人們聽著這樣的安慰：「別在意別人的眼光，\n把注意力放在真實的自己身上。」"},
+      {"x":465,"y":179,"width":408,"size":22,"en":"They fall for the illusion that individuals\ncan exist outside the social structure.\nIt keeps them from seeing it as a whole.","ja":"社会構造の外に個人が存在するという\n幻想にとらわれ、構造そのものを\n見渡せなくなる。","zh-Hans":"他们便陷入一种幻想，以为个人能脱离\n社会结构而存在，反而看不清结构本身。","zh-Hant":"他們便陷入一種幻想，以為個人能脫離\n社會結構而存在，反而看不清結構本身。"},
+      {"x":28,"y":486,"width":405,"size":23,"en":"In the end, they’re still powerless,\nstill subject to that structure.","ja":"結局、無力な個人として\nその構造に従属したままになる。","zh-Hans":"到头来，他们依旧是无力的个体，\n依旧受制于这一结构。","zh-Hant":"到頭來，他們依舊是無力的個體，\n依舊受制於這個結構。"},
+      {"x":465,"y":486,"width":409,"size":22,"en":"The system hides behind the illusion that\neach of us is unique. You swing at thin air,\nand your fist hits someone else who just\nhappened to be there.","ja":"体制は個々の人間の独自性という幻想の\n陰に隠れ、個人は宙に向かって拳を振るう。\nその拳が当たるのは、たまたまそこに\nいた別の個人だ。","zh-Hans":"体制躲在“每个人都独一无二”的幻象背后。\n个人朝着空气挥拳，挨了这一拳的，\n却是碰巧站在那里的另一个人。","zh-Hant":"體制躲在「每個人都獨一無二」的幻象背後。\n個人朝著空氣揮拳，挨了這一拳的，\n卻是碰巧站在那裡的另一個人。"}
   ]}
 };
