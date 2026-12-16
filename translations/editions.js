@@ -323,10 +323,10 @@ Object.assign(comicPages, {
   "0169": {
     height: 900.0,
     mask: "masks/0169.png",
-    original: "씨발 망하면 어때! 망하면 어떤지는 고개를 쫌만 들어보면 알 수 있어 씨발 망하면 좆돼...!",
+    original: "씨발 망하면 어때! 망하면 어떤지는 고개를 쫌만 들어보면 알 수 있어 '씨발 망하면 좆돼...!'",
     lines: [
       {"x": 27.0, "y": 179.33, "width": 300, "size": 25, "en": "So fucking what if I fail!", "ja": "クソ、失敗がなんだ！", "zh-Hans": "操，搞砸了又怎样！", "zh-Hant": "幹，搞砸了又怎樣！"},
-      {"x": 465.33, "y": 180.33, "width": 403, "size": 25, "en": "Lift your head a little\nand you’ll see what happens.", "ja": "ちょっと顔を上げれば\n失敗したらどうなるかわかるよ", "zh-Hans": "稍微抬头看看，\n就知道搞砸了会怎样。", "zh-Hant": "稍微抬頭看看，\n就知道搞砸了會怎樣。"},
+      {"x": 465.33, "y": 180.33, "width": 403, "size": 25, "en": "Lift your head a little\nand you’ll see what happens if you fail.", "ja": "ちょっと顔を上げれば\n失敗したらどうなるかわかるよ", "zh-Hans": "稍微抬头看看，\n就知道搞砸了会怎样。", "zh-Hant": "稍微抬頭看看，\n就知道搞砸了會怎樣。"},
       {"x": 465.33, "y": 490.17, "width": 403, "size": 24, "en": "“Fuck. I’m fucked if I fail…!”", "ja": "「クソ、失敗したら終わりだ…！」", "zh-Hans": "「操，搞砸了就他妈完了……！」", "zh-Hant": "「幹，搞砸了就他媽完了……！」"}
     ]
   },
@@ -882,13 +882,17 @@ Object.assign(comicPages, {
   },
   "0396": {
     height: 753.125,
-    mask: "masks/0396.png",
-    original: "가난한 자는 복이 있나니 그럼 부자는 복이 없나요? 네 복이 없습니다 부자라서 필요없대요",
+    mask: "masks/0396-book.png",
+    transcript: {"en": "Blessed are the poor. Bible So the rich aren’t blessed? No, they’re not. Bible They say they’re rich, so they don’t need it. Bible", "ja": "貧しい者は幸いである。 聖書 じゃあ、お金持ちには福がないの？ はい。福はありません。 聖書 お金持ちだから要らないそうです。 聖書", "zh-Hans": "穷人有福了。 圣经 那富人就没福吗？ 对，他们没福。 圣经 人家说了，有钱就用不着了。 圣经", "zh-Hant": "窮人有福了。 聖經 那富人就沒福嗎？ 對，他們沒福。 聖經 人家說了，有錢就用不著了。 聖經"},
+    original: "가난한 자는 복이 있나니 성경 그럼 부자는 복이 없나요? 네 복이 없습니다 성경 부자라서 필요없대요 성경",
     lines: [
       {"x": 27.0, "y": 99.0, "width": 403, "size": 30, "en": "Blessed are the poor.", "ja": "貧しい者は幸いである。", "zh-Hans": "穷人有福了。", "zh-Hant": "窮人有福了。"},
+      {"x": 278, "y": 307, "width": 55, "size": 21, "angle": -8, "align": "middle", "en": "Bible", "ja": "聖書", "zh-Hans": "圣经", "zh-Hant": "聖經"},
       {"x": 874.75, "y": 96.0, "width": 403, "size": 27, "align": "end", "en": "So the rich aren’t blessed?", "ja": "じゃあ、お金持ちには福がないの？", "zh-Hans": "那富人就没福吗？", "zh-Hant": "那富人就沒福嗎？"},
       {"x": 27.0, "y": 409.25, "width": 403, "size": 29, "en": "No, they’re not.", "ja": "はい。福はありません。", "zh-Hans": "对，他们没福。", "zh-Hant": "對，他們沒福。"},
-      {"x": 874.75, "y": 407.25, "width": 403, "size": 27, "align": "end", "en": "They say they’re rich enough without it.", "ja": "お金持ちだから要らないそうです。", "zh-Hans": "人家说了，有钱就用不着了。", "zh-Hant": "人家說了，有錢就用不著了。"}
+      {"x": 278, "y": 617, "width": 55, "size": 21, "angle": -8, "align": "middle", "en": "Bible", "ja": "聖書", "zh-Hans": "圣经", "zh-Hant": "聖經"},
+      {"x": 874.75, "y": 407.25, "width": 403, "size": 27, "align": "end", "en": "They say they’re rich, so they don’t need it.", "ja": "お金持ちだから要らないそうです。", "zh-Hans": "人家说了，有钱就用不着了。", "zh-Hant": "人家說了，有錢就用不著了。"},
+      {"x": 673, "y": 573, "width": 26, "size": 17, "align": "middle", "angle": -4, "en": "B\nI\nB\nL\nE", "ja": "\n聖\n\n書", "zh-Hans": "\n圣\n\n经", "zh-Hant": "\n聖\n\n經"}
     ]
   },
   "0405": {
@@ -1318,7 +1322,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.62, "y": 71.88, "width": 403, "size": 26, "en": "Don’t try to get absolutely everyone\nto love you.", "ja": "みんなに愛されようと\n頑張るなよ。", "zh-Hans": "别费劲让所有人都爱你。", "zh-Hant": "別費勁讓所有人都愛你。"},
       {"x": 465.75, "y": 71.88, "width": 403, "size": 26, "en": "It’s fucking annoying.", "ja": "うっとうしいんだよ、マジで。", "zh-Hans": "因为真的他妈很烦。", "zh-Hant": "因為真的他媽很煩。"},
-      {"x": 465.75, "y": 382.5, "width": 403, "size": 25, "en": "Now fuck off. Quit hanging around.", "ja": "わかったら失せろ。うろちょろすんな。", "zh-Hans": "懂了就滚，别老在这儿晃。", "zh-Hant": "懂了就滾，別老在這裡晃。"}
+      {"x": 465.75, "y": 382.5, "width": 403, "size": 25, "en": "Got it? Now fuck off. Quit hanging around.", "ja": "わかったら失せろ。うろちょろすんな。", "zh-Hans": "懂了就滚，别老在这儿晃。", "zh-Hant": "懂了就滾，別老在這裡晃。"}
     ]
   },
   "0667": {
