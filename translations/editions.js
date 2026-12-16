@@ -1398,7 +1398,7 @@ Object.assign(comicPages, {
       {"x": 27.62, "y": 62.5, "width": 403, "size": 25, "en": "Find someone who loves you\njust as you are.", "ja": "ありのままのあなたを\n愛してくれる人に出会いなよ。", "zh-Hans": "找个爱你本来样子的人。", "zh-Hant": "找個愛你原本模樣的人。"},
       {"x": 465.75, "y": 62.5, "width": 403, "size": 26, "en": "I’m not that person. Heh.", "ja": "私は違うからね。笑", "zh-Hans": "反正不是我，呵。", "zh-Hant": "反正不是我，呵。"},
       {"x": 27.62, "y": 373.12, "width": 403, "size": 26, "en": "Then I’ll have to live alone…", "ja": "じゃあ私、一人で生きていくしか…。", "zh-Hans": "那我只能一个人过了……", "zh-Hant": "那我只能一個人過了……"},
-      {"x": 465.75, "y": 373.12, "width": 403, "size": 26, "en": "…Exactly.", "ja": "え？ だから。", "zh-Hans": "嗯？对啊。", "zh-Hant": "嗯？對啊。"}
+      {"x": 465.75, "y": 373.12, "width": 403, "size": 26, "en": "Huh? Exactly.", "ja": "え？ だから。", "zh-Hans": "嗯？对啊。", "zh-Hant": "嗯？對啊。"}
     ]
   },
   "0698": {
@@ -1674,7 +1674,7 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 176.83, "width": 403, "size": 25, "en": "A novelist once said,", "ja": "ある小説家が言ってた。", "zh-Hans": "有个小说家说过，", "zh-Hant": "有個小說家說過，"},
       {"x": 465.33, "y": 177.83, "width": 403, "size": 25, "en": "“Amateurs look for inspiration.", "ja": "「ひらめきを探すのはアマチュア。", "zh-Hans": "“业余的人才找灵感，", "zh-Hant": "「業餘的人才找靈感，"},
       {"x": 27.0, "y": 487.67, "width": 403, "size": 25, "en": "Pros just head to the warehouse for work.”", "ja": "プロは黙って物流センターへ出勤する」。", "zh-Hans": "专业的直接去物流中心上班。”", "zh-Hant": "專業的直接去物流中心上班。」"},
-      {"x": 465.33, "y": 487.67, "width": 403, "size": 25, "en": "For a whole hour.", "ja": "通勤に一時間。", "zh-Hans": "光通勤就要一个小时。", "zh-Hant": "光通勤就要一個小時。"}
+      {"x": 465.33, "y": 487.67, "width": 403, "size": 25, "en": "An hour on the bus.", "ja": "通勤に一時間。", "zh-Hans": "光通勤就要一个小时。", "zh-Hant": "光通勤就要一個小時。"}
     ]
   },
   "0589": {
@@ -2243,7 +2243,7 @@ Object.assign(comicPages, {
     original: "긍정의 힘 그 견고한 무관심 아래로 기어들어가기 세상 모든 인간이 전부 다 그래서 가랭이를 찢어버리기",
     lines: [
       {"x": 27.0, "y": 187.5, "width": 403, "size": 25, "en": "The power of positivity", "ja": "ポジティブの力", "zh-Hans": "积极的力量", "zh-Hant": "正向思考的力量"},
-      {"x": 465.33, "y": 185.5, "width": 403, "size": 24, "en": "Crawling underneath\nthat unshakable indifference.", "ja": "その揺るぎない無関心の\n下へ這い込む。", "zh-Hans": "爬到那份坚不可摧的\n冷漠底下。", "zh-Hant": "爬到那份堅不可摧的\n冷漠底下。"},
+      {"x": 465.33, "y": 185.5, "width": 403, "size": 24, "en": "Crawling under that ironclad indifference.", "ja": "その強固な無関心の下に\n潜り込む。", "zh-Hans": "爬到那份坚不可摧的\n冷漠底下。", "zh-Hant": "爬到那份堅不可摧的\n冷漠底下。"},
       {"x": 27.0, "y": 496.33, "width": 403, "size": 24, "en": "Every last person in the world.", "ja": "この世の人間が、みんな残らず。", "zh-Hans": "全世界每一个人，一个不落。", "zh-Hant": "全世界每一個人，一個不漏。"},
       {"x": 465.33, "y": 496.33, "width": 403, "size": 24, "en": "And tearing its legs apart.", "ja": "そうして股を引き裂く。", "zh-Hans": "就这样把它的两条腿撕开。", "zh-Hant": "就這樣把它的兩條腿撕開。"}
     ]
@@ -3170,9 +3170,9 @@ Object.assign(comicPages, {
     mask: "masks/1345.png",
     original: "지금 보면 확실히 원죄(Sin)는 존재한다 다만 신에 대한 죄가 아니라, 내 주변에 대한. 연민 말고",
     lines: [
-      {"x": 35.12, "y": 188.5, "width": 400, "size": 21, "en": "It’s clear to me now that original sin exists.", "ja": "今ならはっきりわかる。原罪はある。", "zh-Hans": "现在看来，原罪确实存在。", "zh-Hant": "現在看來，原罪確實存在。"},
+      {"x": 35.12, "y": 188.5, "width": 400, "size": 21, "en": "It’s clear to me now that original Sin exists.", "ja": "今ならはっきりわかる。原罪（Sin）はある。", "zh-Hans": "现在看来，原罪（Sin）确实存在。", "zh-Hant": "現在看來，原罪（Sin）確實存在。"},
       {"x": 464.5, "y": 188.5, "width": 400, "size": 23, "en": "Only it isn’t a sin against God.", "ja": "ただし、神に対する罪じゃない。", "zh-Hans": "只不过，这罪不是对神犯的，", "zh-Hant": "只不過，這罪不是對神犯的，"},
-      {"x": 35.12, "y": 492.88, "width": 400, "size": 23, "en": "It’s against those around me.", "ja": "僕の周りに対する罪だ。", "zh-Hans": "而是对我周围的一切。", "zh-Hant": "而是對我周圍的一切。"},
+      {"x": 35.12, "y": 492.88, "width": 400, "size": 23, "en": "It’s against those around me.", "ja": "僕の周りに対する罪だ。", "zh-Hans": "而是对我身边的人犯的。", "zh-Hant": "而是對我身邊的人犯的。"},
       {"x": 464.5, "y": 492.88, "width": 213, "size": 23, "en": "Sin. Not pity.", "ja": "憐れみじゃなくて。", "zh-Hans": "不是怜悯。", "zh-Hant": "不是憐憫。"}
     ]
   },
@@ -3301,9 +3301,9 @@ Object.assign(comicPages, {
     mask: "masks/1266.png",
     original: "어쩌다 빈 자리를 찾아서 자리잡고 몰래 지은 거미줄처럼 피상적이고 이미 조금씩 무너지고 있기 때문",
     lines: [
-      {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "In a vacant spot it chanced upon,", "ja": "たまたま空いた場所を見つけて、", "zh-Hans": "就像一张蛛网，碰巧找到个空位，", "zh-Hant": "就像一張蛛網，碰巧找到個空位，"},
-      {"x": 464.5, "y": 182.88, "width": 402, "size": 21, "en": "a spider settled in and spun a web in secret.", "ja": "そこにこっそり張られたクモの巣みたいに、", "zh-Hans": "在那儿落了脚，偷偷织了起来。", "zh-Hant": "在那兒落了腳，偷偷織了起來。"},
-      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "Like that web, it’s all surface", "ja": "うわべだけで、", "zh-Hans": "因为它只有薄薄一层表面，", "zh-Hant": "因為它只有薄薄一層表面，"},
+      {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "Like a web a spider spins", "ja": "たまたま空いた場所を見つけて、", "zh-Hans": "就像蜘蛛偶然找了个空位，", "zh-Hant": "就像蜘蛛偶然找了個空位，"},
+      {"x": 464.5, "y": 182.88, "width": 402, "size": 21, "en": "in secret in a nook it happened to find,", "ja": "そこにこっそり張られたクモの巣みたいに、", "zh-Hans": "落脚后偷偷织的网，", "zh-Hant": "落腳後偷偷織的網，"},
+      {"x": 35.12, "y": 487.25, "width": 135, "size": 23, "en": "it’s all surface", "ja": "うわべだけで、", "zh-Hans": "徒有其表，", "zh-Hant": "徒有其表，"},
       {"x": 464.5, "y": 487.25, "width": 400, "size": 23, "en": "and already coming apart, bit by bit. That’s why.", "ja": "もう少しずつ崩れ始めているから。", "zh-Hans": "而且已经开始一点点散架了。", "zh-Hant": "而且已經開始一點點散架了。"}
     ]
   },
