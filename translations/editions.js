@@ -17,9 +17,9 @@ Object.assign(comicPages, {
     original: "난, 나를 믿어. 남들은 내가 못 해낼 거라고 하지만... 난 나를 믿어. 나도야! 너는 해낼 수 있다고 하지만. 난 내 안목을 믿어",
     lines: [
       {"x": 28.21, "y": 75.55, "width": 403.59, "size": 28.25, "en": "I believe in myself.", "ja": "私は、自分を信じてる。", "zh-Hans": "我相信我自己。", "zh-Hant": "我相信我自己。"},
-      {"x": 466.34, "y": 75.55, "width": 407.62, "size": 26.23, "en": "They say I can’t do it…\nI trust myself.", "ja": "みんなは私には無理だって…\nでも私は自分を信じてる。", "zh-Hans": "大家都说我做不到……\n可我信我自己。", "zh-Hant": "大家都說我做不到……\n但我相信我自己。"},
+      {"x": 466.34, "y": 72.55, "width": 407.62, "size": 26.23, "en": "They say I can’t do it… but I believe in myself.", "ja": "無理だって言われても…自分を信じる。", "zh-Hans": "大家都说我做不到……可我信我自己。", "zh-Hant": "大家都說我做不到……但我相信我自己。"},
       {"x": 28.21, "y": 386.18, "width": 403.59, "size": 28.25, "en": "Me too!", "ja": "私も！", "zh-Hans": "我也是！", "zh-Hant": "我也是！"},
-      {"x": 466.34, "y": 386.18, "width": 401.57, "size": 26.23, "en": "You say you can.\nI trust my eye.", "ja": "君はできるって言うけど。\n私は自分の見る目を信じてる。", "zh-Hans": "你说你能行。\n可我相信自己的眼光。", "zh-Hant": "你說你能行。\n可我相信自己的眼光。"}
+      {"x": 466.34, "y": 386.18, "width": 401.57, "size": 26.23, "en": "You say you can. But I trust my judgment.", "ja": "君はできるって言うけど。私は自分の見る目を信じてる。", "zh-Hans": "你说你能行。可我相信自己的眼光。", "zh-Hant": "你說你能行。可我相信自己的眼光。"}
     ]
   },
   "0012": {
@@ -2556,7 +2556,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 436.0, "y": 171.12, "width": 175, "size": 25, "align": "end", "en": "Don’t cry.", "ja": "泣かないで。", "zh-Hans": "别哭。", "zh-Hant": "別哭。"},
       {"x": 465.75, "y": 169.12, "width": 403, "size": 24, "en": "I’ve always wanted to tell you\nyou’re not alone.", "ja": "ずっと君に言ってあげたかった。\nひとりじゃないよって。", "zh-Hans": "我一直想告诉你，\n你不是一个人。", "zh-Hant": "我一直想告訴你，\n你不是一個人。"},
-      {"x": 436.0, "y": 479.38, "width": 277, "size": 24, "align": "end", "en": "Because you are alone. Sob.", "ja": "だって君、ひとりだから（泣）", "zh-Hans": "因为你就是一个人嘛呜呜。", "zh-Hant": "因為你就是一個人嘛嗚嗚。"},
+      {"x": 436.0, "y": 479.38, "width": 277, "size": 24, "align": "end", "en": "Because you’re alone ㅠㅠ", "ja": "だって君、ひとりだから（泣）", "zh-Hans": "因为你就是一个人嘛呜呜。", "zh-Hant": "因為你就是一個人嘛嗚嗚。"},
       {"x": 874.75, "y": 481.38, "width": 313, "size": 23, "align": "end", "en": "What we sing to the lonely～\nYou’re not alone～ ♪", "ja": "ひとりの人にかける言葉～\n君はひとりじゃない～ ♪", "zh-Hans": "唱给孤单的人的话～\n你不是一个人～ ♪", "zh-Hant": "唱給孤單的人的話～\n你不是一個人～ ♪"}
     ]
   },
@@ -2694,8 +2694,8 @@ Object.assign(comicPages, {
       {"x": 231.62, "y": 210.0, "width": 368, "size": 31, "align": "middle", "weight": 700, "en": "Signs a child has\nlow self-esteem", "ja": "自己肯定感の低い子には\nこんな特徴があります。", "zh-Hans": "自卑的孩子\n有这些特点。", "zh-Hant": "自卑的孩子\n有這些特點。"},
       {"x": 480.75, "y": 198.0, "width": 283, "size": 29, "weight": 700, "en": "(1) Irritability.", "ja": "（1）イライラします。", "zh-Hans": "（1）烦。", "zh-Hant": "（1）煩。"},
       {"x": 27.62, "y": 481.62, "width": 403, "size": 24, "en": "Kids with low self-esteem irritate me.", "ja": "自己肯定感の低い子にはイライラします。", "zh-Hans": "自卑的孩子让人烦。", "zh-Hant": "自卑的孩子讓人煩。"},
-      {"x": 465.75, "y": 481.62, "width": 403, "size": 24, "en": "Because they have low self-esteem.", "ja": "自己肯定感が低いからです。", "zh-Hans": "因为他们自卑。", "zh-Hant": "因為他們自卑。"},
-      {"x": 785.75, "y": 630.62, "width": 132, "size": 23, "align": "end", "en": "Go away.", "ja": "あっち行って", "zh-Hans": "走开。", "zh-Hant": "走開。"}
+      {"x": 465.75, "y": 481.62, "width": 345, "size": 24, "en": "Because they have low self-esteem.", "ja": "自己肯定感が低いからです。", "zh-Hans": "因为他们自卑。", "zh-Hant": "因為他們自卑。"},
+      {"x": 781.75, "y": 630.62, "width": 91, "size": 23, "align": "end", "en": "Go away.", "ja": "あっち行って", "zh-Hans": "走开。", "zh-Hant": "走開。"}
     ]
   },
   "0123": {
@@ -2792,8 +2792,8 @@ Object.assign(comicPages, {
     original: "부모란? 자식을 매개로 한 구조적 폭력의 희생자 왜 그랬어!! 부모의 역할이란? 개체를 사회에 종속시키기 위한 가장 효과적인 수단",
     lines: [
       {"x": 27.0, "y": 185.17, "width": 403, "size": 24, "en": "What is a parent?", "ja": "親とは？", "zh-Hans": "什么是父母？", "zh-Hant": "什麼是父母？"},
-      {"x": 465.33, "y": 185.17, "width": 403, "size": 24, "en": "A victim of structural violence\nmediated through their child.", "ja": "子を介した構造的暴力の被害者。", "zh-Hans": "以孩子为媒介的结构性暴力的受害者。", "zh-Hant": "以孩子為媒介的結構性暴力的受害者。"},
-      {"x": 784.33, "y": 289.17, "width": 77, "size": 18, "align": "middle", "en": "Why’d you\ndo that?!", "ja": "なんで\nあんなこと\nしたの！", "zh-Hans": "你为什么\n那么做？！", "zh-Hant": "你為什麼\n那樣做？！"},
+      {"x": 465.33, "y": 185.17, "width": 403, "size": 24, "en": "A victim of structural violence mediated by their child.", "ja": "子を介した構造的暴力の被害者。", "zh-Hans": "以孩子为媒介的结构性暴力的受害者。", "zh-Hant": "以孩子為媒介的結構性暴力的受害者。"},
+      {"x": 784.33, "y": 286.17, "width": 72, "size": 17, "align": "middle", "en": "Why’d you\ndo that?!", "ja": "なんで\nあんなこと\nしたの！", "zh-Hans": "你为什么\n那么做？！", "zh-Hant": "你為什麼\n那樣做？！"},
       {"x": 27.0, "y": 496.0, "width": 403, "size": 24, "en": "What is a parent’s role?", "ja": "親の役割とは？", "zh-Hans": "父母的作用是什么？", "zh-Hant": "父母的作用是什麼？"},
       {"x": 465.33, "y": 496.0, "width": 403, "size": 24, "en": "The most effective means of making\nthe individual subordinate to society.", "ja": "個体を社会に従属させるための\n最も効果的な手段。", "zh-Hans": "使个体从属于社会的\n最有效的手段。", "zh-Hant": "使個體從屬於社會的\n最有效的手段。"}
     ]
