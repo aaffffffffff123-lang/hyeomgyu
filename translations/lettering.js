@@ -28,6 +28,7 @@ const ComicLettering = (() => {
       if (text.getComputedTextLength() > width) text.setAttribute('textLength', width);
     }
   }
+  let clipSerial = 0;
   function paint(container, id, lang, onError) {
     container.querySelector('.lettering')?.remove();
     if (lang === 'ko' || !has(id, lang) || edition(id).wordless) return;
@@ -49,11 +50,20 @@ const ComicLettering = (() => {
       svg.append(element('path', {d:data.masks.join(' '), fill:'#fff'}));
     }
     for (const line of data.lines) {
+      // An overlapping balloon can hide part of a line while the transcript stays whole.
+      let clipId;
+      if (line.clip) {
+        clipId = 'comic-clip-' + (++clipSerial);
+        const clip = element('clipPath', {id:clipId, clipPathUnits:'userSpaceOnUse'});
+        clip.append(element('path', {d:line.clip}));
+        svg.append(clip);
+      }
       line[lang].split('\n').forEach((part, index) => {
         const y = line.y + index * line.size * 1.18;
         const text = element('text', {x:line.x, y, 'font-size':line.size,
           'font-weight':line.weight || 400, 'text-anchor':line.align || 'start',
           lengthAdjust:'spacingAndGlyphs', 'data-max-width':line.width});
+        if (clipId) text.setAttribute('clip-path', 'url(#' + clipId + ')');
         if (line.opacity != null) text.setAttribute('opacity', line.opacity);
         if (line.fill) text.style.fill = line.fill;
         if (line.stroke) text.style.stroke = line.stroke;

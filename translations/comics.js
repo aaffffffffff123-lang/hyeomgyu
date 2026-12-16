@@ -2664,5 +2664,43 @@ const comicPages = {
     {"x":463,"y":182,"width":406,"size":22,"en":"Penance is an act of atonement to escape\npunishment for one’s own sins.","ja":"償いとは、自らの罪に対する罰を\n免れるために行う贖罪の行為です。","zh-Hans":"补赎是为了免受自己所犯的罪应得的\n惩罚而做的赎罪行为。","zh-Hant":"補贖是為了免受自己所犯的罪應得的\n懲罰而做的贖罪行為。"},
     {"x":32,"y":485,"width":404,"size":21,"en":"Just as society’s sins pool at the bottom and\ncrush the weak, everyone’s KPIs collect drop\nby drop, then burst inside a worker’s body.","ja":"社会の罪が底に溜まって弱者を押し潰すように、\n各人のKPIも一滴ずつ集まって\n労働者の体で弾けます。","zh-Hans":"就像社会的罪孽沉积在底层，压垮弱者，\n每个人的KPI也一滴滴汇集起来，\n在工人身上炸开。","zh-Hant":"就像社會的罪孽淤積在底層，壓垮弱者，\n每個人的KPI也一滴滴匯集起來，\n在勞工身上炸開。"},
     {"x":463,"y":485,"width":406,"size":21,"en":"Workplace injuries are the business world’s\npenance by proxy. So yes indeedy.","ja":"労災は企業経営における身代わりの償いです。\nはい、できますとも。","zh-Hans":"工伤就是企业经营中的代人补赎。\n嗯，当然可以啦。","zh-Hant":"職災就是企業經營中的代人補贖。\n嗯，當然可以囉。"}
+  ]},
+  "0293": {height:900,mask:"masks/0293.png",
+    original:"수면 위로 떠오르지도 못하게 내리눌러 죽여버린 생각들 스스로에게 연민을 느끼는 순간 그 자리에 주저앉는 거야 불쌍함은 상대를 약하게 하는 독이다 하지만 나에겐 통하지 않지 크급ㅋㅍ ㅂ ㅋㅡㄱ",
+    transcript:{"en":"Thoughts I held under and drowned before they could even surface. The moment you feel sorry for yourself, you collapse right where you stand. Pity is a poison that weakens the person you pity. But I’m immune. GULP G–GLK","ja":"水面に浮かぶことさえ許さず、押さえつけて殺した思いたち 自分を哀れんだ瞬間、その場にへたり込んじゃうんだ 哀れみは相手を弱らせる毒だ 僕には効かないけどね ゴクッぐっ、ゴク","zh-Hans":"那些被我死死按在水里，还没浮出水面就淹死的念头 一旦开始可怜自己，你就会瘫坐在原地。 怜悯是一种毒，会让被怜悯的人变得软弱。 可这毒对我没用。 咕咚咕、咕咚","zh-Hant":"那些被我死死按在水裡，還沒浮出水面就淹死的念頭 一旦開始可憐自己，你就會癱坐在原地。 憐憫是一種毒，會讓被憐憫的人變得軟弱。 可這毒對我沒用。 咕咚咕、咕咚","ko":"수면 위로 떠오르지도 못하게 내리눌러 죽여버린 생각들 스스로에게 연민을 느끼는 순간 그 자리에 주저앉는 거야 불쌍함은 상대를 약하게 하는 독이다 하지만 나에겐 통하지 않지 크급ㅋㅍ ㅂ ㅋㅡㄱ"},
+    lines:[
+    {"x":30,"y":182,"width":405,"size":25,"en":"Thoughts I held under and drowned\nbefore they could even surface.","ja":"水面に浮かぶことさえ許さず、\n押さえつけて殺した思いたち","zh-Hans":"那些被我死死按在水里，\n还没浮出水面就淹死的念头","zh-Hant":"那些被我死死按在水裡，\n還沒浮出水面就淹死的念頭"},
+    {"x":468,"y":182,"width":406,"size":24,"en":"The moment you feel sorry for yourself,\nyou collapse right where you stand.","ja":"自分を哀れんだ瞬間、\nその場にへたり込んじゃうんだ","zh-Hans":"一旦开始可怜自己，\n你就会瘫坐在原地。","zh-Hant":"一旦開始可憐自己，\n你就會癱坐在原地。"},
+    {"x":30,"y":494,"width":404,"size":25,"en":"Pity is a poison that weakens\nthe person you pity.","ja":"哀れみは相手を弱らせる\n毒だ","zh-Hans":"怜悯是一种毒，\n会让被怜悯的人变得软弱。","zh-Hant":"憐憫是一種毒，\n會讓被憐憫的人變得軟弱。"},
+    {"x":468,"y":494,"width":400,"size":27,"en":"But I’m immune.","ja":"僕には効かないけどね","zh-Hans":"可这毒对我没用。","zh-Hant":"可這毒對我沒用。"},
+    {"x":876,"y":551,"width":101,"size":23,"align":"end","en":"GULP\nG–GLK","ja":"ゴクッ\nぐっ、ゴク","zh-Hans":"咕咚\n咕、咕咚","zh-Hant":"咕咚\n咕、咕咚"}
+  ]},
+  "0587": {height:743.75,mask:"masks/0587.png",
+    original:"만약 마음 속에서 ‘나는 그림에 재능이 없는걸’이라는 음성이 들려오면 반드시 그림을 그려보아야 한다. ‘나는 그림에 재능이 없는걸’ 그 소리는 당신이 그림을 그릴 때 잠잠해진다. ‘나는 그림에 재능이 없는걸’ 이미 눈으로 확인하는 중이니까. ‘나는 그림에 재능이 없는걸’ 아니까 닥쳐...! 쾅",
+    transcript:{"en":"If, somewhere inside you, “I just don’t have the talent to draw.” you hear a voice say this, you absolutely must draw. “I just don’t have the talent to draw.” As you draw, that voice will fall silent. “I just don’t have the talent to draw.” Because now you can see for yourself. “I just don’t have the talent to draw.” I KNOW, SHUT UP…! BAM","ja":"もしも心の中から 「私には絵の才能がない」 という声が聞こえたら 必ず絵を描いてみなさい。 「私には絵の才能がない」 絵を描いているうちに、その声は静まる。 「私には絵の才能がない」 もう自分の目で確かめているからだ。 「私には絵の才能がない」 わかってるから黙れ…！ ドン","zh-Hans":"如果你心里 “画画这方面，我没有天分。” 响起了这样的声音， 你就一定要动笔画一画。 “画画这方面，我没有天分。” 当你画画时，那个声音就会安静下来。 “画画这方面，我没有天分。” 因为你已经亲眼看到了。 “画画这方面，我没有天分。” 我知道，闭嘴…！ 砰","zh-Hant":"如果你心裡 「畫畫這方面，我沒有天分。」 響起了這樣的聲音， 你就一定要動筆畫一畫。 「畫畫這方面，我沒有天分。」 當你畫畫時，那個聲音就會安靜下來。 「畫畫這方面，我沒有天分。」 因為你已經親眼看到了。 「畫畫這方面，我沒有天分。」 我知道，閉嘴…！ 砰","ko":"만약 마음 속에서 ‘나는 그림에 재능이 없는걸’이라는 음성이 들려오면 반드시 그림을 그려보아야 한다. ‘나는 그림에 재능이 없는걸’ 그 소리는 당신이 그림을 그릴 때 잠잠해진다. ‘나는 그림에 재능이 없는걸’ 이미 눈으로 확인하는 중이니까. ‘나는 그림에 재능이 없는걸’ 아니까 닥쳐...! 쾅"},
+    lines:[
+    {"x":31,"y":110,"width":375,"size":24,"en":"If, somewhere inside you,","ja":"もしも心の中から","zh-Hans":"如果你心里","zh-Hant":"如果你心裡"},
+    {"x":304,"y":170,"width":164,"size":23,"align":"middle","en":"“I just don’t have\nthe talent to draw.”","ja":"「私には絵の\n才能がない」","zh-Hans":"“画画这方面，\n我没有天分。”","zh-Hant":"「畫畫這方面，\n我沒有天分。」"},
+    {"x":435,"y":342,"width":307,"size":24,"align":"end","en":"you hear a voice say this,","ja":"という声が聞こえたら","zh-Hans":"响起了这样的声音，","zh-Hant":"響起了這樣的聲音，"},
+    {"x":473,"y":108,"width":401,"size":24,"en":"you absolutely must draw.","ja":"必ず絵を描いてみなさい。","zh-Hans":"你就一定要动笔画一画。","zh-Hant":"你就一定要動筆畫一畫。"},
+    {"x":781,"y":168,"width":164,"size":23,"align":"middle","en":"“I just don’t have\nthe talent to draw.”","ja":"「私には絵の\n才能がない」","zh-Hans":"“画画这方面，\n我没有天分。”","zh-Hant":"「畫畫這方面，\n我沒有天分。」"},
+    {"x":31,"y":417,"width":399,"size":24,"en":"As you draw, that voice\nwill fall silent.","ja":"絵を描いているうちに、\nその声は静まる。","zh-Hans":"当你画画时，那个声音\n就会安静下来。","zh-Hant":"當你畫畫時，那個聲音\n就會安靜下來。"},
+    {"x":340,"y":501,"width":164,"size":23,"align":"middle","en":"“I just don’t have\nthe talent to draw.”","ja":"「私には絵の\n才能がない」","zh-Hans":"“画画这方面，\n我没有天分。”","zh-Hant":"「畫畫這方面，\n我沒有天分。」"},
+    {"x":475,"y":418,"width":398,"size":23,"en":"Because now you can see for yourself.","ja":"もう自分の目で確かめているからだ。","zh-Hans":"因为你已经亲眼看到了。","zh-Hant":"因為你已經親眼看到了。"},
+    {"x":782,"y":514,"width":164,"size":23,"align":"middle","clip":"M683.12,464.38 876.25,464.38 876.25,518.12 863.12,534.38 843.75,521.88 817.5,544.38 820.62,503.12 804.38,538.75 775.62,518.12 775.0,543.12 753.75,518.12 750.0,542.5 732.5,507.5 733.75,539.38 723.12,508.12 718.12,536.25 705.62,526.25 698.75,540.62 683.12,520.0Z","en":"“I just don’t have\nthe talent to draw.”","ja":"「私には絵の\n才能がない」","zh-Hans":"“画画这方面，\n我没有天分。”","zh-Hant":"「畫畫這方面，\n我沒有天分。」"},
+    {"x":768,"y":593,"width":216,"size":28,"align":"middle","en":"I KNOW, SHUT UP…!","ja":"わかってるから黙れ…！","zh-Hans":"我知道，闭嘴…！","zh-Hant":"我知道，閉嘴…！"},
+    {"x":669,"y":695,"width":120,"size":48,"align":"middle","weight":700,"en":"BAM","ja":"ドン","zh-Hans":"砰","zh-Hant":"砰"}
+  ]},
+  "1358": {height:900,mask:"masks/1358.png",
+    original:"부정적인 생각을 이겨내기 무라카미 하루키는 직장인이 출근하듯이 매일 일정 시간에 일정 양의 글을 쓴다 직장인들이 출근해서 하는 일은 하루키 소설 같은 거라는 비열한 수동공격 HARUKI 근로소득 경시 어떻게 보면 맞는 말일 수도 있다 나는 오늘도 경제적 자유를 꿈꾼다",
+    transcript:{"en":"Overcoming Negative Thoughts Haruki Murakami writes a set amount at the same time each day, like an office worker clocking in. What a nasty, passive-aggressive way to compare office work to a Murakami novel. HARUKI Disdain for earned income Come to think of it, that might be true. Today I’m still dreaming of financial freedom","ja":"ネガティブな考えを乗り越える 村上春樹は会社員が出勤するように、毎日決まった時刻に決まった量の文章を書く。 会社員が出勤してやってることなんて村上春樹の小説みたいなもんだっていう、卑劣な当てこすり HARUKI 勤労所得の軽視 見方によっては一理あるかもしれない 今日も僕は経済的自由を夢見る","zh-Hans":"战胜消极想法 村上春树就像上班族打卡一样，每天都在固定的时间写固定的字数。 拐着弯说上班族每天干的活儿就像村上春树的小说，真够卑鄙的。 HARUKI 轻视劳动所得 换个角度想，或许也有道理。 今天我依然梦想着财务自由","zh-Hant":"戰勝負面想法 村上春樹就像上班族打卡一樣，每天都在固定的時間寫固定的字數。 拐著彎說上班族每天做的事就像村上春樹的小說，真夠卑鄙的。 HARUKI 輕視勞動所得 換個角度想，或許也有道理。 今天我依然夢想著財務自由","ko":"부정적인 생각을 이겨내기 무라카미 하루키는 직장인이 출근하듯이 매일 일정 시간에 일정 양의 글을 쓴다 직장인들이 출근해서 하는 일은 하루키 소설 같은 거라는 비열한 수동공격 HARUKI 근로소득 경시 어떻게 보면 맞는 말일 수도 있다 나는 오늘도 경제적 자유를 꿈꾼다"},
+    lines:[
+    {"x":35,"y":183,"width":401,"size":25,"en":"Overcoming Negative Thoughts","ja":"ネガティブな考えを乗り越える","zh-Hans":"战胜消极想法","zh-Hant":"戰勝負面想法"},
+    {"x":465,"y":182,"width":401,"size":22,"en":"Haruki Murakami writes a set amount\nat the same time each day, like an office\nworker clocking in.","ja":"村上春樹は会社員が出勤するように、\n毎日決まった時刻に決まった量の\n文章を書く。","zh-Hans":"村上春树就像上班族打卡一样，\n每天都在固定的时间写固定的\n字数。","zh-Hant":"村上春樹就像上班族打卡一樣，\n每天都在固定的時間寫固定的\n字數。"},
+    {"x":35,"y":485,"width":402,"size":21,"en":"What a nasty, passive-aggressive way to\ncompare office work to a Murakami novel.","ja":"会社員が出勤してやってることなんて\n村上春樹の小説みたいなもんだっていう、\n卑劣な当てこすり","zh-Hans":"拐着弯说上班族每天干的活儿就像\n村上春树的小说，真够卑鄙的。","zh-Hant":"拐著彎說上班族每天做的事就像\n村上春樹的小說，真夠卑鄙的。"},
+    {"x":235.4,"y":600.2,"width":36.3,"size":8.6,"align":"middle","weight":700,"stroke":"none","en":"HARUKI","ja":"HARUKI","zh-Hans":"HARUKI","zh-Hant":"HARUKI"},
+    {"x":274,"y":660,"width":160,"size":19,"en":"Disdain for\nearned income","ja":"勤労所得の軽視","zh-Hans":"轻视劳动所得","zh-Hant":"輕視勞動所得"},
+    {"x":465,"y":486,"width":403,"size":23,"en":"Come to think of it, that might be true.","ja":"見方によっては一理あるかもしれない","zh-Hans":"换个角度想，或许也有道理。","zh-Hant":"換個角度想，或許也有道理。"},
+    {"x":670,"y":565,"width":356,"size":48,"align":"middle","fill":"#777","opacity":0.76,"stroke":"none","weight":700,"en":"Today I’m still\ndreaming of\nfinancial freedom","ja":"今日も僕は\n経済的自由を\n夢見る","zh-Hans":"今天我依然\n梦想着\n财务自由","zh-Hant":"今天我依然\n夢想著\n財務自由"}
   ]}
 };
