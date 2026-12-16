@@ -3299,5 +3299,35 @@ const comicPages = {
       {"x":278,"y":1516,"width":136,"size":42,"angle":-14,"weight":700,"en":"CRUNCH","ja":"グシャッ","zh-Hans":"咔嚓","zh-Hant":"喀嚓"},
       {"x":483,"y":1333,"width":108,"size":36,"en":"Phew...","ja":"ふう…","zh-Hans":"呼……","zh-Hant":"呼……"},
       {"x":879,"y":1575,"width":205,"size":30,"align":"end","en":"I know, too.","ja":"俺もわかってる","zh-Hans":"我也知道","zh-Hant":"我也知道"}
+  ]},
+  "0536": {"height":900.0,"mask":"masks/0536.png","original":"내 그림으로 마음에 상처를 가진 사람들을 치유해주고 앆!!! 앆!!! 앆!!! 앆!!!","lines":[
+      {"x":26,"y":189,"width":410,"size":24,"en":"I want my art to heal people’s\nwounded hearts and—","ja":"僕の絵で心に傷を負った人たちを\n癒して、それから","zh-Hans":"我想用我的画治愈那些内心\n受过伤的人，然后","zh-Hant":"我想用我的畫治癒那些內心\n受過傷的人，然後"},
+      {"x":331,"y":254,"width":171,"size":69,"align":"middle","weight":700,"angle":-9,"en":"AGH!!!","ja":"ぎゃっ!!!","zh-Hans":"啊!!!","zh-Hant":"啊!!!"},
+      {"x":692,"y":402,"width":160,"size":69,"align":"middle","weight":700,"angle":22,"en":"AGH!!!","ja":"ぎゃっ!!!","zh-Hans":"啊!!!","zh-Hant":"啊!!!"},
+      {"x":165,"y":570,"width":153,"size":69,"align":"middle","weight":700,"angle":-45,"en":"AGH!!!","ja":"ぎゃっ!!!","zh-Hans":"啊!!!","zh-Hant":"啊!!!"},
+      {"x":804,"y":553,"width":146,"size":69,"align":"middle","weight":700,"angle":0,"en":"AGH!!!","ja":"ぎゃっ!!!","zh-Hans":"啊!!!","zh-Hant":"啊!!!"}
+  ]},
+  "0568": {"height":956.667,"mask":"masks/0568.png","original":"제가 글을 쓰는 목적은 좌절된 욕망의 승화에 있죠 그럼 독자들은 그동안 작가님의 자위행위를 감상해온 것이라는 말인가요..? 우웩! 탕! 탕! 탕! 탕! 탕! 탕! 탕! 탕! 탕! 탕!탕!탕!탕!탕!탕!탕!탕!탕!탕!탕!탕!","lines":[
+      {"x":28,"y":55,"width":410,"size":26,"en":"I write to sublimate my\nfrustrated desires.","ja":"私が書く目的は、満たされない\n欲望を昇華させることです","zh-Hans":"我写作的目的，就是要升华\n那些未能满足的欲望。","zh-Hant":"我寫作的目的，就是要昇華\n那些未能滿足的慾望。"},
+      {"x":466,"y":55,"width":410,"size":26,"en":"So all this time, your readers\nhave been watching you\nmasturbate..?","ja":"では読者は今まで先生の\n自慰行為を鑑賞してきたと\nいうことですか…？","zh-Hans":"那您的意思是，读者一直以来\n欣赏的都是您自慰的过程\n吗……？","zh-Hant":"那您的意思是，讀者一直以來\n欣賞的都是您自慰的過程\n嗎……？"},
+      {"x":435,"y":366,"width":102,"size":26,"align":"end","en":"HURK!","ja":"オエッ！","zh-Hans":"呕！","zh-Hant":"嘔！"},
+      {"x":497,"y":393,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":670,"y":421,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":499,"y":473,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":695,"y":485,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":734,"y":527,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":497,"y":534,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":705,"y":565,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":744,"y":607,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":507,"y":614,"width":59,"size":29,"align":"middle","en":"BAM!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":25,"y":670,"width":415,"size":23,"en":"BAM!BAM!BAM!BAM!BAM!BAM!BAM!BAM!BAM!BAM!BAM!BAM!","ja":"パン！パン！パン！パン！パン！パン！パン！パン！パン！パン！パン！パン！","zh-Hans":"砰！砰！砰！砰！砰！砰！砰！砰！砰！砰！砰！砰！","zh-Hant":"砰！砰！砰！砰！砰！砰！砰！砰！砰！砰！砰！砰！"}
+  ]},
+  "0574": {"height":702.5,"mask":"masks/0574.png","original":"야 갑자기 뜬금없이 이런 얘기해서 미안한데 예전에 내가 니 작업 좋다고 한 거 취소해주라 그땐 좆도 모르면서 지껄인 거야 지나보니까 알겠더라 나 안목 개빻았었음ㅋㅋㅋ 암튼 쪽팔리니까 기억에서 지워줘라 ㅋㅋㅋㅋㅋㅋ 솔직히 내가 아직도 이런 거 좋아할 거라고 생각하진 않았지? 나도 성장은 한다고ㅋㅋ 허 참! 내가 이런걸ㅋㅋㅋㅋㅋㅋㅋ 씨발 타임머신 타고 돌아가서 그때의 나를 총으로 쏴죽여버려ㅋㅋ","lines":[
+      {"x":26,"y":72,"width":410,"size":24,"en":"Hey, sorry this is so out of the blue,\nbut remember when I said I liked your work?\nLet me take that back.","ja":"なあ、いきなりこんな話して悪いけど\n前にお前の作品いいって言ったの、\nあれ取り消させて","zh-Hans":"哎，不好意思啊，突然说这个。\n以前我说喜欢你的作品，\n那话你就当我没说过吧","zh-Hant":"欸，抱歉啊，突然說這個。\n以前我說喜歡你的作品，\n那句話就當我沒說過吧"},
+      {"x":467,"y":74,"width":409,"size":25,"en":"I was talking out of my ass. I didn’t know\nshit back then. Looking back, man, my\ntaste was fucking awful lol","ja":"あの頃はクソほどもわかってねえのに\nほざいてたわ。今ならわかる、俺って\n見る目クッソなかったわwww","zh-Hans":"那时我屁都不懂就在那儿瞎逼逼，\n现在回头一看才知道，\n我那会儿眼光真他妈烂哈哈哈","zh-Hant":"那時我屁都不懂就在那邊瞎扯，\n現在回頭看才知道，\n我那時眼光真他媽爛哈哈哈"},
+      {"x":40,"y":384,"width":395,"size":23,"en":"Anyway, it’s embarrassing. Forget I said it\nhahahaha","ja":"とにかく、恥ずいから記憶から\n消しといてくれwwwwww","zh-Hans":"总之，太丢人了，你就从记忆里\n删了吧哈哈哈哈哈哈","zh-Hant":"總之，太丟臉了，你就從記憶裡\n刪掉吧哈哈哈哈哈哈"},
+      {"x":24,"y":611,"width":414,"size":23,"en":"You didn’t really think I’d still like this\nstuff, did you? I grow as a person too lol","ja":"まさか俺がまだこういうの好きだと\n思ってなかったよな？ 俺だって成長するわww","zh-Hans":"你不会真以为我现在还喜欢这种东西吧？\n我也是会成长的啊哈哈","zh-Hant":"你不會真以為我現在還喜歡這種東西吧？\n我也是會成長的啊哈哈"},
+      {"x":476,"y":386,"width":399,"size":25,"en":"Man! Me, into THIS? Hahahaha","ja":"いやはや！ 俺がこんなのをwwwwwww","zh-Hans":"哎哟！我居然会喜欢这种哈哈哈哈哈哈哈","zh-Hant":"哎唷！我居然會喜歡這種哈哈哈哈哈哈哈"},
+      {"x":495,"y":609,"width":382,"size":24,"en":"Fuck, get a time machine, go back\nand shoot my past self dead lol","ja":"クソッ、タイムマシンで戻って\nあの頃の俺を撃ち殺してくれよww","zh-Hans":"妈的，坐时光机回去\n一枪崩了那时候的我吧哈哈","zh-Hant":"幹，搭時光機回去\n一槍斃了那時候的我吧哈哈"}
   ]}
 };

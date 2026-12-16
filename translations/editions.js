@@ -215,7 +215,7 @@ Object.assign(comicPages, {
   "0119": {
     height: 900.0,
     mask: "masks/0119.png",
-    original: "나도 저 사람처럼 하고 싶어. 해 하지만 그럴 능력이 없는걸 그럼 닥쳐 씹새야 아오!",
+    original: "나도 저 사람처럼 하고 싶어 해 하지만 그럴 능력이 없는걸 그럼 닥쳐 씹새야 아오!",
     lines: [
       {"x": 28.76, "y": 178.3, "width": 376.6, "size": 28.72, "en": "I want to do what they do.", "ja": "私もあの人みたいにやりたい。", "zh-Hans": "我也想像那个人一样。", "zh-Hant": "我也想像那個人一樣。"},
       {"x": 433.02, "y": 222.98, "width": 121.28, "size": 29.79, "align": "end", "en": "Do it.", "ja": "やれば。", "zh-Hans": "那就做。", "zh-Hant": "那就做啊。"},
@@ -669,7 +669,7 @@ Object.assign(comicPages, {
   "0267": {
     height: 900.0,
     mask: "masks/0267.png",
-    original: "오늘을 산다 목적없이 도망만 다니는 삶 임기응변의 테트리스 인생 3칸만 있는 4칸만화",
+    original: "오늘을 산다 목적없이 도망만 다니는 삶 임기응변의 테트리스인생 3칸만 있는 4칸만화",
     lines: [
       {"x": 27.0, "y": 179.62, "width": 403, "size": 28, "en": "Live for today.", "ja": "今日を生きる。", "zh-Hans": "活在今天。", "zh-Hant": "活在今天。"},
       {"x": 465.75, "y": 179.62, "width": 403, "size": 28, "en": "A life spent running away aimlessly.", "ja": "あてもなく逃げ回るだけの人生。", "zh-Hans": "毫无目的，只顾逃跑的人生。", "zh-Hant": "漫無目的，只顧逃跑的人生。"},
