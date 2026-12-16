@@ -2702,5 +2702,41 @@ const comicPages = {
     {"x":274,"y":660,"width":160,"size":19,"en":"Disdain for\nearned income","ja":"勤労所得の軽視","zh-Hans":"轻视劳动所得","zh-Hant":"輕視勞動所得"},
     {"x":465,"y":486,"width":403,"size":23,"en":"Come to think of it, that might be true.","ja":"見方によっては一理あるかもしれない","zh-Hans":"换个角度想，或许也有道理。","zh-Hant":"換個角度想，或許也有道理。"},
     {"x":670,"y":565,"width":356,"size":48,"align":"middle","fill":"#777","opacity":0.76,"stroke":"none","weight":700,"en":"Today I’m still\ndreaming of\nfinancial freedom","ja":"今日も僕は\n経済的自由を\n夢見る","zh-Hans":"今天我依然\n梦想着\n财务自由","zh-Hant":"今天我依然\n夢想著\n財務自由"}
+  ]},
+  "0283": {height:900,mask:"masks/0283.png",
+    original:"이 시기가 빨리 지나갔으면 vs 다가올 미래가 두렵다 이 두 개가 요즘 완벽한 균형을 이뤘다 덕분에 공명하는 불안들 ㅋㅋ알랄랄랄랄랄랄랄랄랄랄 랄랄랄랄랄랄랄랄랄랄랄랄",
+    transcript:{"en":"I can’t wait for this to be over vs I’m scared of what comes next Lately, these two are in perfect balance. So now my anxieties resonate. HA! LALALALALALALALALALALALALALALALALALALA","ja":"早くこの時期が過ぎてほしいvsこれから先が怖い 最近、この二つが絶妙に釣り合っている おかげで共鳴する不安たち ハハッ！ラララララララララララララララララララララ","zh-Hans":"真想快点熬过这段日子vs又害怕即将到来的未来 最近这两种想法达到了完美的平衡 结果，焦虑之间产生了共鸣 哈！啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦","zh-Hant":"好想快點熬過這段日子vs又害怕即將到來的未來 最近這兩種想法達到了完美的平衡 結果，焦慮之間產生了共鳴 哈！啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦","ko":"이 시기가 빨리 지나갔으면 vs 다가올 미래가 두렵다 이 두 개가 요즘 완벽한 균형을 이뤘다 덕분에 공명하는 불안들 ㅋㅋ알랄랄랄랄랄랄랄랄랄랄 랄랄랄랄랄랄랄랄랄랄랄랄"},
+    lines:[
+    {"x":39,"y":195,"width":391,"size":32,"en":"I can’t wait for this to be over\nvs\nI’m scared of what comes next","ja":"早くこの時期が過ぎてほしい\nvs\nこれから先が怖い","zh-Hans":"真想快点熬过这段日子\nvs\n又害怕即将到来的未来","zh-Hant":"好想快點熬過這段日子\nvs\n又害怕即將到來的未來"},
+    {"x":464,"y":174,"width":413,"size":23,"en":"Lately, these two are in perfect balance.","ja":"最近、この二つが絶妙に釣り合っている","zh-Hans":"最近这两种想法达到了完美的平衡","zh-Hant":"最近這兩種想法達到了完美的平衡"},
+    {"x":33,"y":486,"width":397,"size":24,"en":"So now my anxieties resonate.","ja":"おかげで共鳴する不安たち","zh-Hans":"结果，焦虑之间产生了共鸣","zh-Hant":"結果，焦慮之間產生了共鳴"},
+    {"x":670,"y":490,"width":419,"size":35,"align":"middle","weight":700,"en":"HA! LALALALALALALALA\nLALALALALALALALALALALA","ja":"ハハッ！ラララララララララ\nララララララララララララ","zh-Hans":"哈！啦啦啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦啦啦啦啦","zh-Hant":"哈！啦啦啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦啦啦啦啦"}
+  ]},
+  "0518": {height:900,mask:"masks/0518.png",
+    original:"이 작가는 작업을 진짜 많이 했네 역시 다작을 해야 좋은 작업도 많이 나오는 거겠지? 그럼 나도 이제 슬럼프를 극ㅂ 아니야!!!! (존나 아니야...)",
+    transcript:{"en":"This artist’s made a ton of stuff. I guess you have to make a lot to make a lot of good stuff, huh? So my slump’s finally ov— NO IT’S NOT!!!! (The fuck it is...)","ja":"この作家、すごい数の作品を作ってるな。やっぱりたくさん作らなきゃ、いい作品もたくさん生まれないよね？ じゃあ僕もついにスランプを脱し― 違う!!!! （んなわけねぇだろ…）","zh-Hans":"这位作者的作品可真多啊。果然得多创作，才会有那么多好作品吧？ 那我的瓶颈期也总算熬过—— 才没过呢!!!! （他妈的根本没过……）","zh-Hant":"這位作者的作品可真多啊。果然得多創作，才會有那麼多好作品吧？ 那我的低潮期也總算熬過—— 才沒過咧!!!! （他媽的根本沒過……）","ko":"이 작가는 작업을 진짜 많이 했네 역시 다작을 해야 좋은 작업도 많이 나오는 거겠지? 그럼 나도 이제 슬럼프를 극ㅂ 아니야!!!! (존나 아니야...)"},
+    lines:[
+    {"x":26,"y":181,"width":413,"size":25,"en":"This artist’s made a ton of stuff.\nI guess you have to make a lot\nto make a lot of good stuff, huh?","ja":"この作家、すごい数の作品を作ってるな。\nやっぱりたくさん作らなきゃ、\nいい作品もたくさん生まれないよね？","zh-Hans":"这位作者的作品可真多啊。\n果然得多创作，才会有\n那么多好作品吧？","zh-Hant":"這位作者的作品可真多啊。\n果然得多創作，才會有\n那麼多好作品吧？"},
+    {"x":28,"y":495,"width":198,"size":25,"en":"So my slump’s\nfinally ov—","ja":"じゃあ僕もついに\nスランプを脱し―","zh-Hans":"那我的瓶颈期\n也总算熬过——","zh-Hant":"那我的低潮期\n也總算熬過——"},
+    {"x":318,"y":529,"width":226,"size":45,"align":"middle","stroke":"#fff","weight":700,"en":"NO IT’S NOT!!!!","ja":"違う!!!!","zh-Hans":"才没过呢!!!!","zh-Hant":"才沒過咧!!!!"},
+    {"x":465,"y":700,"width":150,"size":33,"en":"(The fuck\nit is...)","ja":"（んなわけ\nねぇだろ…）","zh-Hans":"（他妈的根本\n没过……）","zh-Hant":"（他媽的根本\n沒過……）"}
+  ]},
+  "0656": {height:900,mask:"masks/0656.png",
+    original:"나는 남들에게서 사랑 받는 것에 익숙하지 않아... 넌 익숙하지 않아도 될 거 같은데? 악ㅋㄱㅋㄱㅋㄲㄱㄱㄱㄱㅋㄱㄱㅋㄱㄱㄱㄱㅋㄱㄱㄱㄱㄱㅋㅋㄱㄱㅋ ㅋ딬시ㅣㄴㅋ니ㅣㅊㅋㅈㄱㄱㄷㄱㄷㄹㅈㆍㅈㆍㅈㆍㄷㄱㄷㅋㄷ ㅋ짖ㆍㅈㆍㅈㆍ짇ㄱㄷㄱ",
+    transcript:{"en":"I’m not used to people loving me... I doubt you’ll ever have to be. AHAHAHAHAHAHHAHAHAA HAHHAHAAHHAHHAHHAHA H HHAHHAHJAKHHAHKH HKGKHKH·H·H·KGHK K HAH·H·H·GHKH","ja":"人から愛されることに慣れてなくて… お前は慣れなくてもよさそうだけど？ アッハハハハハハッハハハハハハハッハハハハハハハッハハハハハ ハッハヒィッヒャハッヒャッヒッヒャッハッ・ハ・ハ・ッハッ ヒッ・ヒ・ヒ・ッヒッ","zh-Hans":"我还不习惯被人爱…… 我看你也用不着习惯吧？ 啊哈哈哈哈哈哈哈啊哈哈哈哈哈哈哈哈哈哈啊哈哈哈哈哈啊哈哈哈哈 哈哈哈啊哈哈哈啊哈hhahhahahhhahhah·h·h·hhahhh hah·h·h·hhahh","zh-Hant":"我還不習慣被人愛…… 我看你也用不著習慣吧？ 啊哈哈哈哈哈哈哈啊哈哈哈哈哈哈哈哈哈哈啊哈哈哈哈哈啊哈哈哈哈 哈哈哈啊哈哈哈啊哈ㄏㄏㄏㄏㄚㄏㄏㄚㄏ·ㄏ·ㄏ·ㄏㄏㄚㄏ ㄏㄚ·ㄏ·ㄏ·ㄏㄏㄚ","ko":"나는 남들에게서 사랑 받는 것에 익숙하지 않아... 넌 익숙하지 않아도 될 거 같은데? 악ㅋㄱㅋㄱㅋㄲㄱㄱㄱㄱㅋㄱㄱㅋㄱㄱㄱㄱㅋㄱㄱㄱㄱㄱㅋㅋㄱㄱㅋ ㅋ딬시ㅣㄴㅋ니ㅣㅊㅋㅈㄱㄱㄷㄱㄷㄹㅈㆍㅈㆍㅈㆍㄷㄱㄷㅋㄷ ㅋ짖ㆍㅈㆍㅈㆍ짇ㄱㄷㄱ"},
+    lines:[
+    {"x":31,"y":182,"width":404,"size":28,"en":"I’m not used to people\nloving me...","ja":"人から愛されることに\n慣れてなくて…","zh-Hans":"我还不习惯被人爱……","zh-Hant":"我還不習慣被人愛……"},
+    {"x":872,"y":182,"width":404,"size":28,"align":"end","en":"I doubt you’ll ever\nhave to be.","ja":"お前は慣れなくても\nよさそうだけど？","zh-Hans":"我看你也用不着\n习惯吧？","zh-Hant":"我看你也用不著\n習慣吧？"},
+    {"x":32,"y":489,"width":399,"size":28,"en":"AHAHAHAHAHAHHAHAHAA\nHAHHAHAAHHAHHAHHAHA\nH","ja":"アッハハハハハハッハハハハハ\nハハッハハハハハハハッハハハハ\nハ","zh-Hans":"啊哈哈哈哈哈哈哈啊哈哈哈哈哈\n哈哈哈哈哈啊哈哈哈哈哈啊哈哈哈\n哈","zh-Hant":"啊哈哈哈哈哈哈哈啊哈哈哈哈哈\n哈哈哈哈哈啊哈哈哈哈哈啊哈哈哈\n哈"},
+    {"x":466,"y":490,"width":408,"size":30,"en":"HHAHHAHJAKHHAHKH\nHKGKHKH·H·H·KGHK\nK HAH·H·H·GHKH","ja":"ハッハヒィッヒャハッヒャッ\nヒッヒャッハッ・ハ・ハ・ッハ\nッ ヒッ・ヒ・ヒ・ッヒッ","zh-Hans":"哈哈哈啊哈哈哈啊哈hhahha\nhahhhahhah·h·h·hhahh\nh hah·h·h·hhahh","zh-Hant":"哈哈哈啊哈哈哈啊哈ㄏㄏㄏ\nㄏㄚㄏㄏㄚㄏ·ㄏ·ㄏ·ㄏㄏㄚ\nㄏ ㄏㄚ·ㄏ·ㄏ·ㄏㄏㄚ"}
+  ]},
+  "0914": {height:598.24047,mask:"masks/0914.png",
+    original:"이 시기가 빨리 지나갔으면 vs 다가올 미래가 두렵다 이 두 개가 요즘 완벽한 균형을 이뤘다 덕분에 공명하는 불안들 ㅋㅋ알랄랄랄랄랄랄랄랄랄랄 랄랄랄랄랄랄랄랄랄랄랄랄",
+    transcript:{"en":"I can’t wait for this to be over vs I’m scared of what comes next Lately, these two are in perfect balance. So now my anxieties resonate. HA! LALALALALALALALALALALALALALALALALALALA","ja":"早くこの時期が過ぎてほしいvsこれから先が怖い 最近、この二つが絶妙に釣り合っている おかげで共鳴する不安たち ハハッ！ラララララララララララララララララララララ","zh-Hans":"真想快点熬过这段日子vs又害怕即将到来的未来 最近这两种想法达到了完美的平衡 结果，焦虑之间产生了共鸣 哈！啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦","zh-Hant":"好想快點熬過這段日子vs又害怕即將到來的未來 最近這兩種想法達到了完美的平衡 結果，焦慮之間產生了共鳴 哈！啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦","ko":"이 시기가 빨리 지나갔으면 vs 다가올 미래가 두렵다 이 두 개가 요즘 완벽한 균형을 이뤘다 덕분에 공명하는 불안들 ㅋㅋ알랄랄랄랄랄랄랄랄랄랄 랄랄랄랄랄랄랄랄랄랄랄랄"},
+    lines:[
+    {"x":43,"y":55,"width":390,"size":32,"en":"I can’t wait for this to be over\nvs\nI’m scared of what comes next","ja":"早くこの時期が過ぎてほしい\nvs\nこれから先が怖い","zh-Hans":"真想快点熬过这段日子\nvs\n又害怕即将到来的未来","zh-Hant":"好想快點熬過這段日子\nvs\n又害怕即將到來的未來"},
+    {"x":459,"y":33,"width":404,"size":23,"en":"Lately, these two are in perfect balance.","ja":"最近、この二つが絶妙に釣り合っている","zh-Hans":"最近这两种想法达到了完美的平衡","zh-Hant":"最近這兩種想法達到了完美的平衡"},
+    {"x":37,"y":336,"width":393,"size":24,"en":"So now my anxieties resonate.","ja":"おかげで共鳴する不安たち","zh-Hans":"结果，焦虑之间产生了共鸣","zh-Hant":"結果，焦慮之間產生了共鳴"},
+    {"x":661,"y":343,"width":408,"size":35,"align":"middle","weight":700,"en":"HA! LALALALALALALALA\nLALALALALALALALALALALA","ja":"ハハッ！ラララララララララ\nララララララララララララ","zh-Hans":"哈！啦啦啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦啦啦啦啦","zh-Hant":"哈！啦啦啦啦啦啦啦啦啦啦\n啦啦啦啦啦啦啦啦啦啦啦啦"}
   ]}
 };
