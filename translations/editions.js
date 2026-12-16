@@ -2110,7 +2110,7 @@ Object.assign(comicPages, {
     mask: "masks/1093.png",
     original: "야 씨발 그렇게 눈치 보는 건 어디서 배운 거야! 잘한다 쫌만 더",
     lines: [
-      {"x": 465.75, "y": 175.75, "width": 403, "size": 23, "en": "Who the fuck taught you to read\nthe room like that?!", "ja": "おい、どこで覚えたんだよ、そんなに\n人の顔色うかがうの！ クソッ！", "zh-Hans": "操，你这看人脸色的本事\n到底是从哪儿学的！", "zh-Hant": "幹，你這看人臉色的本事\n到底是從哪學的！"},
+      {"x": 465.75, "y": 175.75, "width": 403, "size": 23, "en": "Who the fuck taught you to read\nthe room like that?!", "ja": "おい、そんなに人の顔色うかがうの、\nどこで覚えやがった！", "zh-Hans": "操，你这看人脸色的本事\n到底是从哪儿学的！", "zh-Hant": "幹，你這看人臉色的本事\n到底是從哪學的！"},
       {"x": 196.0, "y": 520.38, "width": 104, "size": 24, "en": "Nice work.", "ja": "うまいな。", "zh-Hans": "真会看。", "zh-Hant": "真會看。"},
       {"x": 872.75, "y": 488.38, "width": 110, "size": 22, "align": "end", "en": "A bit more.", "ja": "もうちょい。", "zh-Hans": "再来点。", "zh-Hant": "再來點。"}
     ]

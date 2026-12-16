@@ -3082,5 +3082,61 @@ const comicPages = {
       {"x":851,"y":281,"width":307,"size":36,"align":"end","weight":700,"en":"We’re human, after all!!","ja":"人間ですから!!","zh-Hans":"因为我们是人啊!!","zh-Hant":"因為我們是人啊!!"},
       {"x":434,"y":379,"width":166,"size":47,"align":"end","weight":700,"en":"BANG!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
       {"x":806,"y":977,"width":169,"size":23,"align":"middle","weight":700,"en":"CLAP CLAP CLAP CLAP","ja":"パチパチパチパチ","zh-Hans":"啪啪啪啪","zh-Hant":"啪啪啪啪"}
+  ]},
+  "0301": {"height":934.375,"mask":"masks/0301.png","original":"나는 삶의 의미를 모르겠다 하시는 분 계시나요? 그럼 죽어! 탕탕탕 탕탕 ㅋㅋ 농담입니다 그런 건 없구요 아무나 죽인 거였습니다~~^^ ㅋ ㄲ ㅋ ㄱ ㅋ ㄱ ㅋ ㄲ ㄱ ㄱ ㅋ ㄱ ㄱ ㅋ ㅋ ㅋ ㄱ ㅋ ㄱ ㅋ ㅋ ㅣ ㅣ ㅣ ㅋ ㄱ ㅋ ㄱ ㅋ ㄱ ㄱ ㄱ ㄱ ㄱ ㄱ ㅋ ㅋ ㄱ ㄱ ㄱ ㄱ ㄱ ㄱ ㅋ ㄱ","lines":[
+      {"x":28,"y":41,"width":410,"size":26,"en":"Anyone here thinking, “I don’t know\nwhat the meaning of life is”?","ja":"「生きる意味がわからない」\nという方、いらっしゃいますか？","zh-Hans":"在座有没有哪位觉得\n“我不懂人生的意义”？","zh-Hant":"在座有沒有哪位覺得\n「我不懂人生的意義」？"},
+      {"x":30,"y":353,"width":265,"size":28,"en":"Then die!","ja":"じゃあ死ね！","zh-Hans":"那就去死吧！","zh-Hant":"那就去死吧！"},
+      {"x":30,"y":442,"width":207,"size":26,"en":"BANG BANG BANG\nBANG BANG","ja":"パンパンパン\nパンパン","zh-Hans":"砰砰砰\n砰砰","zh-Hant":"砰砰砰\n砰砰"},
+      {"x":29,"y":655,"width":408,"size":23,"en":"Haha, just kidding. There’s no meaning.\nI just killed a few people at random~~^^","ja":"へへ、冗談です。意味なんてないですよ\n適当に何人か殺しただけです～～^^","zh-Hans":"哈哈，开玩笑的，哪有什么意义啊\n我就是随便杀了几个人而已～～^^","zh-Hant":"哈哈，開玩笑的，哪有什麼意義啊\n我只是隨便殺了幾個人而已～～^^"},
+      {"x":474,"y":652,"width":402,"size":27,"en":"HA HHA HA H HA H HA HHA H H HA H H HA HA\nHA H HA H HA HA I I I HA H HA H HA H\nH H H H H HA HA H H H H H H HA H","ja":"ｗＷｗｖｗｖｗＷｖｖｗｖｖｗｗ\nｗｖｗｖｗｗｌｌｌｗｖｗｖｗｖ\nｖｖｖｖｖｗｗｖｖｖｖｖｖｗｖ","zh-Hans":"哈哈哈呵哈呵哈哈呵呵哈呵呵哈哈\n哈呵哈呵哈哈丨丨丨哈呵哈呵哈呵\n呵呵呵呵呵哈哈呵呵呵呵呵呵哈呵","zh-Hant":"哈哈哈呵哈呵哈哈呵呵哈呵呵哈哈\n哈呵哈呵哈哈丨丨丨哈呵哈呵哈呵\n呵呵呵呵呵哈哈呵呵呵呵呵呵哈呵"}
+  ]},
+  "0306": {"height":991.875,"mask":"masks/0306.png","original":"삶에 의미가 없어서 그만둔다면 그걸 그만두는 것에는 무슨 의미가 있죠? 정말로 삶에 의미가 없다면 그냥 살던 대로 살면 되는 거 아닌가요? 재미로 하는 게 아니면 의미가 없다고 되뇌이는 것조차 의미가 없으니까 오래 살아요 삶에는 의미가 없기에... 혹시나 의미가 있다면 있으니까 살아야 되구요 큽...! 흑. ㄱ흑흨..흑. .. 흑큭... 흑. . 싫어","lines":[
+      {"x":26,"y":66,"width":408,"size":22,"en":"If you quit living because life is pointless,\nwhat’s the point of quitting?","ja":"生きる意味がないからやめるんだとしたら、\nやめることに何の意味があるんですか？","zh-Hans":"要是因为活着没意义就不活了，\n那不活了又有什么意义呢？","zh-Hant":"要是因為活著沒意義就不活了，\n那不活了又有什麼意義呢？"},
+      {"x":466,"y":66,"width":406,"size":22,"en":"If life really has no meaning, can’t you just\nkeep living like you always have?","ja":"本当に生きる意味がないなら、\n今までどおり生きればいいんじゃないですか？","zh-Hans":"如果活着真的没意义，\n照原来的样子活下去不就行了吗？","zh-Hant":"如果活著真的沒意義，\n照原來的樣子活下去不就好了嗎？"},
+      {"x":26,"y":374,"width":407,"size":22,"en":"Unless you do it for fun, even repeating\n“It’s pointless” is pointless.","ja":"面白くてやってるんじゃなきゃ、\n「意味がない」と繰り返すことすら無意味ですし","zh-Hans":"除非是为了好玩，不然就连反复念叨\n“没意义”都没意义。","zh-Hant":"除非是為了好玩，不然就連反覆唸著\n「沒意義」都沒意義。"},
+      {"x":466,"y":374,"width":403,"size":22,"en":"Live a long life. It has no meaning…\nAnd if by chance it does, well,\nthat’s a reason to live.","ja":"長生きしてください。人生に意味はないので…\n万が一、意味があるなら、\nあるんだから生きなきゃいけませんし","zh-Hans":"长命百岁吧，反正活着没意义……\n万一有意义呢，\n那有意义就得活嘛。","zh-Hant":"長命百歲吧，反正活著沒意義……\n萬一有意義呢，\n那有意義就得活嘛。"},
+      {"x":644,"y":627,"width":70,"size":22,"en":"Ghk…!","ja":"ぐっ…！","zh-Hans":"呃……！","zh-Hant":"嗚……！"},
+      {"x":29,"y":686,"width":262,"size":22,"en":"Sob. S-sob hhk.. sob. ..","ja":"ひっ。ひ、ひぐっ‥ひっ。‥","zh-Hans":"呜。呜、呜呃‥呜。‥","zh-Hant":"嗚。嗚、嗚呃‥嗚。‥"},
+      {"x":166,"y":716,"width":141,"size":22,"en":"Hic… sob. .","ja":"ひぐっ…ひっ。｡","zh-Hans":"呜咽…呜。 。","zh-Hant":"嗚咽…嗚。 。"},
+      {"x":469,"y":688,"width":182,"size":24,"en":"I don’t want to.","ja":"やだ","zh-Hans":"不要","zh-Hant":"不要"}
+  ]},
+  "0313": {"height":900.0,"mask":"masks/0313.png","original":"저는 이러저러한 이유로 다른 사람들처럼 삶을 살아낼 능력이 없습니다 저런 딱하구나 그렇다면 너에게 망한 인생을 허하노라 야호 그리고 만약 자식을 낳는다면 그 자식들에게도 추가로 망한 인생을 허락한다 ㅇㅇㅇㅇㅇㅑㅑㅑㅑㅑㅑㅎㅇㅇㅇㅇ 망한 인생 허가증 이 허가증을 소지한 자는 망한 인생에 대해 다른 사람에게 꼬투리를 잡히지 않는다 왜냐면 이제 와서 그런 것들은 전부 부질없는 짓이기 때문","lines":[
+      {"x":25,"y":171,"width":409,"size":22,"en":"For one reason or another, I don’t have\nwhat it takes to get through life like others do.","ja":"諸々の事情で、私には人並みに\n人生を生き抜く力がありません","zh-Hans":"由于种种原因，我没能力像别人那样\n把这辈子过下去。","zh-Hant":"因為種種原因，我沒能力像別人那樣\n把這輩子過下去。"},
+      {"x":54,"y":402,"width":196,"size":22,"en":"Oh, you poor thing.","ja":"おお、気の毒に","zh-Hans":"哎呀，真可怜。","zh-Hant":"哎呀，真可憐。"},
+      {"x":465,"y":173,"width":407,"size":23,"en":"Then I hereby grant you license to fail at life.","ja":"ならば、そなたにしくじった人生を許そう","zh-Hans":"那吾就准你过失败的一生。","zh-Hant":"那吾就准你過失敗的一生。"},
+      {"x":780,"y":295,"width":92,"size":22,"en":"Yahoo!","ja":"やっほー","zh-Hans":"呀呼！","zh-Hant":"呀呼！"},
+      {"x":26,"y":482,"width":410,"size":22,"en":"And should you have children, I hereby\ngrant them license to fail at life as well.","ja":"そしてもし子をなしたなら、その子らにも\nしくじった人生を許そう","zh-Hans":"你若生儿育女，吾也一并准许你的子女\n过失败的一生。","zh-Hant":"你若生兒育女，吾也一併准許你的子女\n過失敗的一生。"},
+      {"x":96,"y":575,"width":193,"size":21,"angle":45,"en":"Y Y Y Y Y A A A A A A","ja":"やああああああああ","zh-Hans":"呀啊啊啊啊啊啊啊啊","zh-Hant":"呀啊啊啊啊啊啊啊啊"},
+      {"x":219,"y":667,"width":112,"size":21,"angle":45,"en":"H O O O O","ja":"ほおおおお","zh-Hans":"呼呜呜呜呜","zh-Hant":"呼嗚嗚嗚嗚"},
+      {"x":650,"y":567,"width":175,"size":21,"align":"middle","en":"License to Fail at Life","ja":"しくじり人生許可証","zh-Hans":"失败人生许可证","zh-Hant":"失敗人生許可證"},
+      {"x":464,"y":649,"width":410,"size":23,"en":"No one may find fault with the holder\nof this license for failing at life.\nBecause at this point, all that\nis a waste of time anyway.","ja":"本証の所持者は、人生をしくじったことで\n他人からとやかく言われることはない。\nなぜなら今さらそんなことをしても\nすべて無駄だからである。","zh-Hans":"持此证者，人生再失败，\n旁人也不得以此为由挑刺。\n因为事到如今，\n做这些全是白费劲。","zh-Hant":"持有本證者，人生再失敗，\n旁人也不得藉此挑毛病。\n因為事到如今，\n做這些全是白費力氣。"}
+  ]},
+  "0394": {"height":949.167,"mask":"masks/0394.png","original":"롤모델의 의미가 뭘까요? Role model의 중요성 오리지널리티의 부재로 인한 짝퉁문화? 강제로 개화를 당한 민족 역사의 비극? 일제의 잔재? 남들이 다져만들어놓은 길로만 다닌 성장기로 인한 독립성과 주체성의 부족? 뭐 하나 잘 되면 우르르 몰려서 공멸하는 한국인 특유 공유지의 비극 민족성? 그냥 남 따라하면서 쉽게 가기? 땡땡땡~ 전부 틀렸어요 아오!!!","lines":[
+      {"x":29,"y":45,"width":403,"size":25,"en":"What does “role model” mean?","ja":"ロールモデルとは何でしょう？","zh-Hans":"“榜样”是什么意思？","zh-Hant":"「榜樣」是什麼意思？"},
+      {"x":30,"y":133,"width":157,"size":26,"angle":-2,"en":"Why Role\nModels Matter","ja":"Role model\nの重要性","zh-Hans":"Role model\n的重要性","zh-Hant":"Role model\n的重要性"},
+      {"x":466,"y":43,"width":194,"size":21,"en":"A culture of knockoffs\nborn of a lack of\noriginality?","ja":"独創性の欠如が\n生んだパクリ文化？","zh-Hans":"缺乏原创性催生的\n山寨文化？","zh-Hant":"缺乏原創性催生的\n山寨文化？"},
+      {"x":704,"y":43,"width":173,"size":21,"en":"The historic tragedy\nof a nation forced\nto modernize?","ja":"開化を強いられた\n民族の歴史の悲劇？","zh-Hans":"一个民族被迫开化\n的历史悲剧？","zh-Hant":"一個民族被迫開化\n的歷史悲劇？"},
+      {"x":878,"y":301,"width":280,"size":22,"align":"end","en":"A relic of Japanese colonial rule?","ja":"日本の植民地支配の名残？","zh-Hans":"日本殖民统治的残余？","zh-Hant":"日本殖民統治的遺毒？"},
+      {"x":27,"y":353,"width":411,"size":21,"en":"A lack of independence and agency from growing up\nwalking only the paths others paved for us?","ja":"人が踏み固めた道ばかり歩いて育ったせいで\n自立心も主体性もないってこと？","zh-Hans":"从小只走别人铺好的路，\n所以缺乏独立性和自主性？","zh-Hant":"從小只走別人鋪好的路，\n所以缺乏獨立性和自主性？"},
+      {"x":466,"y":351,"width":410,"size":21,"en":"That uniquely Korean tragedy of the commons?\nOne thing takes off, we all pile in and go bust together?","ja":"何かが当たると皆で群がって共倒れになる、\n韓国人特有の「共有地の悲劇」的な国民性？","zh-Hans":"一看什么火了就一拥而上，一起完蛋，\n这种韩国人特有的“公地悲剧”式民族性？","zh-Hant":"一看什麼紅了就一窩蜂跟上，一起完蛋，\n這種韓國人特有的「公地悲劇」式民族性？"},
+      {"x":467,"y":540,"width":150,"size":23,"en":"Just copying\nothers to\nmake it easy?","ja":"人のまねして\n楽するって\nこと？","zh-Hans":"就图省事，\n跟着别人\n学？","zh-Hant":"就圖輕鬆，\n跟著別人\n學？"},
+      {"x":27,"y":663,"width":385,"size":24,"en":"Bzzzt, bzzzt, bzzzt~ All wrong.","ja":"ブッブッブー、全部ハズレです","zh-Hans":"哔哔哔～全错了","zh-Hant":"嗶嗶嗶～全錯了"},
+      {"x":875,"y":916,"width":196,"size":60,"align":"end","weight":700,"en":"ARGH!!!","ja":"ああっ!!!","zh-Hans":"啊啊!!!","zh-Hant":"啊啊!!!"}
+  ]},
+  "1365": {"height":900.0,"mask":"masks/1365.png","original":"부자 되면 가난한 사람들 도와줄 거라는 말이 거짓말인 이유 하느님부처님예수님알라신님성모마리아님천지신명님 제발제발제발 인류는 실제로 포식자들한테서 도망다니던 시절을 겪다가 Remember, with great power comes great responsibility 나는 절대 안 그래 후에 생태계 정점에 섰을 때는 오히려 더 악질됨 동물원 공장식 축산","lines":[
+      {"x":34,"y":185,"width":395,"size":24,"en":"Why “I’ll help the poor when I get rich”\nis a lie","ja":"「金持ちになったら貧しい人を助ける」\nというのが嘘な理由","zh-Hans":"为什么说“等我有钱了就帮穷人”\n是句假话","zh-Hant":"為什麼說「等我有錢了就幫窮人」\n是句假話"},
+      {"x":338,"y":214,"width":102,"size":15,"en":"God Buddha\nJesus Allah\nVirgin Mary\nall ye gods\nplease please\nplease","ja":"神様仏様\nイエス様アッラー様\n聖母マリア様\n天地の神々よ\nお願いお願い\nお願い","zh-Hans":"上帝佛祖耶稣\n真主安拉\n圣母玛利亚\n天地神明啊\n求求你们求求你们\n求求你们","zh-Hant":"上帝佛祖耶穌\n真主阿拉\n聖母瑪利亞\n天地神明啊\n拜託拜託拜託"},
+      {"x":464,"y":186,"width":402,"size":24,"en":"There really was a time when humans\nhad to run from predators.","ja":"人類には実際、捕食者から\n逃げ回っていた時代があったのに","zh-Hans":"人类确实经历过一段\n被捕食者追得四处逃命的日子，","zh-Hant":"人類確實經歷過一段\n被掠食者追得四處逃命的日子，"},
+      {"x":40,"y":488,"width":394,"size":28,"en":"Remember, with great power\ncomes great responsibility","ja":"忘れるな、大いなる力には\n大いなる責任が伴う","zh-Hans":"记住，能力越大，\n责任越大","zh-Hant":"記住，能力越大，\n責任越大"},
+      {"x":440,"y":671,"width":71,"size":26,"align":"end","en":"I’d\nnever\ndo that","ja":"僕は\n絶対\nしない","zh-Hans":"我\n绝不\n那样","zh-Hant":"我\n絕不\n那樣"},
+      {"x":466,"y":488,"width":398,"size":22,"en":"Then we reached the top of the food chain\nand proved even crueler.","ja":"その後、生態系の頂点に立ったら\nもっとタチが悪くなった","zh-Hans":"后来站上了生态系统的顶端，\n反而更恶劣了。","zh-Hant":"後來站上了生態系的頂端，\n反而更惡劣了。"},
+      {"x":551,"y":614,"width":65,"size":22,"en":"Zoo","ja":"動物園","zh-Hans":"动物园","zh-Hant":"動物園"},
+      {"x":752,"y":611,"width":115,"size":20,"en":"Factory farming","ja":"工場式畜産","zh-Hans":"工厂化养殖","zh-Hant":"工廠化畜牧"}
+  ]},
+  "0350": {"height":693.125,"mask":"masks/0350.png","original":"11층에서 뛰어내리기 전 나는 세상에서 제일 불행한 사람이라고 생각했는데... '남들도 다들 그렇게 사니까...'라는 별 좆같은 위안만으로도 죽지 않고 살아갈 수 있는 저들이 제일 불쌍한 거였다. 처량하고 한심하고 비참하고 좆같은 저 시궁창 속에서 지금이나마 나왔다는 것 얗호","lines":[
+      {"x":28,"y":70,"width":408,"size":22,"en":"Before I jumped from the 11th floor, I thought\nI was the most miserable person in the world…","ja":"11階から飛び降りる前は、自分が世界で\n一番不幸な人間だと思ってたけど…","zh-Hans":"从11楼跳下来之前，我以为自己是\n全世界最不幸的人……","zh-Hant":"從11樓跳下來之前，我以為自己是\n全世界最不幸的人……"},
+      {"x":465,"y":70,"width":407,"size":22,"en":"Turns out the ones I pity most are those\nwho can go on living instead of dying\non the strength of some bullshit consolation\nlike “Everyone else lives that way too…”","ja":"「みんなそうやって生きてるんだから…」\nなんてクソみたいな慰めだけで\n死なずに生きていけるあいつらが\n一番哀れだったんだ。","zh-Hans":"原来最可怜的是那些光靠\n“别人不也都这么过嘛……”\n这种狗屁安慰就能不去死、\n继续活下去的人。","zh-Hant":"原來最可憐的是那些光靠\n「別人不也都這樣過嘛……」\n這種狗屁安慰就能不去死、\n繼續活下去的人。"},
+      {"x":27,"y":381,"width":408,"size":24,"en":"The fact that I finally got out of that sad,\npathetic, miserable fucking sewer,\neven this late…","ja":"あの哀れで情けなくて惨めでクソみたいな\nドブから、今になってでも\n抜け出せたこと","zh-Hans":"虽说晚了点，我到底还是从那条凄凉、\n窝囊、悲惨、操蛋的臭水沟里\n出来了这件事","zh-Hant":"雖然晚了點，我到底還是從那條淒涼、\n窩囊、悲慘、他媽的臭水溝裡\n出來了這件事"},
+      {"x":601,"y":467,"width":115,"size":24,"align":"end","en":"Yah-hoo","ja":"やっほ","zh-Hans":"呀哈呼","zh-Hant":"呀哈呼"}
   ]}
 };
