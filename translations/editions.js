@@ -473,7 +473,7 @@ Object.assign(comicPages, {
     mask: "masks/0211.png",
     original: "후후 지금의 이 시련도 곧 지나가고 결국엔 추억이 되겠지... 언젠간 지금이 그리워질 날도 올거야ㅎㅎ 오지 않았다.",
     lines: [
-      {"x": 27.0, "y": 70.0, "width": 403, "size": 25, "en": "Heh. This too shall pass.\nOne day it’ll be just a memory…", "ja": "ふふ、この試練もじきに過ぎて\n思い出になるんだろうな…", "zh-Hans": "呵呵，这道难关很快就会过去，\n最后也会变成回忆吧……", "zh-Hant": "呵呵，這道難關很快就會過去，\n最後也會變成回憶吧……"},
+      {"x": 27.0, "y": 70.0, "width": 403, "size": 25, "en": "Heh. This rough patch will pass soon.\nOne day it’ll be just a memory…", "ja": "ふふ、この試練もじきに過ぎて\n思い出になるんだろうな…", "zh-Hans": "呵呵，这道难关很快就会过去，\n最后也会变成回忆吧……", "zh-Hant": "呵呵，這道難關很快就會過去，\n最後也會變成回憶吧……"},
       {"x": 465.75, "y": 70.0, "width": 403, "size": 25, "en": "Someday I’ll even miss this. Hehe.", "ja": "いつか今が恋しくなる日も\n来るよね。ふふ", "zh-Hans": "总有一天我还会怀念现在的，嘿嘿。", "zh-Hant": "總有一天我還會懷念現在的，嘿嘿。"},
       {"x": 465.75, "y": 380.62, "width": 403, "size": 26, "en": "That day never came.", "ja": "来なかった。", "zh-Hans": "那天没来。", "zh-Hant": "那天沒來。"}
     ]
@@ -1171,7 +1171,7 @@ Object.assign(comicPages, {
     original: "펜은 칼보다 강하다며 왜 지금 당장 널 죽일 수 있는 문장 하나가 없는걸까 글의 무력함에 눈물이 난다 씨발 죽어",
     lines: [
       {"x": 27.62, "y": 175.0, "width": 403, "size": 26, "en": "The pen is mightier than the sword, right?", "ja": "ペンは剣よりも強いんだろ。", "zh-Hans": "不是说笔比剑更有力吗？", "zh-Hant": "不是說筆比劍更有力嗎？"},
-      {"x": 465.75, "y": 175.0, "width": 403, "size": 25, "en": "Then why can’t I find one sentence\nthat’ll kill you on the spot?", "ja": "なのにどうして、今すぐお前を殺せる\n一文もないんだろう。", "zh-Hans": "那为什么连一句能让你\n当场丧命的话都没有？", "zh-Hant": "那為什麼連一句能讓你\n當場喪命的話都沒有？"},
+      {"x": 465.75, "y": 175.0, "width": 403, "size": 25, "en": "Then why isn’t there a single sentence\nthat’ll kill you now?", "ja": "なのにどうして、今すぐお前を殺せる\n一文もないんだろう。", "zh-Hans": "那为什么连一句能让你\n当场丧命的话都没有？", "zh-Hant": "那為什麼連一句能讓你\n當場喪命的話都沒有？"},
       {"x": 27.62, "y": 485.62, "width": 403, "size": 26, "en": "Writing is so powerless I could cry.", "ja": "言葉の無力さに涙が出る。", "zh-Hans": "文字这么无力，我都要哭了。", "zh-Hant": "文字這麼無力，我都要哭了。"},
       {"x": 465.75, "y": 485.62, "width": 403, "size": 28, "en": "Fucking die.", "ja": "くそ、死ね。", "zh-Hans": "操，去死。", "zh-Hant": "幹，去死。"}
     ]
@@ -1616,7 +1616,7 @@ Object.assign(comicPages, {
     mask: "masks/0272.png",
     original: "인생의 의미란 가끔 생겼다가 없어지는 것 왜 사는지 모르겠다 낙담하지 마세요 생길거예요 그리고 곧 사라질 거니까",
     lines: [
-      {"x": 27.0, "y": 180.62, "width": 403, "size": 25, "en": "The meaning of life is something\nthat comes and goes.", "ja": "人生の意味なんて、ときどき現れては\n消えるもの。", "zh-Hans": "人生的意义这东西，\n偶尔冒出来，又会消失。", "zh-Hant": "人生的意義這東西，\n偶爾冒出來，又會消失。"},
+      {"x": 27.0, "y": 180.62, "width": 403, "size": 25, "en": "Meaning in life comes and goes.", "ja": "人生の意味なんて、ときどき現れては\n消えるもの。", "zh-Hans": "人生的意义偶尔会冒出来，\n又会消失。", "zh-Hant": "人生的意義偶爾會冒出來，\n又會消失。"},
       {"x": 465.75, "y": 178.62, "width": 403, "size": 25, "en": "Don't despair if you don't know why you live.", "ja": "生きる理由に迷っても、落ち込まずに。", "zh-Hans": "不知道为什么活着，也别灰心。", "zh-Hant": "不知道為什麼活著，也別灰心。"},
       {"x": 27.0, "y": 491.25, "width": 403, "size": 26, "en": "A reason will come.", "ja": "そのうち見つかります。", "zh-Hans": "总会有的。", "zh-Hant": "總會有的。"},
       {"x": 465.75, "y": 491.25, "width": 403, "size": 26, "en": "And it'll be gone again soon.", "ja": "それでまた、すぐに消えますから。", "zh-Hans": "反正很快又会消失。", "zh-Hant": "反正很快又會消失。"}
@@ -2740,7 +2740,7 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 178.88, "width": 403, "size": 27, "en": "Living off pity", "ja": "哀れみを頼りに生きる", "zh-Hans": "靠别人的怜悯过活", "zh-Hant": "靠別人的憐憫過活"},
       {"x": 465.75, "y": 179.88, "width": 403, "size": 26, "en": "Dusting off the misery on display,\npolishing it to a shine", "ja": "並べた自分の哀れさを何度も拭いて、\nぴかぴかに磨く", "zh-Hans": "把摆出来的那点可怜相擦了又擦，\n擦得锃亮", "zh-Hant": "把擺出來的那點可憐相擦了又擦，\n擦得發亮"},
       {"x": 27.0, "y": 490.12, "width": 403, "size": 27, "en": "Living off pity", "ja": "哀れみを頼りに生きる", "zh-Hans": "靠别人的怜悯过活", "zh-Hant": "靠別人的憐憫過活"},
-      {"x": 116.0, "y": 585.12, "width": 85, "size": 19, "en": "ting ting", "ja": "チン チン", "zh-Hans": "叮叮", "zh-Hant": "叮叮"},
+      {"x": 91, "y": 585.12, "width": 108, "size": 19, "en": "ting ting", "ja": "チャリン チャリン", "zh-Hans": "叮叮", "zh-Hant": "叮叮"},
       {"x": 465.75, "y": 490.12, "width": 403, "size": 27, "en": "Living off pity", "ja": "哀れみを頼りに生きる", "zh-Hans": "靠别人的怜悯过活", "zh-Hant": "靠別人的憐憫過活"}
     ]
   },
