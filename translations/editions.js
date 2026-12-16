@@ -1086,7 +1086,7 @@ Object.assign(comicPages, {
     mask: "masks/0520.png",
     original: "예전엔 누가 전시한다고 하면 엄청 대단해보였다 원래 잘 모를 땐 똥만 싸도 대단해보이니까 근데 요즘은 그래도 멋지다 화이팅!!",
     lines: [
-      {"x": 27.62, "y": 174.88, "width": 403, "size": 24, "en": "Someone putting on a show used to\nimpress me. When you know nothing,\neven taking a dump looks impressive.", "ja": "昔は誰かが展示をやるって聞くだけで\nすごいと思った。よく知らないうちは、\nうんこしただけでもすごく見えるから。", "zh-Hans": "以前听谁说要办展，我就觉得真厉害。\n本来嘛，啥也不懂的时候，\n看人拉个屎都觉得厉害。", "zh-Hant": "以前聽誰說要辦展，我就覺得真厲害。\n本來嘛，什麼都不懂的時候，\n看人拉個屎都覺得厲害。"},
+      {"x": 27.62, "y": 174.88, "width": 403, "size": 24, "en": "I used to be so impressed when someone\nhad an exhibition. When you’re clueless,\neven taking a shit looks impressive.", "ja": "昔は誰かが展示をやるって聞くだけで\nすごいと思った。よく知らないうちは、\nうんこしただけでもすごく見えるから。", "zh-Hans": "以前听谁说要办展，我就觉得真厉害。\n本来嘛，啥也不懂的时候，\n看人拉个屎都觉得厉害。", "zh-Hant": "以前聽誰說要辦展，我就覺得真厲害。\n本來嘛，什麼都不懂的時候，\n看人拉個屎都覺得厲害。"},
       {"x": 465.75, "y": 177.88, "width": 403, "size": 27, "en": "But these days…", "ja": "でも最近は…", "zh-Hans": "不过现在嘛……", "zh-Hant": "不過現在嘛……"},
       {"x": 465.75, "y": 487.5, "width": 403, "size": 26, "en": "Still cool. Go for it!!", "ja": "やっぱりかっこいい。頑張れ！！", "zh-Hans": "还是很酷。加油！！", "zh-Hant": "還是很酷。加油！！"}
     ]
@@ -1104,7 +1104,7 @@ Object.assign(comicPages, {
     mask: "masks/0526.png",
     original: "창작활동은 머릿속 유령을 키친타올로 닦아내는 일이라잖아 둘 중 하나가 될 때까지. 죽은 내면을 가진 사람 유령에게 진 사람",
     lines: [
-      {"x": 27.0, "y": 180.33, "width": 403, "size": 24, "en": "They say making art is wiping the ghosts\nout of your head with a paper towel.", "ja": "創作って、頭の中の幽霊を\nキッチンペーパーで拭き取ることだって。", "zh-Hans": "听说创作就是拿厨房纸，\n把脑子里的幽灵擦掉。", "zh-Hant": "聽說創作就是拿廚房紙巾，\n把腦子裡的幽靈擦掉。"},
+      {"x": 27.0, "y": 180.33, "width": 319, "size": 24, "en": "They say making art is wiping the ghosts\nout of your head with a paper towel.", "ja": "創作って、頭の中の幽霊を\nキッチンペーパーで拭き取ることだって。", "zh-Hans": "听说创作就是拿厨房纸，\n把脑子里的幽灵擦掉。", "zh-Hant": "聽說創作就是拿廚房紙巾，\n把腦子裡的幽靈擦掉。"},
       {"x": 466.17, "y": 183.33, "width": 403, "size": 26, "en": "Until you become one of two things.", "ja": "どちらかになるまで。", "zh-Hans": "一直擦到你成了两种人中的一种。", "zh-Hant": "一直擦到你成了兩種人中的一種。"},
       {"x": 27.0, "y": 494.17, "width": 403, "size": 26, "en": "Someone who’s dead inside.", "ja": "心の中が死んだ人。", "zh-Hans": "一个内心已死的人。", "zh-Hant": "一個內心已死的人。"},
       {"x": 466.17, "y": 494.17, "width": 403, "size": 26, "en": "Someone the ghosts beat.", "ja": "幽霊に負けた人。", "zh-Hans": "一个输给幽灵的人。", "zh-Hant": "一個輸給幽靈的人。"}
@@ -1375,7 +1375,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.0, "y": 182.5, "width": 403, "size": 26, "en": "Everybody hates me.", "ja": "みんな私のことが嫌いなんだ。", "zh-Hans": "大家都讨厌我。", "zh-Hant": "大家都討厭我。"},
       {"x": 874.75, "y": 183.5, "width": 403, "size": 26, "align": "end", "en": "No, I don’t hate you.", "ja": "いや、私は嫌いじゃないよ。", "zh-Hans": "没有啊，我不讨厌你。", "zh-Hant": "沒有啊，我不討厭你。"},
-      {"x": 27.0, "y": 493.75, "width": 403, "size": 25, "en": "That’s because you don’t know me.\nIf you did, you’d hate me too.", "ja": "私のことをよく知らないからだよ。\n知ったら君も嫌いになる。", "zh-Hans": "那是因为你不了解我。\n等你了解我，也会讨厌我的。", "zh-Hant": "那是因為你不了解我。\n等你了解我，也會討厭我的。"},
+      {"x": 27.0, "y": 493.75, "width": 403, "size": 25, "en": "That’s ’cause you don’t know me…\nIf you did, you’d hate me too.", "ja": "私のことをよく知らないからだよ…\n知ったら君も嫌いになる。", "zh-Hans": "那是因为你不了解我……\n等你了解我，也会讨厌我的。", "zh-Hant": "那是因為你不了解我……\n等你了解我，也會討厭我的。"},
       {"x": 874.75, "y": 494.75, "width": 403, "size": 26, "align": "end", "en": "I don’t want to get to know you.", "ja": "別に君のこと知りたくないけど。", "zh-Hans": "可我不想了解你啊。", "zh-Hant": "可我不想了解你啊。"}
     ]
   },
@@ -3227,7 +3227,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 35.12, "y": 177.25, "width": 400, "size": 21, "en": "Feel inferior when someone else is happy ✕", "ja": "人の幸せに劣等感を抱く　×", "zh-Hans": "看到别人幸福就自卑　×", "zh-Hant": "看到別人幸福就自卑　×"},
       {"x": 464.5, "y": 177.25, "width": 400, "size": 22, "en": "Feel guilty when I’m happy ✓", "ja": "自分が幸せな時に罪悪感を抱く　○", "zh-Hans": "自己幸福时心怀愧疚　○", "zh-Hant": "自己幸福時心懷愧疚　○"},
-      {"x": 35.12, "y": 481.62, "width": 400, "size": 21, "en": "If I show off my happiness, someone\nwill feel the sting of missing out.", "ja": "幸せを見せびらかせば、誰かが\n自分にないものを思って苦しむだろう。", "zh-Hans": "我把自己的幸福晒出来，\n总有人会因为自己没有而难受吧。", "zh-Hant": "我把自己的幸福曬出來，\n總有人會因為自己沒有而難受吧。"},
+      {"x": 35.12, "y": 477.62, "width": 380, "size": 21, "en": "If I flaunt my joy, someone’s bound to\nfeel deprived.", "ja": "幸せを見せびらかせば、持たざる誰かが\n苦しむだろう。", "zh-Hans": "我晒出我的幸福，总有人会因为\n自己没有而难受吧。", "zh-Hant": "我曬出我的幸福，總有人會因為\n自己沒有而難受吧。"},
       {"x": 463.5, "y": 478.62, "width": 69, "size": 18, "en": "Guilty\nthrill.", "ja": "背徳感。", "zh-Hans": "背德感。", "zh-Hant": "背德感。"}
     ]
   },
@@ -4226,7 +4226,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 35.12, "y": 189.12, "width": 403, "size": 23, "en": "Sometimes the innocence of human beings\nnearly brings me to tears.", "ja": "人間の純粋さに、時々涙が出そうになる。", "zh-Hans": "有时看见人的纯真，我都快掉泪了。", "zh-Hant": "有時看見人的純真，我都快掉淚了。"},
       {"x": 867.5, "y": 189.12, "width": 155, "size": 22, "align": "end", "en": "Yeah, that’s right.", "ja": "そう、そうだ。", "zh-Hans": "对啊。", "zh-Hant": "對啊。"},
-      {"x": 35.12, "y": 492.88, "width": 403, "size": 23, "en": "I’d forgotten people could be this pure.", "ja": "人間には、こういう純粋さがあったんだ。", "zh-Hans": "原来人也有这么纯真的一面啊。", "zh-Hant": "原來人也有這麼純真的一面啊。"},
+      {"x": 35.12, "y": 490.88, "width": 403, "size": 23, "en": "I’d forgotten people could be this pure.", "ja": "人間には、こういう純粋さがあったんだ。", "zh-Hans": "原来人也有这么纯真的一面啊。", "zh-Hant": "原來人也有這麼純真的一面啊。"},
       {"x": 464.5, "y": 492.88, "width": 403, "size": 23, "en": "But don’t fall for it!", "ja": "でも、だまされるな！", "zh-Hans": "可别上当！", "zh-Hant": "可別上當！"},
       {"x": 759.5, "y": 705.88, "width": 71, "size": 18, "align": "middle", "angle": 25, "en": "CRACK", "ja": "バキッ", "zh-Hans": "咔嚓", "zh-Hant": "喀嚓"}
     ]
