@@ -3255,5 +3255,49 @@ const comicPages = {
       {"x":184,"y":1245,"width":160,"size":55,"weight":700,"stroke":"none","en":"ME TOO!!","ja":"僕も!!","zh-Hans":"我也是!!","zh-Hant":"我也是!!"},
       {"x":192,"y":1252,"width":160,"size":55,"weight":700,"stroke":"#aaa","en":"ME TOO!!","ja":"僕も!!","zh-Hans":"我也是!!","zh-Hant":"我也是!!"},
       {"x":466,"y":1029,"width":411,"size":52,"weight":700,"en":"SHUT THE FUCK UP, ALL OF YOU!!!","ja":"全員黙れクソが!!!","zh-Hans":"都他妈给我闭嘴!!!","zh-Hant":"全都他媽的給我閉嘴!!!"}
+  ]},
+  "0511": {"height":954.167,"mask":"masks/0511.png","original":"혼자 고독한 싸움을 벌이다 결국 꿈을 포기하고 다른 일을 찾는 예술가들이 생기지 않도록 서로가 서로에게 버팀목이 되어주는 예술가 공동체 공동체의 일원은 오로지 자신의 작업물로만 돈을 벌어야 하고 직장을 다니는 순간 제명당한다 당신의 예술가 자격을 박탈한다 털썩 만약 도저히 생계를 유지할 수 없어 작업 외적으로 일을 해 돈을 벌 경우 그 돈은 공동체의 소유가 된다 시발 밤새 12시간 택배 하차 뛰어서 겨우 칠만원 벌었어 야호 그럼 오늘 저녁은 피자파티다~! 탓 우~~ 타다닷 공동체를 탈퇴하는 사람은 동료들의 꿈을 지켜주지 않고 짓밟고 조롱한 자로서 평생 사이버불링 당한다 징징 징징 징징 징징 징징 징징 그 뒤로 나는 핸드폰 알림소리만 들으면 호흡이 가빠졌다 누구나 예술로 먹고 살 수 있다면, 나는 결코 예대를 선택하지 않았을 것이다!","lines":[
+      {"x":28,"y":50,"width":411,"size":25,"en":"An artists’ collective where we hold\neach other up so no artist ever has to\nstruggle alone, give up on their dream\nand go find another job.","ja":"孤独な戦いの末に夢を諦めて\n別の仕事を探す芸術家が出ないよう、\nお互いがお互いの支えになる\n芸術家の共同体","zh-Hans":"为了不让任何一个艺术家在孤军奋战后\n最终放弃梦想，另谋出路，\n大家彼此扶持，\n组成了一个艺术家共同体","zh-Hant":"為了不讓任何一個藝術家在孤軍奮戰後\n最終放棄夢想，另謀出路，\n大家彼此扶持，\n組成了一個藝術家共同體"},
+      {"x":466,"y":49,"width":410,"size":25,"en":"Members must earn money solely from\ntheir own art. The instant they take a job,\nthey’re expelled.","ja":"メンバーは自分の作品だけで稼ぐこと。\nどこかに就職した瞬間、\n除名される","zh-Hans":"成员只能靠自己的作品挣钱，\n一旦上班，\n立即除名","zh-Hant":"成員只能靠自己的作品賺錢，\n一旦去上班，\n立刻除名"},
+      {"x":654,"y":273,"width":219,"size":23,"en":"We hereby strip you\nof your status as an artist.","ja":"君の芸術家としての\n資格を剥奪する","zh-Hans":"现剥夺你的\n艺术家资格","zh-Hant":"現剝奪你的\n藝術家資格"},
+      {"x":791,"y":202,"width":67,"size":20,"align":"end","en":"THUD","ja":"へなっ","zh-Hans":"扑通","zh-Hant":"撲通"},
+      {"x":26,"y":361,"width":413,"size":25,"en":"If you absolutely can’t make ends meet\nand do some work outside your art,\nwhatever you earn belongs to the collective.","ja":"どうしても食べていけず、\n創作以外の仕事で稼いだ場合、\nその金は共同体のものとなる","zh-Hans":"实在活不下去，\n靠创作以外的工作挣了钱的话，\n这钱就归共同体所有","zh-Hant":"實在活不下去，\n靠創作以外的工作賺了錢的話，\n這筆錢就歸共同體所有"},
+      {"x":438,"y":546,"width":213,"size":23,"align":"end","en":"Fuck. Twelve hours unloading\npackages overnight and all\nI made was 70,000 won.","ja":"クソ、一晩中12時間も\n宅配の荷下ろしして\nたったの7万ウォンだよ","zh-Hans":"妈的，通宵卸了\n12个小时的快递，\n才挣了七万韩元","zh-Hant":"幹，熬夜卸了\n12個小時的包裹，\n才賺了七萬韓元"},
+      {"x":463,"y":359,"width":415,"size":26,"en":"Woohoo! Pizza party tonight, then~!","ja":"やったー 今夜はピザパーティーだ〜！","zh-Hans":"好耶，那今晚就开披萨派对啦～！","zh-Hant":"好耶，那今晚就開披薩派對啦～！"},
+      {"x":540,"y":495,"width":44,"size":24,"align":"middle","en":"TAP","ja":"タッ","zh-Hans":"嗒","zh-Hant":"噠"},
+      {"x":770,"y":501,"width":89,"size":23,"angle":11,"en":"Wooo~~","ja":"うお〜〜","zh-Hans":"呜呼～～","zh-Hant":"嗚呼～～"},
+      {"x":745,"y":604,"width":88,"size":20,"angle":12,"en":"PATAPAT","ja":"タタタッ","zh-Hans":"哒哒哒","zh-Hant":"噠噠噠"},
+      {"x":28,"y":668,"width":410,"size":25,"en":"Quit and you’ll be cyberbullied for life\nfor mocking and trampling on your fellow\nartists’ dreams instead of protecting them.","ja":"共同体を抜けた者は、仲間の夢を守らず\n踏みにじって嘲笑った者として、\n一生ネットでいじめられる","zh-Hans":"退出共同体的人，因没有守护同伴的梦想，\n反而践踏、嘲笑他们的梦想，\n将遭受一辈子的网暴","zh-Hant":"退出共同體的人，因為沒守護同伴的夢想，\n反而踐踏、嘲笑他們的夢想，\n將一輩子遭受網路霸凌"},
+      {"x":257,"y":777,"width":104,"size":17,"angle":18,"en":"BZZ BZZ BZZ","ja":"ブブ ブブ ブブ","zh-Hans":"嗡嗡 嗡嗡 嗡嗡","zh-Hant":"嗡嗡 嗡嗡 嗡嗡"},
+      {"x":250,"y":799,"width":104,"size":17,"angle":18,"en":"BZZ BZZ BZZ","ja":"ブブ ブブ ブブ","zh-Hans":"嗡嗡 嗡嗡 嗡嗡","zh-Hant":"嗡嗡 嗡嗡 嗡嗡"},
+      {"x":440,"y":872,"width":160,"size":20,"align":"end","en":"From then on, even a\nphone notification left\nme short of breath.","ja":"それ以来、スマホの\n通知音を聞くだけで\n息が上がるようになった","zh-Hans":"从那以后，我一听到\n手机提示音，就会\n呼吸急促","zh-Hant":"從那以後，我一聽到\n手機通知聲，就會\n呼吸急促"},
+      {"x":479,"y":685,"width":385,"size":25,"en":"If just anyone could make a living off art,\nI’d never have chosen to go to\nart school!","ja":"誰でも芸術で食っていけるなら、\n私は決して芸大なんか\n選ばなかった！","zh-Hans":"要是谁都能靠艺术吃饱饭，\n我绝对不会选\n艺术学院！","zh-Hant":"要是誰都能靠藝術吃飽飯，\n我絕對不會選\n藝術學院！"}
+  ]},
+  "0524": {"height":900.0,"mask":"masks/0524.png","original":"가끔 sns에서 누가 누구 작업을 따라했다는 글을 읽다보면 분노가 치민다 이보시오 사람들 이놈이 저의 작업을 베꼈습니다 이런 씨발!!! 아니 하필 이런 좆구린 걸 따라해서 두 배로 늘려놨네 십창놈이 !!! 죽어라 ㅋㅋ 하긴 그런 애들이 뭐","lines":[
+      {"x":26,"y":174,"width":410,"size":25,"en":"Sometimes I see a post on social media\nabout who ripped off whose work, and\nI seethe.","ja":"たまにSNSで誰かが誰かの作品を\nパクったって投稿を読んでると\n腹が立つ","zh-Hans":"有时在社交平台上看到有人发帖说\n谁抄了谁的作品，我就\n火冒三丈","zh-Hant":"有時在社群網站上看到有人發文說\n誰抄了誰的作品，我就\n火冒三丈"},
+      {"x":76,"y":300,"width":238,"size":22,"angle":-10,"en":"Look, everyone! This guy\ncopied my work!","ja":"皆さん、見てください\nこいつが私の作品をパクりました","zh-Hans":"各位快看，这家伙\n抄袭了我的作品","zh-Hant":"各位快看，這傢伙\n抄襲了我的作品"},
+      {"x":441,"y":423,"width":139,"size":26,"align":"end","en":"Oh, FUCK!!!","ja":"クッソ!!!","zh-Hans":"我操!!!","zh-Hant":"幹他媽的!!!"},
+      {"x":464,"y":177,"width":414,"size":26,"en":"Of all the shit to copy, he picks this crap\nand now there’s TWICE as much, the fucker!!!","ja":"よりによってこんなクソダサいもんを\nパクって倍にしやがって クソ野郎が!!!","zh-Hans":"抄什么不好，偏抄这种烂得要死的玩意儿，\n这下还他妈翻倍了，狗杂种!!!","zh-Hant":"抄什麼不好，偏抄這種爛到爆的東西，\n這下還他媽的變兩倍了，狗雜種!!!"},
+      {"x":29,"y":490,"width":138,"size":28,"en":"Drop dead.","ja":"死ね","zh-Hans":"去死吧","zh-Hant":"去死啦"},
+      {"x":879,"y":489,"width":332,"size":26,"align":"end","en":"lol yeah, people like that, I mean","ja":"ｗｗ まあ、そういう奴らってさ","zh-Hans":"哈哈 也是，那种人嘛","zh-Hant":"哈哈 也是，那種人嘛"}
+  ]},
+  "0525": {"height":1610.959,"mask":"masks/0525.png","original":"나는 희망이 없어. 뭔가를 해낼 기운도 없고, 내 스스로가 존나 쓸모없다는 걸 알지만 안 그런 척 연기하고 있고, 모두가 결국 날 떠날 거란 불안에 항상 시달려 그런 걸 표현했어 알아 씨발!!! 존나 식상한 거!!! 이 개새끼야!!! 촤악- 내가 이렇게 극도로 방어적이고 하아... 민감한 것도 존나 뻔하고 식상하지? 알아... 안다고 씹새끼야!!!! 빡!! 쿠당탕 미안. 이런 내가 나도 좆같다고... 좆같네 씨발!!!! 꽈직 후우... 나도 알아","lines":[
+      {"x":23,"y":72,"width":415,"size":26,"en":"I’ve got no hope. No energy to get\nanything done. I know how fucking\nuseless I am,","ja":"希望もない。何かをやり遂げる\n気力もない。自分がクソほど\n役立たずだってわかってるけど","zh-Hans":"我没有希望，也没力气去做成\n什么事。我知道自己他妈的\n有多没用，可我","zh-Hant":"我沒有希望，也沒力氣去做成\n什麼事。我知道自己他媽的\n有多沒用，可我"},
+      {"x":466,"y":69,"width":411,"size":23,"en":"but I pretend I’m fine. I’m always scared\nthat sooner or later everyone’s going to\nleave me.","ja":"平気なふりしてるし、\n結局みんな離れていくんじゃないかって\nずっと不安だ","zh-Hans":"一直在装作不是这样，整天提心吊胆，\n怕到头来所有人都会\n离开我","zh-Hant":"一直裝作不是這樣，整天提心吊膽，\n怕到頭來所有人都會\n離開我"},
+      {"x":620,"y":325,"width":297,"size":24,"align":"middle","en":"That’s what I tried to express.","ja":"そういうのを表現したんだ","zh-Hans":"我表达的就是这些","zh-Hant":"我表達的就是這些"},
+      {"x":26,"y":387,"width":407,"size":29,"weight":600,"en":"I fucking KNOW!!!\nIt’s such a fucking cliché!!!","ja":"わかってるよクソッ!!!\nクソほどありきたりだって!!!","zh-Hans":"我他妈知道!!!\n都他妈烂大街了!!!","zh-Hant":"我他媽知道啦!!!\n老掉牙了嘛，幹!!!"},
+      {"x":467,"y":402,"width":403,"size":49,"weight":700,"en":"You son of a bitch!!!","ja":"このクソ野郎が!!!","zh-Hans":"你个狗杂种!!!","zh-Hant":"你這狗娘養的!!!"},
+      {"x":680,"y":479,"width":114,"size":28,"align":"end","en":"SWISH—","ja":"シュバッ","zh-Hans":"唰——","zh-Hant":"唰——"},
+      {"x":23,"y":697,"width":415,"size":26,"en":"And the way I get so defensive","ja":"俺がこんなにムキになって自分を守って、","zh-Hans":"我防备心这么重","zh-Hant":"我防衛心這麼重"},
+      {"x":355,"y":825,"width":86,"size":26,"angle":15,"en":"Sigh...","ja":"はぁ…","zh-Hans":"唉……","zh-Hant":"唉……"},
+      {"x":466,"y":696,"width":414,"size":25,"en":"and touchy, that’s fucking predictable\nand clichéd too, right? I know...","ja":"いちいち過敏なのもクソほどベタで\nありきたりだろ？ わかってる…","zh-Hans":"又这么敏感，也他妈一猜就中，\n老掉牙了吧？我知道……","zh-Hant":"又這麼敏感，也他媽的一猜就中，\n老掉牙了吧？我知道……"},
+      {"x":24,"y":1025,"width":414,"size":43,"weight":700,"en":"I KNOW, motherfucker!!!!","ja":"わかってるっつってんだよクソ野郎!!!!","zh-Hans":"老子说了我知道，狗杂种!!!!","zh-Hant":"就說我知道了，幹你娘!!!!"},
+      {"x":279,"y":1124,"width":116,"size":44,"angle":-27,"weight":900,"en":"POW!!","ja":"バキッ!!","zh-Hans":"砰!!","zh-Hant":"砰!!"},
+      {"x":27,"y":1259,"width":88,"size":25,"angle":-13,"en":"CRASH","ja":"ガシャーン","zh-Hans":"哐当","zh-Hant":"哐啷"},
+      {"x":466,"y":1010,"width":414,"size":26,"en":"Sorry. I fucking hate being like this, too...","ja":"ごめん。こんな自分が俺もクソ嫌なんだよ…","zh-Hans":"对不起。我他妈也讨厌这样的自己啊……","zh-Hant":"對不起。我他媽的也討厭這樣的自己啊……"},
+      {"x":436,"y":1342,"width":363,"size":48,"weight":700,"align":"end","en":"I fucking HATE it!!!!","ja":"嫌になるぜクソッ!!!!","zh-Hans":"真他妈恶心，操!!!!","zh-Hant":"有夠他媽的噁心，幹!!!!"},
+      {"x":278,"y":1516,"width":136,"size":42,"angle":-14,"weight":700,"en":"CRUNCH","ja":"グシャッ","zh-Hans":"咔嚓","zh-Hant":"喀嚓"},
+      {"x":483,"y":1333,"width":108,"size":36,"en":"Phew...","ja":"ふう…","zh-Hans":"呼……","zh-Hant":"呼……"},
+      {"x":879,"y":1575,"width":205,"size":30,"align":"end","en":"I know, too.","ja":"俺もわかってる","zh-Hans":"我也知道","zh-Hant":"我也知道"}
   ]}
 };

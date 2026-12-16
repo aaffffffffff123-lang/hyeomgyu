@@ -2673,7 +2673,7 @@ Object.assign(comicPages, {
   "0102": {
     height: 900.0,
     mask: "masks/0102.png",
-    original: "누가 나에게 괜찮다고 한마디만 해 줬으면 좋겠어 괜찮아... 뿌직 으앙~ 탓탓탓",
+    original: "누가 나에게 괜찮다고 한마디만 해 줬으면 좋겠어 괜 찮아... 뿌직 으앙~ 탓탓탓",
     lines: [
       {"x": 27.0, "y": 176.62, "width": 403, "size": 24, "en": "I just wish someone would tell me\nit’s okay.", "ja": "誰かにひと言でいいから\n「大丈夫」って言ってほしい。", "zh-Hans": "真希望有人能跟我说一句\n“没事的”。", "zh-Hant": "真希望有人能跟我說一句\n「沒事的」。"},
       {"x": 833.75, "y": 269.62, "width": 178, "size": 25, "align": "end", "en": "It’s… okay…", "ja": "だい…じょうぶ…", "zh-Hans": "没……事的……", "zh-Hant": "沒……事的……"},
