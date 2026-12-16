@@ -17,9 +17,9 @@ Object.assign(comicPages, {
     original: "난, 나를 믿어. 남들은 내가 못 해낼 거라고 하지만... 난 나를 믿어. 나도야! 너는 해낼 수 있다고 하지만. 난 내 안목을 믿어",
     lines: [
       {"x": 28.21, "y": 75.55, "width": 403.59, "size": 28.25, "en": "I believe in myself.", "ja": "私は、自分を信じてる。", "zh-Hans": "我相信我自己。", "zh-Hant": "我相信我自己。"},
-      {"x": 466.34, "y": 72.55, "width": 407.62, "size": 26.23, "en": "They say I can’t do it… but I believe in myself.", "ja": "無理だって言われても…自分を信じる。", "zh-Hans": "大家都说我做不到……可我信我自己。", "zh-Hant": "大家都說我做不到……但我相信我自己。"},
+      {"x": 466.34, "y": 72.55, "width": 407.62, "size": 26.23, "en": "They say I can’t do it…\nI believe in myself.", "ja": "無理だって言われても…自分を信じる。", "zh-Hans": "大家都说我做不到……可我信我自己。", "zh-Hant": "大家都說我做不到……但我相信我自己。"},
       {"x": 28.21, "y": 386.18, "width": 403.59, "size": 28.25, "en": "Me too!", "ja": "私も！", "zh-Hans": "我也是！", "zh-Hant": "我也是！"},
-      {"x": 466.34, "y": 386.18, "width": 401.57, "size": 26.23, "en": "You say you can. But I trust my judgment.", "ja": "君はできるって言うけど。私は自分の見る目を信じてる。", "zh-Hans": "你说你能行。可我相信自己的眼光。", "zh-Hant": "你說你能行。可我相信自己的眼光。"}
+      {"x": 466.34, "y": 386.18, "width": 401.57, "size": 26.23, "en": "You say you can.\nI believe in my own judgment.", "ja": "君はできるって言うけど。私は自分の見る目を信じてる。", "zh-Hans": "你说你能行。可我相信自己的眼光。", "zh-Hant": "你說你能行。可我相信自己的眼光。"}
     ]
   },
   "0012": {
