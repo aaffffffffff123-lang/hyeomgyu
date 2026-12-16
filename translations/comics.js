@@ -2951,5 +2951,73 @@ const comicPages = {
     {"x":465,"y":185,"width":402,"size":23,"en":"I felt like I’d gone my whole life\nwith my two eyes out of sync.","ja":"僕は一生、両目の焦点も合わないまま\n生きてきた気がした。","zh-Hans":"我忽然觉得，自己这辈子，\n连两只眼睛都没对上过焦。","zh-Hant":"我忽然覺得，自己這輩子，\n連兩隻眼睛都沒對過焦。"},
     {"x":34,"y":482,"width":405,"size":20,"en":"Jesus went back to Heaven and won\nHeaven’s Pulitzer Prize for his reporting\non his time down here. But…","ja":"イエス様は天国に帰ってから、\n地上での体験を綴ったルポで\n天国ピュリツァー賞を取ったけど、","zh-Hans":"耶稣回到天堂后，\n凭一篇记录这段经历的报道文学\n拿了天堂普利策奖，可是…","zh-Hant":"耶穌回到天堂後，\n靠一篇記錄這段經歷的報導文學\n拿了天堂普立茲獎，可是…"},
     {"x":464,"y":483,"width":403,"size":21,"en":"…history shows us just how crazy\nit drives the people who actually live here\nwhen they start seeing the world\nthrough Jesus’ eyes.","ja":"もともと地上に住んでいた人間が\nイエス様の目でこの世を見てしまうと\nどんなふうに狂うのか、\n歴史が物語っているように。","zh-Hans":"原本就住在这里的人，\n一旦透过耶稣的眼睛去看这个世界，\n会怎么发疯，\n历史早就告诉我们了。","zh-Hant":"原本就住在這裡的人，\n一旦透過耶穌的眼睛看這個世界，\n會怎麼發瘋，\n歷史早就告訴我們了。"}
+  ]},
+  "0001": {height:900.0,mask:"masks/0001.png",
+    original:"악ㅋㄱㄱㄱㅋㅋㅋㅋㅋㅋㅋㄱ 죽어",
+    lines:[
+    {"x":29,"y":176,"width":400,"size":24,"en":"AHAHAHAHAHAHAHA","ja":"アハハハハハハハハ","zh-Hans":"啊哈哈哈哈哈哈哈哈","zh-Hant":"啊哈哈哈哈哈哈哈哈"},
+    {"x":466,"y":176,"width":400,"size":25,"en":"Die.","ja":"死ね。","zh-Hans":"去死。","zh-Hant":"去死。"}
+  ]},
+  "0058": {height:900.0,mask:"masks/0058.png",
+    original:"아시발시발씨발씨발씨발!!!!!!!! 내꺼 씨발개좆구려!!!!!!!! 악!!!!! 북북북 씨발 뒤져!뒤져!뒤져!뒤져!뒤져!!!! 쾅! 쾅! 쾅! 난 잘 모르지만 너 정도면 잘하는 거 같은데...ㅎ 잘 모르면 칭찬하지 마 씨발!!!!!",
+    lines:[
+    {"x":26,"y":166,"width":413,"size":25,"en":"Ah fuck fuck fuck fuck fuck!!!!!!!!","ja":"あークソクソクソクソクソ!!!!!!!!","zh-Hans":"啊操操操操操!!!!!!!!","zh-Hant":"啊幹幹幹幹幹!!!!!!!!"},
+    {"x":26,"y":199,"width":310,"size":25,"en":"Mine’s absolute fucking shit!!!!!!!!","ja":"俺のクソダサすぎるだろ!!!!!!!!","zh-Hans":"我这破玩意儿他妈的烂透了!!!!!!!!","zh-Hant":"我這東西他媽的爛透了!!!!!!!!"},
+    {"x":230,"y":236,"width":107,"size":36,"en":"AGH!!!!!","ja":"ああっ!!!!!","zh-Hans":"啊!!!!!","zh-Hant":"啊!!!!!","angle":-10,"weight":700},
+    {"x":295,"y":273,"width":133,"size":21,"en":"SKR SKR SKR","ja":"ガリガリガリ","zh-Hans":"嚓嚓嚓","zh-Hant":"嚓嚓嚓","angle":-10,"weight":700},
+    {"x":465,"y":167,"width":407,"size":26,"en":"Fuck! Die! Die! Die! Die! Die!!!!","ja":"クソ 死ね! 死ね! 死ね! 死ね! 死ね!!!!","zh-Hans":"操 去死! 去死! 去死! 去死! 去死!!!!","zh-Hant":"幹 去死! 去死! 去死! 去死! 去死!!!!"},
+    {"x":701,"y":201,"width":180,"size":29,"en":"BAM! BAM! BAM!","ja":"ドン! ドン! ドン!","zh-Hans":"砰！砰！砰！","zh-Hant":"砰！砰！砰！","angle":15,"weight":700},
+    {"x":27,"y":477,"width":408,"size":25,"en":"I don’t know much about it, but\nI think you’re pretty good… heh.","ja":"よくわかんないけど、お前くらいなら\n上手いほうだと思うよ…ふふ。","zh-Hans":"我也不太懂，不过我觉得你这样\n算挺厉害了吧……嘿嘿。","zh-Hant":"我也不太懂，不過我覺得你這樣\n算滿厲害的吧……嘿嘿。"},
+    {"x":471,"y":479,"width":356,"size":29,"en":"If you don’t know, don’t fucking\ncompliment me!!!!!","ja":"わかんねえなら褒めんなよ、\nクソが!!!!!","zh-Hans":"不懂就别他妈的夸我，\n操!!!!!","zh-Hant":"不懂就別他媽的誇我，\n幹!!!!!"}
+  ]},
+  "0105": {height:1017.5342465753424,mask:"masks/0105.png",
+    original:"내 꿈은 무대 위에서 죽는 것 마지막 순간까지 관객들 앞에서 음악을 하고 싶다 그게 뮤지션으로서의 내 사명... 아... 드디어... 끼이이이이이이이이이이이이이이이이 꺄앆!! 그날 밤 모두 악몽을 꾸었다",
+    lines:[
+    {"x":25,"y":76,"width":406,"size":25,"en":"My dream is to die onstage.","ja":"僕の夢はステージの上で死ぬこと。","zh-Hans":"我的梦想是死在舞台上。","zh-Hant":"我的夢想是死在舞臺上。"},
+    {"x":466,"y":79,"width":407,"size":25,"en":"I want to play for an audience\nright up to my last breath.","ja":"最期の瞬間まで、観客の前で\n演奏していたい。","zh-Hans":"直到生命的最后一刻，\n我都想在观众面前演奏。","zh-Hant":"直到生命的最後一刻，\n我都想在觀眾面前演奏。"},
+    {"x":25,"y":393,"width":409,"size":26,"en":"That’s my calling as a musician…","ja":"それがミュージシャンとしての僕の使命…","zh-Hans":"这就是我身为音乐人的使命……","zh-Hant":"這就是我身為音樂人的使命……"},
+    {"x":469,"y":393,"width":266,"size":27,"en":"Ah… finally…","ja":"ああ…ついに…","zh-Hans":"啊……终于……","zh-Hant":"啊……終於……"},
+    {"x":381,"y":695,"width":98,"size":22,"en":"EEEE\nEEEEE\nEEEEE\nEEE","ja":"キイイイ\nイイイイイ\nイイイイイ\nイイイ","zh-Hans":"咿咿咿咿\n咿咿咿咿咿\n咿咿咿咿咿\n咿咿咿","zh-Hant":"咿咿咿咿\n咿咿咿咿咿\n咿咿咿咿咿\n咿咿咿","align":"middle"},
+    {"x":813,"y":750,"width":62,"size":59,"en":"AA\nGH\n!!","ja":"きゃ\nあっ\n!!","zh-Hans":"啊\n啊\n!!","zh-Hant":"啊\n啊\n!!","align":"middle","weight":700},
+    {"x":881,"y":1002,"width":348,"size":25,"en":"That night, everyone had nightmares.","ja":"その夜、全員が悪夢を見た。","zh-Hans":"那天夜里，所有人都做了噩梦。","zh-Hant":"那天晚上，所有人都做了惡夢。","align":"end"}
+  ]},
+  "0392": {height:695.625,mask:"masks/0392.png",
+    original:"내가 일하는 곳에는 다른 층에 가져가지 말라는 뜻으로 \"1층에 있고 싶어요\"라고 써있는 귀여운 핸드카가 있는데 나도 등에다 \"집에 있고 싶어요\"라고 써놓고 싶다 집에 있고 싶어요 >_< 그럼 막 자기도 모르게 나를 집에 데려다놓고 싶은 마음이 생기지 않을까 아니, 이 청년은 집에 있어야 되는데 누가 여기에 놔둔 거야? 당장 일당 주고 퇴근시켜! 근데 나는 삼층에서 일함 1층에 있고 싶어요",
+    transcript:{"en":"At work there’s this cute hand truck. It says “I wanna stay on the first floor” so nobody takes it to another floor. I wanna write “I wanna stay home” on my back, too. I wanna stay home >_< Maybe then someone would feel this irresistible urge to take me home. Hey, this young man belongs at home! Who left him here? Pay him for the day and send him home right now! Thing is, I work on the third floor. I wanna stay on the first floor","ja":"職場にかわいい台車がある。 他の階に持っていかれないように 「１階にいたいです」って書いてある。 僕も背中に「家にいたいです」って 書いておきたい。 家に いたい です >_< そしたら、つい僕を家に戻して あげたくなるんじゃないかな。 おい、この青年は家にいなきゃ！ 誰だ、こんな所に置いたのは？ 今すぐ日当を渡して帰らせろ！ ちなみに僕の職場は３階。 １階にいたいです","zh-Hans":"上班的地方有辆很可爱的小推车， 为了不让人把它推到别的楼层去， 上面写着“我想待在一楼”。 我也想在背上写一句 “我想待在家里”。 我想 待在 家里 >_< 这样一来，会不会就有人 忍不住想把我送回家去呢？ 咦，这小伙子应该待在家里啊！ 谁把他放这儿的？ 马上把今天的工钱给他，让他下班！ 可我是在三楼上班的。 我想待在一楼","zh-Hant":"上班的地方有臺很可愛的手推車， 為了不讓人把它推去別的樓層， 上面寫著「我想待在一樓」。 我也想在背上寫一句 「我想待在家裡」。 我想 待在 家裡 >_< 這樣一來，會不會就有人 忍不住想把我送回家去呢？ 咦，這年輕人應該待在家裡啊！ 誰把他放在這裡的？ 快把今天的工錢給他，讓他下班！ 可是我在三樓上班。 我想待在一樓"},
+    lines:[
+    {"x":27,"y":70,"width":409,"size":23,"en":"At work there’s this cute hand truck.\nIt says “I wanna stay on the first floor”\nso nobody takes it to another floor.","ja":"職場にかわいい台車がある。\n他の階に持っていかれないように\n「１階にいたいです」って書いてある。","zh-Hans":"上班的地方有辆很可爱的小推车，\n为了不让人把它推到别的楼层去，\n上面写着“我想待在一楼”。","zh-Hant":"上班的地方有臺很可愛的手推車，\n為了不讓人把它推去別的樓層，\n上面寫著「我想待在一樓」。"},
+    {"x":468,"y":71,"width":405,"size":24,"en":"I wanna write “I wanna stay home”\non my back, too.","ja":"僕も背中に「家にいたいです」って\n書いておきたい。","zh-Hans":"我也想在背上写一句\n“我想待在家里”。","zh-Hant":"我也想在背上寫一句\n「我想待在家裡」。"},
+    {"x":670,"y":232,"width":85,"size":19,"en":"I wanna\nstay\nhome","ja":"家に\nいたい\nです","zh-Hans":"我想\n待在\n家里","zh-Hant":"我想\n待在\n家裡","align":"middle","angle":-6},
+    {"x":27,"y":382,"width":408,"size":23,"en":"Maybe then someone would feel this\nirresistible urge to take me home.","ja":"そしたら、つい僕を家に戻して\nあげたくなるんじゃないかな。","zh-Hans":"这样一来，会不会就有人\n忍不住想把我送回家去呢？","zh-Hant":"這樣一來，會不會就有人\n忍不住想把我送回家去呢？"},
+    {"x":79,"y":578,"width":358,"size":22,"en":"Hey, this young man belongs at home!\nWho left him here? Pay him for the day\nand send him home right now!","ja":"おい、この青年は家にいなきゃ！\n誰だ、こんな所に置いたのは？\n今すぐ日当を渡して帰らせろ！","zh-Hans":"咦，这小伙子应该待在家里啊！\n谁把他放这儿的？\n马上把今天的工钱给他，让他下班！","zh-Hant":"咦，這年輕人應該待在家裡啊！\n誰把他放在這裡的？\n快把今天的工錢給他，讓他下班！"},
+    {"x":466,"y":384,"width":406,"size":25,"en":"Thing is, I work on the third floor.","ja":"ちなみに僕の職場は３階。","zh-Hans":"可我是在三楼上班的。","zh-Hant":"可是我在三樓上班。"},
+    {"x":676,"y":481,"width":386,"size":31,"en":"I wanna stay on the first floor","ja":"１階にいたいです","zh-Hans":"我想待在一楼","zh-Hant":"我想待在一樓","align":"middle","angle":-2,"fill":"#515151"}
+  ]},
+  "1157": {height:900.0,mask:"masks/1157.png",
+    original:"죄를 지은 최초의 인간들을 에덴동산에서 쫓아내며 당장 죽이지 않고 번식하게 하신 이유는 하나님은 아주아주 크신 분이시라 우리가 개미 한두 마리 밟아죽이는 걸로는 아무 느낌도 없는 것처럼 꼴랑 인간 둘의 고통으로는 성에 차질 않기 때문이죠. 그리고 아직도요 하나님의 스케일이란 바로 이런 것입니다 빡치게 한 건 2명인데~♪ 죽는 건 108,210,625,562명~♫",
+    lines:[
+    {"x":28,"y":185,"width":409,"size":23,"en":"When God cast the first sinners out of\nEden, why did He let them multiply\ninstead of killing them on the spot?","ja":"罪を犯した最初の人間たちを\nエデンの園から追い出したとき、神様は\nなぜすぐ殺さずに子孫を増やさせたのか。","zh-Hans":"上帝把最初犯了罪的人类逐出伊甸园时，\n为什么不当场杀了他们，\n反倒让他们繁衍后代呢？","zh-Hant":"上帝把最初犯了罪的人類逐出伊甸園時，\n為什麼不當場殺了他們，\n反倒讓他們繁衍後代呢？"},
+    {"x":466,"y":185,"width":404,"size":23,"en":"Well, God is very, very big. Just as\nwe feel nothing when we step on\nan ant or two and kill them,","ja":"神様はとてもとても大きな方です。\n私たちがアリを一匹や二匹踏み殺しても\nなんとも思わないのと同じで、","zh-Hans":"因为上帝实在是太大太大了，\n就像我们踩死一两只蚂蚁，\n根本不会有什么感觉一样，","zh-Hant":"因為上帝實在是太大太大了，\n就像我們踩死一兩隻螞蟻，\n根本不會有什麼感覺一樣，"},
+    {"x":28,"y":495,"width":408,"size":23,"en":"the suffering of a measly two humans\ncouldn’t satisfy Him. He’s still not satisfied.","ja":"たかが人間二人の苦しみじゃ\n物足りないんですね。今でもまだ。","zh-Hans":"区区两个人的痛苦，哪能让他过瘾。\n到现在都还没过瘾呢。","zh-Hant":"區區兩個人的痛苦，哪能讓祂過癮。\n到現在都還沒過癮呢。"},
+    {"x":466,"y":495,"width":404,"size":24,"en":"That’s the scale God works on.","ja":"これぞ神様のスケールです。","zh-Hans":"这就是上帝的手笔。","zh-Hant":"這就是上帝的手筆。"},
+    {"x":496,"y":714,"width":377,"size":24,"en":"2 people pissed Him off～♪\n108,210,625,562 end up dead～♫","ja":"キレさせたのは２人なのに〜♪\n死ぬのは108,210,625,562人〜♫","zh-Hans":"惹他发火的才2个人～♪\n死的却有108,210,625,562人～♫","zh-Hant":"惹祂發火的才2個人～♪\n死的卻有108,210,625,562人～♫"}
+  ]},
+  "0361": {height:900.0,mask:"masks/0361.png",
+    original:"야 욕심 부리지 말고 흘러가는 대로 살자 힘들면 그냥 흐름에 몸을 맡겨봐 단지 내 존재를 유지하는 데만 해도 얼마나 많은 고통이 따르는지 알아? 넌 아는지 모르겠지만 단지 흘러만 갈 수는 없어 그것도 엄청난 노력이 필요한 거야 씨발아 내가 언제 뒤져서 둥둥 떠다니랬냐? 깝치지 말고 니 몸 건사나 잘 하자고 씹새야 하 새끼 얼마나 긍정적으로 자라왔길래 사고방식이 존나",
+    lines:[
+    {"x":27,"y":169,"width":408,"size":23,"en":"Hey, let’s quit wanting so much and go\nwith the flow. When it gets hard,\njust let the current carry you.","ja":"なあ、欲張らずに流れに任せて生きようぜ。\nつらいときはそのまま流れに身を任せてみろよ。","zh-Hans":"喂，咱别那么贪心，顺其自然地活吧。\n累了就试着放松身体，随波漂流嘛。","zh-Hant":"欸，咱們別太貪心，順其自然地活吧。\n累了就試著放鬆身體，隨波漂流嘛。"},
+    {"x":465,"y":166,"width":410,"size":20,"en":"Do you know how much pain it takes\njust to keep existing? You might not\nrealize this, but you can’t just drift.\nEven that takes a hell of a lot of effort.","ja":"存在し続けるだけでどれほど苦痛を伴うか\nわかる？ お前は知らないかもしれないけど、\nただ流されるなんて無理なんだよ。\nそれだってものすごい努力が要るんだ。","zh-Hans":"你知道光是维持自己的存在，\n就得承受多大的痛苦吗？你可能不知道，\n人是不可能就这么漂着的。\n就连那也得付出巨大的努力。","zh-Hant":"你知道光是維持自己的存在，\n就得承受多大的痛苦嗎？你可能不知道，\n人不可能就這麼漂著。\n光是那樣也得付出巨大的努力。"},
+    {"x":438,"y":477,"width":412,"size":21,"en":"When the fuck did I tell you to drop dead\nand float around? Quit showing off. Take\ncare of yourself, asshole.","ja":"てめえ、いつ死んでプカプカ浮いてろっつった？\nイキってねえで自分の面倒くらい見ようぜ\nってんだよ、クソ野郎。","zh-Hans":"操，我他妈什么时候叫你死了漂在水上？\n我是说别他妈瞎嘚瑟，先把自己照顾好，\n你个狗东西。","zh-Hant":"幹，我他媽什麼時候叫你死了漂在水上？\n我是說別他媽在那邊耍屌，先顧好自己，\n你這個混蛋。","align":"end"},
+    {"x":465,"y":480,"width":407,"size":22,"en":"Christ, how much positivity did this guy\ngrow up with? His whole way of thinking\nis so fucking—","ja":"はあ、こいつどんだけ前向きに育ったら\nこんなクソみたいな発想に…","zh-Hans":"哈，这小子从小得有多乐观，\n这脑回路也他妈太……","zh-Hant":"哈，這傢伙從小得有多樂觀，\n這思路也他媽太……"}
+  ]},
+  "1356": {height:900.0,mask:"masks/1356.png",
+    original:"천국이 없는 이유 있었으면 세상에 남아서 고통 받는 사람들 안쓰러워서 못 견디는 천국민 최소 1퍼는 있어야 됨 죄책감도 없이 행복 누리면서 편하게 있을 수가 없지 지가 진짜 사람이면 아주여 우주는 왜 이렇게 불공평한 것입니까 내가 착하게 잘 살아서 천국 온 건데 내가 왜 미안해야 됨?ㅋㅋ~ 야 나도 다 겪어 봤어~ 요즘 인생이 인생이냐? 캠프지ㅋㅋ 지옥은 있을 듯",
+    lines:[
+    {"x":34,"y":185,"width":252,"size":24,"en":"Why there’s no heaven","ja":"天国がない理由","zh-Hans":"为什么没有天堂","zh-Hant":"為什麼沒有天堂"},
+    {"x":463,"y":185,"width":405,"size":22,"en":"If there were, at least 1% of the people\nin heaven would be sick with pity for\nthose left suffering on earth. You couldn’t\njust kick back and enjoy eternal bliss\nwithout a shred of guilt. Not if you’re human.","ja":"あったら、地上に残って苦しんでる人が\n不憫でたまらない天国民が、最低でも１％は\nいるはずだろ。罪悪感もなくのんびり\n幸せを満喫なんてできるわけない。\n本当に人間なら。","zh-Hans":"要是真有，天堂里起码得有1%的人\n心疼那些留在人间受苦的人，\n心疼得受不了吧。哪能一点愧疚都没有，\n就那么舒舒服服地享福呢？\n但凡是个人都做不到。","zh-Hant":"要是真有，天堂裡起碼得有1%的人\n心疼那些留在人間受苦的人，\n心疼得受不了吧。哪能一點愧疚都沒有，\n就這麼舒舒服服地享福呢？\n但凡是個人都做不到。"},
+    {"x":715,"y":384,"width":151,"size":20,"en":"Oh Lord, why\nis the universe\nso unfair?","ja":"ああ主よ、なぜ\n宇宙はこんなに\n不公平なのですか","zh-Hans":"啊，主啊，宇宙\n为何如此\n不公平？","zh-Hant":"啊，主啊，宇宙\n為何如此\n不公平？"},
+    {"x":33,"y":487,"width":159,"size":20,"en":"I was good. I got\ninto heaven. Why\nshould I feel bad?\nHaha～","ja":"善い行いをして\n天国に来たのに\nなんで俺が謝るの？\nハハッ〜","zh-Hans":"我一辈子行善\n才上了天堂，\n我凭什么要内疚？\n哈哈～","zh-Hant":"我一輩子行善\n才上了天堂，\n憑什麼要內疚？\n哈哈～"},
+    {"x":282,"y":484,"width":154,"size":19,"en":"Been there, kid.\nYou call that life\nthese days? It’s\nsummer camp! Ha!","ja":"俺も経験済みだよ〜\n今のが人生かよ？\nあんなのキャンプだろ\nハハッ","zh-Hans":"嘿，我也都熬过来啦～\n现在那也叫人生？\n那叫夏令营，\n哈哈","zh-Hant":"欸，我也都熬過來啦～\n現在那也叫人生？\n那叫夏令營，\n哈哈"},
+    {"x":464,"y":489,"width":392,"size":25,"en":"Hell, though? Probably real.","ja":"地獄はありそう。","zh-Hans":"地狱倒是很可能有。","zh-Hant":"地獄倒是很可能有。"}
   ]}
 };

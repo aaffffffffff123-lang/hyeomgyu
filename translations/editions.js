@@ -578,7 +578,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.62, "y": 189.88, "width": 403, "size": 31, "en": "Do you think", "ja": "お前、今", "zh-Hans": "你现在", "zh-Hant": "你現在"},
       {"x": 465.75, "y": 189.88, "width": 403, "size": 31, "en": "you’re actually", "ja": "何か", "zh-Hans": "真觉得", "zh-Hant": "真覺得"},
-      {"x": 27.62, "y": 496.5, "width": 403, "size": 29, "en": "doing something right now?", "ja": "やってるつもりなの？", "zh-Hans": "自己在干什么正事吗？", "zh-Hant": "自己在做什麼正事嗎？"}
+      {"x": 27.62, "y": 496.5, "width": 403, "size": 29, "en": "doing something right now?", "ja": "やってるつもりなの？", "zh-Hans": "自己在做点什么吗？", "zh-Hant": "自己有在做什麼嗎？"}
     ]
   },
   "0239": {
@@ -1188,7 +1188,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.0, "y": 173.62, "width": 403, "size": 29, "en": "I write as a hobby.", "ja": "趣味で文章を書いてます。", "zh-Hans": "我平时爱写点东西。", "zh-Hant": "我平常喜歡寫點東西。"},
       {"x": 701.75, "y": 173.62, "width": 120, "size": 26, "align": "end", "en": "Uhh…", "ja": "う…", "zh-Hans": "呃……", "zh-Hant": "呃……"},
-      {"x": 530.75, "y": 501.25, "width": 172, "size": 26, "en": "Cool. Heh.", "ja": "いいね、ふふ。", "zh-Hans": "真酷。哈。", "zh-Hant": "真酷。哈。"}
+      {"x": 498, "y": 501.25, "width": 162, "size": 26, "en": "Cool. Heh.", "ja": "かっこいいね、ふふ。", "zh-Hans": "真酷。哈。", "zh-Hant": "真酷。哈。"}
     ]
   },
   "0581": {
