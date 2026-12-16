@@ -3070,5 +3070,17 @@ const comicPages = {
       {"x":465,"y":179,"width":408,"size":22,"en":"They fall for the illusion that individuals\ncan exist outside the social structure.\nIt keeps them from seeing it as a whole.","ja":"社会構造の外に個人が存在するという\n幻想にとらわれ、構造そのものを\n見渡せなくなる。","zh-Hans":"他们便陷入一种幻想，以为个人能脱离\n社会结构而存在，反而看不清结构本身。","zh-Hant":"他們便陷入一種幻想，以為個人能脫離\n社會結構而存在，反而看不清結構本身。"},
       {"x":28,"y":486,"width":405,"size":23,"en":"In the end, they’re still powerless,\nstill subject to that structure.","ja":"結局、無力な個人として\nその構造に従属したままになる。","zh-Hans":"到头来，他们依旧是无力的个体，\n依旧受制于这一结构。","zh-Hant":"到頭來，他們依舊是無力的個體，\n依舊受制於這個結構。"},
       {"x":465,"y":486,"width":409,"size":22,"en":"The system hides behind the illusion that\neach of us is unique. You swing at thin air,\nand your fist hits someone else who just\nhappened to be there.","ja":"体制は個々の人間の独自性という幻想の\n陰に隠れ、個人は宙に向かって拳を振るう。\nその拳が当たるのは、たまたまそこに\nいた別の個人だ。","zh-Hans":"体制躲在“每个人都独一无二”的幻象背后。\n个人朝着空气挥拳，挨了这一拳的，\n却是碰巧站在那里的另一个人。","zh-Hant":"體制躲在「每個人都獨一無二」的幻象背後。\n個人朝著空氣揮拳，挨了這一拳的，\n卻是碰巧站在那裡的另一個人。"}
+  ]},
+  "0335": {height:1013.75,
+    original:"\"안락사는 구려요ㅠㅠ\" 힙한자살이 뜬다!! 안락사가 자유로운 어느 미래 저희는 누워서 죽임당하지 않을 겁니다 스스로 쟁취할 거예요! 인간이니까!! 탕! 짝짝짝짝",
+    mask:"masks/0335.png",
+    lines:[
+      {"x":28,"y":50,"width":399,"size":28,"en":"“Euthanasia is so lame T_T”","ja":"「安楽死ってダサいよね（泣）」","zh-Hans":"“安乐死太土了呜呜”","zh-Hant":"「安樂死好俗喔嗚嗚」"},
+      {"x":420,"y":92,"width":390,"size":30,"align":"end","weight":700,"en":"“Hip suicide” is in!!","ja":"今、「ヒップな自殺」がアツい!!","zh-Hans":"“潮流自杀”火了!!","zh-Hant":"「潮流自殺」正夯!!"},
+      {"x":329,"y":253,"width":208,"size":21,"align":"middle","en":"A future where anyone\ncan opt for euthanasia","ja":"誰もが自由に安楽死を\n選べる未来のある日","zh-Hans":"在人人都能自由选择\n安乐死的未来","zh-Hant":"在人人都能自由選擇\n安樂死的未來"},
+      {"x":465,"y":44,"width":407,"size":23,"en":"We won’t just lie down and let them kill us.\nWe’ll claim it for ourselves!","ja":"黙って寝たまま殺されたりしません。\n自分たちの手で勝ち取ります！","zh-Hans":"我们不会躺着任人杀死。\n我们要靠自己去争取！","zh-Hant":"我們不會躺著讓人殺死。\n我們要靠自己去爭取！"},
+      {"x":851,"y":281,"width":307,"size":36,"align":"end","weight":700,"en":"We’re human, after all!!","ja":"人間ですから!!","zh-Hans":"因为我们是人啊!!","zh-Hant":"因為我們是人啊!!"},
+      {"x":434,"y":379,"width":166,"size":47,"align":"end","weight":700,"en":"BANG!","ja":"パン！","zh-Hans":"砰！","zh-Hant":"砰！"},
+      {"x":806,"y":977,"width":169,"size":23,"align":"middle","weight":700,"en":"CLAP CLAP CLAP CLAP","ja":"パチパチパチパチ","zh-Hans":"啪啪啪啪","zh-Hant":"啪啪啪啪"}
   ]}
 };

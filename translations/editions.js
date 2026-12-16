@@ -28,7 +28,7 @@ Object.assign(comicPages, {
     original: "와 이 앨범 짱이다 조용히 말해 씨발롬아 어쩌라고 아오!",
     lines: [
       {"x": 28.76, "y": 188.42, "width": 404.26, "size": 27.66, "en": "Whoa, this album rules.", "ja": "うわ、このアルバム最高。", "zh-Hans": "哇，这张专辑太棒了。", "zh-Hant": "哇，這張專輯超讚。"},
-      {"x": 873.27, "y": 190.55, "width": 406.38, "size": 27.66, "align": "end", "en": "Keep it down, asshole. Who asked?", "ja": "小声で言えよ、クソ野郎。だから何？", "zh-Hans": "小点声，傻逼。关我屁事？", "zh-Hant": "小聲點，白痴。關我屁事？"},
+      {"x": 873.27, "y": 190.55, "width": 406.38, "size": 27.66, "align": "end", "en": "Keep it down, fucker. Who asked?", "ja": "小声で言えよ、クソ野郎。だから何？", "zh-Hans": "小点声，傻逼。关我屁事？", "zh-Hant": "小聲點，王八蛋。關我屁事？"},
       {"x": 669.02, "y": 499.04, "width": 136.17, "size": 29.79, "align": "middle", "en": "Gah!", "ja": "ああもう！", "zh-Hans": "靠！", "zh-Hant": "靠！"}
     ]
   },
@@ -316,7 +316,7 @@ Object.assign(comicPages, {
     original: "나이를 먹을수록 소중한 것들이 무거워져 하나씩 버린다 미안",
     lines: [
       {"x": 27.62, "y": 170.62, "width": 403, "size": 26, "en": "The older I get, the heavier\nthe things I love grow.", "ja": "歳を取るほど、\n大切なものが重くなる", "zh-Hans": "年纪越大，珍惜的东西\n就越沉", "zh-Hant": "年紀越大，珍惜的東西\n就越沉"},
-      {"x": 465.75, "y": 170.62, "width": 403, "size": 26, "en": "I let them go, one by one.", "ja": "ひとつずつ捨てていく", "zh-Hans": "我一件一件地扔掉", "zh-Hant": "我一件一件地丟掉"},
+      {"x": 465.75, "y": 170.62, "width": 403, "size": 26, "en": "I throw them away, one by one.", "ja": "ひとつずつ捨てていく", "zh-Hans": "我一件一件地扔掉", "zh-Hant": "我一件一件地丟掉"},
       {"x": 465.75, "y": 481.25, "width": 403, "size": 26, "en": "Sorry.", "ja": "ごめん", "zh-Hans": "对不起", "zh-Hant": "對不起"}
     ]
   },
@@ -1423,7 +1423,7 @@ Object.assign(comicPages, {
     mask: "masks/0710.png",
     original: "누굴 믿었다가 다시 상처받을까 겁나 네 야 이제 안 난다",
     lines: [
-      {"x": 27.62, "y": 75.12, "width": 403, "size": 25, "en": "I’m scared to trust and get hurt again.", "ja": "誰かを信じて、また傷つくのが怖い。", "zh-Hans": "我怕相信了谁，又一次受伤。", "zh-Hant": "我怕相信了誰，又一次受傷。"},
+      {"x": 27.62, "y": 75.12, "width": 403, "size": 25, "en": "I’m scared to trust and get hurt again.", "ja": "誰かを信じて、また傷つくのが怖い。", "zh-Hans": "我怕信了别人，又受一次伤。", "zh-Hant": "我怕信了別人，又受一次傷。"},
       {"x": 833.75, "y": 75.12, "width": 108, "size": 25, "align": "end", "en": "Okay.", "ja": "はい。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"},
       {"x": 465.75, "y": 386.75, "width": 403, "size": 25, "en": "Hey, I’m not scared anymore.", "ja": "あ、もう怖くないや。", "zh-Hans": "哎，现在不怕了。", "zh-Hant": "欸，現在不怕了。"}
     ]
