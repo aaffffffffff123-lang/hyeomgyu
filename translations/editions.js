@@ -400,9 +400,9 @@ Object.assign(comicPages, {
     original: "강 전망 바다 전망 하지만 난 고속도로 뷰가 좋다 각자 자기 목적지를 향해 열심히 달리는 수많은 차들과 그냥 구경만 하는 나",
     lines: [
       {"x": 27.0, "y": 175.0, "width": 403, "size": 26, "en": "River views, ocean views…", "ja": "川が見える、海が見える。けど", "zh-Hans": "河景、海景，可是", "zh-Hant": "河景、海景，可是"},
-      {"x": 465.75, "y": 175.0, "width": 403, "size": 26, "en": "I like a highway view.", "ja": "私は高速道路が見えるほうが好きだ", "zh-Hans": "我喜欢能看见高速公路的地方", "zh-Hant": "我喜歡能看見高速公路的地方"},
+      {"x": 465.75, "y": 175.0, "width": 351, "size": 26, "en": "But I prefer a highway view.", "ja": "私は高速道路が見えるほうが好きだ", "zh-Hans": "我喜欢能看见高速公路的地方", "zh-Hant": "我喜歡能看見高速公路的地方"},
       {"x": 27.0, "y": 483.25, "width": 403, "size": 25, "en": "All those cars, racing\nto their own destinations.", "ja": "それぞれの目的地へ\n一生懸命走るたくさんの車と", "zh-Hans": "那么多车，各自拼命\n驶向自己的目的地", "zh-Hant": "那麼多車，各自拚命\n駛向自己的目的地"},
-      {"x": 465.75, "y": 482.25, "width": 243, "size": 24, "en": "And me, just watching.", "ja": "ただ眺めているだけの私", "zh-Hans": "而我只是看着", "zh-Hant": "而我只是看著"}
+      {"x": 465.75, "y": 482.25, "width": 214, "size": 24, "en": "And me, just watching.", "ja": "ただ眺めているだけの私", "zh-Hans": "而我只是看着", "zh-Hant": "而我只是看著"}
     ]
   },
   "0188": {
@@ -973,9 +973,9 @@ Object.assign(comicPages, {
     original: "'삶의 의미'란 죽고 싶다 라는 말의 완곡한 표현입니다. 태어나지 않는 것도 실력이고 우린 2억분의1의 확률로 패배했습니다.",
     lines: [
       {"x": 27.62, "y": 63.5, "width": 403, "size": 24, "en": "“The meaning of life”", "ja": "「生きる意味」とは", "zh-Hans": "「人生的意义」", "zh-Hant": "「人生的意義」"},
-      {"x": 465.75, "y": 63.5, "width": 403, "size": 23, "en": "is a polite way to say “I want to die.”", "ja": "「死にたい」の遠回しな言い方です。", "zh-Hans": "是「我想死」的委婉说法。", "zh-Hant": "是「我想死」的委婉說法。"},
+      {"x": 465.75, "y": 63.5, "width": 403, "size": 23, "en": "is a euphemism for “I want to die.”", "ja": "「死にたい」の遠回しな言い方です。", "zh-Hans": "是「我想死」的委婉说法。", "zh-Hant": "是「我想死」的委婉說法。"},
       {"x": 27.62, "y": 375.12, "width": 403, "size": 25, "en": "It takes skill not to be born, too.", "ja": "生まれないのも実力のうち。", "zh-Hans": "不出生，也是一种本事。", "zh-Hant": "不出生，也是一種本事。"},
-      {"x": 465.75, "y": 375.12, "width": 403, "size": 24, "en": "We lost. A one-in-200-million chance.", "ja": "私たちは二億分の一の確率で負けました。", "zh-Hans": "我们以两亿分之一的概率输了。", "zh-Hant": "我們以兩億分之一的機率輸了。"}
+      {"x": 465.75, "y": 375.12, "width": 403, "size": 24, "en": "Our odds of losing were 1 in 200 million. We lost.", "ja": "私たちは二億分の一の確率で負けました。", "zh-Hans": "我们以两亿分之一的概率输了。", "zh-Hant": "我們以兩億分之一的機率輸了。"}
     ]
   },
   "0435": {
@@ -1067,7 +1067,7 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 179.5, "width": 403, "size": 25, "en": "It’s wrong to choose your own death.", "ja": "自分で死を選ぶのはいけない。", "zh-Hans": "自己选择死亡是错的。", "zh-Hant": "自己選擇死亡是錯的。"},
       {"x": 465.75, "y": 177.5, "width": 403, "size": 24, "en": "Because human feelings\nhave no meaning.", "ja": "なぜなら人間の感情には\n意味がないから。", "zh-Hans": "因为人的感情\n没有意义。", "zh-Hant": "因為人的感情\n沒有意義。"},
       {"x": 27.0, "y": 490.12, "width": 403, "size": 25, "en": "That was a lie.", "ja": "嘘です。", "zh-Hans": "我说谎了。", "zh-Hant": "我說謊了。"},
-      {"x": 465.75, "y": 490.12, "width": 403, "size": 24, "en": "They mean enough to need treatment.", "ja": "本当は、治療が要るくらいの意味はある。", "zh-Hans": "其实意义还是有的，够你去接受治疗了。", "zh-Hant": "其實意義還是有的，夠你去接受治療了。"}
+      {"x": 465.75, "y": 490.12, "width": 403, "size": 24, "en": "They do mean enough to warrant treatment.", "ja": "本当は、治療が要るくらいの意味はある。", "zh-Hans": "其实意义还是有的，够你去接受治疗了。", "zh-Hant": "其實意義還是有的，夠你去接受治療了。"}
     ]
   },
   "0502": {
@@ -1522,7 +1522,7 @@ Object.assign(comicPages, {
     mask: "masks/0069.png",
     original: "서로 옆에서 같은 방향을 걷는 것뿐 한 명이 넘어져서 뒤쳐지면 아무 사이도 아니야 그래도 일으켜줄거야 뒤에서 널 따라잡을 누군가가",
     lines: [
-      {"x": 27.0, "y": 172.5, "width": 403, "size": 25, "en": "Just walking side by side the same way.", "ja": "隣で同じ方向に歩いてるだけ。", "zh-Hans": "只是碰巧并排走在同一个方向。", "zh-Hant": "只是碰巧並肩往同個方向走。"},
+      {"x": 27.0, "y": 172.5, "width": 403, "size": 25, "en": "Just walking side by side in the same direction.", "ja": "隣で同じ方向に歩いてるだけ。", "zh-Hans": "只是碰巧并排走在同一个方向。", "zh-Hant": "只是碰巧並肩往同個方向走。"},
       {"x": 465.75, "y": 172.5, "width": 403, "size": 25, "en": "If one falls and slips behind,\nyou're strangers.", "ja": "片方が転んで遅れたら、\nもう他人だ。", "zh-Hans": "要是谁摔倒掉了队，\n你们就什么关系都没有了。", "zh-Hant": "要是誰跌倒掉了隊，\n你們就什麼關係都沒有了。"},
       {"x": 27.0, "y": 483.75, "width": 403, "size": 26, "en": "Still, you'll get a hand up.", "ja": "それでも、起こしてくれるよ。", "zh-Hans": "不过，还是会有人扶你起来。", "zh-Hant": "不過，還是會有人扶你起來。"},
       {"x": 465.75, "y": 483.75, "width": 403, "size": 26, "en": "From someone catching up to you.", "ja": "後ろから追いついてきた誰かが。", "zh-Hans": "是从后面追上你的人。", "zh-Hant": "是從後面追上你的人。"}
