@@ -131,7 +131,7 @@ Object.assign(comicPages, {
     original: "무심코 내뱉은 말에 상처 받지 마라 물론 그게 평소에 하던 말보다 더 진심에 가깝지만 아무튼 상처 받지 마라",
     lines: [
       {"x": 28.21, "y": 108.82, "width": 407.62, "size": 28.25, "en": "Don’t let an offhand remark hurt you.", "ja": "何気ない一言に傷つくな。", "zh-Hans": "别为一句无心的话受伤。", "zh-Hant": "別為一句無心的話受傷。"},
-      {"x": 466.34, "y": 108.82, "width": 407.62, "size": 27.24, "en": "Of course, it’s more honest\nthan what I usually say.", "ja": "もちろん、普段言ってることより\n本音に近いけど。", "zh-Hans": "当然，那比我平时说的话\n更接近真心话。", "zh-Hant": "當然，那比我平常說的話\n更接近真心話。"},
+      {"x": 466.34, "y": 108.82, "width": 407.62, "size": 27.24, "en": "It’s closer to the truth than usual,\nof course.", "ja": "もちろん、普段言ってることより\n本音に近いけど。", "zh-Hans": "当然，那比我平时说的话\n更接近真心话。", "zh-Hant": "當然，那比我平常說的話\n更接近真心話。"},
       {"x": 28.21, "y": 421.47, "width": 403.59, "size": 28.25, "en": "Anyway. Don’t let it hurt you.", "ja": "とにかく、傷つくな。", "zh-Hans": "总之，别受伤。", "zh-Hant": "總之，別受傷。"}
     ]
   },
@@ -1043,7 +1043,7 @@ Object.assign(comicPages, {
     mask: "masks/0464.png",
     original: "인생엔 의미가 없다고 아무리 위로해도 고통에 너무 의미가 있어서 삶에 충실할 수밖에 없다 도망치면 의미가 생긴다",
     lines: [
-      {"x": 27.0, "y": 178.12, "width": 403, "size": 26, "en": "However often I tell myself\nthat life has no meaning,", "ja": "人生に意味なんてないって、\nいくら自分を慰めても、", "zh-Hans": "不管我怎么安慰自己，\n说人生没有意义，", "zh-Hant": "不管我怎麼安慰自己，\n說人生沒有意義，"},
+      {"x": 27.0, "y": 178.12, "width": 403, "size": 26, "en": "No matter how often I comfort myself\nby saying life has no meaning,", "ja": "人生に意味なんてないって、\nいくら自分を慰めても、", "zh-Hans": "不管我怎么安慰自己，\n说人生没有意义，", "zh-Hant": "不管我怎麼安慰自己，\n說人生沒有意義，"},
       {"x": 465.75, "y": 178.12, "width": 403, "size": 26, "en": "pain means so much\nI have to take life seriously.", "ja": "痛みには意味がありすぎて、\n生きることに本気になるしかない。", "zh-Hans": "痛苦却太有意义，\n让我只能认真活着。", "zh-Hant": "痛苦卻太有意義，\n讓我只能認真活著。"},
       {"x": 27.0, "y": 492.75, "width": 403, "size": 28, "en": "Run away and it takes on meaning.", "ja": "逃げれば、意味が生まれる。", "zh-Hans": "一逃，意义就有了。", "zh-Hant": "一逃，意義就有了。"}
     ]
@@ -1342,7 +1342,7 @@ Object.assign(comicPages, {
     original: "ㅋㅋ 누군가 가면 또 누군가 온대 난 갈 사람조차도 없는걸... 어 그니까 씹새야 아오 씨발 이걸 그냥",
     lines: [
       {"x": 27.0, "y": 176.25, "width": 403, "size": 25, "en": "Heh. One person goes, another comes.", "ja": "誰かが去れば、また誰かが来るってさ。笑", "zh-Hans": "哈哈，都说有人走，就会有人来。", "zh-Hant": "哈哈，都說有人走，就會有人來。"},
-      {"x": 465.75, "y": 176.25, "width": 403, "size": 26, "en": "I don’t even have anyone to leave…", "ja": "私は去ってくれる人すらいないよ…。", "zh-Hans": "我连个会离开的人都没有……", "zh-Hant": "我連個會離開的人都沒有……"},
+      {"x": 465.75, "y": 176.25, "width": 403, "size": 26, "en": "I don’t even have anyone who could leave me…", "ja": "こっちは去っていく人すらいないよ…。", "zh-Hans": "我连个会离开的人都没有……", "zh-Hant": "我連個會離開的人都沒有……"},
       {"x": 27.0, "y": 486.88, "width": 403, "size": 27, "en": "Yeah. That’s my point, asshole.", "ja": "うん。だからだよ、クソ野郎。", "zh-Hans": "对啊，我说的就是这个，混蛋。", "zh-Hant": "對啊，我說的就是這個，混蛋。"},
       {"x": 465.75, "y": 486.88, "width": 403, "size": 27, "en": "Oh, for fuck’s sake, you little—", "ja": "ああくそ、こいつほんとに…", "zh-Hans": "操，你小子真是……", "zh-Hant": "幹，你這傢伙真是……"}
     ]
@@ -1659,7 +1659,7 @@ Object.assign(comicPages, {
     mask: "masks/0522.png",
     original: "니 작업 볼 때마다 존나 구려 농담~ㅋㅋ 그만해 너는 장난으로 던진 돌에 개구리는 맞아죽는다고! 장난 아닌데",
     lines: [
-      {"x": 27.0, "y": 172.5, "width": 403, "size": 26, "en": "Your work sucks every time I see it.", "ja": "お前の作品、見るたびにクソだせえ。", "zh-Hans": "每次看你的作品都觉得烂透了。", "zh-Hant": "每次看你的作品都覺得爛透了。"},
+      {"x": 27.0, "y": 172.5, "width": 403, "size": 26, "en": "Every time I see your work, it fucking sucks.", "ja": "お前の作品、見るたびにクソだせえ。", "zh-Hans": "每次看你的作品都觉得烂透了。", "zh-Hant": "每次看你的作品都覺得爛透了。"},
       {"x": 465.75, "y": 172.5, "width": 171, "size": 26, "en": "Kidding! Haha.", "ja": "冗談だって～ｗ", "zh-Hans": "开玩笑啦，哈哈。", "zh-Hant": "開玩笑啦，哈哈。"},
       {"x": 874.75, "y": 173.5, "width": 138, "size": 26, "align": "end", "en": "Stop it.", "ja": "やめてよ。", "zh-Hans": "别闹了。", "zh-Hant": "別鬧了。"},
       {"x": 434.0, "y": 481.12, "width": 350, "size": 24, "align": "end", "en": "A rock you throw for fun\ncan kill a frog, you know!", "ja": "ふざけて投げた石だって、\n当たったカエルは死ぬんだぞ！", "zh-Hans": "你闹着玩扔块石头，\n都能把青蛙砸死！", "zh-Hant": "你鬧著玩丟顆石頭，\n都能把青蛙砸死！"},
@@ -2858,8 +2858,8 @@ Object.assign(comicPages, {
     original: "니가 외로운 건 개인주의 때문이래 사람들이 이기적이라서?ㅠ 아니 자기 영역에 들어올 사람을 선택할 자유가 있어서",
     lines: [
       {"x": 27.0, "y": 174.12, "width": 403, "size": 24, "en": "Apparently, individualism is why you’re lonely.", "ja": "君が孤独なのは個人主義のせいだって。", "zh-Hans": "听说你这么孤独是因为个人主义。", "zh-Hant": "聽說你這麼孤獨是因為個人主義。"},
-      {"x": 874.75, "y": 173.12, "width": 280, "size": 23, "align": "end", "en": "People are selfish? Sob.", "ja": "みんな自分勝手だから？（泣）", "zh-Hans": "因为大家都自私？呜。", "zh-Hant": "因為大家都自私？嗚。"},
-      {"x": 27.0, "y": 485.38, "width": 403, "size": 24, "en": "No. Because people are free to choose\nwho they let into their space.", "ja": "いや、自分の領域に入れる相手を\n選ぶ自由があるから。", "zh-Hans": "不是，是因为人们有自由选择，\n让谁进入自己的地盘。", "zh-Hant": "不是，是因為人們有自由選擇，\n讓誰進入自己的地盤。"}
+      {"x": 874.75, "y": 173.12, "width": 280, "size": 23, "align": "end", "en": "’Cause people are selfish? ㅠ", "ja": "みんな自分勝手だから？（泣）", "zh-Hans": "因为大家都自私？呜。", "zh-Hant": "因為大家都自私？嗚。"},
+      {"x": 27.0, "y": 485.38, "width": 227, "size": 24, "en": "No. People get to choose\nwho they let in.", "ja": "いや、誰を自分の領域に\n入れるか選べるから。", "zh-Hans": "不，大家能自由选择\n让谁走进自己的世界。", "zh-Hant": "不，大家能自由選擇\n讓誰走進自己的世界。"}
     ]
   },
   "1129": {
