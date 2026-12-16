@@ -2922,5 +2922,34 @@ const comicPages = {
     {"x":666,"y":483,"width":405,"size":21,"align":"middle","en":"(Everyone who pressed the button, roasting in hell)","ja":"（地獄の業火で焼かれる、ボタンを押した人々）","zh-Hans":"（在地狱之火中被炙烤的，按了按钮的人们）","zh-Hant":"（在地獄之火中被炙烤的，按了按鈕的人們）"},
     {"x":801,"y":512,"width":112,"size":18,"align":"middle","en":"Live one more day.\nWe all die\nanyway.","ja":"一日でも長く\n生きましょう\nどうせ皆死にます","zh-Hans":"多活一天也好\n反正大家\n都得死","zh-Hant":"多活一天也好\n反正大家\n都得死"},
     {"x":748,"y":768,"width":148,"size":16,"en":"Korea Suicide\nPrevention Association","ja":"韓国自殺防止協会","zh-Hans":"韩国防止自杀协会","zh-Hant":"韓國自殺防治協會"}
+  ]},
+  "0714": {height:1294.375,mask:"masks/0714.png",
+    original:"난 수시로 내 위치를 확인하며 거의 모든 시간을 썼고 남은 시간에야 버둥거렸다 오직 불안과 열등감만이 내 방향을 알려줬다 나는 무언가를 향한 적이 없다 늘 피해갔을 뿐 내가 가지고 있는 유일한 확신은 내가 부끄럽다는 것 난 주기적으로 모든 것을 허물고 질질 짜곤 했다 정신없이 종이조각들을 쌓다보면",
+    lines:[
+    {"x":27,"y":64,"width":250,"size":23,"en":"I spent almost all my time\nchecking where I stood,","ja":"何度も自分の位置を確かめ、\nほぼ全ての時間を費やし、","zh-Hans":"我几乎把所有时间都花在了\n一遍遍确认自己的位置上，","zh-Hant":"我幾乎把所有時間都花在了\n一再確認自己的位置上，"},
+    {"x":27,"y":375,"width":409,"size":24,"en":"and only flailed around\nin the time I had left.","ja":"残った時間でやっともがいた。","zh-Hans":"只在剩下的时间里扑腾了几下。","zh-Hant":"只在剩下的時間裡掙扎了幾下。"},
+    {"x":466,"y":375,"width":408,"size":24,"en":"Only anxiety and a sense of inferiority\never told me which way to go.","ja":"僕に方向を教えてくれたのは\n不安と劣等感だけだった。","zh-Hans":"只有不安和自卑感\n给我指过方向。","zh-Hant":"只有不安和自卑感\n替我指過方向。"},
+    {"x":27,"y":686,"width":410,"size":23,"en":"I never ran toward anything.\nAlways away.","ja":"何かに向かったことは一度もない。\nいつも避けてきただけだ。","zh-Hans":"我从没奔向过什么。\n一直都只是在躲。","zh-Hant":"我從沒奔向過什麼。\n一直都只是在躲。"},
+    {"x":466,"y":684,"width":400,"size":23,"en":"The only thing I’m sure of\nis that I’m ashamed of myself.","ja":"僕が唯一確信しているのは、\n自分が恥ずかしいということだ。","zh-Hans":"我唯一确信的，\n就是我为自己感到羞耻。","zh-Hant":"我唯一確信的，\n就是我為自己感到羞恥。"},
+    {"x":27,"y":995,"width":409,"size":24,"en":"Every so often I’d tear it all down\nand bawl my eyes out.","ja":"僕は定期的に何もかもぶち壊しては\nめそめそ泣いていた。","zh-Hans":"每隔一阵子，我就会把一切都拆了，\n哭哭啼啼的。","zh-Hant":"每隔一陣子，我就會把一切都拆了，\n哭哭啼啼的。"},
+    {"x":466,"y":994,"width":410,"size":24,"en":"As I frantically piled up scraps of paper,","ja":"夢中で紙切れを積み上げていると、","zh-Hans":"每次我埋头拼命往上摞纸片，","zh-Hant":"每次我埋頭拚命把紙片往上疊，"}
+  ]},
+  "0715": {height:1015.625,mask:"masks/0715.png",
+    original:"어느 순간 스스로가 부끄러워 참을 수 없는 때가 꼭 왔다 그럴 때면 나는 결국 다 무너트렸다 어차피 쉽게 쌓인 것 금방 또 다시 쌓으면 되는거지만 그 잠깐 동안은 알고 있다 난 이때껏 아무것도 한 게 없다는 걸",
+    lines:[
+    {"x":27,"y":81,"width":409,"size":24,"en":"there always came a point when I was\nso ashamed of myself I couldn’t stand it.","ja":"必ずどこかで、自分が恥ずかしくて\nたまらなくなる瞬間が来た。","zh-Hans":"总有那么一刻，\n我会羞愧得受不了自己。","zh-Hant":"總有那麼一刻，\n我會羞愧得受不了自己。"},
+    {"x":465,"y":81,"width":413,"size":23,"en":"And every time, I’d knock it all down.","ja":"そのたびに結局、全部崩した。","zh-Hans":"每次到头来，我都把它全推倒了。","zh-Hant":"每次到頭來，我都把它全推倒了。"},
+    {"x":27,"y":391,"width":409,"size":24,"en":"It went up easy enough.\nI could pile it all back up in no time.","ja":"どうせ簡単に積めたものだ。\nまたすぐ積み直せばいいんだけど、","zh-Hans":"反正摞起来也不费劲，\n很快就能重新摞好，可是","zh-Hant":"反正疊起來也不費事，\n一下子就能再疊好，可是"},
+    {"x":466,"y":391,"width":409,"size":25,"en":"But for that brief moment, I know.","ja":"そのほんの一瞬だけはわかっている。","zh-Hans":"就在那短短的一瞬间，我知道。","zh-Hant":"就在那短短的一瞬間，我知道。"},
+    {"x":463,"y":700,"width":415,"size":24,"en":"All this time, I’ve done nothing.","ja":"僕は今まで何ひとつしてこなかったと。","zh-Hans":"我一直以来，什么都没做。","zh-Hant":"我一直以來，什麼都沒做。"}
+  ]},
+  "1398": {height:900.0,mask:"masks/1398.png",
+    original:"내 지금껏 소비해온 콘텐츠들이 전부 먹고살 만한 사람들이 내려다본 풍경이다 보니까 평생 양눈의 초점도 안 맞는 채로 살아왔다는 생각이 들었다 예수님은 천국으로 돌아간 후에 그간의 경험을 적은 르포르타주로 천국퓰리처상을 받았지만 Pulitzer Prizes 원래 거기 살던 인간들이 예수님의 눈으로 이 세상을 봐버리면 어떻게 돌아버리는 것인지 역사가 말해주는 것처럼",
+    transcript:{"en":"All the content I’d ever consumed showed the world as seen from above by people who could make ends meet. I felt like I’d gone my whole life with my two eyes out of sync. Jesus went back to Heaven and won Heaven’s Pulitzer Prize for his reporting on his time down here. But… Pulitzer Prizes …history shows us just how crazy it drives the people who actually live here when they start seeing the world through Jesus’ eyes.","ja":"今まで僕が消費してきたコンテンツは どれも、食うに困らない人たちが 上から見下ろした景色だったから、 僕は一生、両目の焦点も合わないまま 生きてきた気がした。 イエス様は天国に帰ってから、 地上での体験を綴ったルポで 天国ピュリツァー賞を取ったけど、 Pulitzer Prizes もともと地上に住んでいた人間が イエス様の目でこの世を見てしまうと どんなふうに狂うのか、 歴史が物語っているように。","zh-Hans":"我一直以来消费的内容， 全都是衣食无忧的人 从上往下看到的风景， 我忽然觉得，自己这辈子， 连两只眼睛都没对上过焦。 耶稣回到天堂后， 凭一篇记录这段经历的报道文学 拿了天堂普利策奖，可是… Pulitzer Prizes 原本就住在这里的人， 一旦透过耶稣的眼睛去看这个世界， 会怎么发疯， 历史早就告诉我们了。","zh-Hant":"我一直以來消費的內容， 全都是衣食無虞的人 從上往下看到的風景， 我忽然覺得，自己這輩子， 連兩隻眼睛都沒對過焦。 耶穌回到天堂後， 靠一篇記錄這段經歷的報導文學 拿了天堂普立茲獎，可是… Pulitzer Prizes 原本就住在這裡的人， 一旦透過耶穌的眼睛看這個世界， 會怎麼發瘋， 歷史早就告訴我們了。"},
+    lines:[
+    {"x":34,"y":183,"width":403,"size":21,"en":"All the content I’d ever consumed\nshowed the world as seen from above\nby people who could make ends meet.","ja":"今まで僕が消費してきたコンテンツは\nどれも、食うに困らない人たちが\n上から見下ろした景色だったから、","zh-Hans":"我一直以来消费的内容，\n全都是衣食无忧的人\n从上往下看到的风景，","zh-Hant":"我一直以來消費的內容，\n全都是衣食無虞的人\n從上往下看到的風景，"},
+    {"x":465,"y":185,"width":402,"size":23,"en":"I felt like I’d gone my whole life\nwith my two eyes out of sync.","ja":"僕は一生、両目の焦点も合わないまま\n生きてきた気がした。","zh-Hans":"我忽然觉得，自己这辈子，\n连两只眼睛都没对上过焦。","zh-Hant":"我忽然覺得，自己這輩子，\n連兩隻眼睛都沒對過焦。"},
+    {"x":34,"y":482,"width":405,"size":20,"en":"Jesus went back to Heaven and won\nHeaven’s Pulitzer Prize for his reporting\non his time down here. But…","ja":"イエス様は天国に帰ってから、\n地上での体験を綴ったルポで\n天国ピュリツァー賞を取ったけど、","zh-Hans":"耶稣回到天堂后，\n凭一篇记录这段经历的报道文学\n拿了天堂普利策奖，可是…","zh-Hant":"耶穌回到天堂後，\n靠一篇記錄這段經歷的報導文學\n拿了天堂普立茲獎，可是…"},
+    {"x":464,"y":483,"width":403,"size":21,"en":"…history shows us just how crazy\nit drives the people who actually live here\nwhen they start seeing the world\nthrough Jesus’ eyes.","ja":"もともと地上に住んでいた人間が\nイエス様の目でこの世を見てしまうと\nどんなふうに狂うのか、\n歴史が物語っているように。","zh-Hans":"原本就住在这里的人，\n一旦透过耶稣的眼睛去看这个世界，\n会怎么发疯，\n历史早就告诉我们了。","zh-Hant":"原本就住在這裡的人，\n一旦透過耶穌的眼睛看這個世界，\n會怎麼發瘋，\n歷史早就告訴我們了。"}
   ]}
 };

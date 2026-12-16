@@ -452,7 +452,7 @@ Object.assign(comicPages, {
     mask: "masks/0205.png",
     original: "아직, 불행하지 않습니다 훽 훽",
     lines: [
-      {"x": 27.0, "y": 182.75, "width": 403, "size": 31, "en": "I’m not unhappy. Yet.", "ja": "まだ、不幸ではありません。", "zh-Hans": "我还没有不幸。", "zh-Hant": "我還沒有不幸。"},
+      {"x": 27.0, "y": 182.75, "width": 403, "size": 31, "en": "I’m not unhappy. Yet.", "ja": "まだ、不幸ではありません。", "zh-Hans": "我暂时还算不上不幸。", "zh-Hant": "我暫時還算不上不幸。"},
       {"x": 777.75, "y": 288.75, "width": 83, "size": 23, "weight": 700, "en": "FWIP", "ja": "バッ", "zh-Hans": "唰", "zh-Hant": "唰"},
       {"x": 795.75, "y": 582.38, "width": 80, "size": 23, "weight": 700, "en": "FWIP", "ja": "バッ", "zh-Hans": "唰", "zh-Hant": "唰"}
     ]
@@ -1732,7 +1732,7 @@ Object.assign(comicPages, {
   "0771": {
     height: 603.797,
     mask: "masks/0771.png",
-    original: "악ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 죽어",
+    original: "악ㅋㄱㄱㄱㅋㅋㅋㅋㅋㅋㅋㄱ 죽어",
     lines: [
       {"x": 35.04, "y": 29.38, "width": 403, "size": 24, "en": "AHAHAHAHAHAHAHA", "ja": "アハハハハハハハハ", "zh-Hans": "啊哈哈哈哈哈哈哈哈", "zh-Hant": "啊哈哈哈哈哈哈哈哈"},
       {"x": 461.82, "y": 30.38, "width": 403, "size": 25, "en": "Die.", "ja": "死ね。", "zh-Hans": "去死。", "zh-Hant": "去死。"}
