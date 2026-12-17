@@ -1500,10 +1500,10 @@ Object.assign(comicPages, {
     mask: "masks/0061.png",
     original: "무식하게 버티지 말고 힘들면 제발 도망치세요 길 막고 자리만 차지하지 말고요 당신의 짐은 당신만 지세요 나눠주지 마세요 죽여벌기 전에요",
     lines: [
-      {"x": 27.0, "y": 170.75, "width": 403, "size": 24, "en": "Please don't just grit your teeth.\nIf it's too hard, run away.", "ja": "無理に踏ん張らないで。\nつらかったらお願いだから逃げて。", "zh-Hans": "别傻撑了。撑不住的话，\n求你快逃吧。", "zh-Hant": "別傻撐了。撐不住的話，\n拜託你快逃吧。"},
-      {"x": 465.75, "y": 173.75, "width": 403, "size": 25, "en": "You're taking up space. Move.", "ja": "場所を取って道をふさがないで。", "zh-Hans": "别占着地方挡路。", "zh-Hant": "別占著位子擋路。"},
+      {"x": 27.0, "y": 170.75, "width": 403, "size": 24, "en": "Please don't just grit your teeth.\nIf it's too hard, run away.", "ja": "無理に踏ん張らないで。\nつらいなら逃げて。", "zh-Hans": "别傻撑了。撑不住的话，\n求你快逃吧。", "zh-Hant": "別傻撐了。撐不住的話，\n拜託你快逃吧。"},
+      {"x": 465.75, "y": 173.75, "width": 403, "size": 25, "en": "Please stop blocking the way and taking up space.", "ja": "場所を取って道をふさがないで。", "zh-Hans": "别占着地方挡路。", "zh-Hant": "別占著位子擋路。"},
       {"x": 27.0, "y": 484.38, "width": 403, "size": 26, "en": "Carry your own burdens.", "ja": "自分の荷物は自分で背負って。", "zh-Hans": "自己的包袱自己背。", "zh-Hant": "自己的包袱自己背。"},
-      {"x": 465.75, "y": 484.38, "width": 403, "size": 25, "en": "Please don't share. I'll kill you.", "ja": "おすそ分けはやめてね。ぶっ殺すよ。", "zh-Hans": "别分给我。趁我还没宰了你。", "zh-Hant": "別分給我。趁我還沒宰了你。"}
+      {"x": 465.75, "y": 484.38, "width": 403, "size": 25, "en": "Please don’t share. Before I kill ya.", "ja": "おすそ分けはやめてね。ぶっ殺すよ。", "zh-Hans": "别分给我。趁我还没宰了你。", "zh-Hant": "別分給我。趁我還沒宰了你。"}
     ]
   },
   "0062": {
@@ -2048,7 +2048,7 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 172.83, "width": 403, "size": 24, "en": "Ever wonder why someone\nhas such low self-esteem?", "ja": "なんであの人、自信ないんだろうって\n思うこと、あるよね？", "zh-Hans": "有没有人让你想：\n这人怎么这么没自信？", "zh-Hant": "有沒有人讓你想：\n這人怎麼這麼沒自信？"},
       {"x": 465.33, "y": 172.83, "width": 403, "size": 24, "en": "They have more than you.\nMore talent, too.", "ja": "自分よりいろいろ持ってて、\n才能だってあるのに。", "zh-Hans": "明明拥有的比你多，\n也比你有才华。", "zh-Hant": "明明擁有的比你多，\n也比你有才華。"},
       {"x": 27.0, "y": 483.67, "width": 403, "size": 24, "en": "Makes you wonder, huh?", "ja": "なんでだろうって思うよね。", "zh-Hans": "是不是让你想不通？", "zh-Hant": "是不是讓你想不通？"},
-      {"x": 465.33, "y": 484.67, "width": 403, "size": 25, "en": "That's how much you suck.", "ja": "そんだけお前がザコってこと。", "zh-Hans": "说明你就他妈这么菜。", "zh-Hant": "代表你就他媽這麼廢。"}
+      {"x": 465.33, "y": 484.67, "width": 403, "size": 25, "en": "That’s how fucking pathetic you are.", "ja": "そんだけお前がクソザコってこと。", "zh-Hans": "说明你就他妈这么菜。", "zh-Hant": "代表你就他媽這麼廢。"}
     ]
   },
   "1067": {
@@ -2437,6 +2437,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0517.png",
     original: "art. 어쩌다 그림을 그리게 되셨나요? 어릴 때 칭찬을 받아서요 칭찬이 만든 괴물 art. 다른 걸로는 칭찬을 안 하셨나보죠? 네",
+    transcript: {"en": "art. What got you into drawing? I got praised for it as a kid. A monster born of praise art. Nobody praised you for anything else? Nope.", "ja": "art. 絵を描き始めたきっかけは？ 子どもの頃、褒められたからです。 称賛が生んだ怪物 art. 他のことでは褒められなかったんですね？ はい。", "zh-Hans": "art. 您当初是怎么开始画画的？ 因为小时候画画被夸过。 夸出来的怪物 art. 看来做别的事没被人夸过？ 对。", "zh-Hant": "art. 您當初是怎麼開始畫畫的？ 因為小時候畫畫被誇過。 誇出來的怪物 art. 看來做別的事沒被人誇過？ 對。"},
     lines: [
       {"x": 232.0, "y": 400.0, "width": 382, "size": 24, "align": "middle", "en": "What got you into drawing?", "ja": "絵を描き始めたきっかけは？", "zh-Hans": "您当初是怎么开始画画的？", "zh-Hant": "您當初是怎麼開始畫畫的？"},
       {"x": 465.75, "y": 186.0, "width": 403, "size": 24, "en": "I got praised for it as a kid.", "ja": "子どもの頃、褒められたからです。", "zh-Hans": "因为小时候画画被夸过。", "zh-Hant": "因為小時候畫畫被誇過。"},
@@ -3234,7 +3235,7 @@ Object.assign(comicPages, {
   "1352": {
     height: 900.0,
     mask: "masks/1352.png",
-    original: "일기 쓰는 법 일기란, 도려낸 일상들을 몽타주로 구성하는 작업(=편집의 예술) DIY 행동 데이터 수집 패턴 분석 (와비사비)",
+    original: "일기 쓰는 법 일기란, 도려낸 일상들을 몽타주로 구성하는 작업(=편집의 예술) DIY 행동 데이터 수집 ／ 패턴 분석 (와비사비)",
     lines: [
       {"x": 35.12, "y": 178.5, "width": 400, "size": 23, "en": "How to keep a diary", "ja": "日記の書き方", "zh-Hans": "日记怎么写", "zh-Hant": "日記怎麼寫"},
       {"x": 464.5, "y": 178.5, "width": 400, "size": 21, "en": "A diary is made by cutting bits out of your day", "ja": "日記とは、日常をくり抜いて、", "zh-Hans": "所谓日记，就是把日常挖出几块，", "zh-Hant": "所謂日記，就是把日常挖出幾塊，"},
