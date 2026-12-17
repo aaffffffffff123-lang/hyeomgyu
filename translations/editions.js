@@ -1172,11 +1172,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0554.png",
     original: "세상 사람들이 모두 너처럼 글을 쓰는 것을 좋아했더라면 그 사소한 끄적임을 사랑했더라면 그 좆밥같은 인생에 대한 감상들을 전부 다 글로 적어냈더라면 그래서 그걸 시발 전시했더라면 그랬더라면",
+    transcript: {"ko":"세상 사람들이 모두 너처럼 글을 쓰는 것을 좋아했더라면 그 사소한 끄적임을 사랑했더라면 그 좆밥같은 인생에 대한 감상들을 전부 다 글로 적어냈더라면 그래서 그걸 시발 전시했더라면 그랬더라면","en":"If everybody loved writing as much as you do, if they treasured every little scribble, if they’d written down every last thought about their shitty little lives, and put it all in a fucking exhibition. If they had.","ja":"世の中のみんなが君みたいに文章を書くのが好きだったら、 あのささやかな走り書きを愛してたら、 あんなクソみたいな人生の感想を全部書きつけていたら、 それをいちいち展示しやがったら。もしそうなら。","zh-Hans":"要是世上所有人都像你这么爱写东西， 都那么爱自己随手涂写的几笔， 都把自己对这屁大点的人生的感想一条不落地写下来， 然后他妈的还把它们摆出来展览。要真是那样的话。","zh-Hant":"要是世上所有人都像你這麼愛寫東西， 都那麼愛自己隨手塗寫的幾筆， 都把自己對這屁大點的人生的感想一條不漏地寫下來， 然後他媽的還把它們擺出來展覽。要真是那樣的話。"},
     lines: [
       {"x": 27.62, "y": 173.75, "width": 403, "size": 25, "en": "If everybody loved writing\nas much as you do,", "ja": "世の中のみんなが君みたいに\n文章を書くのが好きだったら、", "zh-Hans": "要是世上所有人\n都像你这么爱写东西，", "zh-Hant": "要是世上所有人\n都像你這麼愛寫東西，"},
       {"x": 465.75, "y": 173.75, "width": 403, "size": 26, "en": "if they treasured every little scribble,", "ja": "あのささやかな走り書きを愛してたら、", "zh-Hans": "都那么爱自己随手涂写的几笔，", "zh-Hant": "都那麼愛自己隨手塗寫的幾筆，"},
-      {"x": 27.62, "y": 484.38, "width": 403, "size": 25, "en": "if they’d written down every last thought\nabout their shitty little lives,", "ja": "あんなしょうもない人生の感想を\n全部文章にしていたら、", "zh-Hans": "都把自己对这屁大点的人生的感想\n一条不落地写下来，", "zh-Hant": "都把自己對這屁大點的人生的感想\n一條不漏地寫下來，"},
-      {"x": 465.75, "y": 484.38, "width": 403, "size": 25, "en": "and put it all in a fucking exhibition.\nIf they had.", "ja": "それをご丁寧に展示までしやがったら。\nもしそうだったら。", "zh-Hans": "然后他妈的还把它们摆出来展览。\n要真是那样的话。", "zh-Hant": "然後他媽的還把它們擺出來展覽。\n要真是那樣的話。"}
+      {"x": 27.62, "y": 484.38, "width": 403, "size": 25, "en": "if they’d written down every last thought\nabout their shitty little lives,", "ja": "あんなクソみたいな人生の感想を\n全部書きつけていたら、", "zh-Hans": "都把自己对这屁大点的人生的感想\n一条不落地写下来，", "zh-Hant": "都把自己對這屁大點的人生的感想\n一條不漏地寫下來，"},
+      {"x": 465.75, "y": 484.38, "width": 403, "size": 25, "en": "and put it all in a fucking exhibition.\nIf they had.", "ja": "それをいちいち展示しやがったら。\nもしそうなら。", "zh-Hans": "然后他妈的还把它们摆出来展览。\n要真是那样的话。", "zh-Hant": "然後他媽的還把它們擺出來展覽。\n要真是那樣的話。"}
     ]
   },
   "0560": {
@@ -1268,10 +1269,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0596.png",
     original: "이건 몸에서 떨어져나온 죽은 표피 세포야 더 이상 자리가 없어서 일기장 위로 쏟아지듯 먼지가 돼서 방 안에 그냥 아무데나 아무렇게나 쌓여있어 이걸 다 모으면 내 껍질이 돼 난 이미 잊어버린",
+    transcript: {"ko":"이건 몸에서 떨어져나온 죽은 표피 세포야 더 이상 자리가 없어서 일기장 위로 쏟아지듯 먼지가 돼서 방 안에 그냥 아무데나 아무렇게나 쌓여있어 이걸 다 모으면 내 껍질이 돼 난 이미 잊어버린","en":"These are dead skin cells that flaked off my body. Like they ran out of room and spilled onto my diary, they turn to dust and pile up any old way, all over the room. Gather them all up and they’d make my skin. The one I’ve already forgotten.","ja":"これは体からはがれ落ちた死んだ皮膚の細胞。 もう居場所がなくて日記の上にこぼれるように、 ほこりになって、部屋のあちこちにでたらめに積もってる。 全部集めれば私の抜け殻になる。もう忘れてしまった私の。","zh-Hans":"这是从我身上脱落的死皮细胞。 像是再也没有地方容身，纷纷洒在日记本上。 它们化成灰尘，在房间里随处乱堆。 全都收起来，就是我的那层壳。我早已忘了的那层壳。","zh-Hant":"這是從我身上脫落的死皮細胞。 像是再也沒有地方容身，紛紛灑在日記本上。 它們化成灰塵，在房間裡四處亂堆。 全都收起來，就是我的那層殼。我早已忘了的那層殼。"},
     lines: [
       {"x": 27.0, "y": 173.12, "width": 403, "size": 24, "en": "These are dead skin cells\nthat flaked off my body.", "ja": "これは体からはがれ落ちた\n死んだ皮膚の細胞。", "zh-Hans": "这是从我身上脱落的\n死皮细胞。", "zh-Hant": "這是從我身上脫落的\n死皮細胞。"},
-      {"x": 465.75, "y": 173.12, "width": 403, "size": 24, "en": "Like they ran out of room\nand spilled onto my diary.", "ja": "もう居場所がなくて、\n日記の上にこぼれ落ちるみたいに、", "zh-Hans": "像是再也没有地方容身，\n纷纷洒在日记本上。", "zh-Hant": "像是再也沒有地方容身，\n紛紛灑在日記本上。"},
-      {"x": 27.0, "y": 483.75, "width": 403, "size": 23, "en": "They turn to dust and pile up\nany old way, all over the room.", "ja": "ほこりになって、部屋のあちこちに\nでたらめに積もってる。", "zh-Hans": "它们化成灰尘，\n在房间里随处乱堆。", "zh-Hant": "它們化成灰塵，\n在房間裡四處亂堆。"},
+      {"x": 465.75, "y": 173.12, "width": 403, "size": 24, "en": "Like they ran out of room and spilled\nonto my diary,", "ja": "もう居場所がなくて日記の上に\nこぼれるように、", "zh-Hans": "像是再也没有地方容身，\n纷纷洒在日记本上。", "zh-Hant": "像是再也沒有地方容身，\n紛紛灑在日記本上。"},
+      {"x": 27.0, "y": 483.75, "width": 403, "size": 23, "en": "they turn to dust and pile up\nany old way, all over the room.", "ja": "ほこりになって、部屋のあちこちに\nでたらめに積もってる。", "zh-Hans": "它们化成灰尘，\n在房间里随处乱堆。", "zh-Hant": "它們化成灰塵，\n在房間裡四處亂堆。"},
       {"x": 465.75, "y": 484.75, "width": 403, "size": 24, "en": "Gather them all up and they’d make my skin.\nThe one I’ve already forgotten.", "ja": "全部集めれば私の抜け殻になる。\nもう忘れてしまった私の。", "zh-Hans": "全都收起来，就是我的那层壳。\n我早已忘了的那层壳。", "zh-Hant": "全都收起來，就是我的那層殼。\n我早已忘了的那層殼。"}
     ]
   },
@@ -2760,6 +2762,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0139.png",
     original: "정신과에는 정작 진짜 치료 받아야 할 사람들은 안 오고 그 사람들에게 상처 받은 사람들만 찾아온다잖아 그건 진짜 필요한 사람은 어케 되든 자기만 치료 받겠다는 인간의 이기심 때문인 거야? 어",
+    transcript: {"ko":"정신과에는 정작 진짜 치료 받아야 할 사람들은 안 오고 그 사람들에게 상처 받은 사람들만 찾아온다잖아 그건 진짜 필요한 사람은 어케 되든 자기만 치료 받겠다는 인간의 이기심 때문인 거야? 어","en":"They say the ones who really need a psychiatrist never go. Only the people they hurt show up. Is that human selfishness? Getting help for yourself, to hell with whoever really needs it? Yep.","ja":"本当に治療が必要な人は精神科に来なくて、その人たちに傷つけられた人ばかりが来るっていうじゃん。 それって、本当に必要な人がどうなろうと自分だけ治療してもらおうっていう、人間のエゴなの？ うん。","zh-Hans":"听说真正需要治疗的人不去看精神科，去的都是被他们伤害的人。 这是因为人都自私，只顾自己去治疗，根本不管真正需要治疗的人会怎么样吗？ 嗯。","zh-Hant":"聽說真正需要治療的人不去看精神科，去的都是被他們傷害的人。 這是因為人都自私，只顧自己去治療，根本不管真正需要治療的人會怎樣嗎？ 嗯。"},
     lines: [
       {"x": 27.62, "y": 177.0, "width": 403, "size": 24, "en": "They say the ones who really need\na psychiatrist never go. Only the\npeople they hurt show up.", "ja": "本当に治療が必要な人は精神科に来なくて、\nその人たちに傷つけられた人ばかりが\n来るっていうじゃん。", "zh-Hans": "听说真正需要治疗的人不去看精神科，\n去的都是\n被他们伤害的人。", "zh-Hant": "聽說真正需要治療的人不去看精神科，\n去的都是\n被他們傷害的人。"},
       {"x": 465.75, "y": 177.0, "width": 403, "size": 24, "en": "Is that human selfishness? Getting\nhelp for yourself, to hell with whoever\nreally needs it?", "ja": "それって、本当に必要な人がどうなろうと\n自分だけ治療してもらおうっていう、\n人間のエゴなの？", "zh-Hans": "这是因为人都自私，只顾自己去治疗，\n根本不管真正需要治疗的人\n会怎么样吗？", "zh-Hant": "這是因為人都自私，只顧自己去治療，\n根本不管真正需要治療的人\n會怎樣嗎？"},
@@ -2937,9 +2940,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1219.png",
     original: "본인의 콤플렉스에 대한 반동이 열정으로 발현되어 오히려 나중에는 그 부분에서 남들을 앞서게 되는 경우가 있죠 마치 맞은 부위가 부어오르는 것처럼 약점이 아주 눈에 잘 보여서 공격당하기 쉽게요",
+    transcript: {"ko":"본인의 콤플렉스에 대한 반동이 열정으로 발현되어 오히려 나중에는 그 부분에서 남들을 앞서게 되는 경우가 있죠 마치 맞은 부위가 부어오르는 것처럼 약점이 아주 눈에 잘 보여서 공격당하기 쉽게요","en":"Sometimes the way you fight back against an insecurity is with passion. You end up ahead of everyone else in that very area. Like the swelling where you took a hit. Makes your weak spot nice and easy to see. And to hit.","ja":"コンプレックスの反動が情熱になって、 かえってその分野で人より先に行くことがある。 殴られたところが腫れ上がるみたいに。 弱いところがよく見えて、狙いやすいようにね。","zh-Hans":"有时候，人会因为自卑，反倒对那件事格外热衷。 到头来，偏偏在这件事上走到了别人前面。 就像挨打的地方肿了起来。 弱点一眼就能看见，打起来也方便。","zh-Hant":"有時候，人會因為自卑，反倒對那件事格外熱衷。 到頭來，偏偏在這件事上走到了別人前面。 就像挨打的地方腫了起來。 弱點一眼就能看見，打起來也方便。"},
     lines: [
-      {"x": 27.0, "y": 186.0, "width": 400, "size": 23, "en": "Sometimes a hang-up is what\nmakes you so passionate.", "ja": "コンプレックスの反動が\n情熱になって、", "zh-Hans": "有时候，人会因为自卑，\n反倒对那件事格外热衷。", "zh-Hant": "有時候，人會因為自卑，\n反倒對那件事格外熱衷。"},
-      {"x": 465.33, "y": 186.0, "width": 400, "size": 23, "en": "You can end up ahead of everyone\nat the very thing that bothered you.", "ja": "かえってその分野で\n人より先に行くことがある。", "zh-Hans": "到头来，偏偏在这件事上\n走到了别人前面。", "zh-Hant": "到頭來，偏偏在這件事上\n走到了別人前面。"},
+      {"x": 27.0, "y": 186.0, "width": 400, "size": 23, "en": "Sometimes the way you fight back\nagainst an insecurity is with passion.", "ja": "コンプレックスの反動が\n情熱になって、", "zh-Hans": "有时候，人会因为自卑，\n反倒对那件事格外热衷。", "zh-Hant": "有時候，人會因為自卑，\n反倒對那件事格外熱衷。"},
+      {"x": 465.33, "y": 186.0, "width": 400, "size": 23, "en": "You end up ahead of everyone else\nin that very area.", "ja": "かえってその分野で\n人より先に行くことがある。", "zh-Hans": "到头来，偏偏在这件事上\n走到了别人前面。", "zh-Hant": "到頭來，偏偏在這件事上\n走到了別人前面。"},
       {"x": 27.0, "y": 496.83, "width": 400, "size": 22, "en": "Like the swelling where you took a hit.", "ja": "殴られたところが腫れ上がるみたいに。", "zh-Hans": "就像挨打的地方肿了起来。", "zh-Hant": "就像挨打的地方腫了起來。"},
       {"x": 465.33, "y": 496.83, "width": 400, "size": 23, "en": "Makes your weak spot nice and easy\nto see. And to hit.", "ja": "弱いところがよく見えて、\n狙いやすいようにね。", "zh-Hans": "弱点一眼就能看见，\n打起来也方便。", "zh-Hant": "弱點一眼就能看見，\n打起來也方便。"}
     ]
@@ -3203,6 +3207,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1343.png",
     original: "어떤 사람들은 삶의 대부분을 의미 없는 일을 하며 보내야 하는 희생 제물로 바쳐진다 그래서 그 나머지가 마치 의미 있는 일을 하고 있는 것처럼 느낄 수 있게 그렇게 엉성해도 원래 없는 거라",
+    transcript: {"ko":"어떤 사람들은 삶의 대부분을 의미 없는 일을 하며 보내야 하는 희생 제물로 바쳐진다 그래서 그 나머지가 마치 의미 있는 일을 하고 있는 것처럼 느낄 수 있게 그렇게 엉성해도 원래 없는 거라","en":"Some people are offered up as sacrifices, made to spend most of their lives doing meaningless work. So the rest can feel as if they’re doing something meaningful. Even if it’s that flimsy. There was never any meaning to begin with.","ja":"ある人たちは生け贄にされて、人生の大半を意味のない仕事に費やさなければならない。 残りの人たちが、さも意味のあることをしている気になれるように。 そんなにお粗末でも。 もともと意味なんてないから。","zh-Hans":"有些人被当作祭品献上，一生中大半时间都得用来做无意义的事。 好让其余的人觉得自己做的事好像有意义。 哪怕这么粗糙。 因为意义原本就没有。","zh-Hant":"有些人被當作祭品獻上，一生中大半時間都得用來做無意義的事。 好讓其餘的人覺得自己做的事好像有意義。 哪怕這麼粗糙。 因為意義原本就沒有。"},
     lines: [
       {"x": 35.12, "y": 174.12, "width": 400, "size": 23, "en": "Some people are offered up as sacrifices,\nmade to spend most of their lives\ndoing meaningless work.", "ja": "ある人たちは生け贄にされて、\n人生の大半を意味のない仕事に\n費やさなければならない。", "zh-Hans": "有些人被当作祭品献上，\n一生中大半时间都得用来\n做无意义的事。", "zh-Hant": "有些人被當作祭品獻上，\n一生中大半時間都得用來\n做無意義的事。"},
       {"x": 464.5, "y": 174.12, "width": 400, "size": 23, "en": "So the rest can feel as if\nthey’re doing something meaningful.", "ja": "残りの人たちが、さも意味のあることを\nしている気になれるように。", "zh-Hans": "好让其余的人觉得\n自己做的事好像有意义。", "zh-Hant": "好讓其餘的人覺得\n自己做的事好像有意義。"},
@@ -3746,13 +3751,14 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1448.png",
     original: "돈이 행복을 보장하진 않지만, 불행은 막아줄 수 있습니다 돈이 정말 중요하군요 네, 돈의 중요성을 간과하지 마세요 근데 그렇게 중요한 걸 왜 너만 많이 가지고 있어 예? 이 씨발라마",
+    transcript: {"ko":"돈이 행복을 보장하진 않지만, 불행은 막아줄 수 있습니다 돈이 정말 중요하군요 네, 돈의 중요성을 간과하지 마세요 근데 그렇게 중요한 걸 왜 너만 많이 가지고 있어 예? 이 씨발라마","en":"Money can’t guarantee happiness, but it can keep misery at bay. So money really matters. Yes. Don’t underestimate it. Then if it matters so much, why are YOU the one who’s got so much of it? Pardon? You motherfucker.","ja":"お金で幸せは保証できませんが、不幸は防げます。 お金って本当に大事なんですね。 ええ、その大切さを見くびらないで。 そんなに大事なものを、なんでお前だけがたくさん持ってるんだ。 え？ このクソ野郎。","zh-Hans":"钱不能保证幸福，但能挡住不幸。 原来钱这么重要。 是的，别低估钱的重要性。 既然这么重要，凭什么就你一个人有那么多？ 啊？ 你他妈个混蛋。","zh-Hant":"錢不能保證幸福，但能擋住不幸。 原來錢這麼重要。 是的，別低估錢的重要性。 既然這麼重要，憑什麼就你一個人有那麼多？ 蛤？ 你他媽個混蛋。"},
     lines: [
       {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "Money can’t guarantee happiness,\nbut it can keep misery at bay.", "ja": "お金で幸せは保証できませんが、\n不幸は防げます。", "zh-Hans": "钱不能保证幸福，\n但能挡住不幸。", "zh-Hant": "錢不能保證幸福，\n但能擋住不幸。"},
       {"x": 464.5, "y": 181.88, "width": 188, "size": 22, "en": "So money\nreally matters.", "ja": "お金って本当に\n大事なんですね。", "zh-Hans": "原来钱\n这么重要。", "zh-Hant": "原來錢\n這麼重要。"},
       {"x": 673.5, "y": 181.88, "width": 193, "size": 21, "en": "Yes. Don’t\nunderestimate it.", "ja": "ええ、その大切さを\n見くびらないで。", "zh-Hans": "是的，别低估\n钱的重要性。", "zh-Hant": "是的，別低估\n錢的重要性。"},
-      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "Then if it matters so much, why are YOU\nthe one who’s got so much of it?", "ja": "そんなに大事なものを、なんで\nお前だけがたくさん持ってるんだ。", "zh-Hans": "既然这么重要，凭什么就你\n有那么多？", "zh-Hant": "既然這麼重要，憑什麼就你\n有那麼多？"},
+      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "Then if it matters so much, why are YOU\nthe one who’s got so much of it?", "ja": "そんなに大事なものを、なんで\nお前だけがたくさん持ってるんだ。", "zh-Hans": "既然这么重要，凭什么就你\n一个人有那么多？", "zh-Hant": "既然這麼重要，憑什麼就你\n一個人有那麼多？"},
       {"x": 360.12, "y": 561.25, "width": 87, "size": 21, "align": "middle", "en": "Pardon?", "ja": "え？", "zh-Hans": "啊？", "zh-Hant": "蛤？"},
-      {"x": 464.5, "y": 486.25, "width": 162, "size": 21, "en": "You motherfucker.", "ja": "このクソ野郎。", "zh-Hans": "你他妈个混蛋。", "zh-Hant": "你他媽個混蛋。"}
+      {"x": 464.5, "y": 486.25, "width": 134, "size": 21, "en": "You motherfucker.", "ja": "このクソ野郎。", "zh-Hans": "你他妈个混蛋。", "zh-Hant": "你他媽個混蛋。"}
     ]
   },
   "1452": {
@@ -4024,11 +4030,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1481.png",
     original: "나 작가가 꿈인데... 글을 너무 못 쓰는 것 같아ㅠ 작가라는 건 글을 잘 쓰는 사람이 되는 게 아니야 글을 쓰고 싶은 사람이 되는 거야 그런 마음들이 모여 지금의 출판시장을 만들었잖아",
+    transcript: {"ko":"나 작가가 꿈인데... 글을 너무 못 쓰는 것 같아ㅠ 작가라는 건 글을 잘 쓰는 사람이 되는 게 아니야 글을 쓰고 싶은 사람이 되는 거야 그런 마음들이 모여 지금의 출판시장을 만들었잖아","en":"I dream of being a writer… but I think I suck at writing. T_T Being a writer isn’t about becoming someone who writes well. It’s about becoming someone who wants to write. Put all those feelings together and you get today’s publishing market.","ja":"作家になるのが夢なんだけど…書くのが下手すぎる気がする（泣） 作家っていうのは、文章がうまい人になることじゃない。 書きたい人になるってことだ。 そんな思いが集まって、今の出版市場ができたんだろ。","zh-Hans":"我梦想当作家……可我好像写得太烂了呜呜。 当作家不是要成为一个写得好的人。 而是要成为一个想写的人。 正是这些心情凑在一起，才有了今天的出版市场嘛。","zh-Hant":"我夢想當作家……可我好像寫得太爛了嗚嗚。 當作家不是要成為一個寫得好的人。 而是要成為一個想寫的人。 正是這些心情湊在一起，才有了今天的出版市場嘛。"},
     lines: [
-      {"x": 35.12, "y": 193.12, "width": 394, "size": 21, "en": "I dream of being a writer…\nbut I think I really suck at writing. :(", "ja": "作家になるのが夢なんだけど…\n書くのが下手すぎる気がする（泣）", "zh-Hans": "我梦想当作家……\n可我好像写得太烂了呜呜。", "zh-Hant": "我夢想當作家……\n可我好像寫得太爛了嗚嗚。"},
+      {"x": 35.12, "y": 193.12, "width": 394, "size": 21, "en": "I dream of being a writer…\nbut I think I suck at writing. T_T", "ja": "作家になるのが夢なんだけど…\n書くのが下手すぎる気がする（泣）", "zh-Hans": "我梦想当作家……\n可我好像写得太烂了呜呜。", "zh-Hant": "我夢想當作家……\n可我好像寫得太爛了嗚嗚。"},
       {"x": 464.5, "y": 193.12, "width": 400, "size": 21, "en": "Being a writer isn’t about becoming someone\nwho writes well.", "ja": "作家っていうのは、文章がうまい人に\nなることじゃない。", "zh-Hans": "当作家不是要成为一个\n写得好的人。", "zh-Hant": "當作家不是要成為一個\n寫得好的人。"},
       {"x": 35.12, "y": 497.5, "width": 400, "size": 21, "en": "It’s about becoming someone who wants to write.", "ja": "書きたい人になるってことだ。", "zh-Hans": "而是要成为一个想写的人。", "zh-Hant": "而是要成為一個想寫的人。"},
-      {"x": 464.5, "y": 497.5, "width": 400, "size": 21, "en": "Put all those feelings together and you get\ntoday’s publishing market.", "ja": "そういう気持ちが寄り集まって、\n今の出版市場ができたじゃないか。", "zh-Hans": "正是这些心情凑在一起，\n才有了今天的出版市场嘛。", "zh-Hant": "正是這些心情湊在一起，\n才有了今天的出版市場嘛。"}
+      {"x": 464.5, "y": 497.5, "width": 400, "size": 21, "en": "Put all those feelings together and you get\ntoday’s publishing market.", "ja": "そんな思いが集まって、今の出版市場が\nできたんだろ。", "zh-Hans": "正是这些心情凑在一起，\n才有了今天的出版市场嘛。", "zh-Hant": "正是這些心情湊在一起，\n才有了今天的出版市場嘛。"}
     ]
   },
   "1482": {
@@ -4241,11 +4248,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1254.png",
     original: "밤에 택배 일용직노동자들이 도로 연석에 줄줄이 앉아 어둠 속에서 식사하는 것을 보면 지금 역사가 발전해왔던 거 맞나? 하는 의문이 든다 하지만 그 모두가 마치 어떤 풍경처럼 자연스러워서",
+    transcript: {"ko":"밤에 택배 일용직노동자들이 도로 연석에 줄줄이 앉아 어둠 속에서 식사하는 것을 보면 지금 역사가 발전해왔던 거 맞나? 하는 의문이 든다 하지만 그 모두가 마치 어떤 풍경처럼 자연스러워서","en":"At night I see day laborers from the parcel depot sitting in a row on the curb, eating in the dark. Has history really moved forward? It makes me wonder. And yet it all looks so natural, like part of the scenery…","ja":"夜、宅配の日雇い労働者たちが縁石にずらっと腰を下ろし、暗がりで食事をしているのを見ると、 歴史って、本当に進歩してきたのか？ そんな疑問がわく。 でも、それが何もかも風景のように自然に見えて。","zh-Hans":"夜里看见快递日工沿着马路牙子坐成一排，在黑暗里吃饭， 历史真的进步了吗？ 我不由得这样想。 可这一切看起来那么自然，就像一道寻常的风景……","zh-Hant":"夜裡看見做快遞的臨時工沿著路緣坐成一排，在黑暗裡吃飯， 歷史真的進步了嗎？ 我不由得這樣想。 可是這一切看起來那麼自然，就像一道尋常的風景……"},
     lines: [
       {"x": 35.12, "y": 184.75, "width": 403, "size": 23, "en": "At night I see day laborers from the parcel\ndepot sitting in a row on the curb,\neating in the dark.", "ja": "夜、宅配の日雇い労働者たちが縁石に\nずらっと腰を下ろし、暗がりで\n食事をしているのを見ると、", "zh-Hans": "夜里看见快递日工沿着马路牙子\n坐成一排，在黑暗里吃饭，", "zh-Hant": "夜裡看見做快遞的臨時工沿著路緣\n坐成一排，在黑暗裡吃飯，"},
       {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "Has history really moved forward?", "ja": "歴史って、本当に進歩してきたのか？", "zh-Hans": "历史真的进步了吗？", "zh-Hant": "歷史真的進步了嗎？"},
       {"x": 35.12, "y": 489.12, "width": 403, "size": 23, "en": "It makes me wonder.", "ja": "そんな疑問がわく。", "zh-Hans": "我不由得这样想。", "zh-Hant": "我不由得這樣想。"},
-      {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "And yet it all looks so natural,\nas if it were just part of the scenery.", "ja": "でも、それが何もかも風景のように\n自然に見えて。", "zh-Hans": "可是这一切看起来又那么自然，\n像一幅寻常的街景。", "zh-Hant": "可是這一切看起來又那麼自然，\n像一幅尋常的街景。"}
+      {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "And yet it all looks so natural,\nlike part of the scenery…", "ja": "でも、それが何もかも風景のように\n自然に見えて。", "zh-Hans": "可这一切看起来那么自然，\n就像一道寻常的风景……", "zh-Hant": "可是這一切看起來那麼自然，\n就像一道尋常的風景……"}
     ]
   },
   "1255": {
