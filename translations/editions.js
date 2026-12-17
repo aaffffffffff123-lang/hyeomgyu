@@ -46,6 +46,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0014.png",
     original: "스스로가 가치 없이 느껴져서 슬프신가요 혹시 자신이 가치가 있어야 한다고 생각하는 건 아니겠죠 저희가 해드릴 건 없어요 자기 만족에 타인을 이용하지 않기로 해요",
+    transcript: {"ko":"스스로가 가치 없이 느껴져서 슬프신가요 혹시 자신이 가치가 있어야 한다고 생각하는 건 아니겠죠 저희가 해드릴 건 없어요 자기 만족에 타인을 이용하지 않기로 해요","en":"Sad because you feel worthless? Surely you don’t think you need to have value? There’s nothing we can do for you. Let’s not use others to feel better.","ja":"自分に価値がない気がして悲しいですか。 まさか、自分には価値が必要だと思っていませんよね。 こちらでできることはありません。 自己満足に人を利用するのはやめましょう。","zh-Hans":"觉得自己没有价值，很难过吗？ 你该不会觉得自己一定得有价值吧？ 我们没什么能为你做的。 别拿别人来满足自己，好吗？","zh-Hant":"覺得自己沒有價值，很難過嗎？ 你該不會覺得自己一定得有價值吧？ 我們沒什麼能為你做的。 別拿別人來滿足自己，好嗎？"},
     lines: [
       {"x": 28.76, "y": 178.16, "width": 406.38, "size": 26.6, "en": "Sad because you feel\nworthless?", "ja": "自分に価値がない気がして\n悲しいですか。", "zh-Hans": "觉得自己没有价值，\n很难过吗？", "zh-Hant": "覺得自己沒有價值，\n很難過嗎？"},
       {"x": 466.89, "y": 180.29, "width": 406.38, "size": 26.6, "en": "Surely you don’t think\nyou need to have value?", "ja": "まさか、自分には価値が必要だと\n思っていませんよね。", "zh-Hans": "你该不会觉得\n自己一定得有价值吧？", "zh-Hant": "你該不會覺得\n自己一定得有價值吧？"},
@@ -1337,11 +1338,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0667.png",
     original: "사람들과 어울리는 방법을 모르겠어요 아냐 내가 봤을 땐 넌 분명히 알고 있어 심지어 잘 알고 또 잘해 정말요..........? 어 근데 존나 하나도 안 통해",
+    transcript: {"ko":"사람들과 어울리는 방법을 모르겠어요 아냐 내가 봤을 땐 넌 분명히 알고 있어 심지어 잘 알고 또 잘해 정말요..........? 어 근데 존나 하나도 안 통해","en":"I don’t know how to fit in with people. No, I’ve seen you. You know how. In fact, you know it well. You’re good at it. Really………? Yeah. It just never fucking works.","ja":"人とうまく付き合う方法がわかりません。 いや、見てると君はちゃんとわかってる。それもよく知ってるし、うまいよ。 本当ですか………？ うん。でもクソほども通じてない。","zh-Hans":"我不知道怎么跟人打成一片。 不，我看你明明知道怎么做。你不光很懂，还挺会的。 真的………？ 对。就是他妈的一点用都没有。","zh-Hant":"我不知道怎麼跟人打成一片。 不，我看你明明知道怎麼做。你不只很懂，還挺會的。 真的………？ 對。就是他媽的一點用都沒有。"},
     lines: [
       {"x": 27.62, "y": 175.62, "width": 403, "size": 26, "en": "I don’t know how to fit in with people.", "ja": "人とうまく付き合う方法が\nわかりません。", "zh-Hans": "我不知道怎么跟人打成一片。", "zh-Hant": "我不知道怎麼跟人打成一片。"},
       {"x": 465.75, "y": 175.62, "width": 403, "size": 25, "en": "No, I’ve seen you. You know how.\nIn fact, you know it well. You’re good at it.", "ja": "いや、見てると君はちゃんとわかってる。\nそれもよく知ってるし、うまいよ。", "zh-Hans": "不，我看你明明知道怎么做。\n你不光很懂，还挺会的。", "zh-Hant": "不，我看你明明知道怎麼做。\n你不只很懂，還挺會的。"},
       {"x": 27.62, "y": 486.25, "width": 403, "size": 26, "en": "Really………?", "ja": "本当ですか………？", "zh-Hans": "真的………？", "zh-Hant": "真的………？"},
-      {"x": 874.75, "y": 487.25, "width": 403, "size": 25, "align": "end", "en": "Yeah. It just never fucking works.", "ja": "うん。でもびっくりするほど通じてない。", "zh-Hans": "对。就是他妈的一点用都没有。", "zh-Hant": "對。就是他媽的一點用都沒有。"}
+      {"x": 874.75, "y": 487.25, "width": 403, "size": 25, "align": "end", "en": "Yeah. It just never fucking works.", "ja": "うん。でもクソほども通じてない。", "zh-Hans": "对。就是他妈的一点用都没有。", "zh-Hant": "對。就是他媽的一點用都沒有。"}
     ]
   },
   "0669": {
@@ -1391,8 +1393,9 @@ Object.assign(comicPages, {
     height: 740.625,
     mask: "masks/0690.png",
     original: "만일 누군가 너를 아무 이유 없이 존나 싫어하면 이유를 찾아 씨발아 상식적으로 생각해 너만 모르는 이유가 있단다 하긴 그게 안 되니까 널 싫어하는 거겠지ㅎ",
+    transcript: {"ko":"만일 누군가 너를 아무 이유 없이 존나 싫어하면 이유를 찾아 씨발아 상식적으로 생각해 너만 모르는 이유가 있단다 하긴 그게 안 되니까 널 싫어하는 거겠지ㅎ","en":"If someone fucking hates you for no reason, find the reason, asshole. Use some common sense. You’re the only one who doesn’t know why. Then again, maybe the fact you can’t is why they hate you. Heh.","ja":"誰かが理由もなくお前を死ぬほど嫌ってたら、 理由を探せよ、クソ野郎。 常識で考えな。理由を知らないのはお前だけだよ。 まあ、それができないから嫌われてるんだろうね。笑","zh-Hans":"要是有人无缘无故恨你恨得要死， 那就找找原因啊，混蛋。 用常识想想吧。只有你自己不知道原因。 不过，连这都想不明白，大概就是人家讨厌你的原因吧，呵。","zh-Hant":"要是有人無緣無故恨你恨得要死， 那就找找原因啊，混蛋。 用常識想想吧。只有你自己不知道原因。 不過，連這都想不明白，大概就是人家討厭你的原因吧，呵。"},
     lines: [
-      {"x": 27.0, "y": 103.12, "width": 403, "size": 25, "en": "If someone hates your guts\nfor no reason,", "ja": "誰かが理由もなく\nお前を死ぬほど嫌ってたら、", "zh-Hans": "要是有人无缘无故\n恨你恨得要死，", "zh-Hant": "要是有人無緣無故\n恨你恨得要死，"},
+      {"x": 27.0, "y": 103.12, "width": 403, "size": 25, "en": "If someone fucking hates you\nfor no reason,", "ja": "誰かが理由もなく\nお前を死ぬほど嫌ってたら、", "zh-Hans": "要是有人无缘无故\n恨你恨得要死，", "zh-Hant": "要是有人無緣無故\n恨你恨得要死，"},
       {"x": 465.75, "y": 107.12, "width": 403, "size": 27, "en": "find the reason, asshole.", "ja": "理由を探せよ、クソ野郎。", "zh-Hans": "那就找找原因啊，混蛋。", "zh-Hant": "那就找找原因啊，混蛋。"},
       {"x": 27.0, "y": 414.38, "width": 403, "size": 25, "en": "Use some common sense.\nYou’re the only one who doesn’t know why.", "ja": "常識で考えな。\n理由を知らないのはお前だけだよ。", "zh-Hans": "用常识想想吧。\n只有你自己不知道原因。", "zh-Hant": "用常識想想吧。\n只有你自己不知道原因。"},
       {"x": 465.75, "y": 414.38, "width": 403, "size": 26, "en": "Then again, maybe the fact you can’t\nis why they hate you. Heh.", "ja": "まあ、それができないから\n嫌われてるんだろうね。笑", "zh-Hans": "不过，连这都想不明白，\n大概就是人家讨厌你的原因吧，呵。", "zh-Hant": "不過，連這都想不明白，\n大概就是人家討厭你的原因吧，呵。"}
@@ -2119,6 +2122,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1083.png",
     original: "책 사주세요 현규 배고파요 여러분 그거 아세요? 제 책 사신 분들은 제 친구인데 2권을 안 사면 절교예요 (현재까지 약 9백 명 정도의 친구를 잃었습니다)",
+    transcript: {"ko":"책 사주세요 현규 배고파요 여러분 그거 아세요? 제 책 사신 분들은 제 친구인데 2권을 안 사면 절교예요 (현재까지 약 9백 명 정도의 친구를 잃었습니다)","en":"Please buy my book. Hyeongyu's hungry. Hey, did you know? If you bought my book, we're friends. Skip Volume 2 and we're through. (So far, I've lost about 900 friends.)","ja":"本買って。ヒョンギュ、お腹すいた。 みなさん、知ってました？ 私の本を買ってくれた人は友達です。 でも2巻を買わなきゃ絶交です。 （今のところ友達を約900人失いました）","zh-Hans":"请买我的书吧，Hyeongyu 肚子饿了。 大家知道吗？ 买过我书的人都是我的朋友。 但不买第2卷就绝交。 （到目前为止，我已经失去了大约900个朋友。）","zh-Hant":"請買我的書吧，Hyeongyu 肚子餓了。 大家知道嗎？ 買過我書的人都是我的朋友。 但不買第2集就絕交。 （到目前為止，我已經失去了大約900個朋友。）"},
     lines: [
       {"x": 27.0, "y": 164.25, "width": 403, "size": 24, "en": "Please buy my book. Hyeongyu's hungry.", "ja": "本買って。ヒョンギュ、お腹すいた。", "zh-Hans": "请买我的书吧，Hyeongyu 肚子饿了。", "zh-Hant": "請買我的書吧，Hyeongyu 肚子餓了。"},
       {"x": 465.75, "y": 166.25, "width": 403, "size": 26, "en": "Hey, did you know?", "ja": "みなさん、知ってました？", "zh-Hans": "大家知道吗？", "zh-Hant": "大家知道嗎？"},
@@ -2174,8 +2178,9 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1112.png",
     original: "사람은 자기가 생각한 만큼만 사랑 받기 마련이고 우린 자신의 크기에 맞는 사랑을 선택한단다 그럼... 전부 제 탓이란 말인가요...? 우엥~! 그래 맞아!!",
+    transcript: {"ko":"사람은 자기가 생각한 만큼만 사랑 받기 마련이고 우린 자신의 크기에 맞는 사랑을 선택한단다 그럼... 전부 제 탓이란 말인가요...? 우엥~! 그래 맞아!!","en":"We get as much love as we think we deserve. We pick a love that’s just our size. So… it's all my fault…? Waaah! Yep, that's right!!","ja":"人は自分で思う分だけ愛されるもの。みんな自分の大きさに合う愛を選ぶんだよ。 じゃあ…全部私のせいなんですか…？ うえーん！ うん、そうだよ！！","zh-Hans":"人觉得自己配得上多少爱，就会得到多少。我们选的爱，大小都跟自己相称。 那……全都是我的错吗……？ 呜哇！ 对，没错！！","zh-Hant":"人覺得自己配得上多少愛，就會得到多少。我們選的愛，大小都跟自己相稱。 那……全都是我的錯嗎……？ 嗚哇！ 對，沒錯！！"},
     lines: [
-      {"x": 27.62, "y": 175.62, "width": 403, "size": 23, "en": "People get as much love as they think\nthey deserve. We choose a love\nthat's our own size.", "ja": "人は自分で思う分だけ愛されるもの。\nみんな自分の大きさに合う愛を\n選ぶんだよ。", "zh-Hans": "人觉得自己配得上多少爱，就会得到\n多少。我们选的爱，大小都跟\n自己相称。", "zh-Hant": "人覺得自己配得上多少愛，就會得到\n多少。我們選的愛，大小都跟\n自己相稱。"},
+      {"x": 27.62, "y": 175.62, "width": 403, "size": 23, "en": "We get as much love as we think we\ndeserve. We pick a love that’s just\nour size.", "ja": "人は自分で思う分だけ愛されるもの。\nみんな自分の大きさに合う愛を\n選ぶんだよ。", "zh-Hans": "人觉得自己配得上多少爱，就会得到\n多少。我们选的爱，大小都跟\n自己相称。", "zh-Hant": "人覺得自己配得上多少愛，就會得到\n多少。我們選的愛，大小都跟\n自己相稱。"},
       {"x": 465.75, "y": 177.62, "width": 403, "size": 24, "en": "So… it's all my fault…?", "ja": "じゃあ…全部私のせいなんですか…？", "zh-Hans": "那……全都是我的错吗……？", "zh-Hant": "那……全都是我的錯嗎……？"},
       {"x": 162.62, "y": 491.25, "width": 106, "size": 24, "en": "Waaah!", "ja": "うえーん！", "zh-Hans": "呜哇！", "zh-Hant": "嗚哇！"},
       {"x": 465.75, "y": 491.25, "width": 403, "size": 26, "en": "Yep, that's right!!", "ja": "うん、そうだよ！！", "zh-Hans": "对，没错！！", "zh-Hant": "對，沒錯！！"}
@@ -2954,6 +2959,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1236.png",
     original: "결핍과 불만이 발전으로 이끈다 그런데 성간우주에 진출할 정도의 문명이 되려면 도대체 그 내면의 공허함이 얼마나 깊어야 가능할지 또 얼마나 악착같이 살아남았을지",
+    transcript: {"ko":"결핍과 불만이 발전으로 이끈다 그런데 성간우주에 진출할 정도의 문명이 되려면 도대체 그 내면의 공허함이 얼마나 깊어야 가능할지 또 얼마나 악착같이 살아남았을지","en":"Want and discontent drive progress. For a civilization to make it into interstellar space, though… how deep must the emptiness inside it run? How fiercely must it have clung to life?","ja":"欠乏と不満が進歩をもたらす。 でも、恒星間空間へ進出できるほどの文明になるには、 その内なる空虚はどれほど深くなければならないのか。 どれだけ必死に生き延びてきたのか。","zh-Hans":"匮乏和不满推动进步。 不过，要让一个文明有能力进入星际空间， 它内心的空洞究竟得有多深？ 它又是多么拼命才活到了那一步？","zh-Hant":"匱乏和不滿推動進步。 不過，要讓一個文明有能力進入星際空間， 它內心的空洞究竟得有多深？ 它又是多麼拚命才活到了那一步？"},
     lines: [
       {"x": 35.12, "y": 181.62, "width": 400, "size": 23, "en": "Want and discontent drive progress.", "ja": "欠乏と不満が進歩をもたらす。", "zh-Hans": "匮乏和不满推动进步。", "zh-Hant": "匱乏和不滿推動進步。"},
       {"x": 464.5, "y": 181.62, "width": 400, "size": 23, "en": "For a civilization to make it\ninto interstellar space, though…", "ja": "でも、恒星間空間へ進出できるほどの\n文明になるには、", "zh-Hans": "不过，要让一个文明\n有能力进入星际空间，", "zh-Hant": "不過，要讓一個文明\n有能力進入星際空間，"},
@@ -3663,6 +3669,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1435.png",
     original: "모노가미 작가의 하루 작가님 작품 너무 좋아요 허허 저도 사랑합니다 작가님 작품으로 위로를 받아요~ (평소에 존나 구리다고 생각하던 작가) (차단함)",
+    transcript: {"ko":"모노가미 작가의 하루 작가님 작품 너무 좋아요 허허 저도 사랑합니다 작가님 작품으로 위로를 받아요~ (평소에 존나 구리다고 생각하던 작가) (차단함)","en":"A day in the life of a monogamous artist I love your work. Heh heh. I love you too. Your work brings me comfort! (An artist whose work I’ve always thought was shit) (blocked)","ja":"モノガミー作家の一日 先生の作品、大好きです。 はは、私も愛してますよ。 先生の作品に癒やされてます～ （前からクソダサいと思ってた作家） （ブロック）","zh-Hans":"一个信奉单偶制的艺术家的一天 我好喜欢您的作品。 呵呵，我也爱你。 您的作品给了我安慰～ （我一直觉得作品烂得要死的那个艺术家） （已拉黑）","zh-Hant":"一個信奉單偶制的藝術家的一天 我好喜歡您的作品。 呵呵，我也愛你。 您的作品給了我安慰～ （我一直覺得作品爛得要死的那個藝術家） （已封鎖）"},
     lines: [
       {"x": 35.12, "y": 180.38, "width": 401, "size": 22, "en": "A day in the life of a monogamous artist", "ja": "モノガミー作家の一日", "zh-Hans": "一个信奉单偶制的艺术家的一天", "zh-Hant": "一個信奉單偶制的藝術家的一天"},
       {"x": 35.12, "y": 240.38, "width": 172, "size": 23, "en": "I love\nyour work.", "ja": "先生の作品、\n大好きです。", "zh-Hans": "我好喜欢\n您的作品。", "zh-Hant": "我好喜歡\n您的作品。"},
@@ -3833,11 +3840,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1464.png",
     original: "상사 욕을 개많이 하고 한숨 돌릴 때 문득, 어, 나도 이렇게 욕 먹고 있겠지 하는 생각이 들면 뭐 그것도 업무지 하고 신경 끄고 또 생각날 때마다 욕 개한다",
+    transcript: {"ko":"상사 욕을 개많이 하고 한숨 돌릴 때 문득, 어, 나도 이렇게 욕 먹고 있겠지 하는 생각이 들면 뭐 그것도 업무지 하고 신경 끄고 또 생각날 때마다 욕 개한다","en":"After I’ve talked a ton of shit about my boss and pause to catch my breath, it hits me. “Oh. People must talk shit about me like this too.” Well, that’s part of the job. I shrug it off and talk more shit every time I think of it.","ja":"上司の悪口をさんざん言ってひと息ついたとき、 ふと、 「あ、俺もこんなふうに言われてるんだろうな」って思ったら、 まあそれも仕事だし、と気にすんのをやめて、また思い出すたびボロクソに言う。","zh-Hans":"狠狠骂了一通上司，喘口气的时候， 突然想到， “啊，别人肯定也这么骂我吧。” 嘛，那也是工作的一部分。懒得管了，下次想起来照样往死里骂。","zh-Hant":"狠狠罵了一通上司，喘口氣的時候， 突然想到， 「啊，別人肯定也這麼罵我吧。」 嘛，那也是工作的一部分。懶得管了，下次想起來照樣往死裡罵。"},
     lines: [
       {"x": 35.12, "y": 189.38, "width": 400, "size": 21, "en": "After I’ve talked a ton of shit about my boss\nand pause to catch my breath,", "ja": "上司の悪口をさんざん言って\nひと息ついたとき、", "zh-Hans": "狠狠骂了一通上司，喘口气的时候，", "zh-Hant": "狠狠罵了一通上司，喘口氣的時候，"},
       {"x": 464.5, "y": 190.38, "width": 400, "size": 23, "en": "it hits me.", "ja": "ふと、", "zh-Hans": "突然想到，", "zh-Hant": "突然想到，"},
       {"x": 35.12, "y": 493.75, "width": 400, "size": 21, "en": "“Oh. People must talk shit about me\nlike this too.”", "ja": "「あ、俺もこんなふうに言われてるんだろうな」\nって思ったら、", "zh-Hans": "“啊，别人肯定也这么骂我吧。”", "zh-Hant": "「啊，別人肯定也這麼罵我吧。」"},
-      {"x": 464.5, "y": 494.75, "width": 400, "size": 23, "en": "Well, that’s part of the job. I let it go,\nthen talk more shit whenever it comes to mind.", "ja": "まあそれも仕事だし、と気にすんのをやめて、\nまた思い出すたびボロクソに言う。", "zh-Hans": "嘛，那也是工作的一部分。懒得管了，\n下次想起来照样往死里骂。", "zh-Hant": "嘛，那也是工作的一部分。懶得管了，\n下次想起來照樣往死裡罵。"}
+      {"x": 464.5, "y": 494.75, "width": 400, "size": 23, "en": "Well, that’s part of the job. I shrug it off\nand talk more shit every time I think of it.", "ja": "まあそれも仕事だし、と気にすんのをやめて、\nまた思い出すたびボロクソに言う。", "zh-Hans": "嘛，那也是工作的一部分。懒得管了，\n下次想起来照样往死里骂。", "zh-Hant": "嘛，那也是工作的一部分。懶得管了，\n下次想起來照樣往死裡罵。"}
     ]
   },
   "1465": {
