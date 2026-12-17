@@ -100,10 +100,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0027.png",
     original: "항상 잘할 필요없어. 남한테 칭찬 받으려고 사는 거 아니잖아 근데 항상 잘하면 좋겠지 지금처럼 톡도 막 안 씹힐거고. 니가 친한 척할 때 기분 나쁘지도 않겠지",
+    transcript: {"ko":"항상 잘할 필요없어. 남한테 칭찬 받으려고 사는 거 아니잖아 근데 항상 잘하면 좋겠지 지금처럼 톡도 막 안 씹힐거고. 니가 친한 척할 때 기분 나쁘지도 않겠지","en":"You don’t always have to do well. You don’t live for praise. Still, it’d be nice if you did. People would stop ignoring your texts. And I wouldn’t mind you acting like we’re friends.","ja":"いつもうまくやらなくていいよ。褒められるために生きてないでしょ。 でも、いつもできたらいいよね。 今みたいに既読スルーもされないし。仲良しぶられても、嫌な気はしないだろうね。","zh-Hans":"不必事事都做得好。你又不是为了让人夸才活着。 不过，能一直做得好也不错。 也不会像现在这样没人回你消息。你跟我装熟的时候，我也不会烦。","zh-Hant":"不必事事都做得好。你又不是為了讓人誇才活著。 不過，能一直做得好也不錯。 也不會像現在這樣被已讀不回。你跟我裝熟的時候，我也不會煩。"},
     lines: [
       {"x": 28.76, "y": 173.92, "width": 406.38, "size": 27.66, "en": "You don’t always have to do well.\nYou don’t live for praise.", "ja": "いつもうまくやらなくていいよ。\n褒められるために生きてないでしょ。", "zh-Hans": "不必事事都做得好。\n你又不是为了让人夸才活着。", "zh-Hant": "不必事事都做得好。\n你又不是為了讓人誇才活著。"},
       {"x": 435.15, "y": 484.55, "width": 202.13, "size": 27.66, "align": "end", "en": "Still, it’d be nice\nif you did.", "ja": "でも、いつも\nできたらいいよね。", "zh-Hans": "不过，能一直\n做得好也不错。", "zh-Hant": "不過，能一直\n做得好也不錯。"},
-      {"x": 466.89, "y": 482.42, "width": 408.51, "size": 27.66, "en": "Your texts might get replies.\nAnd I might not mind you\nacting so close.", "ja": "今みたいに既読スルーもされないし。\n仲良しぶられても、\n嫌な気はしないだろうね。", "zh-Hans": "也不会像现在这样没人回你消息。\n你跟我装熟的时候，\n我也不会烦。", "zh-Hant": "也不會像現在這樣被已讀不回。\n你跟我裝熟的時候，\n我也不會煩。"}
+      {"x": 466.89, "y": 482.42, "width": 408.51, "size": 27.66, "en": "People would stop ignoring your texts.\nAnd I wouldn’t mind you acting\nlike we’re friends.", "ja": "今みたいに既読スルーもされないし。\n仲良しぶられても、\n嫌な気はしないだろうね。", "zh-Hans": "也不会像现在这样没人回你消息。\n你跟我装熟的时候，\n我也不会烦。", "zh-Hant": "也不會像現在這樣被已讀不回。\n你跟我裝熟的時候，\n我也不會煩。"}
     ]
   },
   "0035": {
@@ -809,6 +810,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0364.png",
     original: "많은 사람들이 꿈도 없이 헤매다 아무 곳에나 정착할 때 자신이 진정 걷고 싶은 길을 선택해 묵묵히 걸어간 당신 보이시나요? 이제 그 대가를 치를 차례입니다",
+    transcript: {"ko":"많은 사람들이 꿈도 없이 헤매다 아무 곳에나 정착할 때 자신이 진정 걷고 싶은 길을 선택해 묵묵히 걸어간 당신 보이시나요? 이제 그 대가를 치를 차례입니다","en":"While so many drifted without a dream and settled wherever they landed, you chose the path you really wanted and quietly kept walking. Can you see it? Now it’s time to pay the price.","ja":"多くの人が夢もなくさまよい、行き着いた先に落ち着く中、 あなたは本当に歩きたい道を選び、黙々と歩いてきました。 見えますか？ さあ、その代償を払う番です。","zh-Hans":"许多人漫无目标地漂泊，随便找个地方就安顿了下来。 你却选了自己真正想走的路，默默地走了下去。 看见了吗？ 现在，该付出代价了。","zh-Hant":"許多人漫無目標地漂泊，隨便找個地方就安頓了下來。 你卻選了自己真正想走的路，默默地走了下去。 看見了嗎？ 現在，該付出代價了。"},
     lines: [
       {"x": 27.0, "y": 175.0, "width": 403, "size": 26, "en": "While so many drifted without a dream\nand settled wherever they landed,", "ja": "多くの人が夢もなくさまよい、\n行き着いた先に落ち着く中、", "zh-Hans": "许多人漫无目标地漂泊，\n随便找个地方就安顿了下来。", "zh-Hant": "許多人漫無目標地漂泊，\n隨便找個地方就安頓了下來。"},
       {"x": 465.75, "y": 175.0, "width": 403, "size": 26, "en": "you chose the path you really wanted\nand quietly kept walking.", "ja": "あなたは本当に歩きたい道を選び、\n黙々と歩いてきました。", "zh-Hans": "你却选了自己真正想走的路，\n默默地走了下去。", "zh-Hant": "你卻選了自己真正想走的路，\n默默地走了下去。"},
@@ -1212,10 +1214,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0582.png",
     original: "글쓰기는 모든 창작 분야의 기초체력 같은 거라고 생각해 글을 쓰는 사람이 내 주변에 더 많아졌으면 좋겠다 속으로 비웃어도 재밌고 대놓고 비꼬아도 재밌으니까",
+    transcript: {"ko":"글쓰기는 모든 창작 분야의 기초체력 같은 거라고 생각해 글을 쓰는 사람이 내 주변에 더 많아졌으면 좋겠다 속으로 비웃어도 재밌고 대놓고 비꼬아도 재밌으니까","en":"I think writing builds the basic stamina you need for any creative work. I wish more people around me wrote. It’s fun to snicker behind their backs, and just as fun to mock them to their face.","ja":"書くことって、どんな創作にも必要な基礎体力みたいなものだと思う。 身近に文章を書く人がもっと増えたらいいのに。 心の中で笑うのも楽しいし、 面と向かって皮肉るのも楽しいから。","zh-Hans":"我觉得写作就像基本体能，做哪一行创作都用得上。 真希望我身边写东西的人能再多一点。 偷偷笑话他们挺好玩， 当面挖苦他们也挺好玩。","zh-Hant":"我覺得寫作就像基本體能，做哪一行創作都用得上。 真希望我身邊寫東西的人能再多一點。 偷偷笑他們很好玩， 當面挖苦他們也很好玩。"},
     lines: [
       {"x": 27.0, "y": 180.25, "width": 403, "size": 24, "en": "I think writing builds the basic stamina\nyou need for any creative work.", "ja": "書くことって、どんな創作にも必要な\n基礎体力みたいなものだと思う。", "zh-Hans": "我觉得写作就像基本体能，\n做哪一行创作都用得上。", "zh-Hant": "我覺得寫作就像基本體能，\n做哪一行創作都用得上。"},
       {"x": 465.75, "y": 181.25, "width": 403, "size": 25, "en": "I wish more people around me wrote.", "ja": "身近に文章を書く人が\nもっと増えたらいいのに。", "zh-Hans": "真希望我身边写东西的人\n能再多一点。", "zh-Hant": "真希望我身邊寫東西的人\n能再多一點。"},
-      {"x": 27.0, "y": 492.5, "width": 403, "size": 26, "en": "It’s fun to laugh at them in private.", "ja": "心の中で笑うのも楽しいし、", "zh-Hans": "偷偷笑话他们挺好玩，", "zh-Hant": "偷偷笑他們很好玩，"},
+      {"x": 27.0, "y": 492.5, "width": 403, "size": 26, "en": "It’s fun to snicker behind their backs,", "ja": "心の中で笑うのも楽しいし、", "zh-Hans": "偷偷笑话他们挺好玩，", "zh-Hant": "偷偷笑他們很好玩，"},
       {"x": 465.75, "y": 492.5, "width": 403, "size": 26, "en": "and just as fun to mock them to their face.", "ja": "面と向かって皮肉るのも楽しいから。", "zh-Hans": "当面挖苦他们也挺好玩。", "zh-Hant": "當面挖苦他們也很好玩。"}
     ]
   },
@@ -1289,6 +1292,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0655.png",
     original: "내 문제는 남들에게 사랑 받는 것에 익숙지 않다는 것에 있는 거 같아 글쎄... 왜 익숙하지 않을까? 사랑을 못 받아서지... 그래 그럼 왜 못 받았을까?",
+    transcript: {"ko":"내 문제는 남들에게 사랑 받는 것에 익숙지 않다는 것에 있는 거 같아 글쎄... 왜 익숙하지 않을까? 사랑을 못 받아서지... 그래 그럼 왜 못 받았을까?","en":"Maybe my problem is that I’m not used to being loved by other people. Hmm… Why aren’t you used to it? Because nobody’s loved me… Right. And why was that?","ja":"私の問題は、人に愛されることに慣れてないってところだと思う。 さあ…。なんで慣れてないの？ 愛されなかったからだよ…。 そう。じゃあ、なんでだろうね？","zh-Hans":"我的问题大概是，不习惯被人爱。 嗯……为什么不习惯呢？ 因为没人爱我啊…… 对啊。那又是为什么呢？","zh-Hant":"我的問題大概是，不習慣被人愛。 嗯……為什麼不習慣呢？ 因為沒人愛我啊…… 對啊。那又是為什麼呢？"},
     lines: [
       {"x": 27.0, "y": 178.0, "width": 403, "size": 24, "en": "Maybe my problem is that I’m not used\nto being loved by other people.", "ja": "私の問題は、人に愛されることに\n慣れてないってところだと思う。", "zh-Hans": "我的问题大概是，\n不习惯被人爱。", "zh-Hant": "我的問題大概是，\n不習慣被人愛。"},
       {"x": 874.75, "y": 181.0, "width": 403, "size": 26, "align": "end", "en": "Hmm… Why aren’t you used to it?", "ja": "さあ…。なんで慣れてないの？", "zh-Hans": "嗯……为什么不习惯呢？", "zh-Hant": "嗯……為什麼不習慣呢？"},
@@ -1877,11 +1881,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0292.png",
     original: "니가 이런 모습인 건 절대 니 잘못이 아니야 어차피 니가 치워야 되잖아 그런 게 의미 있어? 설사 니 잘못이라도 상관없어 죄책감 가지지 마 똥을 누가 쌌든",
+    transcript: {"ko":"니가 이런 모습인 건 절대 니 잘못이 아니야 어차피 니가 치워야 되잖아 그런 게 의미 있어? 설사 니 잘못이라도 상관없어 죄책감 가지지 마 똥을 누가 쌌든","en":"You're like this, but it isn't your fault. Not one bit. You still have to clean it up. Does it even matter? Even if it is your fault, so what? Don't feel guilty. Whoever took a shit.","ja":"お前がこうなのは、絶対にお前のせいじゃない。 どうせお前が片づけるのに、そんなこと関係ある？ お前のせいだって構わない。気に病むな。 誰がクソしたって。","zh-Hans":"你成了现在这样，绝对不是你的错。 反正都得你来收拾，有区别吗？ 就算是你的错也没关系。别内疚。 管这屎是谁拉的。","zh-Hant":"你成了現在這樣，絕對不是你的錯。 反正都得你來收拾，有差嗎？ 就算是你的錯也沒關係。別內疚。 管這屎是誰拉的。"},
     lines: [
       {"x": 27.62, "y": 181.0, "width": 403, "size": 24, "en": "You're like this, but it isn't your fault.\nNot one bit.", "ja": "お前がこうなのは、絶対に\nお前のせいじゃない。", "zh-Hans": "你成了现在这样，\n绝对不是你的错。", "zh-Hant": "你成了現在這樣，\n絕對不是你的錯。"},
       {"x": 465.75, "y": 181.0, "width": 403, "size": 24, "en": "You still have to clean it up.\nDoes it even matter?", "ja": "どうせお前が片づけるのに、\nそんなこと関係ある？", "zh-Hans": "反正都得你来收拾，\n有区别吗？", "zh-Hant": "反正都得你來收拾，\n有差嗎？"},
       {"x": 27.62, "y": 490.62, "width": 403, "size": 23, "en": "Even if it is your fault, so what?\nDon't feel guilty.", "ja": "お前のせいだって構わない。\n気に病むな。", "zh-Hans": "就算是你的错也没关系。\n别内疚。", "zh-Hant": "就算是你的錯也沒關係。\n別內疚。"},
-      {"x": 435.62, "y": 523.62, "width": 194, "size": 20, "align": "end", "en": "Whoever took the shit.", "ja": "誰がクソしたって。", "zh-Hans": "管这屎是谁拉的。", "zh-Hant": "管這屎是誰拉的。"}
+      {"x": 435.62, "y": 523.62, "width": 194, "size": 20, "align": "end", "en": "Whoever took a shit.", "ja": "誰がクソしたって。", "zh-Hans": "管这屎是谁拉的。", "zh-Hant": "管這屎是誰拉的。"}
     ]
   },
   "0298": {
@@ -1911,6 +1916,7 @@ Object.assign(comicPages, {
     height: 696.875,
     mask: "masks/0303.png",
     original: "모두들 이 사실을 기억해. 타인에 의지해 세워진 자존감은 결국 타인에 의해서 무너지지만 스스로 조금씩 쌓아올린 자존감은 자고 일어나면 무너져있다는 것을!!",
+    transcript: {"ko":"모두들 이 사실을 기억해. 타인에 의지해 세워진 자존감은 결국 타인에 의해서 무너지지만 스스로 조금씩 쌓아올린 자존감은 자고 일어나면 무너져있다는 것을!!","en":"Everybody, remember this. Self-esteem built on other people will eventually be torn down by them. But build your self-esteem bit by bit, and it's in pieces when you wake up!!","ja":"みんな、覚えておいて。他人を頼りに築いた自己肯定感は いつか他人に壊されるけど、 自分で少しずつ積み上げた自己肯定感は、 ひと晩寝たら崩れてるってことを！！","zh-Hans":"大家要记住。靠别人建立起来的自尊， 终究也会被别人摧毁。 而靠自己一点点建立的自尊， 睡一觉醒来，就已经塌了！！","zh-Hant":"大家要記住。靠別人建立起來的自尊， 終究也會被別人摧毀。 而靠自己一點點建立的自尊， 睡一覺醒來，就已經塌了！！"},
     lines: [
       {"x": 27.62, "y": 79.38, "width": 403, "size": 25, "en": "Everybody, remember this.\nSelf-esteem built on other people", "ja": "みんな、覚えておいて。\n他人を頼りに築いた自己肯定感は", "zh-Hans": "大家要记住。\n靠别人建立起来的自尊，", "zh-Hant": "大家要記住。\n靠別人建立起來的自尊，"},
       {"x": 465.75, "y": 77.38, "width": 403, "size": 25, "en": "will eventually be torn down by them.", "ja": "いつか他人に壊されるけど、", "zh-Hans": "终究也会被别人摧毁。", "zh-Hant": "終究也會被別人摧毀。"},
@@ -1965,6 +1971,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0443.png",
     original: "감정은 자동차 매연 같은 불필요한 부산물이래 사람은 그 불필요함에 질식해서 병들어가는 거고 그게 우리를 있게 한 거잖아 마셔서 없애줄 여과기들이 필요하니까",
+    transcript: {"ko":"감정은 자동차 매연 같은 불필요한 부산물이래 사람은 그 불필요함에 질식해서 병들어가는 거고 그게 우리를 있게 한 거잖아 마셔서 없애줄 여과기들이 필요하니까","en":"They say emotions are a waste product, like car exhaust. And people get sick choking on all that waste. That's why we're here. They need filters to breathe it all in.","ja":"感情は車の排ガスみたいな、いらない副産物なんだって。 人はその余計なものにむせて、病んでいくんだって。 だから僕らがいるんだろ。 吸い取るフィルターが要るから。","zh-Hans":"听说情绪是种多余的副产物，像汽车尾气一样。 人被这些废物呛得喘不过气，慢慢就病了。 所以才有了我们啊。 总得有滤芯，把它们全都吸进去。","zh-Hant":"聽說情緒是種多餘的副產物，就像汽車廢氣。 人被這些廢物嗆得喘不過氣，慢慢就病了。 所以才有了我們啊。 總得有濾芯，把它們全都吸進去。"},
     lines: [
       {"x": 27.62, "y": 177.25, "width": 403, "size": 24, "en": "They say emotions are a waste product,\nlike car exhaust.", "ja": "感情は車の排ガスみたいな、\nいらない副産物なんだって。", "zh-Hans": "听说情绪是种多余的副产物，\n像汽车尾气一样。", "zh-Hant": "聽說情緒是種多餘的副產物，\n就像汽車廢氣。"},
       {"x": 465.75, "y": 177.25, "width": 403, "size": 24, "en": "And people get sick choking\non all that waste.", "ja": "人はその余計なものにむせて、\n病んでいくんだって。", "zh-Hans": "人被这些废物呛得喘不过气，\n慢慢就病了。", "zh-Hant": "人被這些廢物嗆得喘不過氣，\n慢慢就病了。"},
@@ -2736,6 +2743,7 @@ Object.assign(comicPages, {
     height: 668.75,
     mask: "masks/0153.png",
     original: "왜 그렇게 매사에 부정적이세요? 혼자 인생 다 산 것처럼? 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다...",
+    transcript: {"ko":"왜 그렇게 매사에 부정적이세요? 혼자 인생 다 산 것처럼? 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다... 죄송합니다...","en":"Why are you so negative about everything? Think you’ve seen it all or something? I’m sorry… I’m sorry… I’m sorry… I’m sorry… I’m sorry… I’m sorry…","ja":"なんで何にでもそんなに否定的なんですか。自分だけ人生を知り尽くしたみたいに。 すみません… すみません… すみません… すみません… すみません… すみません…","zh-Hans":"你怎么什么事都往坏处想？就你一个人看透人生了？ 对不起…… 对不起…… 对不起…… 对不起…… 对不起…… 对不起……","zh-Hant":"你怎麼什麼事都往壞處想？就你一個人看透人生了？ 對不起…… 對不起…… 對不起…… 對不起…… 對不起…… 對不起……"},
     lines: [
       {"x": 27.62, "y": 58.5, "width": 403, "size": 24, "en": "Why are you so negative about everything?\nThink you’ve seen it all or something?", "ja": "なんで何にでもそんなに否定的なんですか。\n自分だけ人生を知り尽くしたみたいに。", "zh-Hans": "你怎么什么事都往坏处想？\n就你一个人看透人生了？", "zh-Hant": "你怎麼什麼事都往壞處想？\n就你一個人看透人生了？"},
       {"x": 572.75, "y": 105.5, "width": 181, "size": 23, "en": "I’m sorry…", "ja": "すみません…", "zh-Hans": "对不起……", "zh-Hant": "對不起……"},
