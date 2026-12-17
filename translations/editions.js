@@ -1995,10 +1995,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0417.png",
     original: "분열된 나 서로 이질적인 파편으로 쪼개진 나는 자아를 직접 몽타주로 구성한다 브레히트 서사극이 줄거리를 중단해 관객 사이에서 환영을 제거하듯 문맥이 끊어진 생활은 삶이라는 환영을 제거하고 일상적인 세계가 가상이고 환상이라는 점을 폭로한다",
+    transcript: {"ko":"분열된 나 서로 이질적인 파편으로 쪼개진 나는 자아를 직접 몽타주로 구성한다 브레히트 서사극이 줄거리를 중단해 관객 사이에서 환영을 제거하듯 문맥이 끊어진 생활은 삶이라는 환영을 제거하고 일상적인 세계가 가상이고 환상이라는 점을 폭로한다","en":"My self is split into fragments, each unlike the next. I assemble them into a self by montage. Just as Brecht's epic theatre interrupts the plot to break the spell on the audience, a life stripped of context dispels the illusion we call life and exposes the everyday world as make-believe and fantasy.","ja":"分裂した私。ばらばらの異質な断片となった私は、それらを自らモンタージュして自己を構成する。 ブレヒトの叙事的演劇が筋を断ち切り、観客の幻想を取り払うように、 脈絡を失った暮らしは、人生という幻想を消し、 日常の世界が仮構であり、幻想であることを暴き出す。","zh-Hans":"分裂的我，碎成彼此相异的片段。我亲手用蒙太奇把这些片段拼成自我。 就像布莱希特的叙事剧打断情节，消除观众的幻觉， 失去连贯的日子，也消解了那叫作人生的幻觉， 揭露出日常世界的虚构与虚幻。","zh-Hant":"分裂的我，碎成彼此相異的片段。我親手用蒙太奇把這些片段拼成自我。 就像布萊希特的史詩劇場打斷情節，消除觀眾的幻覺， 失去連貫的日子，也消解了那叫作人生的幻覺， 揭露出日常世界的虛構與虛幻。"},
     lines: [
       {"x": 27.0, "y": 181.17, "width": 403, "size": 24, "en": "My self is split into fragments,\neach unlike the next. I assemble them\ninto a self by montage.", "ja": "分裂した私。ばらばらの異質な断片となった\n私は、それらを自らモンタージュして\n自己を構成する。", "zh-Hans": "分裂的我，碎成彼此相异的片段。\n我亲手用蒙太奇\n把这些片段拼成自我。", "zh-Hant": "分裂的我，碎成彼此相異的片段。\n我親手用蒙太奇\n把這些片段拼成自我。"},
-      {"x": 465.33, "y": 181.17, "width": 403, "size": 25, "en": "Brecht's epic theatre breaks the plot\nto dispel the audience's illusion.", "ja": "ブレヒトの叙事的演劇が筋を断ち切り、\n観客の幻想を取り払うように、", "zh-Hans": "就像布莱希特的叙事剧打断情节，\n消除观众的幻觉，", "zh-Hant": "就像布萊希特的史詩劇場打斷情節，\n消除觀眾的幻覺，"},
-      {"x": 27.0, "y": 492.0, "width": 403, "size": 24, "en": "a life stripped of context\ndispels the illusion called life", "ja": "文脈が途切れた生活は\n人生という幻想を取り払い、", "zh-Hans": "断了上下文的日子，\n也消除了名为人生的幻觉，", "zh-Hant": "斷了上下文的日子，\n也消除了名為人生的幻覺，"},
+      {"x": 465.33, "y": 181.17, "width": 403, "size": 25, "en": "Just as Brecht's epic theatre interrupts\nthe plot to break the spell on the audience,", "ja": "ブレヒトの叙事的演劇が筋を断ち切り、\n観客の幻想を取り払うように、", "zh-Hans": "就像布莱希特的叙事剧打断情节，\n消除观众的幻觉，", "zh-Hant": "就像布萊希特的史詩劇場打斷情節，\n消除觀眾的幻覺，"},
+      {"x": 27.0, "y": 492.0, "width": 403, "size": 24, "en": "a life stripped of context dispels the illusion\nwe call life", "ja": "脈絡を失った暮らしは、人生という\n幻想を消し、", "zh-Hans": "失去连贯的日子，也消解了那叫作\n人生的幻觉，", "zh-Hant": "失去連貫的日子，也消解了那叫作\n人生的幻覺，"},
       {"x": 465.33, "y": 492.0, "width": 403, "size": 25, "en": "and exposes the everyday world\nas make-believe and fantasy.", "ja": "日常の世界が仮構であり、\n幻想であることを暴き出す。", "zh-Hans": "揭露出日常世界的\n虚构与虚幻。", "zh-Hant": "揭露出日常世界的\n虛構與虛幻。"}
     ]
   },
@@ -2018,11 +2019,12 @@ Object.assign(comicPages, {
     height: 693.125,
     mask: "masks/0477.png",
     original: "콜라를 많이 마셔서 이가 다 썩었습니다. 누구의 잘못일까요? 자제하지 못하고 마구 마셔댄 개인의 잘못? 콜라? 콜라 제조사? 아뇨 바로 인류의 잘못입니다. 콜라를 많이 마시면 썩는 이를 가진 인체구조상의 문제를 개인의 탓으로 돌리지 마세요 뒤지기 싫으면",
+    transcript: {"ko":"콜라를 많이 마셔서 이가 다 썩었습니다. 누구의 잘못일까요? 자제하지 못하고 마구 마셔댄 개인의 잘못? 콜라? 콜라 제조사? 아뇨 바로 인류의 잘못입니다. 콜라를 많이 마시면 썩는 이를 가진 인체구조상의 문제를 개인의 탓으로 돌리지 마세요 뒤지기 싫으면","en":"I drank so much cola my teeth rotted. Whose fault is it? The person who couldn't stop drinking? The cola? The cola company? No. Humanity is to blame. Human teeth rot if you drink too much cola. Don't blame the individual for a design flaw. Unless you want to die.","ja":"コーラの飲みすぎで歯が全部腐りました。誰のせいでしょう？ 歯止めがきかずに飲みまくった個人？コーラ？ コーラのメーカー？ いいえ、人類のせいです。 コーラを飲みすぎると歯が腐るのは人体の構造上の問題。個人のせいにしないでください。くたばりたくなければ。","zh-Hans":"我喝太多可乐，牙全蛀了。这是谁的错？ 是那个管不住嘴、拼命喝的人？是可乐？还是可乐厂商？ 不，是全人类的错。 可乐喝多了牙会蛀，是人体构造的问题。别把账算到个人头上。不想死的话。","zh-Hant":"我喝太多可樂，牙全蛀了。這是誰的錯？ 是那個管不住嘴、拚命喝的人？是可樂？還是可樂廠商？ 不，是全人類的錯。 可樂喝多了牙會蛀，是人體構造的問題。別把帳算到個人頭上。不想死的話。"},
     lines: [
       {"x": 27.0, "y": 68.12, "width": 403, "size": 23, "en": "I drank so much cola my teeth rotted.\nWhose fault is it?", "ja": "コーラの飲みすぎで歯が全部腐りました。\n誰のせいでしょう？", "zh-Hans": "我喝太多可乐，牙全蛀了。\n这是谁的错？", "zh-Hant": "我喝太多可樂，牙全蛀了。\n這是誰的錯？"},
       {"x": 465.75, "y": 68.12, "width": 403, "size": 23, "en": "The person who couldn't stop drinking?\nThe cola? The cola company?", "ja": "歯止めがきかずに飲みまくった個人？\nコーラ？ コーラのメーカー？", "zh-Hans": "是那个管不住嘴、拼命喝的人？\n是可乐？还是可乐厂商？", "zh-Hant": "是那個管不住嘴、拚命喝的人？\n是可樂？還是可樂廠商？"},
       {"x": 27.0, "y": 377.75, "width": 403, "size": 23, "en": "No. Humanity is to blame.", "ja": "いいえ、人類のせいです。", "zh-Hans": "不，是全人类的错。", "zh-Hant": "不，是全人類的錯。"},
-      {"x": 465.75, "y": 376.75, "width": 403, "size": 22, "en": "Human teeth rot if you drink too much\ncola. Don't blame the individual for\na design flaw. Unless you want to die.", "ja": "コーラを飲みすぎると歯が腐るのは\n人体の構造上の問題。個人のせいに\nしないでください。ぶっ殺されますよ。", "zh-Hans": "可乐喝多了牙会蛀，是人体构造的问题。\n别把账算到个人头上。\n不想死的话。", "zh-Hant": "可樂喝多了牙會蛀，是人體構造的問題。\n別把帳算到個人頭上。\n不想死的話。"}
+      {"x": 465.75, "y": 376.75, "width": 403, "size": 22, "en": "Human teeth rot if you drink too much\ncola. Don't blame the individual for\na design flaw. Unless you want to die.", "ja": "コーラを飲みすぎると歯が腐るのは\n人体の構造上の問題。個人のせいに\nしないでください。くたばりたくなければ。", "zh-Hans": "可乐喝多了牙会蛀，是人体构造的问题。\n别把账算到个人头上。\n不想死的话。", "zh-Hant": "可樂喝多了牙會蛀，是人體構造的問題。\n別把帳算到個人頭上。\n不想死的話。"}
     ]
   },
   "0486": {
@@ -2372,11 +2374,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0367.png",
     original: "위로와 애정도 이제 가내수공업으로는 사회의 수요를 충족시킬 수 없어 수렵채집 능력이 퇴화해 주저앉아 입만 벌리고 있다가 말라죽는 사람들을 봐 세상엔 사랑 받을 가치가 없는 사람들도 있어 혼자 놔두면 영원히 오지 않을 자기 차례만 기다리다가 부스러지는",
+    transcript: {"ko":"위로와 애정도 이제 가내수공업으로는 사회의 수요를 충족시킬 수 없어 수렵채집 능력이 퇴화해 주저앉아 입만 벌리고 있다가 말라죽는 사람들을 봐 세상엔 사랑 받을 가치가 없는 사람들도 있어 혼자 놔두면 영원히 오지 않을 자기 차례만 기다리다가 부스러지는","en":"A cottage industry can't meet society's demand for comfort and affection anymore. They can't hunt or forage anymore. Look at them sitting there, mouths open, till they shrivel up and die. Some people don't deserve to be loved. Left alone, they crumble away waiting for a turn that'll never come.","ja":"慰めも愛情も、もう家内制手工業じゃ社会の需要に追いつかない。 狩りも採集もできなくなって、座り込んで口を開けて干からびて死ぬ人を見ろ。 世の中には愛される価値のない人もいる。 放っておくと、来ない自分の番を待ち続けて崩れていく。","zh-Hans":"安慰和关爱，光靠家庭手工业已经满足不了社会需求了。 看看那些连狩猎采集都不会的人：瘫坐着，张着嘴，直到干枯而死。 世上有些人不值得被爱。 没人管的话，就一直等着轮到自己，永远等不到，最后碎了。","zh-Hant":"安慰和關愛，光靠家庭手工業已經滿足不了社會需求了。 看看那些連狩獵採集都不會的人：癱坐著，張著嘴，直到乾枯而死。 世上有些人不值得被愛。 沒人管的話，就一直等著輪到自己，永遠等不到，最後碎了。"},
     lines: [
-      {"x": 27.0, "y": 170.12, "width": 403, "size": 24, "en": "Homemade comfort and affection\ncan't keep up with demand anymore.", "ja": "慰めも愛情も、もう家内制手工業じゃ\n社会の需要に追いつかない。", "zh-Hans": "安慰和关爱，光靠家庭手工业\n已经满足不了社会需求了。", "zh-Hant": "安慰和關愛，光靠家庭手工業\n已經滿足不了社會需求了。"},
+      {"x": 27.0, "y": 170.12, "width": 403, "size": 24, "en": "A cottage industry can't meet society's\ndemand for comfort and affection anymore.", "ja": "慰めも愛情も、もう家内制手工業じゃ\n社会の需要に追いつかない。", "zh-Hans": "安慰和关爱，光靠家庭手工业\n已经满足不了社会需求了。", "zh-Hant": "安慰和關愛，光靠家庭手工業\n已經滿足不了社會需求了。"},
       {"x": 465.75, "y": 170.12, "width": 403, "size": 24, "en": "They can't hunt or forage anymore.\nLook at them sitting there, mouths open,\ntill they shrivel up and die.", "ja": "狩りも採集もできなくなって、座り込んで\n口を開けて干からびて死ぬ人を見ろ。", "zh-Hans": "看看那些连狩猎采集都不会的人：\n瘫坐着，张着嘴，直到干枯而死。", "zh-Hant": "看看那些連狩獵採集都不會的人：\n癱坐著，張著嘴，直到乾枯而死。"},
       {"x": 27.0, "y": 481.38, "width": 403, "size": 24, "en": "Some people don't deserve to be loved.", "ja": "世の中には愛される価値のない人もいる。", "zh-Hans": "世上有些人不值得被爱。", "zh-Hant": "世上有些人不值得被愛。"},
-      {"x": 465.75, "y": 480.38, "width": 403, "size": 23, "en": "Left alone, they wait for a turn\nthat never comes, until they crumble.", "ja": "放っておくと、永遠に来ない自分の番を\n待ち続けて、ぼろぼろになる。", "zh-Hans": "放着不管，他们就一直等，\n等一个永远轮不到的机会，直到碎掉。", "zh-Hant": "放著不管，他們就一直等，\n等一個永遠輪不到的機會，直到碎掉。"}
+      {"x": 465.75, "y": 480.38, "width": 403, "size": 23, "en": "Left alone, they crumble away waiting\nfor a turn that'll never come.", "ja": "放っておくと、来ない自分の番を\n待ち続けて崩れていく。", "zh-Hans": "没人管的话，就一直等着轮到自己，\n永远等不到，最后碎了。", "zh-Hant": "沒人管的話，就一直等著輪到自己，\n永遠等不到，最後碎了。"}
     ]
   },
   "0374": {
@@ -2395,8 +2398,9 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0376.png",
     original: "있는 그대로의 나를 긍정하는 것은 매순간이 도전이자 위기이고 인생의 대부분을 소모시키는 차력쇼나 마찬가지입니다 사회적 기준이란, 그러므로 시민들이 서로의 자아를 지탱해주겠다는 합의인 것입니다 그렇게 얻은 여가 시간으로 당신은 많은 걸 할 수 있죠 아주 쉽고, 빠르고, 튼튼하게",
+    transcript: {"ko":"있는 그대로의 나를 긍정하는 것은 매순간이 도전이자 위기이고 인생의 대부분을 소모시키는 차력쇼나 마찬가지입니다 사회적 기준이란, 그러므로 시민들이 서로의 자아를 지탱해주겠다는 합의인 것입니다 그렇게 얻은 여가 시간으로 당신은 많은 걸 할 수 있죠 아주 쉽고, 빠르고, 튼튼하게","en":"To accept myself as I am is to put on a strongman act that eats up most of my life. Every moment is a challenge, a crisis. Social norms, then, are an agreement among citizens to hold up each other's sense of self. Think of all you can do with the free time that gives you. Quick, easy, and built to last.","ja":"ありのままの自分を肯定するのは、毎瞬が挑戦で危機でもある。人生の大半を費やす力業の見世物みたいなものです。 つまり社会の基準とは、市民が互いの自我を支え合おうという合意なのです。 そうしてできた自由な時間で、いろんなことができますね。 簡単に、速く、しかも丈夫に。","zh-Hans":"肯定本来的自己，每一刻都是挑战，都是危机。简直像一场要耗去大半辈子的大力士表演。 所以说，社会标准是公民之间达成的共识：大家托住彼此的自我。 有了这样省下的闲暇，你就能做很多事。 又简单，又快，还结实。","zh-Hant":"肯定本來的自己，每一刻都是挑戰，都是危機。簡直像一場要耗去大半輩子的大力士表演。 所以說，社會標準是公民之間達成的共識：大家托住彼此的自我。 有了這樣省下的閒暇，你就能做很多事。 又簡單，又快，還很牢靠。"},
     lines: [
-      {"x": 27.0, "y": 186.0, "width": 403, "size": 23, "en": "Accepting myself as I am is a feat\nof strength. Every moment brings\na challenge, a crisis. It takes up\nmost of my life.", "ja": "ありのままの自分を肯定するのは、\n毎瞬が挑戦で危機でもある。\n人生の大半を費やす力業の\n見世物みたいなものです。", "zh-Hans": "肯定本来的自己，\n每一刻都是挑战，都是危机。\n简直像一场要耗去大半辈子的\n大力士表演。", "zh-Hant": "肯定本來的自己，\n每一刻都是挑戰，都是危機。\n簡直像一場要耗去大半輩子的\n大力士表演。"},
+      {"x": 27.0, "y": 186.0, "width": 403, "size": 23, "en": "To accept myself as I am is to put on\na strongman act that eats up most of\nmy life. Every moment is a challenge,\na crisis.", "ja": "ありのままの自分を肯定するのは、\n毎瞬が挑戦で危機でもある。\n人生の大半を費やす力業の\n見世物みたいなものです。", "zh-Hans": "肯定本来的自己，\n每一刻都是挑战，都是危机。\n简直像一场要耗去大半辈子的\n大力士表演。", "zh-Hant": "肯定本來的自己，\n每一刻都是挑戰，都是危機。\n簡直像一場要耗去大半輩子的\n大力士表演。"},
       {"x": 465.33, "y": 186.0, "width": 403, "size": 23, "en": "Social norms, then, are an agreement\namong citizens to hold up each other's\nsense of self.", "ja": "つまり社会の基準とは、市民が互いの\n自我を支え合おうという\n合意なのです。", "zh-Hans": "所以说，社会标准是公民之间\n达成的共识：大家托住\n彼此的自我。", "zh-Hant": "所以說，社會標準是公民之間\n達成的共識：大家托住\n彼此的自我。"},
       {"x": 27.0, "y": 497.83, "width": 403, "size": 24, "en": "Think of all you can do\nwith the free time that gives you.", "ja": "そうしてできた自由な時間で、\nいろんなことができますね。", "zh-Hans": "有了这样省下的闲暇，\n你就能做很多事。", "zh-Hant": "有了這樣省下的閒暇，\n你就能做很多事。"},
       {"x": 465.33, "y": 497.83, "width": 403, "size": 25, "en": "Quick, easy, and built to last.", "ja": "簡単に、速く、しかも丈夫に。", "zh-Hans": "又简单，又快，还结实。", "zh-Hant": "又簡單，又快，還很牢靠。"}
@@ -2418,11 +2422,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0386.png",
     original: "왜 다들 이제 와서 자기 자존감을 못 키워 안달일까 애초에 그냥 사랑받고 바르게 자랐으면 됐을 걸 게을러가지고 어릴 때 사랑 받을 짓도 안 하고 놀기만 해서 그렇지ㅉㅉ 노후대비자금도 안 모으고 돈 생기는 대로 다 쓸 듯",
+    transcript: {"ko":"왜 다들 이제 와서 자기 자존감을 못 키워 안달일까 애초에 그냥 사랑받고 바르게 자랐으면 됐을 걸 게을러가지고 어릴 때 사랑 받을 짓도 안 하고 놀기만 해서 그렇지ㅉㅉ 노후대비자금도 안 모으고 돈 생기는 대로 다 쓸 듯","en":"Why's everybody suddenly so desperate to build up their self-esteem? All they had to do was be loved and grow up right. Lazy kids. Always out playing instead of doing things to earn love. Tsk tsk. Bet they blow every cent they get. No nest egg.","ja":"なんで今さらみんな自尊心を高めようと必死なんだろう。 最初から愛されてちゃんと育てばよかったのに。 怠けて、子どもの頃に愛される努力もせず遊んでばっかいたからだよ。やれやれ。 どうせ老後の蓄えもせず、お金が入るそばから使うんだろ。","zh-Hans":"怎么都到了现在，才一个个急着提高自尊心？ 当初好好被爱、好好长大不就得了。 小时候那么懒，只顾着玩，也不做点讨人爱的事。啧啧。 想必养老钱也不存，有多少就花多少。","zh-Hant":"怎麼都到了現在，才一個個急著提高自尊心？ 當初好好被愛、好好長大不就得了。 小時候那麼懶，只顧著玩，也不做點討人愛的事。嘖嘖。 想必養老錢也不存，有多少就花多少。"},
     lines: [
       {"x": 27.0, "y": 182.0, "width": 403, "size": 24, "en": "Why's everybody suddenly so desperate\nto build up their self-esteem?", "ja": "なんで今さらみんな自尊心を高めようと\n必死なんだろう。", "zh-Hans": "怎么都到了现在，才一个个急着\n提高自尊心？", "zh-Hant": "怎麼都到了現在，才一個個急著\n提高自尊心？"},
-      {"x": 465.33, "y": 181.0, "width": 403, "size": 23, "en": "They should've grown up with love\nand good parenting.", "ja": "最初から愛されてちゃんと育てば\nよかったのに。", "zh-Hans": "当初好好被爱、好好长大\n不就得了。", "zh-Hant": "當初好好被愛、好好長大\n不就得了。"},
+      {"x": 465.33, "y": 181.0, "width": 403, "size": 23, "en": "All they had to do was be loved and\ngrow up right.", "ja": "最初から愛されてちゃんと育てば\nよかったのに。", "zh-Hans": "当初好好被爱、好好长大\n不就得了。", "zh-Hant": "當初好好被愛、好好長大\n不就得了。"},
       {"x": 27.0, "y": 492.83, "width": 403, "size": 24, "en": "Lazy kids. Always out playing instead\nof doing things to earn love. Tsk tsk.", "ja": "怠けて、子どもの頃に愛される努力もせず\n遊んでばっかいたからだよ。やれやれ。", "zh-Hans": "小时候那么懒，只顾着玩，\n也不做点讨人爱的事。啧啧。", "zh-Hant": "小時候那麼懶，只顧著玩，\n也不做點討人愛的事。嘖嘖。"},
-      {"x": 465.33, "y": 490.83, "width": 403, "size": 23, "en": "Bet they spend every cent they get\nand save nothing for retirement.", "ja": "どうせ老後の蓄えもせず、\nお金が入るそばから使うんだろ。", "zh-Hans": "想必养老钱也不存，\n有多少就花多少。", "zh-Hant": "想必養老錢也不存，\n有多少就花多少。"}
+      {"x": 465.33, "y": 490.83, "width": 403, "size": 23, "en": "Bet they blow every cent they get.\nNo nest egg.", "ja": "どうせ老後の蓄えもせず、\nお金が入るそばから使うんだろ。", "zh-Hans": "想必养老钱也不存，\n有多少就花多少。", "zh-Hant": "想必養老錢也不存，\n有多少就花多少。"}
     ]
   },
   "0404": {
@@ -2441,11 +2446,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0427.png",
     original: "천국은 사람을 교정되어야 할 대상이 아니라 자신이 존재하는 방식 그 자체로 온전히 인정해주는 곳이야 그럼 천국에선 죄책감 없이 남 뒷담 존나 까고 자살할 때까지 왕따시켜도 되는 거야? 막 길 가다가 아무나 쑤시고? 어 끄윽 꼭...흑흑",
+    transcript: {"ko":"천국은 사람을 교정되어야 할 대상이 아니라 자신이 존재하는 방식 그 자체로 온전히 인정해주는 곳이야 그럼 천국에선 죄책감 없이 남 뒷담 존나 까고 자살할 때까지 왕따시켜도 되는 거야? 막 길 가다가 아무나 쑤시고? 어 끄윽 꼭...흑흑","en":"Heaven's where nobody thinks you need fixing. You're accepted exactly as you are. So I can talk all the shit I want behind people's backs, bully someone till they kill themselves, even stab a stranger on the street? Guilt-free? Yeah. Hngh, hic… sob…","ja":"天国は人を矯正すべきものと見ず、その人のあり方をそのまま丸ごと認めてくれる場所だよ。 じゃあ天国では罪悪感もなく陰口叩いて、自殺するまで誰かをいじめていいの？その辺を歩いてる人を刺したりしても？ うん。 うぐっ、ひっ…しくしく","zh-Hans":"天堂不会把人当成需要矫正的对象，你是什么样的人，它就全盘接纳你。 那在天堂我就能毫不内疚地在背后骂人，孤立别人直到人家自杀？还能在街上随便找个人捅一刀？ 嗯。 呜呃，嗝……呜呜","zh-Hant":"天堂不會把人當成需要矯正的對象，你是什麼樣的人，它就全盤接納你。 那在天堂我就能毫不內疚地在背後罵人，排擠人家直到對方自殺？還能在街上隨便找個人捅一刀？ 嗯。 嗚呃，嗝……嗚嗚"},
     lines: [
       {"x": 27.0, "y": 180.17, "width": 403, "size": 23, "en": "Heaven's where nobody thinks you\nneed fixing. You're accepted exactly\nas you are.", "ja": "天国は人を矯正すべきものと見ず、\nその人のあり方をそのまま丸ごと\n認めてくれる場所だよ。", "zh-Hans": "天堂不会把人当成需要矫正的对象，\n你是什么样的人，\n它就全盘接纳你。", "zh-Hant": "天堂不會把人當成需要矯正的對象，\n你是什麼樣的人，\n它就全盤接納你。"},
-      {"x": 479.17, "y": 180.17, "width": 394, "size": 23, "en": "So in heaven I can talk all the shit\nI want, bully someone till they\nkill themselves, even stab some\nstranger on the street? No guilt?", "ja": "じゃあ天国では罪悪感もなく陰口叩いて、\n自殺するまで誰かをいじめていいの？\nその辺を歩いてる人を\n刺したりしても？", "zh-Hans": "那在天堂我就能毫不内疚地\n在背后骂人，孤立别人直到人家自杀？\n还能在街上随便找个人\n捅一刀？", "zh-Hant": "那在天堂我就能毫不內疚地\n在背後罵人，排擠人家直到對方自殺？\n還能在街上隨便找個人\n捅一刀？"},
+      {"x": 479.17, "y": 180.17, "width": 394, "size": 23, "en": "So I can talk all the shit I want behind\npeople's backs, bully someone till they\nkill themselves, even stab a stranger on\nthe street? Guilt-free?", "ja": "じゃあ天国では罪悪感もなく陰口叩いて、\n自殺するまで誰かをいじめていいの？\nその辺を歩いてる人を\n刺したりしても？", "zh-Hans": "那在天堂我就能毫不内疚地\n在背后骂人，孤立别人直到人家自杀？\n还能在街上随便找个人\n捅一刀？", "zh-Hant": "那在天堂我就能毫不內疚地\n在背後罵人，排擠人家直到對方自殺？\n還能在街上隨便找個人\n捅一刀？"},
       {"x": 27.0, "y": 495.0, "width": 110, "size": 26, "en": "Yeah.", "ja": "うん。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"},
-      {"x": 499.17, "y": 496.0, "width": 171, "size": 23, "en": "Hic… sob…", "ja": "うっ、ぐすっ…", "zh-Hans": "呜……呜呜……", "zh-Hant": "嗚……嗚嗚……"}
+      {"x": 480, "y": 496.0, "width": 161, "size": 23, "en": "Hngh, hic… sob…", "ja": "うぐっ、ひっ…しくしく", "zh-Hans": "呜呃，嗝……呜呜", "zh-Hant": "嗚呃，嗝……嗚嗚"}
     ]
   },
   "0454": {
@@ -2475,6 +2481,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0478.png",
     original: "골라봐. 매달 3000만원씩 받고 10년 동안 섹스 안 하기 vs 모든 것에 가격을 매기려고 하는 자본주의적 사고방식에 저항하고 물질 문명이 팽배한 자본계급 시대적 상황 속에서 위축되고 있는 인간의 정신성에 대한 경각심을 갖기",
+    transcript: {"ko":"골라봐. 매달 3000만원씩 받고 10년 동안 섹스 안 하기 vs 모든 것에 가격을 매기려고 하는 자본주의적 사고방식에 저항하고 물질 문명이 팽배한 자본계급 시대적 상황 속에서 위축되고 있는 인간의 정신성에 대한 경각심을 갖기","en":"Pick one. Get 30 million won a month and go ten years without sex, or… Resist the capitalist urge to put a price on everything, and cultivate an awareness of how the human spirit is being stifled in this age of capitalist rule and rampant materialism.","ja":"選んで。毎月3000万ウォンもらって10年間セックスしないか、それとも… 何にでも値段をつけたがる資本主義的な思考に抵抗し、物質文明が幅をきかせる資本家階級の時代にあって、人間の精神性が萎縮しつつあることに危機意識を持つか。","zh-Hans":"选吧。每月拿三千万韩元，十年不做爱，还是…… 抵制给一切标价的资本主义思维，并对这样一个事实保持警觉：在物质文明盛行、资产阶级掌权的时代背景下，人类的精神正在萎缩。","zh-Hant":"選吧。每月拿三千萬韓元，十年不做愛，還是…… 抵制為一切標價的資本主義思維，並對這樣一個事實保持警覺：在物質文明盛行、資產階級掌權的時代背景下，人類的精神正在萎縮。"},
     lines: [
       {"x": 27.0, "y": 188.5, "width": 403, "size": 23, "en": "Pick one. Get 30 million won a month\nand go ten years without sex, or…", "ja": "選んで。毎月3000万ウォンもらって\n10年間セックスしないか、それとも…", "zh-Hans": "选吧。每月拿三千万韩元，\n十年不做爱，还是……", "zh-Hant": "選吧。每月拿三千萬韓元，\n十年不做愛，還是……"},
       {"x": 465.33, "y": 186.5, "width": 403, "size": 22, "en": "Resist the capitalist urge to put\na price on everything, and cultivate\nan awareness of how the human spirit\nis being stifled in this age of capitalist\nrule and rampant materialism.", "ja": "何にでも値段をつけたがる資本主義的な\n思考に抵抗し、物質文明が幅をきかせる\n資本家階級の時代にあって、\n人間の精神性が萎縮しつつあることに\n危機意識を持つか。", "zh-Hans": "抵制给一切标价的资本主义思维，\n并对这样一个事实保持警觉：\n在物质文明盛行、\n资产阶级掌权的时代背景下，\n人类的精神正在萎缩。", "zh-Hant": "抵制為一切標價的資本主義思維，\n並對這樣一個事實保持警覺：\n在物質文明盛行、\n資產階級掌權的時代背景下，\n人類的精神正在萎縮。"}
@@ -2484,12 +2491,13 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0496.png",
     original: "인생에서 성공하기 위해서, 재능보다 훨씬 더 중요한 다른 무언가가 있다면 그것은 무엇일까? 그것은 바로 재능을 몰라보는 많은 사람들이다 헐 와 이 새끼 천재네 천재 재능 없어도 된다. 어차피 모르니까 다른 요소는 잘 모르겠다. 없음",
+    transcript: {"ko":"인생에서 성공하기 위해서, 재능보다 훨씬 더 중요한 다른 무언가가 있다면 그것은 무엇일까? 그것은 바로 재능을 몰라보는 많은 사람들이다 헐 와 이 새끼 천재네 천재 재능 없어도 된다. 어차피 모르니까 다른 요소는 잘 모르겠다. 없음","en":"If there's one thing that matters far more than talent for getting ahead in life, what is it? Lots and lots of people who can't recognize talent. Holy shit! This guy's a genius! A genius! Who needs talent? They can't tell anyway. Other factors? Dunno. None.","ja":"人生で成功するために、才能よりもずっと大事なものがあるとしたら、それは何だろう？ それは、才能の見分けがつかない大勢の人たちだ。 やべ、こいつ天才だよ天才。 才能はいらない。どうせわからないし。 他の要素はよくわからない。なし。","zh-Hans":"要想人生成功，要是有什么东西比才华重要得多，那会是什么？ 那就是有一大群看不出什么叫才华的人。 我靠，这家伙是天才啊，天才！ 没才华也行，反正他们看不出来。 其他因素？不清楚。没了。","zh-Hant":"要想人生成功，要是有什麼東西比才華重要得多，那會是什麼？ 那就是有一大群看不出什麼叫才華的人。 我靠，這傢伙是天才啊，天才！ 沒才華也行，反正他們看不出來。 其他因素？不清楚。沒了。"},
     lines: [
-      {"x": 27.0, "y": 172.62, "width": 403, "size": 24, "en": "What if there were something far\nmore important than talent when\nit comes to getting ahead in life?", "ja": "人生で成功するために、\n才能よりもずっと大事なものが\nあるとしたら、それは何だろう？", "zh-Hans": "要想人生成功，\n要是有什么东西比才华重要得多，\n那会是什么？", "zh-Hant": "要想人生成功，\n要是有什麼東西比才華重要得多，\n那會是什麼？"},
+      {"x": 27.0, "y": 172.62, "width": 403, "size": 24, "en": "If there's one thing that matters far\nmore than talent for getting ahead\nin life, what is it?", "ja": "人生で成功するために、\n才能よりもずっと大事なものが\nあるとしたら、それは何だろう？", "zh-Hans": "要想人生成功，\n要是有什么东西比才华重要得多，\n那会是什么？", "zh-Hant": "要想人生成功，\n要是有什麼東西比才華重要得多，\n那會是什麼？"},
       {"x": 465.75, "y": 172.62, "width": 403, "size": 24, "en": "Lots and lots of people\nwho can't recognize talent.", "ja": "それは、才能の見分けがつかない\n大勢の人たちだ。", "zh-Hans": "那就是有一大群\n看不出什么叫才华的人。", "zh-Hant": "那就是有一大群\n看不出什麼叫才華的人。"},
-      {"x": 866.75, "y": 236.62, "width": 168, "size": 22, "align": "end", "en": "Holy shit. This guy's\na freaking genius.", "ja": "やべ、こいつ\n天才だよ天才。", "zh-Hans": "我靠，这家伙\n真他妈是天才。", "zh-Hant": "我靠，這傢伙\n真他媽是天才。"},
+      {"x": 866.75, "y": 236.62, "width": 168, "size": 22, "align": "end", "en": "Holy shit! This guy's\na genius! A genius!", "ja": "やべ、こいつ\n天才だよ天才。", "zh-Hans": "我靠，这家伙是\n天才啊，天才！", "zh-Hant": "我靠，這傢伙是\n天才啊，天才！"},
       {"x": 27.0, "y": 482.25, "width": 403, "size": 24, "en": "Who needs talent? They can't tell anyway.", "ja": "才能はいらない。どうせわからないし。", "zh-Hans": "没才华也行，反正他们看不出来。", "zh-Hant": "沒才華也行，反正他們看不出來。"},
-      {"x": 465.75, "y": 483.25, "width": 403, "size": 24, "en": "Other factors? Dunno. None.", "ja": "他の要素は知らない。以上。", "zh-Hans": "其他因素？不清楚。没了。", "zh-Hant": "其他因素？不清楚。沒了。"}
+      {"x": 465.75, "y": 483.25, "width": 403, "size": 24, "en": "Other factors? Dunno. None.", "ja": "他の要素はよくわからない。なし。", "zh-Hans": "其他因素？不清楚。没了。", "zh-Hant": "其他因素？不清楚。沒了。"}
     ]
   },
   "0506": {
