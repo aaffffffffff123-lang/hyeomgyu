@@ -1770,11 +1770,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0251.png",
     original: "내 당장의 욕심 때문에 잃을 수 있는 것 그리고 이런 머뭇거림 때문에 놓칠 수 있는 것 걱정된다 놓치고 잃어버리기까지 할까봐 그리고 잃을 것도 놓칠 것도 애초에 존재하지 않았을까봐",
+    transcript: {"ko":"내 당장의 욕심 때문에 잃을 수 있는 것 그리고 이런 머뭇거림 때문에 놓칠 수 있는 것 걱정된다 놓치고 잃어버리기까지 할까봐 그리고 잃을 것도 놓칠 것도 애초에 존재하지 않았을까봐","en":"What giving in to greed right now could cost me. And what hesitating like this might let slip. What if I miss my chance and lose what I have, too? And what if there was nothing to lose or miss out on in the first place?","ja":"目先の欲に手を伸ばして失うもの。 そして、こうしてためらって逃すもの。 逃すうえに失いもするんじゃないかって、心配になる。 そして、失うものも逃すものも初めからなかったんじゃないかって。","zh-Hans":"眼下贪心这一回，可能会失去什么。 还有，这么一犹豫，又可能错过什么。 怕自己既错过了，又失去了。 也怕从一开始，就没什么能让我失去或错过。","zh-Hant":"眼前貪心這一回，可能會失去什麼。 還有，這麼一猶豫，又可能錯過什麼。 怕自己既錯過了，又失去了。 也怕從一開始，就沒什麼能讓我失去或錯過。"},
     lines: [
-      {"x": 27.0, "y": 170.5, "width": 403, "size": 25, "en": "What grabbing what I want right now\nmight cost me.", "ja": "目先の欲に手を伸ばして\n失うもの。", "zh-Hans": "眼下贪心这一回，可能会\n失去什么。", "zh-Hant": "眼前貪心這一回，可能會\n失去什麼。"},
+      {"x": 27.0, "y": 170.5, "width": 403, "size": 25, "en": "What giving in to greed right now\ncould cost me.", "ja": "目先の欲に手を伸ばして\n失うもの。", "zh-Hans": "眼下贪心这一回，可能会\n失去什么。", "zh-Hant": "眼前貪心這一回，可能會\n失去什麼。"},
       {"x": 465.75, "y": 170.5, "width": 403, "size": 25, "en": "And what hesitating like this\nmight let slip.", "ja": "そして、こうしてためらって\n逃すもの。", "zh-Hans": "还有，这么一犹豫，又可能\n错过什么。", "zh-Hant": "還有，這麼一猶豫，又可能\n錯過什麼。"},
       {"x": 27.0, "y": 481.12, "width": 403, "size": 25, "en": "What if I miss my chance and lose\nwhat I have, too?", "ja": "逃すうえに失いもするんじゃないかって、\n心配になる。", "zh-Hans": "怕自己既错过了，\n又失去了。", "zh-Hant": "怕自己既錯過了，\n又失去了。"},
-      {"x": 465.75, "y": 481.12, "width": 403, "size": 25, "en": "And that there was never anything\nto lose or miss in the first place.", "ja": "そして、失うものも逃すものも\n初めからなかったんじゃないかって。", "zh-Hans": "也怕从一开始，就没什么\n能让我失去或错过。", "zh-Hant": "也怕從一開始，就沒什麼\n能讓我失去或錯過。"}
+      {"x": 465.75, "y": 481.12, "width": 403, "size": 25, "en": "And what if there was nothing to lose\nor miss out on in the first place?", "ja": "そして、失うものも逃すものも\n初めからなかったんじゃないかって。", "zh-Hans": "也怕从一开始，就没什么\n能让我失去或错过。", "zh-Hant": "也怕從一開始，就沒什麼\n能讓我失去或錯過。"}
     ]
   },
   "0254": {
@@ -1884,11 +1885,12 @@ Object.assign(comicPages, {
     height: 682.5,
     mask: "masks/0285.png",
     original: "내일에 대한 걱정 때문에 오늘도 밤잠 설치시는 여러분 그만 맘편히 주무세요. 내일 걱정을 오늘 하는 것은 너무 늦었습니다. 왜 이제 와서 ㅎㅎ 그렇게 미리 준비해놓으셨어야죠 씨발",
+    transcript: {"ko":"내일에 대한 걱정 때문에 오늘도 밤잠 설치시는 여러분 그만 맘편히 주무세요. 내일 걱정을 오늘 하는 것은 너무 늦었습니다. 왜 이제 와서 ㅎㅎ 그렇게 미리 준비해놓으셨어야죠 씨발","en":"To everyone losing another night's sleep worrying about tomorrow, rest easy. Get some sleep. Today is too late to start worrying about tomorrow. Why now? Heh heh. You should’ve planned ahead, for fuck’s sake.","ja":"明日が心配で、今夜も眠れない皆さん。 もう安心してお休みください。 明日の心配を今日するのはもう手遅れです。 今さら何を。ふふ。もっと早く準備しとけよ、クソが。","zh-Hans":"担心明天，今晚又睡不好的各位， 放心睡吧。 今天才开始担心明天，已经太晚了。 怎么现在才急，呵呵。早该提前准备好啊，妈的。","zh-Hant":"擔心明天，今晚又睡不好的各位， 放心睡吧。 今天才開始擔心明天，已經太晚了。 怎麼現在才急，呵呵。早該提前準備好啊，幹。"},
     lines: [
       {"x": 27.0, "y": 63.88, "width": 403, "size": 25, "en": "To everyone losing another night's\nsleep worrying about tomorrow,", "ja": "明日が心配で、今夜も眠れない皆さん。", "zh-Hans": "担心明天，今晚又睡不好的各位，", "zh-Hant": "擔心明天，今晚又睡不好的各位，"},
       {"x": 465.75, "y": 64.88, "width": 403, "size": 25, "en": "rest easy. Get some sleep.", "ja": "もう安心してお休みください。", "zh-Hans": "放心睡吧。", "zh-Hant": "放心睡吧。"},
       {"x": 27.0, "y": 374.5, "width": 403, "size": 24, "en": "Today is too late to start\nworrying about tomorrow.", "ja": "明日の心配を今日するのは\nもう手遅れです。", "zh-Hans": "今天才开始担心明天，\n已经太晚了。", "zh-Hant": "今天才開始擔心明天，\n已經太晚了。"},
-      {"x": 465.75, "y": 374.5, "width": 403, "size": 24, "en": "Why start now? Haha. Should've\nfucking planned ahead.", "ja": "今さら何を。ふふ。もっと早く\n準備しとけよ、クソが。", "zh-Hans": "怎么现在才想起来，呵呵。\n他妈的，早干吗去了。", "zh-Hant": "怎麼現在才想起來，呵呵。\n他媽的，早幹嘛去了。"}
+      {"x": 465.75, "y": 374.5, "width": 403, "size": 24, "en": "Why now? Heh heh. You should’ve\nplanned ahead, for fuck’s sake.", "ja": "今さら何を。ふふ。もっと早く\n準備しとけよ、クソが。", "zh-Hans": "怎么现在才急，呵呵。\n早该提前准备好啊，妈的。", "zh-Hant": "怎麼現在才急，呵呵。\n早該提前準備好啊，幹。"}
     ]
   },
   "0292": {
@@ -1954,10 +1956,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0305.png",
     original: "사람에겐 각자 고유의 중력이 있는 거 같아 내가 누군지 여기 여전히 밑바닥이 뚜렷하게 존재함을 끊임없이 인지하도록 도와주려고 안쪽으로 무너져내리는 힘 그러니까 많이 먹고 힘을 아껴",
+    transcript: {"ko":"사람에겐 각자 고유의 중력이 있는 거 같아 내가 누군지 여기 여전히 밑바닥이 뚜렷하게 존재함을 끊임없이 인지하도록 도와주려고 안쪽으로 무너져내리는 힘 그러니까 많이 먹고 힘을 아껴","en":"I think we each have our own gravity. To keep me aware of who I am, and that rock bottom is still right here, it pulls inward, collapsing in on itself. So eat up and save your strength.","ja":"人にはそれぞれ固有の重力がある気がする。自分が誰なのか、 ここには今も確かにどん底があることを絶えず意識できるよう、 そのために内側へと崩れ落ちる力。 だから、たくさん食べて力を温存して。","zh-Hans":"我想每个人都有自己的引力。为了让我时时记得我是谁， 时时记得这里的谷底还真真切切地存在， 有股力量向内坍缩，帮我记住。 所以多吃点，省着点力气。","zh-Hant":"我想每個人都有自己的引力。為了讓我時時記得我是誰， 時時記得這裡的谷底還真真切切地存在， 有股力量向內崩塌，幫我記住。 所以多吃點，省著點力氣。"},
     lines: [
-      {"x": 27.0, "y": 169.12, "width": 403, "size": 24, "en": "I think everyone has their own gravity.\nSo I won't forget who I am,", "ja": "人にはそれぞれ固有の重力がある気がする。\n自分が誰なのか、", "zh-Hans": "我想每个人都有自己的引力。\n为了让我时时记得我是谁，", "zh-Hant": "我想每個人都有自己的引力。\n為了讓我時時記得我是誰，"},
-      {"x": 465.75, "y": 169.12, "width": 403, "size": 24, "en": "so I stay aware that rock bottom\nis still right here,", "ja": "ここには今も確かにどん底があることを\n絶えず意識できるよう、", "zh-Hans": "时时记得这里的谷底\n还真真切切地存在，", "zh-Hant": "時時記得這裡的谷底\n還真真切切地存在，"},
-      {"x": 27.0, "y": 479.75, "width": 403, "size": 24, "en": "a force that helps me collapse inward.", "ja": "内側へと崩れ落ちて手を貸す力。", "zh-Hans": "有股力量向内坍缩，帮我记住。", "zh-Hant": "有股力量向內崩塌，幫我記住。"},
+      {"x": 27.0, "y": 169.12, "width": 403, "size": 24, "en": "I think we each have our own gravity.\nTo keep me aware of who I am,", "ja": "人にはそれぞれ固有の重力がある気がする。\n自分が誰なのか、", "zh-Hans": "我想每个人都有自己的引力。\n为了让我时时记得我是谁，", "zh-Hant": "我想每個人都有自己的引力。\n為了讓我時時記得我是誰，"},
+      {"x": 465.75, "y": 169.12, "width": 403, "size": 24, "en": "and that rock bottom is still\nright here,", "ja": "ここには今も確かにどん底があることを\n絶えず意識できるよう、", "zh-Hans": "时时记得这里的谷底\n还真真切切地存在，", "zh-Hant": "時時記得這裡的谷底\n還真真切切地存在，"},
+      {"x": 27.0, "y": 479.75, "width": 403, "size": 24, "en": "it pulls inward, collapsing in on itself.", "ja": "そのために内側へと崩れ落ちる力。", "zh-Hans": "有股力量向内坍缩，帮我记住。", "zh-Hant": "有股力量向內崩塌，幫我記住。"},
       {"x": 465.75, "y": 479.75, "width": 403, "size": 24, "en": "So eat up and save your strength.", "ja": "だから、たくさん食べて力を温存して。", "zh-Hans": "所以多吃点，省着点力气。", "zh-Hant": "所以多吃點，省著點力氣。"}
     ]
   },
@@ -2010,11 +2013,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0486.png",
     original: "돈이 없다고 낙담하지 마 부자가 되어보니 세상엔 돈보다 중요한 것들이 많다는 것을 알겠더라 부자가 아니었으면 절대 몰랐을 그런 것들 말이야 넌 아마 평생 알 수 없겠지 부럽다ㅠ",
+    transcript: {"ko":"돈이 없다고 낙담하지 마 부자가 되어보니 세상엔 돈보다 중요한 것들이 많다는 것을 알겠더라 부자가 아니었으면 절대 몰랐을 그런 것들 말이야 넌 아마 평생 알 수 없겠지 부럽다ㅠ","en":"Don't let being broke get you down. Since I got rich, I've learned there's so much in life that matters more. Things I'd never have known about if I hadn't gotten rich. You'll probably never know. I envy you T_T","ja":"お金がないからって落ち込まないで。お金持ちになって、お金より大切なものが世の中にはたくさんあるってわかったよ。 お金持ちじゃなかったら、絶対に知らなかったことだよ。 君はたぶん一生わからないね。 羨ましいよ…泣","zh-Hans":"没钱也别灰心。我有钱以后才发现，世上有那么多东西比钱重要。 要不是有了钱，这些事我绝对不会知道。 你大概一辈子都不会知道。 真羡慕你呜呜","zh-Hant":"沒錢也別灰心。我有錢以後才發現，世上有那麼多東西比錢重要。 要不是有了錢，這些事我絕對不會知道。 你大概一輩子都不會知道。 真羨慕你嗚嗚"},
     lines: [
       {"x": 27.62, "y": 175.75, "width": 403, "size": 24, "en": "Don't let being broke get you down.\nSince I got rich, I've learned there's\nso much in life that matters more.", "ja": "お金がないからって落ち込まないで。\nお金持ちになって、お金より大切なものが\n世の中にはたくさんあるってわかったよ。", "zh-Hans": "没钱也别灰心。\n我有钱以后才发现，世上有那么多东西\n比钱重要。", "zh-Hant": "沒錢也別灰心。\n我有錢以後才發現，世上有那麼多東西\n比錢重要。"},
       {"x": 465.75, "y": 178.75, "width": 403, "size": 25, "en": "Things I'd never have known about\nif I hadn't gotten rich.", "ja": "お金持ちじゃなかったら、\n絶対に知らなかったことだよ。", "zh-Hans": "要不是有了钱，这些事\n我绝对不会知道。", "zh-Hant": "要不是有了錢，這些事\n我絕對不會知道。"},
       {"x": 436.62, "y": 490.38, "width": 403, "size": 25, "align": "end", "en": "You'll probably never know.", "ja": "君はたぶん一生わからないね。", "zh-Hans": "你大概一辈子都不会知道。", "zh-Hant": "你大概一輩子都不會知道。"},
-      {"x": 874.75, "y": 490.38, "width": 115, "size": 24, "align": "end", "en": "Lucky you.", "ja": "いいなぁ…", "zh-Hans": "真羡慕你。", "zh-Hant": "真羨慕你。"}
+      {"x": 874.75, "y": 490.38, "width": 156, "size": 24, "align": "end", "en": "I envy you T_T", "ja": "羨ましいよ…泣", "zh-Hans": "真羡慕你呜呜", "zh-Hant": "真羨慕你嗚嗚"}
     ]
   },
   "0489": {
@@ -2113,6 +2117,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1072.png",
     original: "3권을 만들며... 지금까지 그린 만화들을 보면 사람이 만화를 이렇게 많이 그릴 수도 있나? 인간의 한계는 없다는 생각이 든다 역시 인간이 피라미드 최상위에 존재하는 이유가 있다",
+    transcript: {"ko":"3권을 만들며... 지금까지 그린 만화들을 보면 사람이 만화를 이렇게 많이 그릴 수도 있나? 인간의 한계는 없다는 생각이 든다 역시 인간이 피라미드 최상위에 존재하는 이유가 있다","en":"Putting together Volume 3… Looking at all the comics I've drawn… Can one person really draw this many comics? Makes me think humans have no limits. There's a reason humans are at the top of the pyramid.","ja":"第3巻を作りながら… 今まで描いた漫画を見てると、 人間って、こんなにたくさん漫画を描けるものなのか？ 人間に限界はないんだなと思う。 やっぱり人間がピラミッドの頂点にいるのには理由がある。","zh-Hans":"在编第3卷时…… 看着我到现在画的这些漫画， 一个人居然能画出这么多漫画？ 我不禁觉得，人类没有极限。 人类能站在金字塔顶端，果然是有原因的。","zh-Hant":"在編第3集時…… 看著我到現在畫的這些漫畫， 一個人居然能畫出這麼多漫畫？ 我不禁覺得，人類沒有極限。 人類能站在金字塔頂端，果然是有原因的。"},
     lines: [
       {"x": 21.0, "y": 134.83, "width": 840, "size": 32, "en": "Putting together Volume 3…", "ja": "第3巻を作りながら…", "zh-Hans": "在编第3卷时……", "zh-Hant": "在編第3集時……"},
       {"x": 27.0, "y": 179.5, "width": 403, "size": 24, "en": "Looking at all the comics I've drawn…", "ja": "今まで描いた漫画を見てると、", "zh-Hans": "看着我到现在画的这些漫画，", "zh-Hant": "看著我到現在畫的這些漫畫，"},
@@ -2378,12 +2383,13 @@ Object.assign(comicPages, {
   "0378": {
     height: 900.0,
     mask: "masks/0378.png",
-    original: "세상에 나보다 힘들고 상처 입은 사람들이 많다는 사실이 날 슬프게 한다 그 사람들 때문에 눈치보여서 앓는 소리도 맘껏 못 하니까 평생 위로 받을 일이 없을 것 같다 갈수록 비싸진다 씹발",
+    original: "세상에 나보다 힘들고 상처 입은 사람들이 많다는 사실이 날 슬프게 한다 그 사람들 때문에 눈치보여서 앓는 소리도 맘껏 못 하니까 평생 위로 받을 일이 없을 것 같다 갈수록 비싸진다 씹빨",
+    transcript: {"ko":"세상에 나보다 힘들고 상처 입은 사람들이 많다는 사실이 날 슬프게 한다 그 사람들 때문에 눈치보여서 앓는 소리도 맘껏 못 하니까 평생 위로 받을 일이 없을 것 같다 갈수록 비싸진다 씹빨","en":"It saddens me to think how many people have it harder than me and hurt more than I do. With them around, I can't even complain as much as I want. I may never get any comfort at all. Keeps getting pricier. Fffuck.","ja":"私よりつらい思いをして、傷ついてる人がたくさんいる。そう思うと悲しくなる。 その人たちの手前、思う存分弱音も吐けないから。 一生、慰めてもらえそうにない。 どんどん値上がりする。クッソ。","zh-Hans":"想到世上有那么多人比我更辛苦，伤得更深，我就很难过。 碍着他们的面子，我连诉苦都不能诉个痛快。 看来这辈子都轮不到我被安慰了。 越来越贵了，操他妈的。","zh-Hant":"想到世上有那麼多人比我更辛苦，傷得更深，我就很難過。 礙著他們的面子，我連訴苦都不能訴個痛快。 看來這輩子都輪不到我被安慰了。 越來越貴了，幹他媽的。"},
     lines: [
       {"x": 27.62, "y": 173.88, "width": 403, "size": 24, "en": "It saddens me to think how many\npeople have it harder than me\nand hurt more than I do.", "ja": "私よりつらい思いをして、傷ついてる\n人がたくさんいる。\nそう思うと悲しくなる。", "zh-Hans": "想到世上有那么多人\n比我更辛苦，伤得更深，\n我就很难过。", "zh-Hant": "想到世上有那麼多人\n比我更辛苦，傷得更深，\n我就很難過。"},
       {"x": 465.75, "y": 173.88, "width": 403, "size": 24, "en": "With them around, I can't even\ncomplain as much as I want.", "ja": "その人たちの手前、思う存分\n弱音も吐けないから。", "zh-Hans": "碍着他们的面子，\n我连诉苦都不能诉个痛快。", "zh-Hant": "礙著他們的面子，\n我連訴苦都不能訴個痛快。"},
       {"x": 27.62, "y": 484.5, "width": 403, "size": 24, "en": "I may never get any comfort at all.", "ja": "一生、慰めてもらえそうにない。", "zh-Hans": "看来这辈子都轮不到我被安慰了。", "zh-Hant": "看來這輩子都輪不到我被安慰了。"},
-      {"x": 465.75, "y": 485.5, "width": 403, "size": 25, "en": "Keeps getting pricier. Fuck.", "ja": "どんどん値上がりする。クソ。", "zh-Hans": "越来越贵了，操。", "zh-Hant": "越來越貴了，幹。"}
+      {"x": 465.75, "y": 485.5, "width": 403, "size": 25, "en": "Keeps getting pricier. Fffuck.", "ja": "どんどん値上がりする。クッソ。", "zh-Hans": "越来越贵了，操他妈的。", "zh-Hant": "越來越貴了，幹他媽的。"}
     ]
   },
   "0386": {
@@ -3452,11 +3458,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1388.png",
     original: "닥치지도 않은 일에 대해 걱정하는 이유 아니 그럼 이미 닥쳐서 고통 받고 있는 사람들이 있는데 연민도 없이 부채감도 없이 난 아니지롱~ 하고 신나게 살아갈까요?? 인간도 아니야",
+    transcript: {"ko":"닥치지도 않은 일에 대해 걱정하는 이유 아니 그럼 이미 닥쳐서 고통 받고 있는 사람들이 있는데 연민도 없이 부채감도 없이 난 아니지롱~ 하고 신나게 살아갈까요?? 인간도 아니야","en":"Why worry about things that haven’t happened yet? Well, they HAVE happened to some people. People are suffering right now. Should I feel no pity, no guilt, and just go “Not meee!” and live it up?? That’s inhuman.","ja":"まだ起きてもいないことを心配する理由。 いや、もうそれが起きて、苦しんでる人がいるのに、 同情も負い目も感じず、「私じゃないも～ん」って楽しく生きてりゃいいんですか？？ 人間ですらないよ。","zh-Hans":"为什么要担心还没发生的事？ 可这些事已经落到有些人头上了，人家眼下正在受苦啊。 难道我就该既不同情，也不觉得有所亏欠，喊着“反正不是我～”天天快活吗？？ 那还算人吗？","zh-Hant":"為什麼要擔心還沒發生的事？ 可這些事已經落到有些人頭上了，人家眼下正在受苦啊。 難道我就該既不同情，也不覺得有所虧欠，喊著「反正不是我～」天天快活嗎？？ 那還算人嗎？"},
     lines: [
       {"x": 35.12, "y": 185.38, "width": 403, "size": 21, "en": "Why worry about things that haven’t happened yet?", "ja": "まだ起きてもいないことを心配する理由。", "zh-Hans": "为什么要担心还没发生的事？", "zh-Hant": "為什麼要擔心還沒發生的事？"},
       {"x": 464.5, "y": 185.38, "width": 400, "size": 23, "en": "Well, they HAVE happened to some people.\nPeople are suffering right now.", "ja": "いや、もうそれが起きて、\n苦しんでる人がいるのに、", "zh-Hans": "可这些事已经落到有些人头上了，\n人家眼下正在受苦啊。", "zh-Hant": "可這些事已經落到有些人頭上了，\n人家眼下正在受苦啊。"},
-      {"x": 35.12, "y": 489.75, "width": 403, "size": 21, "en": "Am I supposed to feel no pity, no debt to them,\nand go “Not meee!” and live it up??", "ja": "同情も負い目も感じず、「私じゃないも～ん」\nって楽しく生きてりゃいいんですか？？", "zh-Hans": "难道我就该既不同情，也不觉得有所亏欠，\n喊着“反正不是我～”天天快活吗？？", "zh-Hant": "難道我就該既不同情，也不覺得有所虧欠，\n喊著「反正不是我～」天天快活嗎？？"},
-      {"x": 464.5, "y": 489.75, "width": 400, "size": 23, "en": "That’s not even human.", "ja": "人間ですらないよ。", "zh-Hans": "那还算人吗。", "zh-Hant": "那還算人嗎。"}
+      {"x": 35.12, "y": 489.75, "width": 403, "size": 21, "en": "Should I feel no pity, no guilt, and just go\n“Not meee!” and live it up??", "ja": "同情も負い目も感じず、「私じゃないも～ん」\nって楽しく生きてりゃいいんですか？？", "zh-Hans": "难道我就该既不同情，也不觉得有所亏欠，\n喊着“反正不是我～”天天快活吗？？", "zh-Hant": "難道我就該既不同情，也不覺得有所虧欠，\n喊著「反正不是我～」天天快活嗎？？"},
+      {"x": 464.5, "y": 489.75, "width": 400, "size": 23, "en": "That’s inhuman.", "ja": "人間ですらないよ。", "zh-Hans": "那还算人吗？", "zh-Hant": "那還算人嗎？"}
     ]
   },
   "1392": {
@@ -3752,11 +3759,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1452.png",
     original: "공감도 지능이라는 말 공감능력이 상대적으로 부족한 사람을 지능이 낮다고 표현하게 함으로써 공감 못 하는 것을 공감 못 하는 공감 초무능력을 이끌어내는 관객참여형 언어개념설치함정미술이다",
+    transcript: {"ko":"공감도 지능이라는 말 공감능력이 상대적으로 부족한 사람을 지능이 낮다고 표현하게 함으로써 공감 못 하는 것을 공감 못 하는 공감 초무능력을 이끌어내는 관객참여형 언어개념설치함정미술이다","en":"“Empathy is intelligence, too.” It lets you call someone less intelligent for being a little less able to empathize, drawing out a spectacular failure of empathy: you can’t empathize with someone who can’t empathize. It’s audience-participation linguistic conceptual installation trap art.","ja":"「共感も知性だ」という言葉。 共感する力が弱い人を「知能が低い」と言えるようにして、 共感できないことに共感できないというとんでもない共感無能力を引き出す、 観客参加型の言語コンセプチュアルアート。インスタレーションそのものが罠だ。","zh-Hans":"“共情也是一种智力。” 这句话让人把共情能力相对弱的人说成智力低下， 引出一种超级共情无能：你无法共情那些无法共情的人。 这是一件观众参与式语言观念装置陷阱艺术。","zh-Hant":"「同理心也是一種智力。」 這句話讓人把同理能力相對弱的人說成智力低下， 引出一種超級同理無能：你無法同理那些無法同理的人。 這是一件觀眾參與式語言觀念裝置陷阱藝術。"},
     lines: [
       {"x": 35.12, "y": 174.75, "width": 400, "size": 23, "en": "“Empathy is intelligence, too.”", "ja": "「共感も知性だ」という言葉。", "zh-Hans": "“共情也是一种智力。”", "zh-Hant": "「同理心也是一種智力。」"},
       {"x": 464.5, "y": 174.75, "width": 400, "size": 23, "en": "It lets you call someone less intelligent\nfor being a little less able to empathize,", "ja": "共感する力が弱い人を「知能が低い」と\n言えるようにして、", "zh-Hans": "这句话让人把共情能力相对弱的人\n说成智力低下，", "zh-Hant": "這句話讓人把同理能力相對弱的人\n說成智力低下，"},
       {"x": 35.12, "y": 479.12, "width": 400, "size": 23, "en": "drawing out a spectacular failure of empathy:\nyou can’t empathize with someone\nwho can’t empathize.", "ja": "共感できないことに共感できないという\nとんでもない共感無能力を引き出す、", "zh-Hans": "引出一种超级共情无能：\n你无法共情那些无法共情的人。", "zh-Hant": "引出一種超級同理無能：\n你無法同理那些無法同理的人。"},
-      {"x": 464.5, "y": 479.12, "width": 402, "size": 21, "en": "It’s a participatory conceptual art installation.\nThe medium is language. The installation is a trap.", "ja": "観客参加型の言語コンセプチュアルアート。\nインスタレーションそのものが罠だ。", "zh-Hans": "这是一件观众参与式语言观念装置陷阱艺术。", "zh-Hant": "這是一件觀眾參與式語言觀念裝置陷阱藝術。"}
+      {"x": 464.5, "y": 479.12, "width": 402, "size": 21, "en": "It’s audience-participation linguistic\nconceptual installation trap art.", "ja": "観客参加型の言語コンセプチュアルアート。\nインスタレーションそのものが罠だ。", "zh-Hans": "这是一件观众参与式语言观念装置陷阱艺术。", "zh-Hant": "這是一件觀眾參與式語言觀念裝置陷阱藝術。"}
     ]
   },
   "1453": {
@@ -3968,9 +3976,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1475.png",
     original: "애기 때 앞에 걸어가는 사람 있으면 괜히 전력질주로 뛰어서 추월하고 우다다 존나 뿌듯해함 쉬익쉬익 지금도 그런 방식으로 자존감 채운다 (상상의 박수갈채) (상상의 환호성)",
+    transcript: {"ko":"애기 때 앞에 걸어가는 사람 있으면 괜히 전력질주로 뛰어서 추월하고 우다다 존나 뿌듯해함 쉬익쉬익 지금도 그런 방식으로 자존감 채운다 (상상의 박수갈채) (상상의 환호성)","en":"As a kid, if someone was walking ahead of me, I’d sprint past them for no reason. pitter-patter! I’d be so fucking proud of myself. huff huff Still building my self-esteem the same way. (imaginary applause) (imaginary cheers)","ja":"子どもの頃、前を歩いてる人がいると、やたら全力疾走で追い越して、 ダダダッ クソほど得意になってた。 ぜえぜえ 今もそうやって自尊心を満たしてる。 （空想の拍手喝采） （空想の歓声）","zh-Hans":"小时候看到有人走在前面，我就莫名其妙地全速冲过去超过人家。 哒哒哒 那叫一个他妈的得意。 呼哧呼哧 我现在也靠这招给自己攒自尊。 （想象中的掌声） （想象中的欢呼）","zh-Hant":"小時候看到有人走在前面，我就莫名其妙地全速衝過去超過人家。 噠噠噠 那叫一個他媽的得意。 呼哧呼哧 我現在也靠這招給自己攢自尊。 （想像中的掌聲） （想像中的歡呼）"},
     lines: [
       {"x": 35.12, "y": 180.62, "width": 402, "size": 21, "en": "As a kid, if someone was walking ahead of me,\nI’d sprint past them for no reason.", "ja": "子どもの頃、前を歩いてる人がいると、\nやたら全力疾走で追い越して、", "zh-Hans": "小时候看到有人走在前面，\n我就莫名其妙地全速冲过去超过人家。", "zh-Hant": "小時候看到有人走在前面，\n我就莫名其妙地全速衝過去超過人家。"},
-      {"x": 252.12, "y": 430.62, "width": 102, "size": 18, "align": "middle", "en": "patter patter", "ja": "ダダダッ", "zh-Hans": "哒哒哒", "zh-Hant": "噠噠噠"},
+      {"x": 252.12, "y": 430.62, "width": 102, "size": 18, "align": "middle", "en": "pitter-patter!", "ja": "ダダダッ", "zh-Hans": "哒哒哒", "zh-Hant": "噠噠噠"},
       {"x": 464.5, "y": 181.62, "width": 400, "size": 23, "en": "I’d be so fucking proud of myself.", "ja": "クソほど得意になってた。", "zh-Hans": "那叫一个他妈的得意。", "zh-Hant": "那叫一個他媽的得意。"},
       {"x": 816.5, "y": 277.62, "width": 64, "size": 16, "align": "middle", "en": "huff huff", "ja": "ぜえぜえ", "zh-Hans": "呼哧呼哧", "zh-Hant": "呼哧呼哧"},
       {"x": 464.5, "y": 486.0, "width": 400, "size": 23, "en": "Still building my self-esteem the same way.", "ja": "今もそうやって自尊心を満たしてる。", "zh-Hans": "我现在也靠这招给自己攒自尊。", "zh-Hant": "我現在也靠這招給自己攢自尊。"},
@@ -4105,6 +4114,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1148.png",
     original: "철학이 권력 체계의 중심부에서 이데올로기의 역할을 수행하던 시절에 개인의 자유를 옹호하여 배척당한 스피노자조차도 이렇게 말했다 부분은 전체를 통해서 보고 부분을 통해서 전체를 봐야 한다",
+    transcript: {"ko":"철학이 권력 체계의 중심부에서 이데올로기의 역할을 수행하던 시절에 개인의 자유를 옹호하여 배척당한 스피노자조차도 이렇게 말했다 부분은 전체를 통해서 보고 부분을 통해서 전체를 봐야 한다","en":"Back when philosophy served as the ideology at the very heart of power, even Spinoza, cast out for defending individual freedom, had this to say. See the parts through the whole. And through the parts, see the whole.","ja":"哲学が権力体制の中枢でイデオロギーを担っていた時代、 個人の自由を擁護して排斥されたあのスピノザでさえ、こう言った。 部分を見るには 全体を通して。 そして部分を通して、 全体を見よ。","zh-Hans":"当哲学在权力体系的核心充当意识形态时， 就连因捍卫个人自由而遭排斥的斯宾诺莎也这样说过。 要看部分， 就得透过整体。 再透过部分， 去看整体。","zh-Hant":"當哲學在權力體系的核心充當意識形態時， 就連因捍衛個人自由而遭排斥的史賓諾莎也這麼說過。 要看部分， 就得透過整體。 再透過部分， 去看整體。"},
     lines: [
       {"x": 27.0, "y": 189.33, "width": 403, "size": 23, "en": "Back when philosophy served as the\nideology at the very heart of power,", "ja": "哲学が権力体制の中枢で\nイデオロギーを担っていた時代、", "zh-Hans": "当哲学在权力体系的核心\n充当意识形态时，", "zh-Hant": "當哲學在權力體系的核心\n充當意識形態時，"},
       {"x": 465.33, "y": 189.33, "width": 403, "size": 23, "en": "even Spinoza, cast out for defending\nindividual freedom, had this to say.", "ja": "個人の自由を擁護して排斥された\nあのスピノザでさえ、こう言った。", "zh-Hans": "就连因捍卫个人自由而遭排斥的\n斯宾诺莎也这样说过。", "zh-Hant": "就連因捍衛個人自由而遭排斥的\n史賓諾莎也這麼說過。"},
