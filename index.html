@@ -137,7 +137,7 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 #list{display:none;padding:calc(var(--top) + var(--sat) + 8px) 12px calc(40px + var(--sab));max-width:1180px;margin:0 auto}
 #list.show{display:block}
 #lhead{display:contents}
-#afdian{margin-left:auto;padding:7px 0;font-size:13px;font-weight:700;line-height:18px;text-underline-offset:3px}
+#afdian:not([hidden]){display:block;width:fit-content;max-width:100%;margin:20px auto 0;padding:13px 6px;color:var(--mute);text-align:center;font-size:13px;font-weight:700;line-height:18px;text-underline-offset:3px}
 #afdian:focus-visible{outline-color:var(--ink)}
 #listTools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
 #lhead .t{font-weight:700;font-size:15px;margin-right:4px}
@@ -222,13 +222,13 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
   <div id="search"><input id="q" type="search" placeholder="대사나 낱말" autocomplete="off" enterkeyhint="search"></div>
   <div id="listTools">
     <div id="lhead"></div>
-    <a hidden id="afdian" href="https://afdian.com/a/aaffffffffff123" target="_blank" rel="noopener noreferrer">
-      <span lang="zh-Hans">爱发电</span> · @aaffffffffff123 <span aria-hidden="true">↗</span>
-    </a>
   </div>
   <div id="grid"></div>
   <div id="empty" hidden></div>
   <button id="more" hidden>더 보기</button>
+  <a hidden id="afdian" href="https://afdian.com/a/aaffffffffff123" target="_blank" rel="noopener noreferrer">
+    <span lang="zh-Hans">爱发电</span> · @aaffffffffff123 <span aria-hidden="true">↗</span>
+  </a>
 </div>
 
 <div id="bottomDock">
