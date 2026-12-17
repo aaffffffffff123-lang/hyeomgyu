@@ -3290,12 +3290,13 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1347.png",
     original: "어느 날 신은 문득 왜 인간은 저 아래서 비참하게 살고 나만 여기서 온갖 권리를 다 누리고 있나 하는 의문이 생겼다 세상은 왜 이렇게 불공평한 걸까... 그래서 인간들 사이로 내려갔다 봐 나도 너희와 같은 고통을 겪었어 그러니까 죄책감 느끼게 하지 마 이씨 발람들아",
+    transcript: {"ko":"어느 날 신은 문득 왜 인간은 저 아래서 비참하게 살고 나만 여기서 온갖 권리를 다 누리고 있나 하는 의문이 생겼다 세상은 왜 이렇게 불공평한 걸까... 그래서 인간들 사이로 내려갔다 봐 나도 너희와 같은 고통을 겪었어 그러니까 죄책감 느끼게 하지 마 이씨 발람들아","en":"One day it struck God. Why did humans live in misery down there while he alone enjoyed every privilege up here? Why is the world so unfair… So he went down to live among them. Look, I’ve suffered just like you. So quit making me feel guilty, you fuckers.","ja":"ある日、神はふと思った。人間は下で惨めに暮らしているのに、なぜここでは自分だけがあらゆる権利を享受しているのか。 なぜ世界はこうも不公平なんだ… それで人間たちのところへ降りていった。 ほら、お前たちと同じ苦しみを味わったぞ。 だから罪悪感を抱かせんなよ、このクソども。","zh-Hans":"有一天，神突然纳闷起来。为什么人类在下面过得那么惨，只有我在这里享尽一切权利？ 世界为什么这么不公平…… 于是他下去，来到人群中。 瞧，你们受的苦，我也受过了。 所以别再让我有负罪感了，你们这群王八蛋。","zh-Hant":"有一天，神突然納悶起來。為什麼人類在下面過得那麼慘，只有我在這裡享盡一切權利？ 世界為什麼這麼不公平…… 於是祂下去，來到人群中。 瞧，你們受的苦，我也受過了。 所以別再讓我有罪惡感了，你們這群王八蛋。"},
     lines: [
-      {"x": 35.12, "y": 186.0, "width": 400, "size": 22, "en": "One day God wondered why humans\nlived in misery down below while he\nalone enjoyed every right up here.", "ja": "ある日、神はふと思った。\n人間は下で惨めに暮らしているのに、\nなぜここでは自分だけが\nあらゆる権利を享受しているのか。", "zh-Hans": "有一天，神突然纳闷起来。\n为什么人类在下面过得那么惨，\n只有我在这里享尽一切权利？", "zh-Hant": "有一天，神突然納悶起來。\n為什麼人類在下面過得那麼慘，\n只有我在這裡享盡一切權利？"},
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 22, "en": "One day it struck God. Why did humans\nlive in misery down there while he alone\nenjoyed every privilege up here?", "ja": "ある日、神はふと思った。\n人間は下で惨めに暮らしているのに、\nなぜここでは自分だけが\nあらゆる権利を享受しているのか。", "zh-Hans": "有一天，神突然纳闷起来。\n为什么人类在下面过得那么惨，\n只有我在这里享尽一切权利？", "zh-Hant": "有一天，神突然納悶起來。\n為什麼人類在下面過得那麼慘，\n只有我在這裡享盡一切權利？"},
       {"x": 438.12, "y": 415.0, "width": 165, "size": 18, "align": "end", "en": "Why is the world\nso unfair…", "ja": "なぜ世界は\nこうも不公平なんだ…", "zh-Hans": "世界为什么\n这么不公平……", "zh-Hant": "世界為什麼\n這麼不公平……"},
       {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "So he went down to live among them.", "ja": "それで人間たちのところへ降りていった。", "zh-Hans": "于是他下去，来到人群中。", "zh-Hant": "於是祂下去，來到人群中。"},
       {"x": 35.12, "y": 490.38, "width": 400, "size": 22, "en": "Look, I’ve suffered just like you.", "ja": "ほら、お前たちと同じ苦しみを味わったぞ。", "zh-Hans": "瞧，你们受的苦，我也受过了。", "zh-Hant": "瞧，你們受的苦，我也受過了。"},
-      {"x": 464.5, "y": 490.38, "width": 400, "size": 22, "en": "So quit making me feel guilty,\nyou fuckers.", "ja": "だから罪悪感を抱かせるなよ、\nこのクソども。", "zh-Hans": "所以别再让我觉得内疚了，\n你们这群混蛋。", "zh-Hant": "所以別再讓我覺得內疚了，\n你們這群混蛋。"}
+      {"x": 464.5, "y": 490.38, "width": 400, "size": 22, "en": "So quit making me feel guilty,\nyou fuckers.", "ja": "だから罪悪感を抱かせんなよ、\nこのクソども。", "zh-Hans": "所以别再让我有负罪感了，\n你们这群王八蛋。", "zh-Hant": "所以別再讓我有罪惡感了，\n你們這群王八蛋。"}
     ]
   },
   "1348": {
@@ -3322,6 +3323,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1350.png",
     original: "인간은 늙으면 죽는다 죽음은 신이 주신 선물입니다 모두 그 사실을 당연하게 받아들여 죽을 때를 기다리고 사는 것은 결국 사회 부조리도 당연하게 받아들여 순응하는 무기력한 개인을 만드는 것입니다 이거 누가 설계했죠?",
+    transcript: {"ko":"인간은 늙으면 죽는다 죽음은 신이 주신 선물입니다 모두 그 사실을 당연하게 받아들여 죽을 때를 기다리고 사는 것은 결국 사회 부조리도 당연하게 받아들여 순응하는 무기력한 개인을 만드는 것입니다 이거 누가 설계했죠?","en":"People grow old and die. Death is a gift from God. When everyone takes that for granted and lives waiting for death, you end up with powerless people who take society’s absurdities for granted and fall in line. Who designed this?","ja":"人は老いたら死ぬ。 死は神様からの贈り物です。 みんながそれを当然のことと受け入れ、死ぬ時を待って生きることは、結局、 社会の不条理まで当たり前と受け入れ、おとなしく従う無力な個人をつくることになります。 これ、誰が設計したんですか？","zh-Hans":"人老了就会死。 死亡是神赐予的礼物。 当所有人都觉得这是理所当然的，一辈子等着死， 最终造就的，就是把社会的荒谬也视作理所当然、乖乖顺从的无力的个人。 这是谁设计的？","zh-Hant":"人老了就會死。 死亡是神賜予的禮物。 當所有人都覺得這是理所當然的，一輩子等著死， 最終造就的，就是把社會的荒謬也視作理所當然、乖乖順從的無力的個人。 這是誰設計的？"},
     lines: [
       {"x": 35.12, "y": 176.0, "width": 400, "size": 23, "en": "People grow old and die.", "ja": "人は老いたら死ぬ。", "zh-Hans": "人老了就会死。", "zh-Hant": "人老了就會死。"},
       {"x": 351.12, "y": 242.0, "width": 127, "size": 21, "align": "middle", "en": "Death is\na gift\nfrom God.", "ja": "死は\n神様からの\n贈り物です。", "zh-Hans": "死亡是\n神赐予的\n礼物。", "zh-Hant": "死亡是\n神賜予的\n禮物。"},
@@ -3366,12 +3368,13 @@ Object.assign(comicPages, {
   "1362": {
     height: 900.0,
     mask: "masks/1362.png",
-    original: "노동자가 본인의 생산물을 향유하지 못하고 소외되듯 종교인 등이 자신이 지키는 믿음으로부터 소외되는 것은 당연하다고 볼 수 있을 것 그들은 인간이 공유하는 어떤 가치, 매순간 거품처럼 꺼져가는 허상에 입김을 불어넣어 보글보글하는 노동자이기 때문에",
+    original: "노동자가 본인의 생산물을 향유하지 못하고 소외되듯 종교인 등이 자신이 지키는 믿음으로부터 소외되는 것은 당연하다고 볼 수 있을 것 그들은 인간이 공유하는 어떤 가치, 매순간 거품처럼 꺼져가는 허상에 입김을 불어넣어 보글보글 하는 노동자이기 때문에",
+    transcript: {"ko":"노동자가 본인의 생산물을 향유하지 못하고 소외되듯 종교인 등이 자신이 지키는 믿음으로부터 소외되는 것은 당연하다고 볼 수 있을 것 그들은 인간이 공유하는 어떤 가치, 매순간 거품처럼 꺼져가는 허상에 입김을 불어넣어 보글보글 하는 노동자이기 때문에","en":"Workers are cut off from what they make. They never get to enjoy it themselves. It’s only natural, then, for the faithful to be estranged from the very faith they uphold. They’re workers too. They take a value we humans share, an illusion that keeps popping like a bubble, and keep blowing it back up. Bubble, bubble…","ja":"労働者が自分の生産物を享受できず、そこから疎外されるように、 信仰を守る人たちが、その信仰から疎外されるのも当然と言えるだろう。 彼らも働いている。人間が共有するある価値、 刻々と泡のように消えるその幻に、息を吹き込んではぶくぶくと泡立てているのだから。","zh-Hans":"工人享用不到自己的劳动成果，同它相疏离。 那么，信教的人同自己守护的信仰相疏离，也可以说是理所当然。 因为他们也是工人。人们共有的某种价值， 那一刻不停地像泡沫般破灭的幻象，正是他们一口口往里吹气，才咕嘟咕嘟地冒着泡。","zh-Hant":"工人享用不到自己的勞動成果，同它相疏離。 那麼，信教的人同自己守護的信仰相疏離，也可以說是理所當然。 因為他們也是工人。人們共有的某種價值， 那一刻不停地像泡沫般破滅的幻象，正是他們一口口往裡吹氣，才咕嘟咕嘟地冒著泡。"},
     lines: [
       {"x": 35.12, "y": 180.38, "width": 400, "size": 23, "en": "Workers are cut off from what they make.\nThey never get to enjoy it themselves.", "ja": "労働者が自分の生産物を享受できず、\nそこから疎外されるように、", "zh-Hans": "工人享用不到自己的劳动成果，\n同它相疏离。", "zh-Hant": "工人享用不到自己的勞動成果，\n同它相疏離。"},
       {"x": 464.5, "y": 180.38, "width": 400, "size": 21, "en": "It’s only natural, then, for the faithful\nto be estranged from the very faith\nthey uphold.", "ja": "信仰を守る人たちが、その信仰から\n疎外されるのも当然と言えるだろう。", "zh-Hans": "那么，信教的人同自己守护的信仰\n相疏离，也可以说是理所当然。", "zh-Hant": "那麼，信教的人同自己守護的信仰\n相疏離，也可以說是理所當然。"},
-      {"x": 35.12, "y": 484.75, "width": 400, "size": 21, "en": "Their job is to take a shared value,", "ja": "彼らも働いている。人間が共有するある価値、", "zh-Hans": "因为他们也是工人。人们共有的某种价值，", "zh-Hant": "因為他們也是工人。人們共有的某種價值，"},
-      {"x": 464.5, "y": 484.75, "width": 400, "size": 21, "en": "an illusion that’s always about to burst,\nand keep blowing bubbles into it.", "ja": "刻々と泡のように消えるその幻に、\n息を吹き込んではぶくぶくと\n泡立てているのだから。", "zh-Hans": "那一刻不停地像泡沫般破灭的幻象，\n正是他们一口口往里吹气，\n才咕嘟咕嘟地冒着泡。", "zh-Hant": "那一刻不停地像泡沫般破滅的幻象，\n正是他們一口口往裡吹氣，\n才咕嘟咕嘟地冒著泡。"}
+      {"x": 35.12, "y": 484.75, "width": 400, "size": 21, "en": "They’re workers too. They take a value\nwe humans share,", "ja": "彼らも働いている。人間が共有するある価値、", "zh-Hans": "因为他们也是工人。人们共有的某种价值，", "zh-Hant": "因為他們也是工人。人們共有的某種價值，"},
+      {"x": 464.5, "y": 484.75, "width": 400, "size": 21, "en": "an illusion that keeps popping like a bubble,\nand keep blowing it back up. Bubble, bubble…", "ja": "刻々と泡のように消えるその幻に、\n息を吹き込んではぶくぶくと\n泡立てているのだから。", "zh-Hans": "那一刻不停地像泡沫般破灭的幻象，\n正是他们一口口往里吹气，\n才咕嘟咕嘟地冒着泡。", "zh-Hant": "那一刻不停地像泡沫般破滅的幻象，\n正是他們一口口往裡吹氣，\n才咕嘟咕嘟地冒著泡。"}
     ]
   },
   "1366": {
@@ -3480,9 +3483,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1383.png",
     original: "오늘 또 지각해서 갑자기 생각난 건데 기후위기 오는 거 다들 알았지만 계속 미룬 거잖아 행동을 그냥 세계가 인류에게 너무 가혹한 거 아닌가 싶더라고 난 인간이 환경파괴한 게 이해가 가 인류야 넌 지금 충분히 잘하고 있어!",
+    transcript: {"ko":"오늘 또 지각해서 갑자기 생각난 건데 기후위기 오는 거 다들 알았지만 계속 미룬 거잖아 행동을 그냥 세계가 인류에게 너무 가혹한 거 아닌가 싶더라고 난 인간이 환경파괴한 게 이해가 가 인류야 넌 지금 충분히 잘하고 있어!","en":"I was late again today and it hit me. We all knew the climate crisis was coming. We just kept putting off taking action. Maybe the world’s just too hard on humanity. I get why humans wrecked the environment. Hey, humanity! You’re doing great as you are!","ja":"今日も遅刻して、ふと思ったんだけど、 気候危機が来るのはみんな知ってたのに、行動するのを先延ばしにしてきたじゃん。 単に世界のほうが人類に厳しすぎるんじゃないかなって。 人間が環境を壊したの、わかるよ。人類よ、今のままで十分よくやってるよ！","zh-Hans":"我今天又迟到了，突然想到， 大家都知道气候危机要来，可就是把该做的事一拖再拖。 我就想，会不会是这个世界对人类太苛刻了。 我理解人类为什么破坏环境。人类啊，你现在已经做得够好了！","zh-Hant":"我今天又遲到了，突然想到， 大家都知道氣候危機要來，可就是把該做的事一拖再拖。 我就想，會不會是這個世界對人類太苛刻了。 我理解人類為什麼破壞環境。人類啊，你現在已經做得夠好了！"},
     lines: [
       {"x": 35.12, "y": 185.38, "width": 400, "size": 23, "en": "I was late again today and it hit me.", "ja": "今日も遅刻して、ふと思ったんだけど、", "zh-Hans": "我今天又迟到了，突然想到，", "zh-Hant": "我今天又遲到了，突然想到，"},
-      {"x": 464.5, "y": 185.38, "width": 400, "size": 21, "en": "Everybody knew the climate crisis was coming.\nWe just kept putting off doing anything.", "ja": "気候危機が来るのはみんな知ってたのに、\n行動するのを先延ばしにしてきたじゃん。", "zh-Hans": "大家都知道气候危机要来，\n可就是把该做的事一拖再拖。", "zh-Hant": "大家都知道氣候危機要來，\n可就是把該做的事一拖再拖。"},
+      {"x": 464.5, "y": 185.38, "width": 400, "size": 21, "en": "We all knew the climate crisis was coming.\nWe just kept putting off taking action.", "ja": "気候危機が来るのはみんな知ってたのに、\n行動するのを先延ばしにしてきたじゃん。", "zh-Hans": "大家都知道气候危机要来，\n可就是把该做的事一拖再拖。", "zh-Hant": "大家都知道氣候危機要來，\n可就是把該做的事一拖再拖。"},
       {"x": 35.12, "y": 489.12, "width": 399, "size": 21, "en": "Maybe the world’s just too hard on humanity.", "ja": "単に世界のほうが人類に厳しすぎるんじゃ\nないかなって。", "zh-Hans": "我就想，会不会是这个世界对人类太苛刻了。", "zh-Hant": "我就想，會不會是這個世界對人類太苛刻了。"},
       {"x": 464.5, "y": 489.12, "width": 401, "size": 21, "en": "I get why humans wrecked the environment.\nHey, humanity! You’re doing great as you are!", "ja": "人間が環境を壊したの、わかるよ。\n人類よ、今のままで十分よくやってるよ！", "zh-Hans": "我理解人类为什么破坏环境。\n人类啊，你现在已经做得够好了！", "zh-Hant": "我理解人類為什麼破壞環境。\n人類啊，你現在已經做得夠好了！"}
     ]
@@ -3548,10 +3552,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1394.png",
     original: "며칠 전에 출근하다가 음식물쓰레기 수거차에서 떨어진 수거함이 내용물 도로에 쏟아놓고 쓰러져있는 거를 봤는데 지금 와서 생각해보면 외로워 보였던 듯 음식물쓰레기가. 처리장 가는 길에서도 낙오된 게. 그리고 그 수거함은 길바닥에 힘없이 입 벌리고 널부러져있던 게",
+    transcript: {"ko":"며칠 전에 출근하다가 음식물쓰레기 수거차에서 떨어진 수거함이 내용물 도로에 쏟아놓고 쓰러져있는 거를 봤는데 지금 와서 생각해보면 외로워 보였던 듯 음식물쓰레기가. 처리장 가는 길에서도 낙오된 게. 그리고 그 수거함은 길바닥에 힘없이 입 벌리고 널부러져있던 게","en":"On my way to work the other day I saw a bin that’d fallen off a food-waste truck, lying there, food scraps all over the road. Come to think of it, it seemed lonely. The food scraps. Left behind even on the way to the processing plant. And that bin, sprawled on the pavement, its mouth hanging limply open.","ja":"この前、出勤途中に、生ごみ収集車から落ちた容器が、中身を道路にぶちまけて倒れてるのを見たんだけど、 今思うと、なんか寂しそうだった。 生ごみが。処理場に行く途中ですら取り残されて。 それにあの容器も、力なく口を開けて道端に転がってたのが。","zh-Hans":"前几天上班路上，看见一个从厨余垃圾车上掉下来的桶，倒在地上，里头的东西撒了一马路。 现在想想，好像挺孤单的。 我是说那些厨余。连去处理厂的路上都掉了队。 还有那个桶，瘫在路面上，有气无力地张着嘴。","zh-Hant":"前幾天上班路上，看見一個從廚餘垃圾車上掉下來的桶，倒在地上，裡頭的東西撒了一馬路。 現在想想，好像挺孤單的。 我是說那些廚餘。連去處理廠的路上都掉了隊。 還有那個桶，癱在路面上，有氣無力地張著嘴。"},
     lines: [
       {"x": 35.12, "y": 190.38, "width": 402, "size": 21, "en": "On my way to work the other day I saw\na bin that’d fallen off a food-waste truck,\nlying there, food scraps all over the road.", "ja": "この前、出勤途中に、生ごみ収集車から落ちた\n容器が、中身を道路にぶちまけて\n倒れてるのを見たんだけど、", "zh-Hans": "前几天上班路上，看见一个从厨余垃圾车上\n掉下来的桶，倒在地上，\n里头的东西撒了一马路。", "zh-Hant": "前幾天上班路上，看見一個從廚餘垃圾車上\n掉下來的桶，倒在地上，\n裡頭的東西撒了一馬路。"},
-      {"x": 464.5, "y": 190.38, "width": 400, "size": 23, "en": "Looking back on it now, it looked lonely.", "ja": "今思うと、なんか寂しそうだった。", "zh-Hans": "现在想想，好像挺孤单的。", "zh-Hant": "現在想想，好像挺孤單的。"},
-      {"x": 35.12, "y": 493.75, "width": 399, "size": 21, "en": "The food waste. Left behind even on the way\nto the processing plant.", "ja": "生ごみが。処理場に行く途中ですら\n取り残されて。", "zh-Hans": "我是说那些厨余。\n连去处理厂的路上都掉了队。", "zh-Hant": "我是說那些廚餘。\n連去處理廠的路上都掉了隊。"},
+      {"x": 464.5, "y": 190.38, "width": 400, "size": 23, "en": "Come to think of it, it seemed lonely.", "ja": "今思うと、なんか寂しそうだった。", "zh-Hans": "现在想想，好像挺孤单的。", "zh-Hant": "現在想想，好像挺孤單的。"},
+      {"x": 35.12, "y": 493.75, "width": 399, "size": 21, "en": "The food scraps. Left behind even on the way\nto the processing plant.", "ja": "生ごみが。処理場に行く途中ですら\n取り残されて。", "zh-Hans": "我是说那些厨余。\n连去处理厂的路上都掉了队。", "zh-Hant": "我是說那些廚餘。\n連去處理廠的路上都掉了隊。"},
       {"x": 464.5, "y": 494.75, "width": 400, "size": 23, "en": "And that bin, sprawled on the pavement,\nits mouth hanging limply open.", "ja": "それにあの容器も、力なく口を開けて\n道端に転がってたのが。", "zh-Hans": "还有那个桶，瘫在路面上，\n有气无力地张着嘴。", "zh-Hant": "還有那個桶，癱在路面上，\n有氣無力地張著嘴。"}
     ]
   },
@@ -3625,9 +3630,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1412.png",
     original: "우리는 스스로와 서로에게 느끼는 근원적인 혐오감에 원죄라는 이름을 붙였고 더 이상 그 감정은 우리를 두렵게 할 수 없었지 ㅋ 그리고 이 세상을 어차피 죽으면 나와 관계없는 짬통쯤으로 생각하는 역겨운 본능은 천국이라는 개념으로 극복되었지",
+    transcript: {"ko":"우리는 스스로와 서로에게 느끼는 근원적인 혐오감에 원죄라는 이름을 붙였고 더 이상 그 감정은 우리를 두렵게 할 수 없었지 ㅋ 그리고 이 세상을 어차피 죽으면 나와 관계없는 짬통쯤으로 생각하는 역겨운 본능은 천국이라는 개념으로 극복되었지","en":"We called the deep disgust we feel for ourselves and each other “original sin,” and it couldn’t scare us anymore. lol And that vile instinct to treat this world like a slop bucket that won’t be my problem once I’m dead? The idea of heaven took care of that.","ja":"自分にもお互いにも感じる根深い嫌悪に「原罪」って名前をつけたら、 もうその感情は怖くなくなったんだよね。笑 それに、あのおぞましい本能。この世なんて死んだら自分に関係ない残飯入れみたいなもんだ、って思うやつ。 「天国」って概念で克服できた。","zh-Hans":"我们把对自己、对彼此打心底生出的厌恶，起名叫“原罪”。 那种感觉就再也吓不倒我们了，哈。 还有那种恶心的本能：反正我死了，这世界就跟我没关系了，拿它当泔水桶又怎样？ 靠“天堂”这个概念就克服了。","zh-Hant":"我們把對自己、對彼此打心底生出的厭惡，取名叫「原罪」。 那種感覺就再也嚇不倒我們了，哈。 還有那種噁心的本能：反正我死了，這世界就跟我沒關係了，拿它當餿水桶又怎樣？ 靠「天堂」這個概念就克服了。"},
     lines: [
       {"x": 35.12, "y": 181.0, "width": 400, "size": 22, "en": "We called the deep disgust we feel for\nourselves and each other “original sin,”", "ja": "自分にもお互いにも感じる根深い嫌悪に\n「原罪」って名前をつけたら、", "zh-Hans": "我们把对自己、对彼此打心底生出的厌恶，\n起名叫“原罪”。", "zh-Hant": "我們把對自己、對彼此打心底生出的厭惡，\n取名叫「原罪」。"},
-      {"x": 464.5, "y": 181.0, "width": 400, "size": 23, "en": "and that feeling couldn’t scare us anymore. Ha.", "ja": "もうその感情は怖くなくなったんだよね。笑", "zh-Hans": "这下那种感觉就再也吓不到我们了，哈。", "zh-Hant": "這下那種感覺再也嚇不到我們了，哈。"},
+      {"x": 464.5, "y": 181.0, "width": 400, "size": 23, "en": "and it couldn’t scare us anymore. lol", "ja": "もうその感情は怖くなくなったんだよね。笑", "zh-Hans": "那种感觉就再也吓不倒我们了，哈。", "zh-Hant": "那種感覺就再也嚇不倒我們了，哈。"},
       {"x": 35.12, "y": 485.38, "width": 401, "size": 21, "en": "And that vile instinct to treat this world\nlike a slop bucket that won’t be my problem\nonce I’m dead?", "ja": "それに、あのおぞましい本能。この世なんて\n死んだら自分に関係ない残飯入れみたいなもんだ、\nって思うやつ。", "zh-Hans": "还有那种恶心的本能：反正我死了，\n这世界就跟我没关系了，\n拿它当泔水桶又怎样？", "zh-Hant": "還有那種噁心的本能：反正我死了，\n這世界就跟我沒關係了，\n拿它當餿水桶又怎樣？"},
       {"x": 464.5, "y": 484.38, "width": 395, "size": 22, "en": "The idea of heaven took care of that.", "ja": "「天国」って概念で克服できた。", "zh-Hans": "靠“天堂”这个概念就克服了。", "zh-Hant": "靠「天堂」這個概念就克服了。"}
     ]
@@ -4296,12 +4302,13 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1253.png",
     original: "자연동굴이나 바위 그늘에 잠시 머물 수 있을 뿐 대자연의 눈칫밥 먹으며 집도 없이 떠돌이 생활을 하던 우리 선조들의 한과 설움 그걸 생각하면 감히 이 지구를 용서할 수가 없는 것입니다... 수십 만 년의 괴롭힘, 그리고 처절한 복수",
+    transcript: {"ko":"자연동굴이나 바위 그늘에 잠시 머물 수 있을 뿐 대자연의 눈칫밥 먹으며 집도 없이 떠돌이 생활을 하던 우리 선조들의 한과 설움 그걸 생각하면 감히 이 지구를 용서할 수가 없는 것입니다... 수십 만 년의 괴롭힘, 그리고 처절한 복수","en":"A brief stay in a cave or under a rock ledge: that was all they had. Think of our ancestors’ bitterness and grief, wandering homeless, living on whatever Mother Nature deigned to give them. When I think of that, how could I possibly forgive this Earth…? Hundreds of thousands of years of torment, and brutal revenge.","ja":"天然の洞窟や岩陰に、ほんの少し身を寄せるのが精いっぱい。 大自然の顔色をうかがい、家もなくさまよい暮らした祖先たちの、あの恨みと悲しみ。 それを思うと、この地球を許すことなどとてもできないのです…。 何十万年ものいじめ、 そして、凄絶な復讐。","zh-Hans":"只能在天然洞穴里，或在岩壁下，暂时栖身。 仰大自然的鼻息，居无定所，四处流浪，我们的先祖心里有多少怨，多少苦。 一想到这些，我怎敢原谅这地球…… 数十万年的欺凌， 以及惨烈的复仇。","zh-Hant":"只能在天然洞穴裡，或在岩壁下，暫時棲身。 仰大自然的鼻息，居無定所，四處流浪，我們的先祖心裡有多少怨，多少苦。 一想到這些，我怎敢原諒這地球…… 數十萬年的欺凌， 以及慘烈的復仇。"},
     lines: [
-      {"x": 35.12, "y": 182.88, "width": 403, "size": 23, "en": "A brief stay in a cave or under\na rock ledge: that was all they had.", "ja": "天然の洞窟や岩陰で、\nしばし雨露をしのぐのが精いっぱい。", "zh-Hans": "只能在天然洞穴里，或在岩壁下，\n暂时栖身。", "zh-Hant": "只能在天然洞穴裡，或在岩壁下，\n暫時棲身。"},
+      {"x": 35.12, "y": 182.88, "width": 403, "size": 23, "en": "A brief stay in a cave or under\na rock ledge: that was all they had.", "ja": "天然の洞窟や岩陰に、\nほんの少し身を寄せるのが精いっぱい。", "zh-Hans": "只能在天然洞穴里，或在岩壁下，\n暂时栖身。", "zh-Hant": "只能在天然洞穴裡，或在岩壁下，\n暫時棲身。"},
       {"x": 464.5, "y": 182.88, "width": 403, "size": 23, "en": "Think of our ancestors’ bitterness and grief,\nwandering homeless, living on whatever\nMother Nature deigned to give them.", "ja": "大自然の顔色をうかがい、家もなく\nさまよい暮らした祖先たちの、\nあの恨みと悲しみ。", "zh-Hans": "仰大自然的鼻息，居无定所，四处流浪，\n我们的先祖心里有多少怨，多少苦。", "zh-Hant": "仰大自然的鼻息，居無定所，四處流浪，\n我們的先祖心裡有多少怨，多少苦。"},
       {"x": 35.12, "y": 487.25, "width": 403, "size": 23, "en": "When I think of that, how could I\npossibly forgive this Earth…?", "ja": "それを思うと、この地球を許すことなど\nとてもできないのです…。", "zh-Hans": "一想到这些，我怎敢原谅这地球……", "zh-Hant": "一想到這些，我怎敢原諒這地球……"},
       {"x": 464.5, "y": 486.25, "width": 390, "size": 21, "en": "Hundreds of thousands of years of torment,", "ja": "何十万年ものいじめ、", "zh-Hans": "数十万年的欺凌，", "zh-Hant": "數十萬年的欺凌，"},
-      {"x": 867.5, "y": 520.25, "width": 214, "size": 22, "align": "end", "en": "and a brutal revenge.", "ja": "そして、凄絶な復讐。", "zh-Hans": "以及惨烈的复仇。", "zh-Hant": "以及慘烈的復仇。"}
+      {"x": 867.5, "y": 520.25, "width": 214, "size": 22, "align": "end", "en": "and brutal revenge.", "ja": "そして、凄絶な復讐。", "zh-Hans": "以及惨烈的复仇。", "zh-Hant": "以及慘烈的復仇。"}
     ]
   },
   "1254": {
@@ -4331,9 +4338,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1263.png",
     original: "감정에 이름을 붙여 2차원 평면적으로 잘라냄으로써 길들일 수 있다 그 이상의 인지체계는 언어로 인해 이미 망가졌기 때문 마치 사회가 그 바깥의 삶을 외면하고 자리를 박탈하는 것처럼 우리 머릿속 언어체계는 그 바깥 존재의 목을 조르기 때문",
+    transcript: {"ko":"감정에 이름을 붙여 2차원 평면적으로 잘라냄으로써 길들일 수 있다 그 이상의 인지체계는 언어로 인해 이미 망가졌기 때문 마치 사회가 그 바깥의 삶을 외면하고 자리를 박탈하는 것처럼 우리 머릿속 언어체계는 그 바깥 존재의 목을 조르기 때문","en":"Name a feeling, cut it down to two flat dimensions, and you can tame it. That’s because language has already ruined our ability to perceive anything beyond that. Just as society looks away from life outside it and denies it a place, the language in our heads throttles whatever exists outside it.","ja":"感情に名前をつけ、平らな二次元に切り取れば、手なずけられる。 それ以上をとらえる認知の仕組みは、言葉によってもう壊されているから。 社会がその外側の生を見ようとせず、居場所を奪うように、 頭の中の言語体系は、その外にあるものの首を絞めるから。","zh-Hans":"给情感起个名字，把它裁成二维的平面，就能驯服它。 因为能感知更高维度的认知体系，早已被语言毁了。 就像社会对它以外的生活视而不见，还夺走它们的容身之地， 因为我们脑中的语言体系，也在扼住一切存在于它之外的事物的咽喉。","zh-Hant":"給情感起個名字，把它裁成二維的平面，就能馴服它。 因為能感知更高維度的認知體系，早已被語言毀了。 就像社會對它以外的生活視而不見，還奪走它們的容身之地， 因為我們腦中的語言體系，也在扼住一切存在於它之外的事物的咽喉。"},
     lines: [
       {"x": 35.12, "y": 184.75, "width": 403, "size": 23, "en": "Name a feeling, cut it down to two flat\ndimensions, and you can tame it.", "ja": "感情に名前をつけ、平らな二次元に\n切り取れば、手なずけられる。", "zh-Hans": "给情感起个名字，把它裁成二维的平面，\n就能驯服它。", "zh-Hant": "給情感起個名字，把它裁成二維的平面，\n就能馴服它。"},
-      {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "Language has already wrecked our ability\nto perceive anything beyond that.", "ja": "それ以上をとらえる認知の仕組みは、\n言葉によってもう壊されているから。", "zh-Hans": "因为能感知更高维度的认知体系，\n早已被语言毁了。", "zh-Hant": "因為能感知更高維度的認知體系，\n早已被語言毀了。"},
+      {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "That’s because language has already ruined\nour ability to perceive anything beyond that.", "ja": "それ以上をとらえる認知の仕組みは、\n言葉によってもう壊されているから。", "zh-Hans": "因为能感知更高维度的认知体系，\n早已被语言毁了。", "zh-Hant": "因為能感知更高維度的認知體系，\n早已被語言毀了。"},
       {"x": 35.12, "y": 489.12, "width": 403, "size": 23, "en": "Just as society looks away from life outside\nit and denies it a place,", "ja": "社会がその外側の生を見ようとせず、\n居場所を奪うように、", "zh-Hans": "就像社会对它以外的生活视而不见，\n还夺走它们的容身之地，", "zh-Hant": "就像社會對它以外的生活視而不見，\n還奪走它們的容身之地，"},
       {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "the language in our heads throttles\nwhatever exists outside it.", "ja": "頭の中の言語体系は、その外にある\nものの首を絞めるから。", "zh-Hans": "因为我们脑中的语言体系，也在扼住\n一切存在于它之外的事物的咽喉。", "zh-Hant": "因為我們腦中的語言體系，也在扼住\n一切存在於它之外的事物的咽喉。"}
     ]
