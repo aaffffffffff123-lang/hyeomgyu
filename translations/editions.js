@@ -1234,9 +1234,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0590.png",
     original: "이 딴 거 이제 다 때려치울래 보람도 없고 너무 지치고 힘들어 야 안 돼... 너의 작업을 아끼고 기다리는 사람들을 생각하면서 좀만 더 버텨봐 없다면 미안",
+    transcript: {"ko":"이 딴 거 이제 다 때려치울래 보람도 없고 너무 지치고 힘들어 야 안 돼... 너의 작업을 아끼고 기다리는 사람들을 생각하면서 좀만 더 버텨봐 없다면 미안","en":"I’m so done with this shit. It’s not worth it. I’m tired and it’s too hard. No, don’t… Think of all the people who love your work and wait for it. Hang on a bit longer. Sorry if there aren’t any.","ja":"もうこんなの全部やめる。やりがいもないし、疲れた。しんどい。 やめるなよ…君の作品が大好きで、楽しみに待ってる人たちを思って、もう少し頑張れよ。 いなかったらごめん。","zh-Hans":"这种破事我不想干了。一点成就感都没有，太累太难受了。 别啊……想想那些喜欢你的作品、一直等着看的人。再撑一会儿吧。 要是没有，那对不起。","zh-Hant":"這種破事我不想幹了。一點成就感都沒有，太累太難受了。 別啊……想想那些喜歡你的作品、一直等著看的人。再撐一下吧。 要是沒有，那對不起。"},
     lines: [
       {"x": 27.62, "y": 175.75, "width": 403, "size": 23, "en": "I’m so done with this shit. It’s not worth it.\nI’m tired and it’s too hard.", "ja": "もうこんなの全部やめる。\nやりがいもないし、疲れた。しんどい。", "zh-Hans": "这种破事我不想干了。\n一点成就感都没有，太累太难受了。", "zh-Hant": "這種破事我不想幹了。\n一點成就感都沒有，太累太難受了。"},
-      {"x": 496.75, "y": 175.75, "width": 378, "size": 23, "en": "No, don’t… Think of the people\nwho love your work and wait for it.\nHang in there a little longer.", "ja": "だめだよ…。君の作品を大切にして\n楽しみに待ってる人たちを思って、\nもう少しだけ頑張ってみなよ。", "zh-Hans": "别啊……想想那些喜欢你的作品、\n一直等着看的人。\n再撑一会儿吧。", "zh-Hant": "別啊……想想那些喜歡你的作品、\n一直等著看的人。\n再撐一下吧。"},
+      {"x": 496.75, "y": 175.75, "width": 378, "size": 23, "en": "No, don’t… Think of all the people\nwho love your work and wait for it.\nHang on a bit longer.", "ja": "やめるなよ…君の作品が大好きで、\n楽しみに待ってる人たちを思って、\nもう少し頑張れよ。", "zh-Hans": "别啊……想想那些喜欢你的作品、\n一直等着看的人。\n再撑一会儿吧。", "zh-Hant": "別啊……想想那些喜歡你的作品、\n一直等著看的人。\n再撐一下吧。"},
       {"x": 874.75, "y": 487.38, "width": 403, "size": 25, "align": "end", "en": "Sorry if there aren’t any.", "ja": "いなかったらごめん。", "zh-Hans": "要是没有，那对不起。", "zh-Hant": "要是沒有，那對不起。"}
     ]
   },
@@ -1631,11 +1632,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0274.png",
     original: "길을 잃었을 때 가장 먼저 해야 할 일은 일단 멈추어 서는 것입니다 아니었네요 다른 길이 이미 다 막혀서 여기가 맞아요 아 헤매는 사이에 여기도 막혔어요",
+    transcript: {"ko":"길을 잃었을 때 가장 먼저 해야 할 일은 일단 멈추어 서는 것입니다 아니었네요 다른 길이 이미 다 막혀서 여기가 맞아요 아 헤매는 사이에 여기도 막혔어요","en":"When you've lost your way, the first thing to do is stop where you are. Oh, never mind. This is the right way. The others are all blocked. Oh. This way got blocked too while you were lost.","ja":"道に迷った時、まず最初にすることは いったん立ち止まることです。 あ、違いました。他がもう全部塞がってるので、ここで合ってます。 あ、迷ってる間にここも塞がりました。","zh-Hans":"迷路时，第一件该做的事 是先停下脚步。 啊，当我没说。其他路都堵了，就是这条。 啊，你迷路这会儿，这条也堵了。","zh-Hant":"迷路時，第一件該做的事 是先停下腳步。 啊，當我沒說。其他路都堵了，就是這條。 啊，你迷路這會兒，這條也堵了。"},
     lines: [
       {"x": 27.0, "y": 177.5, "width": 403, "size": 25, "en": "When you've lost your way,\nthe first thing to do", "ja": "道に迷った時、\nまず最初にすることは", "zh-Hans": "迷路时，\n第一件该做的事", "zh-Hant": "迷路時，\n第一件該做的事"},
       {"x": 465.75, "y": 177.5, "width": 403, "size": 26, "en": "is stop where you are.", "ja": "いったん立ち止まることです。", "zh-Hans": "是先停下脚步。", "zh-Hant": "是先停下腳步。"},
       {"x": 27.0, "y": 486.75, "width": 403, "size": 24, "en": "Oh, never mind. This is the right way.\nThe others are all blocked.", "ja": "あ、違いました。他がもう全部\n塞がってるので、ここで合ってます。", "zh-Hans": "啊，当我没说。其他路都堵了，\n就是这条。", "zh-Hant": "啊，當我沒說。其他路都堵了，\n就是這條。"},
-      {"x": 465.75, "y": 487.75, "width": 403, "size": 25, "en": "Oh. This one's closed while you were lost.", "ja": "あ、迷ってる間にここも塞がりました。", "zh-Hans": "啊，你迷路这会儿，这条也堵了。", "zh-Hant": "啊，你迷路這會兒，這條也堵了。"}
+      {"x": 465.75, "y": 487.75, "width": 403, "size": 25, "en": "Oh. This way got blocked too while you were lost.", "ja": "あ、迷ってる間にここも塞がりました。", "zh-Hans": "啊，你迷路这会儿，这条也堵了。", "zh-Hant": "啊，你迷路這會兒，這條也堵了。"}
     ]
   },
   "0280": {
@@ -1711,6 +1713,7 @@ Object.assign(comicPages, {
     height: 698.125,
     mask: "masks/0664.png",
     original: "이제 독특한 건 구려! 평범한 것이 힙하다! 와 봐! 저 사람은 남들과 다른 것에 전혀 관심이 없나봐 씨발 존나 힙하다 저 중에 누구? 모르겠어 놓쳤다",
+    transcript: {"ko":"이제 독특한 건 구려! 평범한 것이 힙하다! 와 봐! 저 사람은 남들과 다른 것에 전혀 관심이 없나봐 씨발 존나 힙하다 저 중에 누구? 모르겠어 놓쳤다","en":"Being different is lame now! Ordinary is hip! Look! They don't give a shit about standing out. That's so fucking hip. Which one? Dunno. Lost track.","ja":"個性的なんてもうダサい！平凡なのがイケてる！ 見ろよ！ あの人、人と違うことに全然興味なさそう。クソかっけえ。 あの中の誰？ さあ。見失った。","zh-Hans":"现在搞特别已经土了！平凡才叫潮！ 快看！那人根本不在乎自己跟别人有什么不同。他妈的，真潮。 里面哪个？ 不知道，看丢了。","zh-Hant":"現在搞特殊已經土了！平凡才叫潮！ 快看！那人根本不在乎自己跟別人有什麼不同。他媽的，真潮。 裡面哪個？ 不知道，看丟了。"},
     lines: [
       {"x": 435.0, "y": 78.62, "width": 380, "size": 25, "align": "end", "en": "Being different is lame now!\nOrdinary is hip!", "ja": "個性的なんてもうダサい！\n平凡なのがイケてる！", "zh-Hans": "现在搞特别已经土了！\n平凡才叫潮！", "zh-Hant": "現在搞特殊已經土了！\n平凡才叫潮！"},
       {"x": 465.75, "y": 77.62, "width": 403, "size": 24, "en": "Look! They don't give a shit about\nstanding out. That's so fucking hip.", "ja": "見ろよ！ あの人、人と違うことに\n全然興味なさそう。クソかっけえ。", "zh-Hans": "快看！那人根本不在乎自己\n跟别人有什么不同。他妈的，真潮。", "zh-Hant": "快看！那人根本不在乎自己\n跟別人有什麼不同。他媽的，真潮。"},
@@ -2062,6 +2065,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1067.png",
     original: "예술 써놓는 사람들 특징 art_ 멋지고 특별함 예술을 하는 사람인 것을 바로 알 수 있어서 친해지기 쉬움 art_ 가만히만 있어도 예술가 같음",
+    transcript: {"ko":"예술 써놓는 사람들 특징 art_ 멋지고 특별함 예술을 하는 사람인 것을 바로 알 수 있어서 친해지기 쉬움 art_ 가만히만 있어도 예술가 같음","en":"People with “art” in their handle art_ Cool. One of a kind. You know right away they make art, so it's easy to make friends. art_ Even standing still, they look like artists.","ja":"名前に「art」ってつけてる人の特徴 art_ かっこよくて特別。 芸術をやってるってすぐわかるから仲良くなりやすい。 art_ じっとしてても芸術家っぽい。","zh-Hans":"网名里带「art」的人有什么特点 art_ 很酷，很特别。 一眼就知道是搞艺术的，很容易和他们交朋友。 art_ 站着不动都像艺术家。","zh-Hant":"暱稱裡有「art」的人有什麼特點 art_ 很酷，很特別。 一看就知道是搞藝術的，很容易跟他們交朋友。 art_ 站著不動都像藝術家。"},
     lines: [
       {"x": 27.0, "y": 183.33, "width": 403, "size": 26, "en": "People with “art” in their handle", "ja": "名前に「art」ってつけてる人の特徴", "zh-Hans": "网名里带「art」的人有什么特点", "zh-Hant": "暱稱裡有「art」的人有什麼特點"},
       {"x": 465.33, "y": 183.33, "width": 403, "size": 26, "en": "Cool. One of a kind.", "ja": "かっこよくて特別。", "zh-Hans": "很酷，很特别。", "zh-Hant": "很酷，很特別。"},
@@ -2303,10 +2307,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0356.png",
     original: "삶은 기적이라고 생각하는 사람과 그냥 당연한 것인 사람 중 더 행복한 사람은 누굴까? 삶은 기적이라고 생각하는 사람! 왜냐면? 당연한 사람이 양보해줘서!",
+    transcript: {"ko":"삶은 기적이라고 생각하는 사람과 그냥 당연한 것인 사람 중 더 행복한 사람은 누굴까? 삶은 기적이라고 생각하는 사람! 왜냐면? 당연한 사람이 양보해줘서!","en":"Who’s happier, someone who sees life as a miracle or someone who takes it for granted? The one who thinks life's a miracle! Why? The other one let them win!","ja":"人生は奇跡だと思う人と、当たり前だと思う人、どっちが幸せ？ 人生は奇跡だと思う人！ どうして？ 当たり前派が譲ってくれたから！","zh-Hans":"觉得活着是奇迹的人，和觉得活着理所当然的人，谁更幸福？ 觉得活着是奇迹的人！ 为什么？ 因为另一个人让着他了！","zh-Hant":"覺得活著是奇蹟的人，和覺得活著理所當然的人，誰比較幸福？ 覺得活著是奇蹟的人！ 為什麼？ 因為另一個人讓他贏了！"},
     lines: [
-      {"x": 27.62, "y": 166.88, "width": 403, "size": 23, "en": "Who's happier: someone who sees\nlife as a miracle, or someone who\ntakes it for granted?", "ja": "人生は奇跡だと思う人と、\n当たり前だと思う人、\nどっちが幸せ？", "zh-Hans": "觉得活着是奇迹的人，\n和觉得活着理所当然的人，\n谁更幸福？", "zh-Hant": "覺得活著是奇蹟的人，\n和覺得活著理所當然的人，\n誰比較幸福？"},
+      {"x": 27.62, "y": 166.88, "width": 403, "size": 21, "en": "Who’s happier, someone who sees\nlife as a miracle or someone who\ntakes it for granted?", "ja": "人生は奇跡だと思う人と、\n当たり前だと思う人、\nどっちが幸せ？", "zh-Hans": "觉得活着是奇迹的人，\n和觉得活着理所当然的人，\n谁更幸福？", "zh-Hant": "覺得活著是奇蹟的人，\n和覺得活著理所當然的人，\n誰比較幸福？"},
       {"x": 465.75, "y": 166.88, "width": 403, "size": 23, "en": "The one who thinks life's a miracle!", "ja": "人生は奇跡だと思う人！", "zh-Hans": "觉得活着是奇迹的人！", "zh-Hant": "覺得活著是奇蹟的人！"},
-      {"x": 436.62, "y": 478.5, "width": 125, "size": 24, "align": "end", "en": "Why?", "ja": "なぜなら？", "zh-Hans": "为什么？", "zh-Hant": "為什麼？"},
+      {"x": 436.62, "y": 478.5, "width": 125, "size": 24, "align": "end", "en": "Why?", "ja": "どうして？", "zh-Hans": "为什么？", "zh-Hant": "為什麼？"},
       {"x": 465.75, "y": 478.5, "width": 403, "size": 23, "en": "The other one let them win!", "ja": "当たり前派が譲ってくれたから！", "zh-Hans": "因为另一个人让着他了！", "zh-Hant": "因為另一個人讓他贏了！"}
     ]
   },
@@ -3575,11 +3580,12 @@ Object.assign(comicPages, {
   "1419": {
     height: 900.0,
     mask: "masks/1419.png",
-    original: "탈상품화 내가 치킨 백 마리를 튀겼는데 맛이 좆도 없어서 한 개도 안 팔림 내 의지로 안 파는 게 아니고 내 작업물이 스스로 그렇게 작용을 하도록 만듦",
+    original: "탈상품화 내가 치킨 백 마리를 튀겼는데 맛이 좆도 없어서 한 개도 안 팔림 ... 내 의지로 안 파는 게 아니고 내 작업물이 스스로 그렇게 작용을 하도록 만듦",
+    transcript: {"ko":"탈상품화 내가 치킨 백 마리를 튀겼는데 맛이 좆도 없어서 한 개도 안 팔림 ... 내 의지로 안 파는 게 아니고 내 작업물이 스스로 그렇게 작용을 하도록 만듦","en":"Decommodification I fried a hundred chickens. They tasted like shit. Didn’t sell a single one. ... I didn’t decide against selling them. I made my work do that all by itself.","ja":"脱商品化 鶏を百羽揚げたのに、 クソまずくて一羽も売れなかった。 ... 自分の意思で売らないんじゃなくて、作品そのものが勝手にそう働くように作った。","zh-Hans":"去商品化 我炸了一百只鸡， 难吃得要死，他妈的一只都没卖出去。 ... 不是我自己决定不卖，是我让作品本身就能起到这个效果。","zh-Hant":"去商品化 我炸了一百隻雞， 難吃得要死，他媽的一隻都賣不掉。 ... 不是我自己決定不賣，是我讓作品本身就能起到這個效果。"},
     lines: [
       {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "Decommodification", "ja": "脱商品化", "zh-Hans": "去商品化", "zh-Hant": "去商品化"},
       {"x": 464.5, "y": 182.88, "width": 400, "size": 23, "en": "I fried a hundred chickens.", "ja": "鶏を百羽揚げたのに、", "zh-Hans": "我炸了一百只鸡，", "zh-Hant": "我炸了一百隻雞，"},
-      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "They tasted like shit. Didn’t sell a single one.", "ja": "クソまずくて一羽も売れなかった。", "zh-Hans": "难吃得要死，一只也没卖出去。", "zh-Hant": "難吃得要死，一隻也沒賣出去。"},
+      {"x": 35.12, "y": 487.25, "width": 400, "size": 23, "en": "They tasted like shit. Didn’t sell a single one.", "ja": "クソまずくて一羽も売れなかった。", "zh-Hans": "难吃得要死，他妈的一只都没卖出去。", "zh-Hant": "難吃得要死，他媽的一隻都賣不掉。"},
       {"x": 464.5, "y": 487.25, "width": 400, "size": 23, "en": "I didn’t decide against selling them.\nI made my work do that all by itself.", "ja": "自分の意思で売らないんじゃなくて、\n作品そのものが勝手にそう働くように作った。", "zh-Hans": "不是我自己决定不卖，是我让作品本身\n就能起到这个效果。", "zh-Hant": "不是我自己決定不賣，是我讓作品本身\n就能起到這個效果。"}
     ]
   },
@@ -3842,6 +3848,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1467.png",
     original: "옛날에는 왕따가 없었어 그 어떤 북미 원주민 사회에는 말더듬이가 없던 것처럼 말이야 그래서 왕따를 발명했고 그제서야 인간은 따돌림을 할 수 있게 되었지",
+    transcript: {"ko":"옛날에는 왕따가 없었어 그 어떤 북미 원주민 사회에는 말더듬이가 없던 것처럼 말이야 그래서 왕따를 발명했고 그제서야 인간은 따돌림을 할 수 있게 되었지","en":"There were no outcasts back then. Just like there were no stutterers in that one Indigenous society in North America. So the outcast was invented. Only then could humans start casting people out.","ja":"昔は、のけ者なんていなかった。 北米のとある先住民社会には、どもる人がいなかったみたいにね。 そこで「のけ者」を発明した。 そうして初めて、人間は誰かをのけ者にできるようになった。","zh-Hans":"以前没有所谓被排挤的人。 就像北美的某个原住民社会里，以前没有口吃的人一样。 于是，“被排挤的人”被发明了。 直到那时，人类才学会了排挤别人。","zh-Hant":"以前沒有所謂被排擠的人。 就像北美的某個原住民社會裡，以前沒有口吃的人一樣。 於是，「被排擠的人」被發明了。 直到那時，人類才學會了排擠別人。"},
     lines: [
       {"x": 35.12, "y": 171.0, "width": 400, "size": 23, "en": "There were no outcasts back then.", "ja": "昔は、のけ者なんていなかった。", "zh-Hans": "以前没有所谓被排挤的人。", "zh-Hant": "以前沒有所謂被排擠的人。"},
       {"x": 464.5, "y": 170.0, "width": 400, "size": 21, "en": "Just like there were no stutterers\nin that one Indigenous society in North America.", "ja": "北米のとある先住民社会には、\nどもる人がいなかったみたいにね。", "zh-Hans": "就像北美的某个原住民社会里，\n以前没有口吃的人一样。", "zh-Hant": "就像北美的某個原住民社會裡，\n以前沒有口吃的人一樣。"},
@@ -4125,6 +4132,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1226.png",
     original: "보편윤리란 궁지에 몰린 불쌍한 사람들을 굳이 이해하고 싶지 않을 때 를 위해 발명된 편리한 관념적 도구이다 나에게 죄가 있든 없든 돌은 던져지는 것처럼",
+    transcript: {"ko":"보편윤리란 궁지에 몰린 불쌍한 사람들을 굳이 이해하고 싶지 않을 때 를 위해 발명된 편리한 관념적 도구이다 나에게 죄가 있든 없든 돌은 던져지는 것처럼","en":"Universal morality is for those times when you’d rather not understand some poor cornered soul. A handy conceptual tool, invented for the occasion. Whether I’m guilty or not, stones still get thrown.","ja":"普遍倫理とは、 追い詰められた気の毒な人をわざわざ理解したくないとき、 そのために発明された、便利な概念上の道具だ。 私に罪があろうとなかろうと、石が投げられるのと同じだ。","zh-Hans":"所谓普遍伦理， 在你懒得去理解那些被逼入绝境的可怜人时， 就有这样一种方便的概念工具，专为这种场合而发明。 就像不管我有没有罪，石头照样会被扔出去。","zh-Hant":"所謂普遍倫理， 在你懶得去理解那些被逼入絕境的可憐人時， 就有這樣一種方便的概念工具，專為這種場合而發明。 就像不管我有沒有罪，石頭照樣會被扔出去。"},
     lines: [
       {"x": 27.0, "y": 184.33, "width": 403, "size": 23, "en": "Universal morality", "ja": "普遍倫理とは、", "zh-Hans": "所谓普遍伦理，", "zh-Hant": "所謂普遍倫理，"},
       {"x": 465.33, "y": 184.33, "width": 403, "size": 23, "en": "is for those times when you’d rather\nnot understand some poor cornered soul.", "ja": "追い詰められた気の毒な人を\nわざわざ理解したくないとき、", "zh-Hans": "在你懒得去理解那些\n被逼入绝境的可怜人时，", "zh-Hant": "在你懶得去理解那些\n被逼入絕境的可憐人時，"},
