@@ -143,7 +143,7 @@ Object.assign(comicPages, {
       {"x": 28.76, "y": 189.55, "width": 406.38, "size": 29.79, "en": "I’m a colorless person.", "ja": "私は無彩色の人間。", "zh-Hans": "我是个没有颜色的人。", "zh-Hant": "我是個沒有顏色的人。"},
       {"x": 466.89, "y": 189.55, "width": 406.38, "size": 28.72, "en": "No color will take.", "ja": "どうしても色がつかない。", "zh-Hans": "怎么都染不上颜色。", "zh-Hant": "怎麼都染不上顏色。"},
       {"x": 28.76, "y": 498.05, "width": 406.38, "size": 27.66, "en": "All I’ve ever done is peel off\nsomeone else’s color, hold it,", "ja": "今まで私がしてきたのは、相手の色を\nはぎ取って手に持ち、", "zh-Hans": "一直以来，我都只是剥下别人的颜色，\n在手里握一会儿，", "zh-Hant": "一直以來，我都只是剝下別人的顏色，\n在手裡握一會兒，"},
-      {"x": 466.89, "y": 498.05, "width": 406.38, "size": 27.66, "en": "then drop it on the floor.", "ja": "少しして床に捨てることだった。", "zh-Hans": "过一阵，再扔到地上。", "zh-Hant": "過一陣，再扔到地上。"}
+      {"x": 466.89, "y": 498.05, "width": 406.38, "size": 27.66, "en": "then toss it on the floor a little later.", "ja": "少しして床に捨てることだった。", "zh-Hans": "过一阵，再扔到地上。", "zh-Hant": "過一陣，再扔到地上。"}
     ]
   },
   "0051": {
@@ -876,7 +876,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.0, "y": 177.5, "width": 403, "size": 25, "en": "Don’t call it hard work if the current\njust swept you along with everyone else.", "ja": "みんなと同じように流されただけで、\n頑張って生きたふりはしないこと。", "zh-Hans": "跟大家一样被水流冲着走，\n就别装作自己多努力。", "zh-Hant": "跟大家一樣被水流沖著走，\n就別裝作自己多努力。"},
       {"x": 465.75, "y": 177.5, "width": 403, "size": 24, "en": "Still, I guess that’s one way to do it.", "ja": "まあ、それも手ではあるか。", "zh-Hans": "不过，这倒也算个办法。", "zh-Hant": "不過，這倒也算個辦法。"},
-      {"x": 27.0, "y": 488.12, "width": 403, "size": 26, "en": "No drive? Just let yourself\nroll downhill.", "ja": "勢いがないなら、\nそのまま転げ落ちればいい。", "zh-Hans": "没动力？\n那就顺坡滚下去。", "zh-Hant": "沒動力？\n那就順坡滾下去。"},
+      {"x": 27.0, "y": 488.12, "width": 403, "size": 26, "en": "No drive? Just let yourself\nroll downhill.", "ja": "勢いがなけりゃ、転げ落ちればいい。", "zh-Hans": "没动力就顺坡滚下去。", "zh-Hant": "沒動力就順坡滾下去。"},
       {"x": 874.75, "y": 489.12, "width": 403, "size": 27, "align": "end", "en": "lol where am I", "ja": "笑　ここどこ", "zh-Hans": "哈哈，这是哪儿？", "zh-Hant": "哈哈，這是哪裡？"}
     ]
   },
@@ -2199,8 +2199,8 @@ Object.assign(comicPages, {
     mask: "masks/1121.png",
     original: "아픈 사람을 보듬어주는 건 상처를 이해할 수 있는, 같은 아픈 사람이 해야 해 왜냐면 건강한 사람은 바쁘니까 그분들의 건강한 인생을 방해하지 마",
     lines: [
-      {"x": 27.0, "y": 167.62, "width": 403, "size": 24, "en": "The ones who comfort the hurting…", "ja": "傷ついた人に寄り添うのは、", "zh-Hans": "受伤的人该由谁来安慰呢？", "zh-Hant": "受傷的人該由誰來安慰呢？"},
-      {"x": 465.75, "y": 167.62, "width": 403, "size": 24, "en": "…should be hurting too. They know\nwhat that pain feels like.", "ja": "同じように傷ついて、その痛みが\nわかる人がやるべきだ。", "zh-Hans": "该由同样受了伤、\n能懂那种痛的人来。", "zh-Hant": "該由同樣受了傷、\n能懂那種痛的人來。"},
+      {"x": 27.0, "y": 167.62, "width": 403, "size": 24, "en": "The ones who comfort people in pain…", "ja": "傷ついた人に寄り添うのは、", "zh-Hans": "受伤的人该由谁来安慰呢？", "zh-Hant": "受傷的人該由誰來安慰呢？"},
+      {"x": 465.75, "y": 167.62, "width": 403, "size": 24, "en": "…should be people who hurt too,\nwho know what that pain feels like.", "ja": "同じように傷ついて、その痛みが\nわかる人がやるべきだ。", "zh-Hans": "该由同样受了伤、\n能懂那种痛的人来。", "zh-Hant": "該由同樣受了傷、\n能懂那種痛的人來。"},
       {"x": 27.0, "y": 478.25, "width": 403, "size": 24, "en": "Because healthy people are busy.", "ja": "だって健康な人は忙しいから。", "zh-Hans": "因为健康的人很忙。", "zh-Hant": "因為健康的人很忙。"},
       {"x": 465.75, "y": 478.25, "width": 403, "size": 23, "en": "Don't interrupt their healthy lives.", "ja": "あの方たちの健康な人生の邪魔をするな。", "zh-Hans": "别打扰人家健康的人生。", "zh-Hant": "別打擾人家健康的人生。"}
     ]
@@ -2362,12 +2362,13 @@ Object.assign(comicPages, {
   "0404": {
     height: 900.0,
     mask: "masks/0404.png",
-    original: "야 고양이가 어떻게 평생을 집안에서만 살 수 있는지 알아? 집에 돈이 많아서? 악ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 공무원 준비하는 거라고 씨발롬아!!!!!",
+    original: "야 고양이가 어떻게 평생을 집안에서만 살 수 있는지 알아? 집에 돈이 많아서? 악ㅋㄱㄱㅋㅋㄱㅋㅋㅋㅋㄲㄱㅋㅋㄱ 공무원 준비하는 거라고 씨발롬아!!!!",
+    transcript: {"ko":"야 고양이가 어떻게 평생을 집안에서만 살 수 있는지 알아? 집에 돈이 많아서? 악ㅋㄱㄱㅋㅋㄱㅋㅋㅋㅋㄲㄱㅋㅋㄱ 공무원 준비하는 거라고 씨발롬아!!!!","en":"Hey, how do you think cats manage to stay home their entire lives? Rich parents? BAHAHAHAHAHAHAHAHAHA! Studying for the civil service exam, asshole!!!!","ja":"なあ、猫ってどうして一生家にこもってられるか知ってる？ 実家が金持ちだから？ あはははははははははははは！ 公務員試験の勉強してんだよ、クソ野郎！！！！","zh-Hans":"哎，你知道猫怎么能一辈子待在家里吗？ 家里有钱？ 啊哈哈哈哈哈哈哈哈哈哈哈哈！ 它在备考公务员啊，傻逼！！！！","zh-Hant":"欸，你知道貓怎麼能一輩子待在家裡嗎？ 家裡有錢？ 啊哈哈哈哈哈哈哈哈哈哈哈哈！ 牠在準備考公職啦，王八蛋！！！！"},
     lines: [
       {"x": 27.0, "y": 177.83, "width": 403, "size": 24, "en": "Hey, how do you think cats manage\nto stay home their entire lives?", "ja": "なあ、猫ってどうして一生\n家にこもってられるか知ってる？", "zh-Hans": "哎，你知道猫怎么能\n一辈子待在家里吗？", "zh-Hant": "欸，你知道貓怎麼能\n一輩子待在家裡嗎？"},
       {"x": 874.33, "y": 177.83, "width": 246, "size": 24, "align": "end", "en": "Rich parents?", "ja": "実家が金持ちだから？", "zh-Hans": "家里有钱？", "zh-Hant": "家裡有錢？"},
-      {"x": 27.0, "y": 489.67, "width": 403, "size": 25, "en": "BAHAHAHAHAHA!", "ja": "あはははははははは！", "zh-Hans": "啊哈哈哈哈哈哈哈哈！", "zh-Hant": "啊哈哈哈哈哈哈哈哈！"},
-      {"x": 465.33, "y": 488.67, "width": 403, "size": 24, "en": "Studying for the civil service exam, asshole!", "ja": "公務員試験の勉強してんだよ、クソ野郎！", "zh-Hans": "它在备考公务员啊，傻逼！！", "zh-Hant": "牠在準備考公職啦，王八蛋！！"}
+      {"x": 27.0, "y": 489.67, "width": 403, "size": 25, "en": "BAHAHAHAHAHAHAHAHAHA!", "ja": "あはははははははははははは！", "zh-Hans": "啊哈哈哈哈哈哈哈哈哈哈哈哈！", "zh-Hant": "啊哈哈哈哈哈哈哈哈哈哈哈哈！"},
+      {"x": 465.33, "y": 488.67, "width": 403, "size": 24, "en": "Studying for the civil service exam, asshole!!!!", "ja": "公務員試験の勉強してんだよ、クソ野郎！！！！", "zh-Hans": "它在备考公务员啊，傻逼！！！！", "zh-Hant": "牠在準備考公職啦，王八蛋！！！！"}
     ]
   },
   "0427": {
@@ -3712,7 +3713,7 @@ Object.assign(comicPages, {
     original: "번아웃이 찾아오는 건 열심히 일했다는 증거입니다 호곡;; 팀장님 그럼 이걸로 나중에 성과평가 때 근거자료 대체해도 대나여? ㄴ 네 그러새여~ㅋㅋ",
     lines: [
       {"x": 35.12, "y": 184.75, "width": 400, "size": 23, "en": "Burnout is proof you’ve been working hard.", "ja": "燃え尽きるのは、頑張って働いた証拠です。", "zh-Hans": "职业倦怠就是你努力工作过的证明。", "zh-Hant": "職業倦怠就是你努力工作過的證明。"},
-      {"x": 464.5, "y": 184.75, "width": 402, "size": 21, "en": "Whoa, boss. Can I use that as evidence\nat my next performance review, then?", "ja": "えっ、じゃあ課長、今度の人事評価は\nそれを証拠資料の代わりにしていいっすか？", "zh-Hans": "哇，主管，那下次绩效考核，\n我能拿这个顶证明材料吗？", "zh-Hant": "哇，主管，那下次績效考核，\n我能拿這個抵證明文件嗎？"},
+      {"x": 464.5, "y": 184.75, "width": 402, "size": 21, "en": "Whoa, boss… Can I just submit this instead of\nthe paperwork at my next performance review?", "ja": "えっ、じゃあ課長、今度の人事評価は\nそれを証拠資料の代わりにしていいっすか？", "zh-Hans": "哇，主管，那下次绩效考核，\n我能拿这个顶证明材料吗？", "zh-Hant": "哇，主管，那下次績效考核，\n我能拿這個抵證明文件嗎？"},
       {"x": 464.5, "y": 488.12, "width": 250, "size": 21, "en": "S-sure, go ahead… haha.", "ja": "ど、どうぞぉ～ はは。", "zh-Hans": "行、行啊～哈哈。", "zh-Hant": "行、行啊～哈哈。"}
     ]
   },
@@ -3792,7 +3793,7 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 176.0, "width": 400, "size": 23, "en": "Some people are so innocent,", "ja": "ある種の素直な人は、", "zh-Hans": "有些人很天真，", "zh-Hant": "有些人很天真，"},
       {"x": 464.5, "y": 175.0, "width": 353, "size": 21, "en": "when you tell them to love themselves,", "ja": "「自分を愛して」と言われると、", "zh-Hans": "听到“要爱自己”这句话，", "zh-Hant": "聽到「要愛自己」這句話，"},
       {"x": 35.12, "y": 479.38, "width": 400, "size": 21, "en": "they split into the me that needs to be loved\nby me, and the me that has to love me.", "ja": "自分に愛されなきゃいけない自分と、\n自分を愛さなきゃいけない自分に分裂する。", "zh-Hans": "就分裂成了两个我：\n需要被我爱的我，和必须爱我的我。", "zh-Hant": "就分裂成了兩個我：\n需要被我愛的我，和必須愛我的我。"},
-      {"x": 464.5, "y": 480.38, "width": 400, "size": 23, "en": "It was just a figure of speech.", "ja": "ただのたとえだったのに。", "zh-Hans": "本来就只是个比喻。", "zh-Hant": "本來就只是個比喻。"}
+      {"x": 464.5, "y": 480.38, "width": 241, "size": 23, "en": "It was just a metaphor.", "ja": "ただのたとえだったのに。", "zh-Hans": "本来就只是个比喻。", "zh-Hant": "本來就只是個比喻。"}
     ]
   },
   "1463": {
