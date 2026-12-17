@@ -782,6 +782,7 @@ Object.assign(comicPages, {
     height: 696.25,
     mask: "masks/0346.png",
     original: "연민도 결국은 동물로서의 본능일 뿐이라고 생각할 거고요 저는 감정을 음미하는 데에만 쓸 것입니다 아주 불쌍하네요... 넘 불쌍해... 넵 좋은 연민이었습니다 안녕히 가세요",
+    transcript: {"ko":"연민도 결국은 동물로서의 본능일 뿐이라고 생각할 거고요 저는 감정을 음미하는 데에만 쓸 것입니다 아주 불쌍하네요... 넘 불쌍해... 넵 좋은 연민이었습니다 안녕히 가세요","en":"I’ll consider pity just another animal instinct. I’ll use it purely to savor the feeling. Oh, how pitiful… So pitiful… Yep, that was some fine pity. Goodbye.","ja":"憐れみも結局は動物としての本能にすぎないと考えることにします。 私は感情を味わうためだけにそれを使います。 ほんとお気の毒に… ああ、かわいそう… はい、いい憐れみでした。ではさようなら。","zh-Hans":"我就把怜悯看成一种动物本能。 我只用它来细细品味这种感情。 真可怜啊……太可怜了…… 嗯，这份怜悯品得不错。再见。","zh-Hant":"我就把憐憫看成一種動物本能。 我只用它來細細品味這種感情。 真可憐啊……太可憐了…… 嗯，這份憐憫品起來不錯。再見。"},
     lines: [
       {"x": 27.0, "y": 76.25, "width": 403, "size": 25, "en": "I’ll consider pity just another\nanimal instinct.", "ja": "憐れみも結局は動物としての\n本能にすぎないと考えることにします。", "zh-Hans": "我就把怜悯看成一种\n动物本能。", "zh-Hant": "我就把憐憫看成一種\n動物本能。"},
       {"x": 465.75, "y": 76.25, "width": 403, "size": 25, "en": "I’ll use it purely to savor\nthe feeling.", "ja": "私は感情を味わうためだけに\nそれを使います。", "zh-Hans": "我只用它来细细品味\n这种感情。", "zh-Hant": "我只用它來細細品味\n這種感情。"},
@@ -1082,11 +1083,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0502.png",
     original: "니가 불행한 삶을 살아온 만큼 누군가는 행복하게 살아왔겠지 그게 세상에서 네게 주어진 역할이라고 생각해봐 그런 예쁜 삶들의 형태를 만들고 유지하는 울타리 의 철사 한 가닥",
+    transcript: {"ko":"니가 불행한 삶을 살아온 만큼 누군가는 행복하게 살아왔겠지 그게 세상에서 네게 주어진 역할이라고 생각해봐 그런 예쁜 삶들의 형태를 만들고 유지하는 울타리 의 철사 한 가닥","en":"For all the misery you’ve lived through, someone’s probably had as much happiness. Think of that as the role the world gave you. A fence that gives those beautiful lives their shape and keeps it intact. One strand of wire in that fence.","ja":"君が不幸に生きてきた分だけ、誰かは幸せに生きてきたんだろう。 それがこの世で君に与えられた役目だと思ってみて。 そんなきれいな人生を形づくり、支えている柵。 その、針金一本。","zh-Hans":"你这些年有多不幸，就有个人过得有多幸福。 就当这是这个世界分给你的角色吧。 有一道围栏，让那些美好的人生成形，维持原样。 你就是其中的一根铁丝。","zh-Hant":"你這些年有多不幸，就有個人過得有多幸福。 就當這是這個世界分給你的角色吧。 有一道圍籬，讓那些美好的人生成形，維持原樣。 你就是其中的一根鐵絲。"},
     lines: [
-      {"x": 27.0, "y": 176.0, "width": 403, "size": 24, "en": "For every bit of misery you’ve lived through,\nsomeone’s had just as much happiness.", "ja": "君が不幸に生きてきた分だけ、\n誰かは幸せに生きてきたんだろう。", "zh-Hans": "你这些年有多不幸，\n就有个人过得有多幸福。", "zh-Hant": "你這些年有多不幸，\n就有個人過得有多幸福。"},
+      {"x": 27.0, "y": 176.0, "width": 403, "size": 24, "en": "For all the misery you’ve lived through,\nsomeone’s probably had as much happiness.", "ja": "君が不幸に生きてきた分だけ、\n誰かは幸せに生きてきたんだろう。", "zh-Hans": "你这些年有多不幸，\n就有个人过得有多幸福。", "zh-Hant": "你這些年有多不幸，\n就有個人過得有多幸福。"},
       {"x": 465.75, "y": 176.0, "width": 403, "size": 24, "en": "Think of that as the role\nthe world gave you.", "ja": "それがこの世で君に与えられた\n役目だと思ってみて。", "zh-Hans": "就当这是这个世界\n分给你的角色吧。", "zh-Hant": "就當這是這個世界\n分給你的角色吧。"},
-      {"x": 27.0, "y": 486.62, "width": 403, "size": 24, "en": "There’s a fence that gives those lovely\nlives their shape and holds it.", "ja": "そんなきれいな人生を形づくり、\n支えている柵。", "zh-Hans": "有一道围栏，让那些美好的人生\n成形，维持原样。", "zh-Hant": "有一道圍籬，讓那些美好的人生\n成形，維持原樣。"},
-      {"x": 465.75, "y": 486.62, "width": 403, "size": 25, "en": "You’re one strand of its wire.", "ja": "その、針金一本。", "zh-Hans": "你就是其中的一根铁丝。", "zh-Hant": "你就是其中的一根鐵絲。"}
+      {"x": 27.0, "y": 486.62, "width": 403, "size": 24, "en": "A fence that gives those beautiful lives\ntheir shape and keeps it intact.", "ja": "そんなきれいな人生を形づくり、\n支えている柵。", "zh-Hans": "有一道围栏，让那些美好的人生\n成形，维持原样。", "zh-Hant": "有一道圍籬，讓那些美好的人生\n成形，維持原樣。"},
+      {"x": 465.75, "y": 486.62, "width": 403, "size": 25, "en": "One strand of wire in that fence.", "ja": "その、針金一本。", "zh-Hans": "你就是其中的一根铁丝。", "zh-Hant": "你就是其中的一根鐵絲。"}
     ]
   },
   "0520": {
@@ -1822,9 +1824,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0264.png",
     original: "자기 자신이 돼! 네 자신이 돼라! 스스로가 너무 혐오스러워서 도망가려고 발버둥치는 사람들에게 왜 자꾸 그런 좆같은 자기계발서 소리를 하는 거야? 그럼 도망쳐봐 헉헉",
+    transcript: {"ko":"자기 자신이 돼! 네 자신이 돼라! 스스로가 너무 혐오스러워서 도망가려고 발버둥치는 사람들에게 왜 자꾸 그런 좆같은 자기계발서 소리를 하는 거야? 그럼 도망쳐봐 헉헉","en":"Be yourself! Be your own self! Why keep spouting that self-help bullshit at people who hate themselves so much they’re desperate to get away? Go on, then. Run. Huff, puff","ja":"自分になれ！お前自身になれ！ 自分が嫌いで逃げ出そうと必死な人に、なんでそんなクソみたいな自己啓発本の受け売りばっかり言うの？ じゃあ、逃げてみな。 ハァハァ","zh-Hans":"做自己！做你自己！ 人家就是太恨自己，拼了命想逃，你干吗老拿励志书里那套狗屁话对人家说？ 那你逃一个看看。 呼哧呼哧","zh-Hant":"做自己！做你自己！ 人家就是太恨自己，拚了命想逃，你幹嘛老拿勵志書裡那套狗屁話對人家說？ 那你逃給我看啊。 呼哧呼哧"},
     lines: [
       {"x": 27.0, "y": 171.38, "width": 403, "size": 25, "en": "Be yourself!\nBe your own self!", "ja": "自分になれ！\nお前自身になれ！", "zh-Hans": "做自己！\n做你自己！", "zh-Hant": "做自己！\n做你自己！"},
-      {"x": 465.75, "y": 169.38, "width": 403, "size": 23, "en": "Why spout that self-help bullshit\nat people who hate themselves so much\nthey're desperate to get away?", "ja": "自分が嫌いで逃げ出そうと必死な人に、\nなんでそんなクソみたいな自己啓発本の\n受け売りばっかり言うの？", "zh-Hans": "人家就是太恨自己，拼了命想逃，\n你干吗老拿励志书里那套\n狗屁话对人家说？", "zh-Hant": "人家就是太恨自己，拚了命想逃，\n你幹嘛老拿勵志書裡那套\n狗屁話對人家說？"},
+      {"x": 465.75, "y": 169.38, "width": 403, "size": 23, "en": "Why keep spouting that self-help bullshit\nat people who hate themselves so much\nthey’re desperate to get away?", "ja": "自分が嫌いで逃げ出そうと必死な人に、\nなんでそんなクソみたいな自己啓発本の\n受け売りばっかり言うの？", "zh-Hans": "人家就是太恨自己，拼了命想逃，\n你干吗老拿励志书里那套\n狗屁话对人家说？", "zh-Hant": "人家就是太恨自己，拚了命想逃，\n你幹嘛老拿勵志書裡那套\n狗屁話對人家說？"},
       {"x": 27.0, "y": 482.0, "width": 403, "size": 25, "en": "Go on, then. Run.", "ja": "じゃあ、逃げてみな。", "zh-Hans": "那你逃一个看看。", "zh-Hant": "那你逃給我看啊。"},
       {"x": 711.75, "y": 522.0, "width": 105, "size": 22, "align": "end", "en": "Huff, puff", "ja": "ハァハァ", "zh-Hans": "呼哧呼哧", "zh-Hant": "呼哧呼哧"}
     ]
@@ -2012,6 +2015,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0489.png",
     original: "마음이 못난 게 진짜 미운 거예요 그게 진짜 못난 거라우 자의가 아니고 타인이 강제로 찌그러트린 건데도요? 얘도 자기가 원해서 바퀴로 태어난 건 아니라우 강제로 내보내진 거지",
+    transcript: {"ko":"마음이 못난 게 진짜 미운 거예요 그게 진짜 못난 거라우 자의가 아니고 타인이 강제로 찌그러트린 건데도요? 얘도 자기가 원해서 바퀴로 태어난 건 아니라우 강제로 내보내진 거지","en":"The real ugliness is an ugly heart. That's what's truly ugly, dear. Even if somebody else twisted it against your will? This one didn't choose to be a roach. It got shoved into the world, too.","ja":"心が醜いのが本当に醜いのよ。それこそ本物の醜さなのさ。 他人に無理やりひん曲げられたんです。それでも？ こいつだって好きでゴキブリに生まれたんじゃない。押し出されたのさ。","zh-Hans":"心丑才是真的丑啊。那才叫丑呢。 又不是自愿的，是被人硬扭歪的，也算吗？ 它也不是自愿投胎做蟑螂的呀。也是被硬推到世上来的。","zh-Hant":"心醜才是真的醜啊。那才叫醜呢。 又不是自願的，是被人硬扭歪的，也算嗎？ 牠也不是自願投胎當蟑螂的呀。也是被硬推到世上來的。"},
     lines: [
       {"x": 27.0, "y": 189.5, "width": 403, "size": 24, "en": "The real ugliness is an ugly heart.\nThat's what's truly ugly, dear.", "ja": "心が醜いのが本当に醜いのよ。\nそれこそ本物の醜さなのさ。", "zh-Hans": "心丑才是真的丑啊。\n那才叫丑呢。", "zh-Hant": "心醜才是真的醜啊。\n那才叫醜呢。"},
       {"x": 465.75, "y": 189.5, "width": 403, "size": 24, "en": "Even if somebody else twisted it\nagainst your will?", "ja": "他人に無理やりひん曲げられたんです。\nそれでも？", "zh-Hans": "又不是自愿的，是被人硬扭歪的，\n也算吗？", "zh-Hant": "又不是自願的，是被人硬扭歪的，\n也算嗎？"},
@@ -2022,11 +2026,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0495.png",
     original: "마음의 평화란? 나는 사회 부조리에 분노하지 않을 것이며, 약자들의 편에서 싸우지 않을 것이라는 선언. 정신건강이란? 구조적으로 고통 받는 사회적 약자들에 대한 조롱.",
+    transcript: {"ko":"마음의 평화란? 나는 사회 부조리에 분노하지 않을 것이며, 약자들의 편에서 싸우지 않을 것이라는 선언. 정신건강이란? 구조적으로 고통 받는 사회적 약자들에 대한 조롱.","en":"What is peace of mind? A declaration that I won’t rage at social injustice or fight on the side of the weak. What is mental health? A sneer at the vulnerable who suffer because of the way society is built.","ja":"心の平穏とは？ 社会の不条理に怒らず、弱者の側に立って闘いもしないという宣言。 心の健康とは？ 社会の仕組みに苦しめられる弱者に対する嘲笑。","zh-Hans":"什么是内心的平静？ 就是宣告：我不会为社会不公而愤怒，也不会站在弱者一边，为他们而战。 什么是心理健康？ 是对那些受社会结构所苦的弱势者的嘲弄。","zh-Hant":"什麼是內心的平靜？ 就是宣告：我不會為社會不公而憤怒，也不會站在弱者一邊，為他們而戰。 什麼是心理健康？ 是對那些受社會結構所苦的弱勢者的嘲弄。"},
     lines: [
       {"x": 27.0, "y": 185.83, "width": 403, "size": 26, "en": "What is peace of mind?", "ja": "心の平穏とは？", "zh-Hans": "什么是内心的平静？", "zh-Hant": "什麼是內心的平靜？"},
-      {"x": 465.33, "y": 182.83, "width": 403, "size": 24, "en": "A pledge not to rage at injustice\nor fight on the side of those\nwith less power.", "ja": "社会の不条理に怒らず、\n弱い立場の人々の側に立って\n闘いもしないという宣言。", "zh-Hans": "就是宣告：我不会为社会不公而愤怒，\n也不会站在弱者一边，\n为他们而战。", "zh-Hant": "就是宣告：我不會為社會不公而憤怒，\n也不會站在弱者一邊，\n為他們而戰。"},
+      {"x": 465.33, "y": 182.83, "width": 403, "size": 24, "en": "A declaration that I won’t rage at social\ninjustice or fight on the side of the weak.", "ja": "社会の不条理に怒らず、弱者の側に立って\n闘いもしないという宣言。", "zh-Hans": "就是宣告：我不会为社会不公而愤怒，\n也不会站在弱者一边，\n为他们而战。", "zh-Hant": "就是宣告：我不會為社會不公而憤怒，\n也不會站在弱者一邊，\n為他們而戰。"},
       {"x": 27.0, "y": 496.67, "width": 403, "size": 26, "en": "What is mental health?", "ja": "心の健康とは？", "zh-Hans": "什么是心理健康？", "zh-Hant": "什麼是心理健康？"},
-      {"x": 465.33, "y": 493.67, "width": 403, "size": 25, "en": "A sneer at those whose suffering\nis built into society itself.", "ja": "社会の仕組みに苦しめられる\n弱者に対する嘲笑。", "zh-Hans": "是对那些受社会结构所苦的\n弱势者的嘲弄。", "zh-Hant": "是對那些受社會結構所苦的\n弱勢者的嘲弄。"}
+      {"x": 465.33, "y": 493.67, "width": 403, "size": 25, "en": "A sneer at the vulnerable who suffer\nbecause of the way society is built.", "ja": "社会の仕組みに苦しめられる\n弱者に対する嘲笑。", "zh-Hans": "是对那些受社会结构所苦的\n弱势者的嘲弄。", "zh-Hant": "是對那些受社會結構所苦的\n弱勢者的嘲弄。"}
     ]
   },
   "0521": {
@@ -2651,6 +2656,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1201.png",
     original: "이렇게 멀리 떨어져서 보면 심지어 지구조차도 특별해 보이지 않습니다 사람들이 당신을 특별하게 보지 않는 것도 이와 마찬가지죠 그냥 그렇게 보입니다 이게 그들 탓인가요?",
+    transcript: {"ko":"이렇게 멀리 떨어져서 보면 심지어 지구조차도 특별해 보이지 않습니다 사람들이 당신을 특별하게 보지 않는 것도 이와 마찬가지죠 그냥 그렇게 보입니다 이게 그들 탓인가요?","en":"From this far away, even Earth looks unremarkable. It’s the same when people see nothing special about you. That’s just how it looks. Is that their fault?","ja":"これだけ遠くから見ると、地球でさえ特別には見えません。 人があなたを特別だと思わないのもこれと同じです。 ただ、そう見えるんです。 それはあの人たちのせいですか？","zh-Hans":"从这么远的地方看，连地球都显得平平无奇。 人们看不出你有什么特别的，也是一样的道理。 看起来就是这样。 这是他们的错吗？","zh-Hant":"從這麼遠的地方看，連地球都顯得平平無奇。 人們看不出你有什麼特別的，也是一樣的道理。 看起來就是這樣。 這是他們的錯嗎？"},
     lines: [
       {"x": 27.0, "y": 191.0, "width": 403, "size": 24, "en": "From this far away,\neven Earth looks unremarkable.", "ja": "これだけ遠くから見ると、\n地球でさえ特別には見えません。", "zh-Hans": "从这么远的地方看，\n连地球都显得平平无奇。", "zh-Hant": "從這麼遠的地方看，\n連地球都顯得平平無奇。"},
       {"x": 465.33, "y": 191.0, "width": 403, "size": 24, "en": "It’s the same when people see nothing\nspecial about you.", "ja": "人があなたを特別だと思わないのも\nこれと同じです。", "zh-Hans": "人们看不出你有什么特别的，\n也是一样的道理。", "zh-Hant": "人們看不出你有什麼特別的，\n也是一樣的道理。"},
@@ -3012,6 +3018,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1243.png",
     original: "창작지원금은 미래의 예술작품에 대한 투자죠 먹고 살 돈도 부족해 작업활동은 엄두도 내지 못하는 예술인에게 지급한다면 그 돈은 창작보다는 생계유지에 쓰일 확률이 높습니다",
+    transcript: {"ko":"창작지원금은 미래의 예술작품에 대한 투자죠 먹고 살 돈도 부족해 작업활동은 엄두도 내지 못하는 예술인에게 지급한다면 그 돈은 창작보다는 생계유지에 쓰일 확률이 높습니다","en":"Arts grants are an investment in future works of art. Give one to an artist who can barely afford to eat, let alone make art, and the money will probably go toward staying alive instead of making art.","ja":"創作助成金は未来の作品への投資です。 生活費にも事欠き、創作どころではない芸術家に支給すれば、 そのお金は創作よりも生活費に回る可能性が高いです。","zh-Hans":"创作补助是对未来作品的一种投资。 要是把钱发给连吃饭都成问题、根本顾不上创作的艺术家， 这笔钱多半会拿来糊口，而不是搞创作。","zh-Hant":"創作補助是對未來作品的一種投資。 要是把錢發給連吃飯都成問題、根本顧不上創作的藝術家， 這筆錢多半會拿來餬口，而不是搞創作。"},
     lines: [
       {"x": 35.12, "y": 172.88, "width": 400, "size": 23, "en": "Arts grants are an investment\nin future works of art.", "ja": "創作助成金は未来の作品への\n投資です。", "zh-Hans": "创作补助是对未来作品的\n一种投资。", "zh-Hant": "創作補助是對未來作品的\n一種投資。"},
       {"x": 464.5, "y": 172.88, "width": 400, "size": 22, "en": "Give one to an artist who can\nbarely afford to eat, let alone\nmake art,", "ja": "生活費にも事欠き、\n創作どころではない芸術家に\n支給すれば、", "zh-Hans": "要是把钱发给连吃饭都成问题、\n根本顾不上创作的艺术家，", "zh-Hant": "要是把錢發給連吃飯都成問題、\n根本顧不上創作的藝術家，"},
@@ -3022,6 +3029,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1248.png",
     original: "인간의 고통은 어디로부터 오는가 외부환경에 맞서 스스로를 유지하려 했던 최초의 생명의 움직임으로부터 처음엔 우주와 하나였으나 그 순간부터는 내가 아닌 모든 것이 고통",
+    transcript: {"ko":"인간의 고통은 어디로부터 오는가 외부환경에 맞서 스스로를 유지하려 했던 최초의 생명의 움직임으로부터 처음엔 우주와 하나였으나 그 순간부터는 내가 아닌 모든 것이 고통","en":"Where does human suffering come from? From the first stirrings of life trying to hold itself together against the world. At first I was one with the universe. From then on, all that wasn’t me was pain.","ja":"人間の苦しみはどこから来るのか。 外の環境に抗い、自らを保とうとした最初の生命の動きから。 はじめは宇宙とひとつだったのに。 その瞬間から、自分以外はすべて苦痛。","zh-Hans":"人的痛苦来自哪里？ 源于最初的生命为抵御外界、维系自身所做的第一个动作。 起初，我与宇宙是一体的。 从那一刻起，一切非我的存在都是痛苦。","zh-Hant":"人的痛苦來自哪裡？ 源於最初的生命為抵禦外界、維繫自身所做的第一個動作。 起初，我與宇宙是一體的。 從那一刻起，一切非我的存在都是痛苦。"},
     lines: [
       {"x": 35.12, "y": 184.12, "width": 400, "size": 23, "en": "Where does human suffering come from?", "ja": "人間の苦しみはどこから来るのか。", "zh-Hans": "人的痛苦来自哪里？", "zh-Hant": "人的痛苦來自哪裡？"},
       {"x": 464.5, "y": 184.12, "width": 400, "size": 23, "en": "From the first stirrings of life trying\nto hold itself together against the world.", "ja": "外の環境に抗い、自らを保とうとした\n最初の生命の動きから。", "zh-Hans": "源于最初的生命为抵御外界、\n维系自身所做的第一个动作。", "zh-Hant": "源於最初的生命為抵禦外界、\n維繫自身所做的第一個動作。"},
@@ -3354,10 +3362,11 @@ Object.assign(comicPages, {
   },
   "1301": {
     height: 900.0,
-    mask: "masks/1301.png",
+    mask: "masks/1301-v2.png",
     original: "그러고보니 예술이 처음 시작된 이유가 뭐라드라 동굴 벽에 납작하게 눌러찍어놓으면 그것들이 연상시키는 어떤 불안으로부터 벗어날 수 있을 거라는 무슨 그런 조악한 믿음",
+    transcript: {"ko":"그러고보니 예술이 처음 시작된 이유가 뭐라드라 동굴 벽에 납작하게 눌러찍어놓으면 그것들이 연상시키는 어떤 불안으로부터 벗어날 수 있을 거라는 무슨 그런 조악한 믿음","en":"Come to think of it, why did art start again? Press things flat against a cave wall so you could get free of whatever dread those things brought to mind. Some crude belief like that.","ja":"そういや、なんで芸術が始まったんだっけ。 洞窟の壁にぺたっと押し写しておけば、 それらが呼び起こす得体の知れない不安から逃れられるっていう、 そんな雑な信仰だったっけ。","zh-Hans":"说起来，当初为什么会有艺术来着？ 好像是说，把那些东西扁扁地印在洞壁上， 就能摆脱那些东西让你联想到的某种不安。 好像就是这么个粗陋的信念。","zh-Hant":"說起來，當初為什麼會有藝術來著？ 好像是說，把那些東西扁扁地印在洞壁上， 就能擺脫那些東西讓你聯想到的某種不安。 好像就是這麼個粗陋的信念。"},
     lines: [
-      {"x": 35.12, "y": 186.0, "width": 400, "size": 21, "en": "Come to think of it, how did art get started again?", "ja": "そういや、なんで芸術が始まったんだっけ。", "zh-Hans": "说起来，艺术最早是怎么来的来着？", "zh-Hant": "說起來，藝術最早是怎麼來的來著？"},
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 21, "en": "Come to think of it, why did art start again?", "ja": "そういや、なんで芸術が始まったんだっけ。", "zh-Hans": "说起来，当初为什么会有艺术来着？", "zh-Hant": "說起來，當初為什麼會有藝術來著？"},
       {"x": 464.5, "y": 186.0, "width": 400, "size": 21, "en": "Press things flat against a cave wall", "ja": "洞窟の壁にぺたっと押し写しておけば、", "zh-Hans": "好像是说，把那些东西扁扁地印在洞壁上，", "zh-Hant": "好像是說，把那些東西扁扁地印在洞壁上，"},
       {"x": 35.12, "y": 489.75, "width": 400, "size": 23, "en": "so you could get free of whatever dread\nthose things brought to mind.", "ja": "それらが呼び起こす得体の知れない不安から\n逃れられるっていう、", "zh-Hans": "就能摆脱那些东西让你联想到的\n某种不安。", "zh-Hant": "就能擺脫那些東西讓你聯想到的\n某種不安。"},
       {"x": 464.5, "y": 489.75, "width": 400, "size": 23, "en": "Some crude belief like that.", "ja": "そんな雑な信仰だったっけ。", "zh-Hans": "好像就是这么个粗陋的信念。", "zh-Hant": "好像就是這麼個粗陋的信念。"}
@@ -4256,11 +4265,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1275.png",
     original: "은근하게 숨이 막혀서 문득 내 불안의 근본적인 원인에 대해 생각해봤는데 아마 실패한 삶에 대한 혐오가 아닐까 불쌍하네 가끔 인간은 하나도 복잡하지 않다는 생각이 든다",
+    transcript: {"ko":"은근하게 숨이 막혀서 문득 내 불안의 근본적인 원인에 대해 생각해봤는데 아마 실패한 삶에 대한 혐오가 아닐까 불쌍하네 가끔 인간은 하나도 복잡하지 않다는 생각이 든다","en":"I felt like I couldn’t quite breathe. It got me wondering where my anxiety really comes from. Maybe it’s disgust at a life of failure. Poor thing. Sometimes I think people aren’t complicated at all.","ja":"なんとなく息が詰まって、 ふと、自分の不安の根っこは何だろうと考えてみた。 たぶん、失敗した人生への嫌悪じゃないか。 かわいそうに。 人間ってちっとも複雑じゃないなと時々思う。","zh-Hans":"隐隐觉得有点喘不过气。 忽然想了想，我这份不安究竟从哪儿来。 大概是对失败人生的厌恶吧。 真可怜。 有时候我觉得，人一点也不复杂。","zh-Hant":"隱隱覺得有點喘不過氣。 忽然想了想，我這份不安究竟從哪兒來。 大概是對失敗人生的厭惡吧。 真可憐。 有時候我覺得，人一點也不複雜。"},
     lines: [
       {"x": 35.12, "y": 178.5, "width": 403, "size": 23, "en": "I felt like I couldn’t quite breathe.", "ja": "なんとなく息が詰まって、", "zh-Hans": "隐隐觉得有点喘不过气。", "zh-Hant": "隱隱覺得有點喘不過氣。"},
       {"x": 464.5, "y": 178.5, "width": 403, "size": 23, "en": "It got me wondering where my anxiety\nreally comes from.", "ja": "ふと、自分の不安の根っこは何だろうと\n考えてみた。", "zh-Hans": "忽然想了想，我这份不安究竟从哪儿来。", "zh-Hant": "忽然想了想，我這份不安究竟從哪兒來。"},
       {"x": 35.12, "y": 482.88, "width": 403, "size": 23, "en": "Maybe it’s disgust at a life of failure.", "ja": "たぶん、失敗した人生への嫌悪じゃないか。", "zh-Hans": "大概是对失败人生的厌恶吧。", "zh-Hant": "大概是對失敗人生的厭惡吧。"},
-      {"x": 152.12, "y": 657.88, "width": 100, "size": 16, "align": "middle", "en": "Poor thing.", "ja": "かわいそうに。", "zh-Hans": "真可怜。", "zh-Hant": "真可憐。"},
+      {"x": 161, "y": 657.88, "width": 100, "size": 18, "align": "middle", "en": "Poor thing.", "ja": "かわいそうに。", "zh-Hans": "真可怜。", "zh-Hant": "真可憐。"},
       {"x": 464.5, "y": 482.88, "width": 403, "size": 23, "en": "Sometimes I think people aren’t\ncomplicated at all.", "ja": "人間ってちっとも複雑じゃないなと\n時々思う。", "zh-Hans": "有时候我觉得，人一点也不复杂。", "zh-Hant": "有時候我覺得，人一點也不複雜。"}
     ]
   },
