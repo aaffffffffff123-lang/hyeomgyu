@@ -859,6 +859,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0379.png",
     original: "자아정체성이 '남들과 다르다는 것'에 있는데 그것이 너무나 보편적인 인간의 욕망이라서 남들과 하나도 안 다르게 되어버려 정체성이 사라진 사람들 결국 \"평범한 것이 힙하다.\"",
+    transcript: {"ko":"자아정체성이 '남들과 다르다는 것'에 있는데 그것이 너무나 보편적인 인간의 욕망이라서 남들과 하나도 안 다르게 되어버려 정체성이 사라진 사람들 결국 \"평범한 것이 힙하다.\"","en":"Some people’s whole identity is being different from everyone else. But wanting that is so universal they end up just like everyone else. There goes their identity. In the end, “ordinary is hip.”","ja":"「人と違う」ことが自分のアイデンティティなのに、 でもそれはあまりにもありふれた人間の欲望で、 結局みんなと同じになって、自分を見失った人たち。 結局「普通がいちばんヒップ」。","zh-Hans":"有些人之所以是自己，全靠那点「与众不同」。 偏偏这个愿望人人都有， 结果他们跟别人一模一样，连自己是谁都没了。 到头来，「平凡才潮」。","zh-Hant":"有些人之所以是自己，全靠那點「與眾不同」。 偏偏這個願望人人都有， 結果他們跟別人一模一樣，連自己是誰都沒了。 到頭來，「平凡才潮」。"},
     lines: [
       {"x": 27.0, "y": 179.0, "width": 403, "size": 25, "en": "Some people’s whole identity\nis being different from everyone else.", "ja": "「人と違う」ことが\n自分のアイデンティティなのに、", "zh-Hans": "有些人之所以是自己，\n全靠那点「与众不同」。", "zh-Hant": "有些人之所以是自己，\n全靠那點「與眾不同」。"},
       {"x": 465.75, "y": 180.0, "width": 403, "size": 26, "en": "But wanting that is so universal", "ja": "でもそれはあまりにも\nありふれた人間の欲望で、", "zh-Hans": "偏偏这个愿望\n人人都有，", "zh-Hant": "偏偏這個願望\n人人都有，"},
@@ -928,6 +929,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0411.png",
     original: "아무도 사실 벗어난 적이 없다고 생각해봐 죽음은 탈출이 아니라 무감각일 뿐이고 더 이상의 발버둥을 멈추고 그 자리에 그냥 눌러앉는 것이라는 걸 차라리 몽상이라도 할 수 있을",
+    transcript: {"ko":"아무도 사실 벗어난 적이 없다고 생각해봐 죽음은 탈출이 아니라 무감각일 뿐이고 더 이상의 발버둥을 멈추고 그 자리에 그냥 눌러앉는 것이라는 걸 차라리 몽상이라도 할 수 있을","en":"Imagine nobody’s ever actually gotten out. Death isn’t escape. You just go numb. You stop struggling and settle in right where you are. If only you could at least daydream…","ja":"本当は誰も抜け出したことがないんだって考えてみて。 死は脱出じゃなくて、何も感じなくなるだけ。 もうもがくのをやめて、その場に居着くだけなんだって。 せめて空想ぐらいはできるような…","zh-Hans":"想象一下，其实从来就没有人逃出去过。 死不是逃脱，只是麻木了。 你不再挣扎，就在原地住下了。 倒不如至少还能做做白日梦……","zh-Hant":"想像一下，其實從來就沒有人逃出去過。 死不是逃脫，只是麻木了。 你不再掙扎，就在原地住下了。 倒不如至少還能做做白日夢……"},
     lines: [
       {"x": 27.0, "y": 184.5, "width": 403, "size": 24, "en": "Imagine nobody’s ever actually\ngotten out.", "ja": "本当は誰も抜け出したことが\nないんだって考えてみて。", "zh-Hans": "想象一下，其实从来\n就没有人逃出去过。", "zh-Hant": "想像一下，其實從來\n就沒有人逃出去過。"},
       {"x": 466.17, "y": 184.5, "width": 403, "size": 24, "en": "Death isn’t escape. You just go numb.", "ja": "死は脱出じゃなくて、\n何も感じなくなるだけ。", "zh-Hans": "死不是逃脱，只是麻木了。", "zh-Hant": "死不是逃脫，只是麻木了。"},
@@ -999,6 +1001,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0447.png",
     original: "남들의 앓는 소리가 인간을 숨쉬게 합니다 천국도 내려다볼 지옥이 있어야만 존재하니까요 사실 울타리 유지보수입니다 약하고 힘든 사람들을 도와주려는 본능도 자살을 죄악시하는 것도",
+    transcript: {"ko":"남들의 앓는 소리가 인간을 숨쉬게 합니다 천국도 내려다볼 지옥이 있어야만 존재하니까요 사실 울타리 유지보수입니다 약하고 힘든 사람들을 도와주려는 본능도 자살을 죄악시하는 것도","en":"Hearing other people groan in pain lets us breathe. Even heaven needs a hell it can look down on. Really, it’s just fence maintenance. The instinct to help the weak and suffering. Treating suicide as a sin, too.","ja":"他人のうめき声があるから、人は息ができるのです。 天国だって、見下ろせる地獄があってこそですから。 実はただの柵の補修です。 弱って苦しむ人を助けたくなる本能も、自殺を罪だとみなすことも。","zh-Hans":"听着别人的呻吟，人才能喘口气。 天堂也要有个地狱能往下看，才成得了天堂。 其实都不过是在修护围栏。 想帮弱者和受苦者的本能也好，把自杀当成罪过也好。","zh-Hant":"聽著別人的呻吟，人才能喘口氣。 天堂也要有個地獄能往下看，才成得了天堂。 其實都不過是在維修圍籬。 想幫弱者和受苦者的本能也好，把自殺當成罪過也好。"},
     lines: [
       {"x": 27.0, "y": 175.0, "width": 403, "size": 25, "en": "Hearing other people groan in pain\nlets us breathe.", "ja": "他人のうめき声があるから、\n人は息ができるのです。", "zh-Hans": "听着别人的呻吟，\n人才能喘口气。", "zh-Hant": "聽著別人的呻吟，\n人才能喘口氣。"},
       {"x": 465.75, "y": 175.0, "width": 403, "size": 25, "en": "Even heaven needs a hell\nit can look down on.", "ja": "天国だって、見下ろせる地獄が\nあってこそですから。", "zh-Hans": "天堂也要有个地狱能往下看，\n才成得了天堂。", "zh-Hant": "天堂也要有個地獄能往下看，\n才成得了天堂。"},
@@ -1811,13 +1814,14 @@ Object.assign(comicPages, {
   "0263": {
     height: 900.0,
     mask: "masks/0263.png",
-    original: "죽기 전에 후회하지 않기 위해 해야 할 일은? 바로 당장 뒤진다는 데도 후회할 거리나 찾고 있는 썩은 정신을 도려내는 것입니다 콩 죽으세요 후회할 것은 살아있다는 것뿐입니다",
+    original: "죽기 전에 후회하지 않기 위해 해야 할 일은? 바로 당장 뒤진다는데도 후회할 거리나 찾고 있는 썩은 정신을 도려내는 것입니다 콩 죽으세요 후회할 것은 살아있다는 것뿐입니다",
+    transcript: {"ko":"죽기 전에 후회하지 않기 위해 해야 할 일은? 바로 당장 뒤진다는데도 후회할 거리나 찾고 있는 썩은 정신을 도려내는 것입니다 콩 죽으세요 후회할 것은 살아있다는 것뿐입니다","en":"What should you do before you die to have no regrets? Cut out that rotten bit of your brain that's looking for regrets when you're about to fucking die. Bonk Please die. The only thing to regret is being alive.","ja":"死ぬ前に後悔しないために何をすべきでしょう？ 今すぐくたばるというのに、まだ後悔の種を探してるその腐った根性をえぐり取ることです。 コツン 死んでください。 生きてることだけが後悔の種です。","zh-Hans":"想在临死前不留遗憾，该怎么做？ 马上都要嗝屁了，还在找什么可后悔的。把你脑子里烂掉的那一块剜出来就行了。 咚 请去死吧。 唯一值得后悔的，是你还活着。","zh-Hant":"想在臨死前不留遺憾，該怎麼做？ 馬上都要嗝屁了，還在找什麼可後悔的。把你腦子裡爛掉的那一塊挖出來就行了。 咚 請去死吧。 唯一值得後悔的，是你還活著。"},
     lines: [
       {"x": 27.0, "y": 183.67, "width": 403, "size": 25, "en": "What should you do before you die\nto have no regrets?", "ja": "死ぬ前に後悔しないために\n何をすべきでしょう？", "zh-Hans": "想在临死前不留遗憾，\n该怎么做？", "zh-Hant": "想在臨死前不留遺憾，\n該怎麼做？"},
       {"x": 465.33, "y": 183.67, "width": 403, "size": 24, "en": "Cut out that rotten bit of your brain\nthat's looking for regrets when you're\nabout to fucking die.", "ja": "今すぐくたばるというのに、まだ\n後悔の種を探してるその腐った根性を\nえぐり取ることです。", "zh-Hans": "马上都要嗝屁了，还在找什么可后悔的。\n把你脑子里烂掉的那一块\n剜出来就行了。", "zh-Hant": "馬上都要嗝屁了，還在找什麼可後悔的。\n把你腦子裡爛掉的那一塊\n挖出來就行了。"},
       {"x": 651.33, "y": 298.67, "width": 71, "size": 24, "align": "end", "en": "Bonk", "ja": "コツン", "zh-Hans": "咚", "zh-Hant": "咚"},
       {"x": 27.0, "y": 497.5, "width": 403, "size": 26, "en": "Please die.", "ja": "死んでください。", "zh-Hans": "请去死吧。", "zh-Hant": "請去死吧。"},
-      {"x": 465.33, "y": 497.5, "width": 403, "size": 25, "en": "Being alive is your only regret.", "ja": "生きてることだけが後悔の種です。", "zh-Hans": "唯一值得后悔的，是你还活着。", "zh-Hant": "唯一值得後悔的，是你還活著。"}
+      {"x": 465.33, "y": 497.5, "width": 403, "size": 25, "en": "The only thing to regret is being alive.", "ja": "生きてることだけが後悔の種です。", "zh-Hans": "唯一值得后悔的，是你还活着。", "zh-Hant": "唯一值得後悔的，是你還活著。"}
     ]
   },
   "0264": {
@@ -1858,10 +1862,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0277.png",
     original: "지금 이 자리에 나는 스스로를 사랑한다 하시는 분 계실까요? 부끄러운 게 아니에요! 인간으로서 아주 자연스러운 일이고 저는 오히려 주변에 적극 권장하고 있습니다 우우~~ 죽어라~",
+    transcript: {"ko":"지금 이 자리에 나는 스스로를 사랑한다 하시는 분 계실까요? 부끄러운 게 아니에요! 인간으로서 아주 자연스러운 일이고 저는 오히려 주변에 적극 권장하고 있습니다 우우~~ 죽어라~","en":"Anyone here today who'd say “I love myself”? Nothing to be ashamed of! It’s human nature. I actively encourage everyone around me to try it. Boooo! Drop dead!","ja":"この中に「私は自分を愛してます」って方はいらっしゃいますか？ 恥ずかしくないですよ！ 人としてごく自然なことですし、周りにも積極的に勧めています。 ブーッ！死ね～！","zh-Hans":"在座有没有人愿意说“我爱自己”？ 没什么好害羞的！这是人之常情，我还经常鼓励身边的人都来试试呢。 嘘——去死吧～","zh-Hant":"在座有沒有人願意說「我愛自己」？ 沒什麼好害羞的！這是人之常情，我還常常鼓勵身邊的人都來試試呢。 噓——去死啦～"},
     lines: [
       {"x": 27.0, "y": 177.25, "width": 403, "size": 24, "en": "Anyone here today who'd say\n“I love myself”?", "ja": "この中に「私は自分を愛してます」って\n方はいらっしゃいますか？", "zh-Hans": "在座有没有人愿意说\n“我爱自己”？", "zh-Hant": "在座有沒有人願意說\n「我愛自己」？"},
-      {"x": 465.75, "y": 176.25, "width": 403, "size": 23, "en": "Nothing to be ashamed of!\nIt's perfectly natural. I encourage\neveryone around me to try it.", "ja": "恥ずかしがることじゃありません！\n人としてごく自然なことですし、\n私は周りにもどんどん勧めています。", "zh-Hans": "没什么好害羞的！这是人之常情，\n我还经常鼓励身边的人\n都来试试呢。", "zh-Hant": "沒什麼好害羞的！這是人之常情，\n我還常常鼓勵身邊的人\n都來試試呢。"},
-      {"x": 823.75, "y": 496.88, "width": 117, "size": 24, "align": "end", "en": "Boooo!\nDrop dead!", "ja": "ブーッ！\n死ね～！", "zh-Hans": "嘘——\n去死吧～", "zh-Hant": "噓——\n去死啦～"}
+      {"x": 465.75, "y": 176.25, "width": 403, "size": 23, "en": "Nothing to be ashamed of! It’s human nature.\nI actively encourage everyone around me\nto try it.", "ja": "恥ずかしくないですよ！ 人としてごく自然な\nことですし、周りにも積極的に勧めて\nいます。", "zh-Hans": "没什么好害羞的！这是人之常情，\n我还经常鼓励身边的人\n都来试试呢。", "zh-Hant": "沒什麼好害羞的！這是人之常情，\n我還常常鼓勵身邊的人\n都來試試呢。"},
+      {"x": 806, "y": 492, "width": 100, "size": 24, "align": "end", "en": "Boooo!\nDrop dead!", "ja": "ブーッ！\n死ね～！", "zh-Hans": "嘘——\n去死吧～", "zh-Hant": "噓——\n去死啦～"}
     ]
   },
   "0278": {
@@ -1938,9 +1943,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0304.png",
     original: "니가 힘들어하는 게 당연해 너에게 그런 일은 물고기보고 땅 위에서 달리라고 하는 거랑 같은 거야 그럼 난 무슨 일을 해야 맞을까? 그냥 비유가 그렇다는 거지. 하던 거나 계속 해",
+    transcript: {"ko":"니가 힘들어하는 게 당연해 너에게 그런 일은 물고기보고 땅 위에서 달리라고 하는 거랑 같은 거야 그럼 난 무슨 일을 해야 맞을까? 그냥 비유가 그렇다는 거지. 하던 거나 계속 해","en":"Of course you're struggling. Asking you to do that is like asking a fish to run on land. Then what kind of work would suit me? It was just a figure of speech. Get back to what you were doing.","ja":"そりゃつらいよ。君にそれをやれって、魚に陸の上を走れって言うようなものだもん。 じゃあ私にはどんな仕事が向いてる？ ただのたとえだよ。いいから続きをやって。","zh-Hans":"你觉得难很正常。叫你做那件事，就像叫一条鱼在陆地上跑。 那我适合做什么？ 我就是打个比方。接着干你的吧。","zh-Hant":"你覺得難很正常。叫你做那件事，就像叫一條魚在陸地上跑。 那我適合做什麼？ 我只是打個比方。接著做你的吧。"},
     lines: [
       {"x": 27.62, "y": 167.5, "width": 403, "size": 24, "en": "Of course you're struggling.\nAsking you to do that is like asking\na fish to run on land.", "ja": "そりゃつらいよ。君にそれをやれって、\n魚に陸の上を走れって言うような\nものだもん。", "zh-Hans": "你觉得难很正常。叫你做那件事，\n就像叫一条鱼\n在陆地上跑。", "zh-Hant": "你覺得難很正常。叫你做那件事，\n就像叫一條魚\n在陸地上跑。"},
-      {"x": 874.75, "y": 169.5, "width": 403, "size": 25, "align": "end", "en": "So what should I be doing?", "ja": "じゃあ私にはどんな仕事が向いてる？", "zh-Hans": "那我适合做什么？", "zh-Hant": "那我適合做什麼？"},
+      {"x": 874.75, "y": 169.5, "width": 403, "size": 25, "align": "end", "en": "Then what kind of work would suit me?", "ja": "じゃあ私にはどんな仕事が向いてる？", "zh-Hans": "那我适合做什么？", "zh-Hant": "那我適合做什麼？"},
       {"x": 465.75, "y": 479.12, "width": 403, "size": 24, "en": "It was just a figure of speech.\nGet back to what you were doing.", "ja": "ただのたとえだよ。\nいいから続きをやって。", "zh-Hans": "我就是打个比方。\n接着干你的吧。", "zh-Hant": "我只是打個比方。\n接著做你的吧。"}
     ]
   },
@@ -3063,11 +3069,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1321.png",
     original: "모두가 평등하고 서로를 사랑으로 돕는 사회를 상상해보세요 하셨나요? 인간에게는 그런 상상력이 없습니다 있었으면 이미 그런 사회가 왔겠죠? 스스로를 속이는 짓은 이제 그만하시지",
+    transcript: {"ko":"모두가 평등하고 서로를 사랑으로 돕는 사회를 상상해보세요 하셨나요? 인간에게는 그런 상상력이 없습니다 있었으면 이미 그런 사회가 왔겠죠? 스스로를 속이는 짓은 이제 그만하시지","en":"Imagine a society where everyone is equal and helps others out of love. Did you? Humans don’t have that kind of imagination. If we did, we’d already live in one, right? It’s time you stopped kidding yourself.","ja":"みんなが平等で、愛をもって助け合う社会を想像してください。 できましたか？ 人間にはそんな想像力はありません。 あれば、もうそんな社会になってますよね？ そろそろ自分をだますのはおやめなさい。","zh-Hans":"请想象一个人人平等、彼此出于爱而互助的社会。 想到了吗？人类并没有那样的想象力。 要是有，这样的社会早就实现了吧？ 别再骗自己了吧。","zh-Hant":"請想像一個人人平等、彼此出於愛而互助的社會。 想到了嗎？人類並沒有那樣的想像力。 要是有，這樣的社會早就實現了吧？ 別再騙自己了吧。"},
     lines: [
-      {"x": 35.12, "y": 186.0, "width": 400, "size": 22, "en": "Imagine a society where all are equal\nand people help each other out of love.", "ja": "みんなが平等で、愛をもって\n助け合う社会を想像してください。", "zh-Hans": "请想象一个人人平等、\n彼此出于爱而互助的社会。", "zh-Hant": "請想像一個人人平等、\n彼此出於愛而互助的社會。"},
+      {"x": 35.12, "y": 186.0, "width": 400, "size": 22, "en": "Imagine a society where everyone is equal\nand helps others out of love.", "ja": "みんなが平等で、愛をもって助け合う\n社会を想像してください。", "zh-Hans": "请想象一个人人平等、\n彼此出于爱而互助的社会。", "zh-Hant": "請想像一個人人平等、\n彼此出於愛而互助的社會。"},
       {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "Did you? Humans don’t have\nthat kind of imagination.", "ja": "できましたか？ 人間には\nそんな想像力はありません。", "zh-Hans": "想到了吗？人类并没有\n那样的想象力。", "zh-Hant": "想到了嗎？人類並沒有\n那樣的想像力。"},
-      {"x": 35.12, "y": 490.38, "width": 400, "size": 21, "en": "If we did, we’d have that society by now.", "ja": "あれば、もうそんな社会になってますよね？", "zh-Hans": "要是有，早就过上那样的日子了吧？", "zh-Hant": "要是有，早就過上那樣的日子了吧？"},
-      {"x": 464.5, "y": 490.38, "width": 400, "size": 21, "en": "It’s time you stopped kidding yourself.", "ja": "そろそろ自分をだますのはおやめなさい。", "zh-Hans": "差不多该停止自欺欺人了吧。", "zh-Hant": "差不多該停止自欺欺人了吧。"}
+      {"x": 35.12, "y": 490.38, "width": 400, "size": 21, "en": "If we did, we’d already live in one, right?", "ja": "あれば、もうそんな社会になってますよね？", "zh-Hans": "要是有，这样的社会早就实现了吧？", "zh-Hant": "要是有，這樣的社會早就實現了吧？"},
+      {"x": 464.5, "y": 490.38, "width": 400, "size": 21, "en": "It’s time you stopped kidding yourself.", "ja": "そろそろ自分をだますのはおやめなさい。", "zh-Hans": "别再骗自己了吧。", "zh-Hant": "別再騙自己了吧。"}
     ]
   },
   "1324": {
@@ -3170,6 +3177,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1340.png",
     original: "어디로 가야 할지 모르겠나요 바퀴의 꼬리에 있는 털은 공기가 진동하면 진동이 오는 반대방향으로 휘어져 도망가야 할 방향을 알려줍니다 바퀴는 알고 있는 거죠 도망가고 있다는 거",
+    transcript: {"ko":"어디로 가야 할지 모르겠나요 바퀴의 꼬리에 있는 털은 공기가 진동하면 진동이 오는 반대방향으로 휘어져 도망가야 할 방향을 알려줍니다 바퀴는 알고 있는 거죠 도망가고 있다는 거","en":"Don’t know which way to go? When the air vibrates, the hairs on a roach’s tail bend away from the source. That tells the roach which way to flee. The roach knows. It knows it’s running away.","ja":"どっちへ行けばいいかわかりませんか。 空気が振動すると、ゴキブリの尾の毛は振動が来るのと逆向きに曲がり、どちらへ逃げればいいかを教えます。 ゴキブリはわかってるんです。 自分が逃げてるってことを。","zh-Hans":"不知道该往哪儿走吗？ 空气振动时，蟑螂尾部的毛会朝振动来源的反方向弯曲，告诉它该往哪儿逃。 蟑螂心里清楚。 它是在逃跑。","zh-Hant":"不知道該往哪裡走嗎？ 空氣振動時，蟑螂尾部的毛會朝振動來源的反方向彎曲，告訴牠該往哪裡逃。 蟑螂心裡清楚。 牠是在逃跑。"},
     lines: [
       {"x": 35.12, "y": 187.88, "width": 400, "size": 22, "en": "Don’t know which way to go?", "ja": "どっちへ行けばいいかわかりませんか。", "zh-Hans": "不知道该往哪儿走吗？", "zh-Hant": "不知道該往哪裡走嗎？"},
       {"x": 464.5, "y": 187.88, "width": 400, "size": 22, "en": "When the air vibrates, the hairs on\na roach’s tail bend away from the source.\nThat tells the roach which way to flee.", "ja": "空気が振動すると、ゴキブリの尾の毛は\n振動が来るのと逆向きに曲がり、\nどちらへ逃げればいいかを教えます。", "zh-Hans": "空气振动时，蟑螂尾部的毛\n会朝振动来源的反方向弯曲，\n告诉它该往哪儿逃。", "zh-Hant": "空氣振動時，蟑螂尾部的毛\n會朝振動來源的反方向彎曲，\n告訴牠該往哪裡逃。"},
@@ -3633,6 +3641,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1422.png",
     original: "예술 버블 붕괴 예술 창작은 인간의 능력 중 최약체였음이 인공지능에 의해 드러나고 그동안 예술가들에게 속았다는 사실에 분노하는 사회 창작지원금 다시 내놔 이 세금 도둑놈들아",
+    transcript: {"ko":"예술 버블 붕괴 예술 창작은 인간의 능력 중 최약체였음이 인공지능에 의해 드러나고 그동안 예술가들에게 속았다는 사실에 분노하는 사회 창작지원금 다시 내놔 이 세금 도둑놈들아","en":"The art bubble bursts AI revealed that making art was the weakest of all human abilities. Society is furious. All this time, artists had us fooled. Give back the grants, you tax thieves!","ja":"アートバブル崩壊 芸術を創る力が人間の能力の中で最弱だったと人工知能によって明らかになり、 今まで芸術家にだまされていたと社会が怒り出す。 助成金返せ、この税金泥棒ども！","zh-Hans":"艺术泡沫破裂 人工智能揭示了，创造艺术原来是人类最弱的一项本领。 社会怒了：闹了半天，一直被艺术家们耍得团团转。 把创作补助还回来，你们这群偷税金的贼！","zh-Hant":"藝術泡沫破裂 人工智慧揭示了，創造藝術原來是人類最弱的一項本領。 社會怒了：鬧了半天，一直被藝術家們耍得團團轉。 把創作補助還回來，你們這群偷稅金的賊！"},
     lines: [
       {"x": 35.12, "y": 186.0, "width": 400, "size": 23, "en": "The art bubble bursts", "ja": "アートバブル崩壊", "zh-Hans": "艺术泡沫破裂", "zh-Hant": "藝術泡沫破裂"},
       {"x": 464.5, "y": 186.0, "width": 400, "size": 23, "en": "AI revealed that making art was\nthe weakest of all human abilities.", "ja": "芸術を創る力が人間の能力の中で最弱だったと\n人工知能によって明らかになり、", "zh-Hans": "人工智能揭示了，创造艺术\n原来是人类最弱的一项本领。", "zh-Hant": "人工智慧揭示了，創造藝術\n原來是人類最弱的一項本領。"},
@@ -4198,11 +4207,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1252.png",
     original: "사회 시스템이 개좆이던 시절 인류는 인간의 선의라는 종교를 발명하여 그 신앙으로 시스템적 불안을 버텨내는 동시에 외면 앞으로 닥쳐올 재난들에 무방비상태로 노출되고 마는데...",
+    transcript: {"ko":"사회 시스템이 개좆이던 시절 인류는 인간의 선의라는 종교를 발명하여 그 신앙으로 시스템적 불안을 버텨내는 동시에 외면 앞으로 닥쳐올 재난들에 무방비상태로 노출되고 마는데...","en":"Back when the social system was fucking shit, we invented the religion of human kindness. Faith let us live with that instability while turning a blind eye to it, leaving us utterly defenseless against the disasters to come…","ja":"社会の仕組みがクソだった頃、 人類は、人の善意という宗教を発明した。 その信仰で不安定な仕組みに耐え、同時にそれから目をそらし、 やがて来る災厄に、まるきり無防備なままさらされてしまうのだった…。","zh-Hans":"当社会制度烂得跟屎一样时， 人类发明了一个叫作「人的善意」的宗教。 人们靠这份信仰忍受制度的不安稳，也靠它对这一切视而不见， 结果，面对即将降临的灾难，他们毫无防备……","zh-Hant":"當社會制度爛得跟屎一樣時， 人類發明了一個叫作「人的善意」的宗教。 人們靠這份信仰忍受制度的不安穩，也靠它對這一切視而不見， 結果，面對即將降臨的災難，他們毫無防備……"},
     lines: [
-      {"x": 35.12, "y": 184.75, "width": 403, "size": 23, "en": "Back when social systems were shit,", "ja": "社会の仕組みがクソだった頃、", "zh-Hans": "当社会制度烂得跟屎一样时，", "zh-Hant": "當社會制度爛得跟屎一樣時，"},
-      {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "humanity invented a religion\ncalled human kindness.", "ja": "人類は、人の善意という宗教を\n発明した。", "zh-Hans": "人类发明了一个叫作「人的善意」的宗教。", "zh-Hant": "人類發明了一個叫作「人的善意」的宗教。"},
-      {"x": 35.12, "y": 489.12, "width": 403, "size": 23, "en": "That faith helped them live with an unstable\nsystem and turn a blind eye to it,", "ja": "その信仰で不安定な仕組みに耐え、\n同時にそれから目をそらし、", "zh-Hans": "人们靠这份信仰忍受制度的不安稳，\n也靠它对这一切视而不见，", "zh-Hant": "人們靠這份信仰忍受制度的不安穩，\n也靠它對這一切視而不見，"},
-      {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "leaving them utterly defenseless\nagainst the disasters to come…", "ja": "やがて来る災厄に、まるきり無防備な\nままさらされてしまうのだった…。", "zh-Hans": "结果，面对即将降临的灾难，\n他们毫无防备……", "zh-Hant": "結果，面對即將降臨的災難，\n他們毫無防備……"}
+      {"x": 35.12, "y": 184.75, "width": 403, "size": 23, "en": "Back when the social system was fucking shit,", "ja": "社会の仕組みがクソだった頃、", "zh-Hans": "当社会制度烂得跟屎一样时，", "zh-Hant": "當社會制度爛得跟屎一樣時，"},
+      {"x": 464.5, "y": 184.75, "width": 403, "size": 23, "en": "we invented the religion of human kindness.", "ja": "人類は、人の善意という宗教を\n発明した。", "zh-Hans": "人类发明了一个叫作「人的善意」的宗教。", "zh-Hant": "人類發明了一個叫作「人的善意」的宗教。"},
+      {"x": 35.12, "y": 489.12, "width": 403, "size": 23, "en": "Faith let us live with that instability\nwhile turning a blind eye to it,", "ja": "その信仰で不安定な仕組みに耐え、\n同時にそれから目をそらし、", "zh-Hans": "人们靠这份信仰忍受制度的不安稳，\n也靠它对这一切视而不见，", "zh-Hant": "人們靠這份信仰忍受制度的不安穩，\n也靠它對這一切視而不見，"},
+      {"x": 464.5, "y": 489.12, "width": 403, "size": 23, "en": "leaving us utterly defenseless\nagainst the disasters to come…", "ja": "やがて来る災厄に、まるきり無防備な\nままさらされてしまうのだった…。", "zh-Hans": "结果，面对即将降临的灾难，\n他们毫无防备……", "zh-Hant": "結果，面對即將降臨的災難，\n他們毫無防備……"}
     ]
   },
   "1253": {
