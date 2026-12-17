@@ -162,12 +162,13 @@ Object.assign(comicPages, {
   },
   "0060": {
     height: 900.0,
-    mask: "masks/0060.png",
+    mask: "masks/0060-proof.png",
     original: "좋은 관계에는 어렸을 때의 잘못된 애착 패턴을 바꿀 수 있는 힘이 있대 잘못된 애착패턴이 형성돼있는데 좋은 관계를 만들 수가 있어? 어 만약 지나가던 재벌이 심심해서 너한테 돈을 많이많이 주면 가난에서 벗어나고 결과적으로 부유해질 수 있잖아 똑같은 원리 같애 와 이해가 쏙쏙돼",
+    transcript: {"ko":"좋은 관계에는 어렸을 때의 잘못된 애착 패턴을 바꿀 수 있는 힘이 있대 잘못된 애착패턴이 형성돼있는데 좋은 관계를 만들 수가 있어? 어 만약 지나가던 재벌이 심심해서 너한테 돈을 많이많이 주면 가난에서 벗어나고 결과적으로 부유해질 수 있잖아 똑같은 원리 같애 와 이해가 쏙쏙돼","en":"They say good relationships can undo bad attachment patterns from childhood. How do you build a good relationship with unhealthy attachment patterns? Sure. Say a bored billionaire walks by and hands you a ton of cash. You’re out of poverty and now you’re rich. Same idea. Wow, that clears it right up.","ja":"いい関係には、子どもの頃に身についた愛着の問題を変える力があるんだって。 愛着に問題があるのに、いい関係なんて築けるの？ うん。通りすがりの大富豪が暇つぶしに大金をくれたら、貧乏を抜け出してお金持ちになれるでしょ。同じ理屈かな。 わあ、すごくよくわかった。","zh-Hans":"听说好的关系能改变童年形成的不健康依恋模式。 依恋模式都有问题了，还怎么建立好的关系？ 嗯，路过的富豪要是闲得无聊，塞给你一大笔钱，你就能脱贫致富了。我看是一个道理。 哇，这下全懂了。","zh-Hant":"聽說好的關係能改變童年形成的不健康依附模式。 依附模式都有問題了，還怎麼建立好的關係？ 嗯，路過的富豪要是閒得無聊，塞給你一大筆錢，你就能脫貧致富了。我看是同一個道理。 哇，這下全懂了。"},
     lines: [
-      {"x": 28.76, "y": 177.79, "width": 406.38, "size": 26.6, "en": "They say good relationships can change\nunhealthy childhood attachment patterns.", "ja": "いい関係には、子どもの頃に身についた\n愛着の問題を変える力があるんだって。", "zh-Hans": "听说好的关系能改变\n童年形成的不健康依恋模式。", "zh-Hant": "聽說好的關係能改變\n童年形成的不健康依附模式。"},
+      {"x": 28.76, "y": 177.79, "width": 406.38, "size": 24, "en": "They say good relationships can undo\nbad attachment patterns from childhood.", "ja": "いい関係には、子どもの頃に身についた\n愛着の問題を変える力があるんだって。", "zh-Hans": "听说好的关系能改变\n童年形成的不健康依恋模式。", "zh-Hant": "聽說好的關係能改變\n童年形成的不健康依附模式。"},
       {"x": 466.89, "y": 177.79, "width": 406.38, "size": 26.6, "en": "How do you build a good relationship\nwith unhealthy attachment patterns?", "ja": "愛着に問題があるのに、\nいい関係なんて築けるの？", "zh-Hans": "依恋模式都有问题了，\n还怎么建立好的关系？", "zh-Hant": "依附模式都有問題了，\n還怎麼建立好的關係？"},
-      {"x": 28.76, "y": 486.29, "width": 406.38, "size": 25.53, "en": "Say a bored billionaire walks by\nand hands you a fortune. Goodbye\npoverty, hello riches. Same idea.", "ja": "通りすがりの富豪が暇つぶしに\n大金をくれたら、貧乏脱出、一気に\nお金持ちでしょ。同じ理屈だよ。", "zh-Hans": "就像有个富豪路过，无聊之下\n塞给你一大笔钱，你就脱贫致富了。\n我看是一个道理。", "zh-Hant": "就像有個富豪路過，閒著沒事\n塞給你一大筆錢，你就脫貧致富了。\n我看是一個道理。"},
+      {"x": 28.76, "y": 482, "width": 406.38, "size": 23.4, "en": "Sure. Say a bored billionaire walks by and\nhands you a ton of cash. You’re out of\npoverty and now you’re rich. Same idea.", "ja": "うん。通りすがりの大富豪が暇つぶしに\n大金をくれたら、貧乏を抜け出して\nお金持ちになれるでしょ。同じ理屈かな。", "zh-Hans": "嗯，路过的富豪要是闲得无聊，\n塞给你一大笔钱，你就能脱贫致富了。\n我看是一个道理。", "zh-Hant": "嗯，路過的富豪要是閒得無聊，\n塞給你一大筆錢，你就能脫貧致富了。\n我看是同一個道理。"},
       {"x": 873.27, "y": 488.42, "width": 406.38, "size": 27.66, "align": "end", "en": "Wow, that clears it right up.", "ja": "わあ、すごくよくわかった。", "zh-Hans": "哇，这下全懂了。", "zh-Hant": "哇，這下全懂了。"}
     ]
   },
@@ -448,10 +449,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0195.png",
     original: "자존감이 낮은 사람은 상대의 호의에 내가 이런 걸 받을 가치가 있나 의심하느라고 자주 경계를 하는데요 맞아요 그럴 가치가 있었다면 이미 그런 호의에 익숙해서 의심 같은 걸 할 이유가 없겠죠? 와우 대단해요 자신의 낮은 자존감을 아주 잘 이용하고 있습니다",
+    transcript: {"ko":"자존감이 낮은 사람은 상대의 호의에 내가 이런 걸 받을 가치가 있나 의심하느라고 자주 경계를 하는데요 맞아요 그럴 가치가 있었다면 이미 그런 호의에 익숙해서 의심 같은 걸 할 이유가 없겠죠? 와우 대단해요 자신의 낮은 자존감을 아주 잘 이용하고 있습니다","en":"People with low self-esteem often get wary of kindness. “Do I really deserve this?” Right. If I deserved it, I’d be used to that kindness by now. Why would I doubt it? Wow, impressive! You’re putting that low self-esteem of yours to excellent use.","ja":"自己肯定感が低い人は、「こんな親切を受ける価値があるのか」と疑って、よく身構えます。 そうですよ。価値があればもう親切に慣れてるし、疑う理由もないですよね？ いやあ、お見事。その低い自己肯定感を実にうまく活用していますね。","zh-Hans":"自尊心低的人常常对别人的善意心生戒备，忍不住怀疑：「我配得上吗？」 对啊。我要是配得上，早就习惯别人对我好了，还有什么可怀疑的？ 哇，厉害。你还真懂得怎么利用自己的低自尊。","zh-Hant":"自尊心低的人常常對別人的善意心生戒備，忍不住懷疑：「我配得上嗎？」 對啊。我要是配得上，早就習慣別人對我好了，還有什麼好懷疑的？ 哇，厲害。你還真懂得怎麼運用自己的低自尊。"},
     lines: [
       {"x": 27.0, "y": 180.0, "width": 403, "size": 25, "en": "People with low self-esteem\noften get wary of kindness.\n“Do I really deserve this?”", "ja": "自己肯定感が低い人は、\n「こんな親切を受ける価値があるのか」\nと疑って、よく身構えます。", "zh-Hans": "自尊心低的人常常对别人的善意\n心生戒备，忍不住怀疑：\n「我配得上吗？」", "zh-Hant": "自尊心低的人常常對別人的善意\n心生戒備，忍不住懷疑：\n「我配得上嗎？」"},
-      {"x": 465.75, "y": 180.0, "width": 403, "size": 24, "en": "Right. If I deserved it,\nI’d be used to it by now.\nWhy would I ever doubt it?", "ja": "そうですよ。価値があるなら\nもう親切にも慣れていて、\n疑う理由なんかないでしょ？", "zh-Hans": "对啊。我要是配得上，\n早就习惯别人对我好了，\n还有什么可怀疑的？", "zh-Hant": "對啊。我要是配得上，\n早就習慣別人對我好了，\n還有什麼好懷疑的？"},
-      {"x": 27.0, "y": 491.25, "width": 403, "size": 24, "en": "Wow. You really know how to put\nyour low self-esteem to work.", "ja": "いやあ、お見事。その低い自己肯定感を\n実にうまく活用していますね。", "zh-Hans": "哇，厉害。你还真懂得\n怎么利用自己的低自尊。", "zh-Hant": "哇，厲害。你還真懂得\n怎麼運用自己的低自尊。"}
+      {"x": 465.75, "y": 176, "width": 403, "size": 24, "en": "Right. If I deserved it, I’d be used\nto that kindness by now. Why\nwould I doubt it?", "ja": "そうですよ。価値があればもう\n親切に慣れてるし、疑う理由も\nないですよね？", "zh-Hans": "对啊。我要是配得上，\n早就习惯别人对我好了，\n还有什么可怀疑的？", "zh-Hant": "對啊。我要是配得上，\n早就習慣別人對我好了，\n還有什麼好懷疑的？"},
+      {"x": 27.0, "y": 491.25, "width": 403, "size": 24, "en": "Wow, impressive! You’re putting that\nlow self-esteem of yours to excellent use.", "ja": "いやあ、お見事。その低い自己肯定感を\n実にうまく活用していますね。", "zh-Hans": "哇，厉害。你还真懂得\n怎么利用自己的低自尊。", "zh-Hant": "哇，厲害。你還真懂得\n怎麼運用自己的低自尊。"}
     ]
   },
   "0205": {
@@ -1852,10 +1854,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0269.png",
     original: "어릴 때 친구한테 배를 맞은 게 너무 아파서 괴상한 소리를 내면서 웃었다 울면 그냥 친구한테 맞는 약한 애처럼 보일까봐. 이미 그런 애였는지도 모르지만 암튼 근데 그 울지 않으려는 처절한 몸부림 때문에 지나가던 교사한테 계단에서 떠든다고 맞았다 그래서 결국 계단에 서서 혼자 울었다",
+    transcript: {"ko":"어릴 때 친구한테 배를 맞은 게 너무 아파서 괴상한 소리를 내면서 웃었다 울면 그냥 친구한테 맞는 약한 애처럼 보일까봐. 이미 그런 애였는지도 모르지만 암튼 근데 그 울지 않으려는 처절한 몸부림 때문에 지나가던 교사한테 계단에서 떠든다고 맞았다 그래서 결국 계단에 서서 혼자 울었다","en":"When I was little, a friend hit me in the gut. It hurt so much I laughed, making this weird sound. I was scared crying would make me look like some weak kid who gets hit by friends. Maybe I already was. Anyway. But I tried so desperately not to cry that a passing teacher hit me for making noise on the stairs. So in the end I stood on the stairs and cried alone.","ja":"子どもの頃、友達にお腹を殴られた。あんまり痛くて、変な声を出しながら笑った。 泣いたら、友達に殴られる弱い子に見える気がして。もうそういう子だったのかもしれないけど、とにかく。 そうやって必死に泣くのをこらえたら、通りすがりの先生に「階段で騒ぐな」って殴られた。 結局、階段に立ってひとりで泣いた。","zh-Hans":"小时候朋友打了我肚子一拳。太疼了，我发出一阵怪声，笑了起来。 怕一哭，就成了被朋友打的软弱小孩。没准我本来就是吧。总之， 可我拼命忍着不哭，结果路过的老师嫌我在楼梯上吵闹，又打了我。 最后，我一个人站在楼梯上哭了。","zh-Hant":"小時候朋友揍了我肚子一拳。太痛了，我發出一陣怪聲，笑了起來。 怕一哭，就成了被朋友打的軟弱小孩。沒準我本來就是吧。總之， 可我拚命忍著不哭，結果路過的老師嫌我在樓梯上吵鬧，又打了我。 最後，我一個人站在樓梯上哭了。"},
     lines: [
-      {"x": 27.62, "y": 173.25, "width": 403, "size": 24, "en": "As a kid, a friend hit me in the gut.\nIt hurt so much I laughed\nand made this weird noise.", "ja": "子どもの頃、友達にお腹を殴られた。\nあんまり痛くて、変な声を出しながら\n笑った。", "zh-Hans": "小时候朋友打了我肚子一拳。\n太疼了，我发出一阵怪声，\n笑了起来。", "zh-Hant": "小時候朋友揍了我肚子一拳。\n太痛了，我發出一陣怪聲，\n笑了起來。"},
-      {"x": 465.75, "y": 173.25, "width": 403, "size": 24, "en": "If I cried, I'd look like the weak kid\nwho lets friends hit them. Maybe I\nalready was. Anyway.", "ja": "泣いたら、友達に殴られる弱い子に\n見える気がして。もうそういう子だった\nのかもしれないけど、とにかく。", "zh-Hans": "怕一哭，就成了被朋友打的软弱小孩。\n没准我本来就是吧。\n总之，", "zh-Hant": "怕一哭，就成了被朋友打的軟弱小孩。\n沒準我本來就是吧。\n總之，"},
-      {"x": 27.62, "y": 483.88, "width": 403, "size": 24, "en": "Trying so hard not to cry got me hit\nby a teacher who walked by. Said I\nwas making noise on the stairs.", "ja": "そうやって必死に泣くのをこらえたら、\n通りすがりの先生に「階段で騒ぐな」って\n殴られた。", "zh-Hans": "我拼命忍住不哭，结果路过的老师\n又打了我一顿，\n说我在楼梯上吵闹。", "zh-Hant": "我拚命忍住不哭，結果路過的老師\n又打了我一頓，\n說我在樓梯上吵鬧。"},
+      {"x": 27.62, "y": 173.25, "width": 403, "size": 24, "en": "When I was little, a friend hit me in the gut.\nIt hurt so much I laughed, making\nthis weird sound.", "ja": "子どもの頃、友達にお腹を殴られた。\nあんまり痛くて、変な声を出しながら\n笑った。", "zh-Hans": "小时候朋友打了我肚子一拳。\n太疼了，我发出一阵怪声，\n笑了起来。", "zh-Hant": "小時候朋友揍了我肚子一拳。\n太痛了，我發出一陣怪聲，\n笑了起來。"},
+      {"x": 465.75, "y": 173.25, "width": 403, "size": 24, "en": "I was scared crying would make me look\nlike some weak kid who gets hit by friends.\nMaybe I already was. Anyway.", "ja": "泣いたら、友達に殴られる弱い子に\n見える気がして。もうそういう子だった\nのかもしれないけど、とにかく。", "zh-Hans": "怕一哭，就成了被朋友打的软弱小孩。\n没准我本来就是吧。\n总之，", "zh-Hant": "怕一哭，就成了被朋友打的軟弱小孩。\n沒準我本來就是吧。\n總之，"},
+      {"x": 27.62, "y": 483.88, "width": 403, "size": 24, "en": "But I tried so desperately not to cry that\na passing teacher hit me for making\nnoise on the stairs.", "ja": "そうやって必死に泣くのをこらえたら、\n通りすがりの先生に「階段で騒ぐな」って\n殴られた。", "zh-Hans": "可我拼命忍着不哭，结果路过的老师\n嫌我在楼梯上吵闹，\n又打了我。", "zh-Hant": "可我拚命忍著不哭，結果路過的老師\n嫌我在樓梯上吵鬧，\n又打了我。"},
       {"x": 465.75, "y": 484.88, "width": 403, "size": 25, "en": "So in the end I stood on the stairs\nand cried alone.", "ja": "結局、階段に立って\nひとりで泣いた。", "zh-Hans": "最后，我一个人\n站在楼梯上哭了。", "zh-Hant": "最後，我一個人\n站在樓梯上哭了。"}
     ]
   },
@@ -1863,10 +1866,11 @@ Object.assign(comicPages, {
     height: 697.5,
     mask: "masks/0276.png",
     original: "불안을 그냥 무시하려면 할 수는 있지만, 무시하다가 거기 묻힌 진짜 문제를 그냥 남겨둘까 두렵다 지금 잠깐의 불안을 견디고 더 파고들어 문제를 발견하면 난 좀 더 나은 인간이 될 수 있지 않을까 이런 기대를 품고 난 불안을 더 깊숙이 음미했고 그 결과 지금의 내가 될 수 있었다.",
+    transcript: {"ko":"불안을 그냥 무시하려면 할 수는 있지만, 무시하다가 거기 묻힌 진짜 문제를 그냥 남겨둘까 두렵다 지금 잠깐의 불안을 견디고 더 파고들어 문제를 발견하면 난 좀 더 나은 인간이 될 수 있지 않을까 이런 기대를 품고 난 불안을 더 깊숙이 음미했고 그 결과 지금의 내가 될 수 있었다.","en":"I could ignore my anxiety if I wanted to. But I’m afraid I’d leave a real problem buried in there, untouched. If I sit with it a little longer, dig deeper and find the problem, could I become a better person? With that hope, I savored my anxiety even more deeply. And that's how I became who I am today.","ja":"不安を無視しようと思えばできる。でも、その中に埋もれた本当の問題まで放っておくことになったら怖い。 今だけ不安に耐えて、もっと深く掘って問題を見つけたら、少しはましな人間になれるんじゃないか。 そう期待して、私は不安をもっと深く味わった。 おかげで今の私になれた。","zh-Hans":"要无视焦虑也不是不行。可我怕底下真埋着什么问题，也被我一并撂下了。 要是我再忍一会儿，往深处挖，找出问题，是不是就能变成更好的人？ 抱着这个念头，我更细细地品味起焦虑。 于是才有了今天的我。","zh-Hant":"要無視焦慮也不是不行。可我怕底下真埋著什麼問題，也被我一併擱下了。 要是我再忍一會兒，往深處挖，找出問題，是不是就能變成更好的人？ 抱著這個念頭，我更細細地品味起焦慮。 於是才有了今天的我。"},
     lines: [
-      {"x": 27.0, "y": 73.12, "width": 403, "size": 23, "en": "I could ignore my anxiety. But what if\nthere's a real problem buried in it\nand I just leave it there?", "ja": "不安を無視しようと思えばできる。\nでも、その中に埋もれた本当の問題まで\n放っておくことになったら怖い。", "zh-Hans": "要无视焦虑也不是不行。\n可我怕底下真埋着什么问题，\n也被我一并撂下了。", "zh-Hant": "要無視焦慮也不是不行。\n可我怕底下真埋著什麼問題，\n也被我一併擱下了。"},
+      {"x": 27.0, "y": 73.12, "width": 403, "size": 23, "en": "I could ignore my anxiety if I wanted to.\nBut I’m afraid I’d leave a real problem\nburied in there, untouched.", "ja": "不安を無視しようと思えばできる。\nでも、その中に埋もれた本当の問題まで\n放っておくことになったら怖い。", "zh-Hans": "要无视焦虑也不是不行。\n可我怕底下真埋着什么问题，\n也被我一并撂下了。", "zh-Hant": "要無視焦慮也不是不行。\n可我怕底下真埋著什麼問題，\n也被我一併擱下了。"},
       {"x": 465.75, "y": 73.12, "width": 403, "size": 23, "en": "If I sit with it a little longer,\ndig deeper and find the problem,\ncould I become a better person?", "ja": "今だけ不安に耐えて、もっと深く掘って\n問題を見つけたら、少しはましな人間に\nなれるんじゃないか。", "zh-Hans": "要是我再忍一会儿，往深处挖，\n找出问题，\n是不是就能变成更好的人？", "zh-Hant": "要是我再忍一會兒，往深處挖，\n找出問題，\n是不是就能變成更好的人？"},
-      {"x": 27.0, "y": 386.38, "width": 403, "size": 24, "en": "With that hope, I savored my anxiety\na little more deeply.", "ja": "そう期待して、私は不安を\nもっと深く味わった。", "zh-Hans": "抱着这个念头，\n我更细细地品味起焦虑。", "zh-Hant": "抱著這個念頭，\n我更細細地品味起焦慮。"},
+      {"x": 27.0, "y": 386.38, "width": 403, "size": 24, "en": "With that hope, I savored my anxiety\neven more deeply.", "ja": "そう期待して、私は不安を\nもっと深く味わった。", "zh-Hans": "抱着这个念头，\n我更细细地品味起焦虑。", "zh-Hant": "抱著這個念頭，\n我更細細地品味起焦慮。"},
       {"x": 465.75, "y": 385.38, "width": 403, "size": 25, "en": "And that's how I became who I am today.", "ja": "おかげで今の私になれた。", "zh-Hans": "于是才有了今天的我。", "zh-Hant": "於是才有了今天的我。"}
     ]
   },
@@ -1979,10 +1983,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0319.png",
     original: "나 같은 사람이 존재하는 건 이제 인간의 진화가 너무 더디기 때문이야 인류는 내 조상을 연민으로 감싸지 말고 더 적극적으로 도태시켰어야 했다 그게 진짜 연민이고 사랑인데 그럼 행복할 필요도 없었을 텐데 이젠 너무 늦었지",
+    transcript: {"ko":"나 같은 사람이 존재하는 건 이제 인간의 진화가 너무 더디기 때문이야 인류는 내 조상을 연민으로 감싸지 말고 더 적극적으로 도태시켰어야 했다 그게 진짜 연민이고 사랑인데 그럼 행복할 필요도 없었을 텐데 이젠 너무 늦었지","en":"Someone like me still exists because human evolution is too slow now. Instead of shielding my ancestors out of pity, humanity should’ve tried harder to weed them out. That would’ve been real compassion and love. Then I wouldn’t even have had to be happy. Too late now.","ja":"私みたいな人間がいるのは、今や人類の進化が遅すぎるからだ。 人類は私の先祖を哀れんでかばうより、もっと積極的に淘汰すべきだった。 それが本当の憐れみで、愛だったのに。そしたら幸せになる必要もなかったのに。 今さら遅いけど。","zh-Hans":"世上还有我这种人，是因为如今人类进化得太慢了。 人类当初就不该同情庇护我的祖先，该更积极地把他们淘汰掉。 那才是真正的怜悯和爱。那样我连幸福都不必了。 现在太迟了。","zh-Hant":"世上還有我這種人，是因為如今人類演化得太慢了。 人類當初就不該同情庇護我的祖先，該更積極地把他們淘汰掉。 那才是真正的憐憫和愛。那樣我連幸福都不必了。 現在太遲了。"},
     lines: [
       {"x": 27.62, "y": 161.62, "width": 403, "size": 24, "en": "Someone like me still exists because\nhuman evolution is too slow now.", "ja": "私みたいな人間がいるのは、\n今や人類の進化が遅すぎるからだ。", "zh-Hans": "世上还有我这种人，\n是因为如今人类进化得太慢了。", "zh-Hant": "世上還有我這種人，\n是因為如今人類演化得太慢了。"},
-      {"x": 465.75, "y": 161.62, "width": 403, "size": 24, "en": "Humanity should've weeded my ancestors\nout instead of taking pity on them.", "ja": "人類は私の先祖を哀れんでかばうより、\nもっと積極的に淘汰すべきだった。", "zh-Hans": "人类当初就不该同情庇护我的祖先，\n该更积极地把他们淘汰掉。", "zh-Hant": "人類當初就不該同情庇護我的祖先，\n該更積極地把他們淘汰掉。"},
-      {"x": 27.62, "y": 472.25, "width": 403, "size": 24, "en": "That would've been real love and pity.\nThen I wouldn't have had to be happy.", "ja": "それが本当の憐れみで、愛だったのに。\nそしたら幸せになる必要もなかったのに。", "zh-Hans": "那才是真正的怜悯和爱。\n那样我连幸福都不必了。", "zh-Hant": "那才是真正的憐憫和愛。\n那樣我連幸福都不必了。"},
+      {"x": 465.75, "y": 161.62, "width": 403, "size": 24, "en": "Instead of shielding my ancestors out of\npity, humanity should’ve tried harder\nto weed them out.", "ja": "人類は私の先祖を哀れんでかばうより、\nもっと積極的に淘汰すべきだった。", "zh-Hans": "人类当初就不该同情庇护我的祖先，\n该更积极地把他们淘汰掉。", "zh-Hant": "人類當初就不該同情庇護我的祖先，\n該更積極地把他們淘汰掉。"},
+      {"x": 27.62, "y": 472.25, "width": 403, "size": 24, "en": "That would’ve been real compassion\nand love. Then I wouldn’t even have\nhad to be happy.", "ja": "それが本当の憐れみで、愛だったのに。\nそしたら幸せになる必要もなかったのに。", "zh-Hans": "那才是真正的怜悯和爱。\n那样我连幸福都不必了。", "zh-Hant": "那才是真正的憐憫和愛。\n那樣我連幸福都不必了。"},
       {"x": 465.75, "y": 472.25, "width": 403, "size": 24, "en": "Too late now.", "ja": "今さら遅いけど。", "zh-Hans": "现在太迟了。", "zh-Hant": "現在太遲了。"}
     ]
   },
@@ -4102,23 +4107,25 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0031.png",
     original: "이렇게 못난 나를 도대체 왜 사랑하라고 하는 거지... 안 그럼 주변에 존나 애정 갈구하면서 좆같이 폐 끼치고 다니니까 잠깐... 남들에게 폐를 끼치면서도 스스로를 사랑하지 않는다는 것은 자기 밖에 모른다는 거고 그건 스스로를 사랑한다는 것이 아닌가.. 그럼 스스로를 ㅅ 안 돼!",
+    transcript: {"ko":"이렇게 못난 나를 도대체 왜 사랑하라고 하는 거지... 안 그럼 주변에 존나 애정 갈구하면서 좆같이 폐 끼치고 다니니까 잠깐... 남들에게 폐를 끼치면서도 스스로를 사랑하지 않는다는 것은 자기 밖에 모른다는 거고 그건 스스로를 사랑한다는 것이 아닌가.. 그럼 스스로를 ㅅ 안 돼!","en":"Why am I supposed to love myself when I’m such a loser…? Or you go begging for love like crazy and being a fucking pain in the ass. Wait… If I don’t love myself even when it’s a pain for everyone else, all I care about is me. Isn’t that loving myself…? Then I should l— Don’t!","ja":"こんなにダメな自分を、なんで愛せなんて言うんだろう… じゃなきゃ愛情をねだりまくって、周りにクソ迷惑かけるからだよ。 待てよ… 人に迷惑かけてまで自分を愛さないって、自分のことしか考えてないってことだ。ってことはもう自分を愛してるんじゃ…？ じゃあ自分を、あ… ダメ！","zh-Hans":"我这么没出息，凭什么还要我爱自己啊…… 不然你他妈成天到处讨爱，烦都烦死人了。 等等……宁肯给别人添麻烦也不爱自己，说明我光顾着自己。那不就已经是在爱自己了吗…… 那我就该对自己—— 不行！","zh-Hant":"我這麼沒出息，憑什麼還要我愛自己啊…… 不然你他媽成天到處討愛，煩都煩死人了。 等等……寧可給別人添麻煩也不愛自己，就表示我只顧著自己。那不就已經是在愛自己了嗎…… 那我就該對自己—— 不行！"},
     lines: [
       {"x": 27.0, "y": 170.17, "width": 403, "size": 23, "en": "Why am I supposed to love myself\nwhen I’m such a loser…?", "ja": "こんなにダメな自分を、なんで\n愛せなんて言うんだろう…", "zh-Hans": "我这么没出息，凭什么还要我\n爱自己啊……", "zh-Hant": "我這麼沒出息，憑什麼還要我\n愛自己啊……"},
-      {"x": 466.17, "y": 170.17, "width": 403, "size": 23, "en": "Otherwise you go around begging for\nfucking affection and driving people nuts.", "ja": "じゃなきゃ愛情くれくれって、周りに\nクソ迷惑かけまくるからだよ。", "zh-Hans": "不然你他妈成天到处讨爱，\n烦都烦死人了。", "zh-Hant": "不然你他媽成天到處討愛，\n煩都煩死人了。"},
+      {"x": 466.17, "y": 170.17, "width": 355, "size": 23, "en": "Or you go begging for love like crazy\nand being a fucking pain in the ass.", "ja": "じゃなきゃ愛情をねだりまくって、\n周りにクソ迷惑かけるからだよ。", "zh-Hans": "不然你他妈成天到处讨爱，\n烦都烦死人了。", "zh-Hant": "不然你他媽成天到處討愛，\n煩都煩死人了。"},
       {"x": 27.0, "y": 481.0, "width": 405, "size": 22, "en": "Wait… If I don’t love myself even when\nit’s a pain for everyone else, all I care\nabout is me. Isn’t that loving myself…?", "ja": "待てよ… 人に迷惑かけてまで自分を\n愛さないって、自分のことしか考えて\nないってことだ。ってことはもう\n自分を愛してるんじゃ…？", "zh-Hans": "等等……宁肯给别人添麻烦也不爱自己，\n说明我光顾着自己。\n那不就已经是在爱自己了吗……", "zh-Hant": "等等……寧可給別人添麻煩也不愛自己，\n就表示我只顧著自己。\n那不就已經是在愛自己了嗎……"},
-      {"x": 466.17, "y": 481.0, "width": 237, "size": 23, "en": "Then I should l—", "ja": "じゃあ自分を、あ…", "zh-Hans": "那我就该对自己——", "zh-Hant": "那我就該對自己——"},
-      {"x": 710.17, "y": 481.0, "width": 104, "size": 23, "en": "Don’t!", "ja": "ダメ！", "zh-Hans": "不行！", "zh-Hant": "不行！"}
+      {"x": 466.17, "y": 481.0, "width": 174, "size": 23, "en": "Then I should l—", "ja": "じゃあ自分を、あ…", "zh-Hans": "那我就该对自己——", "zh-Hant": "那我就該對自己——"},
+      {"x": 650, "y": 481.0, "width": 57, "size": 20, "en": "Don’t!", "ja": "ダメ！", "zh-Hans": "不行！", "zh-Hant": "不行！"}
     ]
   },
   "0081": {
     height: 900.0,
-    mask: "masks/0081.png",
+    mask: "masks/0081-proof.png",
     original: "나이를 먹으니까 알겠더라 세상에 날 사랑해줄 의무가 있는 사람은 아무도 없다는 것을... 아무 노력도 하지 않고 징징대기만 하던 지난 날의 나를 반성해ㅎ 맞아 너 같은 애들까지도 다 거저 받았으면 난 그냥 땅에 버렸을 듯ㅋㅋ 뭐 가난을 대물림 받았으면 열심히 벌 수밖에~",
+    transcript: {"ko":"나이를 먹으니까 알겠더라 세상에 날 사랑해줄 의무가 있는 사람은 아무도 없다는 것을... 아무 노력도 하지 않고 징징대기만 하던 지난 날의 나를 반성해ㅎ 맞아 너 같은 애들까지도 다 거저 받았으면 난 그냥 땅에 버렸을 듯ㅋㅋ 뭐 가난을 대물림 받았으면 열심히 벌 수밖에~","en":"Getting older, I’ve realized that nobody in the world owes me their love… All I did was whine without even trying. Not proud of the old me, heh. Yeah, if even the likes of you got it free, I’d have tossed mine on the ground lol. Well, if you inherited poverty, you’ve gotta work hard to earn it~","ja":"歳を取ってわかったよ。世の中に私を愛する義務のある人なんて一人もいないんだって… 何の努力もせずに泣き言ばっかり言ってた昔の自分、反省してるよ、へへ。 だよね。あんたみたいなのまでタダでもらえるなら、私ならそのへんに捨てるわ笑 まあ、貧乏を受け継いだなら、せっせと稼ぐしかないよね〜","zh-Hans":"年纪大了才明白，这世上没有谁有义务爱我…… 以前我什么努力都不做，只会哭唧唧。我反省了，嘿。 就是。要是连你这种人都能白拿，换我早扔地上了哈哈。 哎，既然继承的是贫穷，那就只能卖力挣钱喽～","zh-Hant":"年紀大了才明白，這世上沒有誰有義務愛我…… 以前我什麼努力都不做，只會哭哭啼啼。我反省了，嘿。 就是啊。要是連你這種人都能白拿，換我早扔地上了哈哈。 唉，既然繼承的是貧窮，那就只能拚命賺錢囉～"},
     lines: [
       {"x": 27.0, "y": 166.62, "width": 403, "size": 23, "en": "Getting older, I’ve realized that nobody\nin the world owes me their love…", "ja": "歳を取ってわかったよ。世の中に\n私を愛する義務のある人なんて\n一人もいないんだって…", "zh-Hans": "年纪大了才明白，这世上\n没有谁有义务爱我……", "zh-Hant": "年紀大了才明白，這世上\n沒有誰有義務愛我……"},
       {"x": 465.75, "y": 166.62, "width": 403, "size": 23, "en": "All I did was whine without even trying.\nNot proud of the old me, heh.", "ja": "何の努力もせずに泣き言ばっかり\n言ってた昔の自分、反省してるよ、へへ。", "zh-Hans": "以前我什么努力都不做，只会哭唧唧。\n我反省了，嘿。", "zh-Hant": "以前我什麼努力都不做，只會哭哭啼啼。\n我反省了，嘿。"},
-      {"x": 27.0, "y": 477.25, "width": 403, "size": 23, "en": "Yeah. If even people like you got it for free,\nI’d just toss mine on the ground lol.", "ja": "だよね。あんたみたいなのまでタダで\nもらえるなら、私ならそのへんに捨てるわ笑", "zh-Hans": "就是。要是连你这种人都能白拿，\n换我早扔地上了哈哈。", "zh-Hant": "就是啊。要是連你這種人都能白拿，\n換我早扔地上了哈哈。"},
-      {"x": 465.75, "y": 477.25, "width": 403, "size": 23, "en": "Well, if all you inherited was poverty,\nyou’ve just gotta work for your money, huh?", "ja": "ま、親から貧乏を受け継いだんなら、\nせっせと稼ぐしかないよね〜", "zh-Hans": "哎，既然继承的是贫穷，\n那就只能卖力挣钱喽～", "zh-Hant": "唉，既然繼承的是貧窮，\n那就只能拚命賺錢囉～"}
+      {"x": 27.0, "y": 477.25, "width": 403, "size": 23, "en": "Yeah, if even the likes of you got it free,\nI’d have tossed mine on the ground lol.", "ja": "だよね。あんたみたいなのまでタダで\nもらえるなら、私ならそのへんに捨てるわ笑", "zh-Hans": "就是。要是连你这种人都能白拿，\n换我早扔地上了哈哈。", "zh-Hant": "就是啊。要是連你這種人都能白拿，\n換我早扔地上了哈哈。"},
+      {"x": 465.75, "y": 471, "width": 403, "size": 20.5, "en": "Well, if you inherited poverty,\nyou’ve gotta work hard to earn it~", "ja": "まあ、貧乏を受け継いだなら、\nせっせと稼ぐしかないよね〜", "zh-Hans": "哎，既然继承的是贫穷，\n那就只能卖力挣钱喽～", "zh-Hant": "唉，既然繼承的是貧窮，\n那就只能拚命賺錢囉～"}
     ]
   },
   "1126": {
@@ -4346,15 +4353,16 @@ Object.assign(comicPages, {
   },
   "0043": {
     height: 957.5,
-    mask: "masks/0043.png",
+    mask: "masks/0043-proof.png",
     original: "내현적 자기애를 가진 사람은 남들과 거리를 두는데 그건 사실 그들이 친해질 만큼 대단한 사람이 아니어서 피하는 것뿐이래 그리고 내가 바로 그 내현적 자기애를 가진 사람이야 두둥― 허.. ㄱ 그럼 너에겐 내가...? 우엥~!! 하하 그래! 내가 바로 내현적 자기애자다! 내현적 자기애 최고~!",
+    transcript: {"ko":"내현적 자기애를 가진 사람은 남들과 거리를 두는데 그건 사실 그들이 친해질 만큼 대단한 사람이 아니어서 피하는 것뿐이래 그리고 내가 바로 그 내현적 자기애를 가진 사람이야 두둥― 허.. ㄱ 그럼 너에겐 내가...? 우엥~!! 하하 그래! 내가 바로 내현적 자기애자다! 내현적 자기애 최고~!","en":"They say covert narcissists keep people at a distance because, deep down, they don’t think anyone’s special enough to be worth getting close to. And I’m a covert narcissist myself. DUN DUNNN Huh… Th-then, to you, I’m…? Waaah!! Ha ha! That’s right! I’m a covert narcissist! Covert narcissism rules!","ja":"隠れナルシストが人と距離を置くのは、実は相手がわざわざ親しくなるほど大した人間じゃないと思って、避けてるだけなんだって。 そして私が、その隠れナルシストなんだ。 ドドーン えっ… じ、じゃあ君にとって私は…？ うわーん！！ はは、そうだ！ 私こそ隠れナルシストだ！ 隠れナルシシズム最高～！","zh-Hans":"听说隐性自恋的人和别人保持距离，其实是觉得那些人没什么了不起的，不值得深交，所以才躲着他们。 而我，就是这样的隐性自恋者。 咚咚—— 呃……那、那在你眼里我……？ 呜哇～！！ 哈哈，没错！我就是个隐性自恋者！ 隐性自恋最棒啦～！","zh-Hant":"聽說隱性自戀的人跟別人保持距離，其實是覺得那些人沒什麼了不起的，不值得深交，所以才躲著他們。 而我，就是這樣的隱性自戀者。 咚咚—— 呃……那、那在你眼裡我……？ 嗚哇～！！ 哈哈，沒錯！我就是個隱性自戀者！ 隱性自戀最棒啦～！"},
     lines: [
       {"x": 27.0, "y": 50.5, "width": 403, "size": 23, "en": "They say covert narcissists keep people\nat a distance because, deep down,\nthey don’t think anyone’s special\nenough to be worth getting close to.", "ja": "隠れナルシストが人と距離を置くのは、\n実は相手がわざわざ親しくなるほど\n大した人間じゃないと思って、\n避けてるだけなんだって。", "zh-Hans": "听说隐性自恋的人和别人保持距离，\n其实是觉得那些人没什么了不起的，\n不值得深交，所以才躲着他们。", "zh-Hant": "聽說隱性自戀的人跟別人保持距離，\n其實是覺得那些人沒什麼了不起的，\n不值得深交，所以才躲著他們。"},
-      {"x": 465.33, "y": 50.5, "width": 403, "size": 23, "en": "And I’m one of those covert narcissists.", "ja": "そして私が、その隠れナルシストなんだ。", "zh-Hans": "而我，就是这样的隐性自恋者。", "zh-Hant": "而我，就是這樣的隱性自戀者。"},
+      {"x": 465.33, "y": 50.5, "width": 403, "size": 23, "en": "And I’m a covert narcissist myself.", "ja": "そして私が、その隠れナルシストなんだ。", "zh-Hans": "而我，就是这样的隐性自恋者。", "zh-Hant": "而我，就是這樣的隱性自戀者。"},
       {"x": 782.33, "y": 166.5, "width": 113, "size": 30, "align": "middle", "angle": -12, "weight": 650, "en": "DUN\nDUNNN", "ja": "ド\nドーン", "zh-Hans": "咚\n咚——", "zh-Hant": "咚\n咚——"},
-      {"x": 27.0, "y": 361.33, "width": 403, "size": 23, "en": "Huh… Th-then what am I to you…?", "ja": "えっ… じ、じゃあ君にとって私は…？", "zh-Hans": "呃……那、那在你眼里我……？", "zh-Hant": "呃……那、那在你眼裡我……？"},
+      {"x": 27.0, "y": 355, "width": 285, "size": 20, "en": "Huh… Th-then, to you, I’m…?", "ja": "えっ… じ、じゃあ君にとって私は…？", "zh-Hans": "呃……那、那在你眼里我……？", "zh-Hant": "呃……那、那在你眼裡我……？"},
       {"x": 874.33, "y": 361.33, "width": 112, "size": 24, "align": "end", "en": "Waaah!!", "ja": "うわーん！！", "zh-Hans": "呜哇～！！", "zh-Hant": "嗚哇～！！"},
-      {"x": 27.0, "y": 669.67, "width": 403, "size": 23, "en": "Haha, that’s right! I’m a covert narcissist!", "ja": "はは、そうだ！ 私こそ隠れナルシストだ！", "zh-Hans": "哈哈，没错！我就是个隐性自恋者！", "zh-Hant": "哈哈，沒錯！我就是個隱性自戀者！"},
+      {"x": 27.0, "y": 669.67, "width": 403, "size": 21.5, "en": "Ha ha! That’s right! I’m a covert narcissist!", "ja": "はは、そうだ！ 私こそ隠れナルシストだ！", "zh-Hans": "哈哈，没错！我就是个隐性自恋者！", "zh-Hant": "哈哈，沒錯！我就是個隱性自戀者！"},
       {"x": 465.33, "y": 669.67, "width": 403, "size": 23, "en": "Covert narcissism rules!", "ja": "隠れナルシシズム最高～！", "zh-Hans": "隐性自恋最棒啦～！", "zh-Hant": "隱性自戀最棒啦～！"}
     ]
   },
