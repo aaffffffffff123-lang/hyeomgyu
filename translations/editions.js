@@ -2066,11 +2066,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0521.png",
     original: "이 그림의 뜻은 뭐예요? 후후 피카소가 그런 질문을 받고 했던 대답이 있죠 독일 숲속에서 우는 종달새 울음소리가 아름답다면 그 울음에 뜻이 있어서 아름다운 것이냐? 그 말은 즉 예술에 아름다웠으면 제가 물었을까요?",
+    transcript: {"ko":"이 그림의 뜻은 뭐예요? 후후 피카소가 그런 질문을 받고 했던 대답이 있죠 독일 숲속에서 우는 종달새 울음소리가 아름답다면 그 울음에 뜻이 있어서 아름다운 것이냐? 그 말은 즉 예술에 아름다웠으면 제가 물었을까요?","en":"What does this picture mean? Heh. Picasso once had an answer to that question. If a lark singing in a German forest sounds beautiful, is it because its song has a meaning? So what I’m saying is, art— If it were beautiful, would I have asked?","ja":"この絵にはどんな意味があるんですか？ ふふ。ピカソがそう聞かれた時の答えがありましてね。 ドイツの森のヒバリの声が美しいのは、そのさえずりに意味があるから美しいのか、と。 つまり、芸術には…… 美しかったら、わざわざ聞きます？","zh-Hans":"这幅画是什么意思？ 呵呵，毕加索被问到这个问题时，给过一个回答。 德国森林里，若云雀的啼声动听，难道是因为它的歌声有什么含义才动听吗？ 也就是说，艺术里…… 要是好看，我还会问吗？","zh-Hant":"這幅畫是什麼意思？ 呵呵，畢卡索被問到這個問題時，給過一個回答。 德國森林裡，若雲雀的啼聲動聽，難道是因為牠的歌聲有什麼含義才動聽嗎？ 也就是說，藝術裡…… 要是好看，我還會問嗎？"},
     lines: [
       {"x": 27.0, "y": 175.0, "width": 403, "size": 26, "en": "What does this picture mean?", "ja": "この絵にはどんな意味があるんですか？", "zh-Hans": "这幅画是什么意思？", "zh-Hant": "這幅畫是什麼意思？"},
       {"x": 465.75, "y": 175.0, "width": 403, "size": 25, "en": "Heh. Picasso once had\nan answer to that question.", "ja": "ふふ。ピカソがそう聞かれた時の\n答えがありましてね。", "zh-Hans": "呵呵，毕加索被问到这个问题时，\n给过一个回答。", "zh-Hant": "呵呵，畢卡索被問到這個問題時，\n給過一個回答。"},
       {"x": 27.0, "y": 484.62, "width": 403, "size": 25, "en": "If a lark singing in a German forest\nsounds beautiful, is it because\nits song has a meaning?", "ja": "ドイツの森のヒバリの声が美しいのは、\nそのさえずりに意味があるから\n美しいのか、と。", "zh-Hans": "德国森林里，若云雀的啼声动听，\n难道是因为它的歌声\n有什么含义才动听吗？", "zh-Hant": "德國森林裡，若雲雀的啼聲動聽，\n難道是因為牠的歌聲\n有什麼含義才動聽嗎？"},
-      {"x": 465.75, "y": 484.62, "width": 158, "size": 23, "en": "Meaning,\nin art—", "ja": "つまり、\n芸術には……", "zh-Hans": "也就是说，\n艺术里……", "zh-Hant": "也就是說，\n藝術裡……"},
+      {"x": 465.75, "y": 484.62, "width": 158, "size": 23, "en": "So what I’m\nsaying is, art—", "ja": "つまり、\n芸術には……", "zh-Hans": "也就是说，\n艺术里……", "zh-Hant": "也就是說，\n藝術裡……"},
       {"x": 872.75, "y": 513.62, "width": 246, "size": 24, "align": "end", "en": "If it were beautiful,\nwould I have asked?", "ja": "美しかったら、\nわざわざ聞きます？", "zh-Hans": "要是好看，\n我还会问吗？", "zh-Hant": "要是好看，\n我還會問嗎？"}
     ]
   },
@@ -2126,11 +2127,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1071.png",
     original: "아기 코끼리 어쩌구... 밧줄 어쩌구... 내가 갈 수 있는 길은 더 넓고 다양할 수 있습니다 스스로 그은 한계점이 나를 가로막는 것이 아닐까요? 주변에서 뭐라든 좆까고 앞으로 나아가세요 포기 말고. 저 이십 만 공시생들처럼",
+    transcript: {"ko":"아기 코끼리 어쩌구... 밧줄 어쩌구... 내가 갈 수 있는 길은 더 넓고 다양할 수 있습니다 스스로 그은 한계점이 나를 가로막는 것이 아닐까요? 주변에서 뭐라든 좆까고 앞으로 나아가세요 포기 말고. 저 이십 만 공시생들처럼","en":"Baby elephant, blah blah… rope, blah blah… There may be more paths open to me, and they may be wider. Could the limits I’ve set for myself be what’s holding me back? Fuck what they say. Keep going. Don't quit. Like those 200,000 civil service exam hopefuls.","ja":"子ゾウがどうとか… ロープがどうとか… 私が進める道は、もっと広く、もっといろいろあるかもしれません。 自分で引いた限界線が、私の行く手をふさいでいるのでは？ 周りの声なんかクソくらえ。進みましょう。諦めずに。あの20万人の公務員試験受験生のように。","zh-Hans":"小象怎么怎么……绳子怎么怎么…… 我能走的路也许更宽，选择也更多。 挡住我去路的，会不会正是我给自己划下的界限？ 别人说什么，让他们滚。往前走，别放弃。就像那二十万考公务员的人一样。","zh-Hant":"小象怎樣怎樣……繩子怎樣怎樣…… 我能走的路也許更寬，選擇也更多。 擋住我去路的，會不會正是我給自己劃下的界限？ 別人說什麼，管他媽的。往前走，別放棄。就像那二十萬考公職的人一樣。"},
     lines: [
       {"x": 27.0, "y": 182.83, "width": 403, "size": 23, "en": "Baby elephant, blah blah… rope, blah blah…", "ja": "子ゾウがどうとか… ロープがどうとか…", "zh-Hans": "小象怎么怎么……绳子怎么怎么……", "zh-Hant": "小象怎樣怎樣……繩子怎樣怎樣……"},
       {"x": 465.33, "y": 182.83, "width": 403, "size": 24, "en": "There may be more paths open to me,\nand they may be wider.", "ja": "私が進める道は、もっと広く、\nもっといろいろあるかもしれません。", "zh-Hans": "我能走的路也许更宽，\n选择也更多。", "zh-Hant": "我能走的路也許更寬，\n選擇也更多。"},
       {"x": 27.0, "y": 493.67, "width": 403, "size": 24, "en": "Could the limits I’ve set for myself\nbe what’s holding me back?", "ja": "自分で引いた限界線が、私の行く手を\nふさいでいるのでは？", "zh-Hans": "挡住我去路的，会不会正是\n我给自己划下的界限？", "zh-Hant": "擋住我去路的，會不會正是\n我給自己劃下的界限？"},
-      {"x": 465.33, "y": 491.67, "width": 403, "size": 22, "en": "Fuck what they say. Keep going.\nDon't quit. Like those 200,000\ncivil service exam hopefuls.", "ja": "周りの声なんかクソくらえ。進みましょう。\n諦めずに。あの20万人の\n公務員試験受験生のように。", "zh-Hans": "别人说什么，让他们滚。往前走，\n别放弃。就像那二十万\n考公务员的人一样。", "zh-Hant": "別人說什麼，管他去死。往前走，\n別放棄。就像那二十萬\n考公職的人一樣。"}
+      {"x": 465.33, "y": 491.67, "width": 403, "size": 22, "en": "Fuck what they say. Keep going.\nDon't quit. Like those 200,000\ncivil service exam hopefuls.", "ja": "周りの声なんかクソくらえ。進みましょう。\n諦めずに。あの20万人の\n公務員試験受験生のように。", "zh-Hans": "别人说什么，让他们滚。往前走，\n别放弃。就像那二十万\n考公务员的人一样。", "zh-Hant": "別人說什麼，管他媽的。往前走，\n別放棄。就像那二十萬\n考公職的人一樣。"}
     ]
   },
   "1072": {
@@ -2186,10 +2188,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1104.png",
     original: "나는 누가 봐도 빛나고 멋진 것들보다는 약간 모자라고 조그매서 눈에 잘 띄지 않는 소박한 것들을 사랑해 모두가 좋아하는 사람보다는 나 혼자만 친근감을 느끼는 그런 사람ㅎ 자존감이 낮고 열등감이 심해서? 어 그래 씹새야",
+    transcript: {"ko":"나는 누가 봐도 빛나고 멋진 것들보다는 약간 모자라고 조그매서 눈에 잘 띄지 않는 소박한 것들을 사랑해 모두가 좋아하는 사람보다는 나 혼자만 친근감을 느끼는 그런 사람ㅎ 자존감이 낮고 열등감이 심해서? 어 그래 씹새야","en":"Flashy, impressive things don't do it for me. I love the little, imperfect things you hardly even notice. Instead of someone everyone likes, I like someone only I feel close to. Heh. Because you have low self-esteem and a massive inferiority complex? Yeah, you fucker.","ja":"あからさまに輝いててかっこいいものより、ちょっと足りなくて、小さくて目立たない、そんな素朴なものが好き。 みんなの人気者より、自分だけが親しみを感じるような人が好き。ふふ。 自信がなくて、劣等感が強いから？ ああそうだよ、クソ野郎。","zh-Hans":"比起谁见了都觉得耀眼、了不起的东西，我更喜欢那些不太完美、小小的、不起眼的朴素玩意儿。 比起人见人爱的人，我更喜欢只有我觉得亲切的那种，嘿嘿。 因为你没自信，自卑感又重？ 对啊，你个狗东西。","zh-Hant":"比起誰看了都覺得耀眼、了不起的東西，我更喜歡那些不太完美、小小的、不起眼的樸素玩意兒。 比起人見人愛的人，我更喜歡只有我覺得親切的那種，嘿嘿。 因為你沒自信，自卑感又重？ 對啦，你個王八蛋。"},
     lines: [
       {"x": 27.0, "y": 167.88, "width": 403, "size": 23, "en": "Flashy, impressive things don't do it\nfor me. I love the little, imperfect\nthings you hardly even notice.", "ja": "あからさまに輝いててかっこいいものより、\nちょっと足りなくて、小さくて目立たない、\nそんな素朴なものが好き。", "zh-Hans": "比起谁见了都觉得耀眼、了不起的东西，\n我更喜欢那些不太完美、小小的、\n不起眼的朴素玩意儿。", "zh-Hant": "比起誰看了都覺得耀眼、了不起的東西，\n我更喜歡那些不太完美、小小的、\n不起眼的樸素玩意兒。"},
       {"x": 465.75, "y": 167.88, "width": 403, "size": 23, "en": "Instead of someone everyone likes,\nI like someone only I feel close to. Heh.", "ja": "みんなの人気者より、自分だけが\n親しみを感じるような人が好き。ふふ。", "zh-Hans": "比起人见人爱的人，我更喜欢\n只有我觉得亲切的那种，嘿嘿。", "zh-Hant": "比起人見人愛的人，我更喜歡\n只有我覺得親切的那種，嘿嘿。"},
-      {"x": 436.0, "y": 478.5, "width": 362, "size": 23, "align": "end", "en": "Low self-esteem? Inferiority complex?", "ja": "自信がなくて、劣等感が強いから？", "zh-Hans": "因为你没自信，自卑感又重？", "zh-Hant": "因為你沒自信，自卑感又重？"},
+      {"x": 436.0, "y": 476, "width": 362, "size": 20, "align": "end", "en": "Because you have low self-esteem\nand a massive inferiority complex?", "ja": "自信がなくて、劣等感が強いから？", "zh-Hans": "因为你没自信，自卑感又重？", "zh-Hant": "因為你沒自信，自卑感又重？"},
       {"x": 465.75, "y": 480.5, "width": 403, "size": 25, "en": "Yeah, you fucker.", "ja": "ああそうだよ、クソ野郎。", "zh-Hans": "对啊，你个狗东西。", "zh-Hant": "對啦，你個王八蛋。"}
     ]
   },
@@ -2504,11 +2507,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0506.png",
     original: "성실하게 필사를 하며 문장들을 잘근잘근 씹어 자기 것으로 만들다보니까 어느새 그게 진짜 자기 껀 줄 안 거지 지가 한 거라고는 관광객으로서 관광지 열심히 돌아다닌 것밖에는 없는데 그게 뭐지. 샘플링? 나름의 의미는 있겠지만",
+    transcript: {"ko":"성실하게 필사를 하며 문장들을 잘근잘근 씹어 자기 것으로 만들다보니까 어느새 그게 진짜 자기 껀 줄 안 거지 지가 한 거라고는 관광객으로서 관광지 열심히 돌아다닌 것밖에는 없는데 그게 뭐지. 샘플링? 나름의 의미는 있겠지만","en":"They dutifully copied out the sentences, chewing each one over to make it their own. Soon they thought they actually owned it. All they did was dutifully take in the sights like any other tourist. What's that called? Sampling? I guess it has its merits, but…","ja":"律儀に書き写しては文を噛みしめ、自分のものにしてるうち、本当に自分のものだと思い込んだんだ。 観光客として観光地をせっせと回っただけなのに。 何ていうんだっけ。サンプリング？ それはそれで意味はあるんだろうけど。","zh-Hans":"认认真真抄写，把句子反复咀嚼，化为己有，久而久之，真以为是自己的了。 他们不过是像游客一样，认认真真地逛了逛景点。 那叫什么来着，采样？ 虽说也有它的意义吧。","zh-Hant":"認認真真抄寫，把句子反覆咀嚼，化為己有，久而久之，真以為是自己的了。 他們不過是像觀光客一樣，認認真真地逛了逛景點。 那叫什麼來著，取樣？ 雖說也有它的意義吧。"},
     lines: [
       {"x": 27.0, "y": 179.12, "width": 403, "size": 24, "en": "They dutifully copied out the sentences,\nchewing each one over to make it their own.\nSoon they thought they actually owned it.", "ja": "律儀に書き写しては文を噛みしめ、\n自分のものにしてるうち、本当に\n自分のものだと思い込んだんだ。", "zh-Hans": "认认真真抄写，把句子反复咀嚼，\n化为己有，久而久之，\n真以为是自己的了。", "zh-Hant": "認認真真抄寫，把句子反覆咀嚼，\n化為己有，久而久之，\n真以為是自己的了。"},
-      {"x": 465.75, "y": 179.12, "width": 403, "size": 23, "en": "All they did was go sightseeing,\nlike a diligent tourist.", "ja": "自分がやったのは観光客として\n観光地をせっせと回っただけなのに。", "zh-Hans": "他们做的，不过是像个游客一样\n认认真真逛了景点。", "zh-Hant": "他們做的，不過是像個觀光客一樣\n認認真真逛了景點。"},
+      {"x": 465.75, "y": 179.12, "width": 181, "size": 21, "en": "All they did was\ndutifully take in\nthe sights like\nany other tourist.", "ja": "観光客として\n観光地をせっせと\n回っただけ\nなのに。", "zh-Hans": "他们不过是\n像游客一样，\n认认真真地\n逛了逛景点。", "zh-Hant": "他們不過是\n像觀光客一樣，\n認認真真地\n逛了逛景點。"},
       {"x": 27.0, "y": 490.75, "width": 403, "size": 24, "en": "What's that called? Sampling?", "ja": "何ていうんだっけ。サンプリング？", "zh-Hans": "那叫什么来着，采样？", "zh-Hant": "那叫什麼來著，取樣？"},
-      {"x": 465.75, "y": 490.75, "width": 403, "size": 24, "en": "I guess it means something.", "ja": "それはそれで意味はあるんだろうけど。", "zh-Hans": "虽说也有它的意义吧。", "zh-Hant": "雖說也有它的意義吧。"}
+      {"x": 465.75, "y": 490.75, "width": 403, "size": 24, "en": "I guess it has its merits, but…", "ja": "それはそれで意味はあるんだろうけど。", "zh-Hans": "虽说也有它的意义吧。", "zh-Hant": "雖說也有它的意義吧。"}
     ]
   },
   "0517": {
@@ -2528,10 +2532,11 @@ Object.assign(comicPages, {
     height: 689.375,
     mask: "masks/0547.png",
     original: "작업 소재로서 상처의 생명은 이미 옛날에 끝난 거 같다 물론 그게 실재하는 자신의 목소리고 자신에게 가장 강렬하게 다가오겠지만 어찌됐든 지금은 빨리 내뱉고 그런 적 없는 것처럼 몰래 버려야 하는 식상함 상처의 극복은 그게 더 이상 아무 흥미도 끌지 못할 때 이루어지는 거 아닐까",
+    transcript: {"ko":"작업 소재로서 상처의 생명은 이미 옛날에 끝난 거 같다 물론 그게 실재하는 자신의 목소리고 자신에게 가장 강렬하게 다가오겠지만 어찌됐든 지금은 빨리 내뱉고 그런 적 없는 것처럼 몰래 버려야 하는 식상함 상처의 극복은 그게 더 이상 아무 흥미도 끌지 못할 때 이루어지는 거 아닐까","en":"As material for art,　wounds wore out their welcome ages ago, I think. Sure, it's your own true voice, and it hits you harder than anything. Now it’s so stale you have to spit it out fast, quietly ditch it and act like it never happened. Maybe you only get over a wound when nobody finds it interesting anymore.","ja":"創作の題材としての　傷は、とっくの昔に寿命が尽きた気がする。 もちろんそれは自分の本当の声で、自分にはいちばん強く響くんだろうけど。 でも今じゃもう陳腐で、さっさと吐き出して何もなかったふりでこっそり捨てるしかない。 傷を乗り越えるのって、もう誰の興味も引かなくなったときじゃないだろうか。","zh-Hans":"作为创作题材，　伤痛的寿命我觉得早就到头了。 当然，那是你真实的声音，对你自己的冲击也最强。 可如今它就是老套，只能赶紧吐出来，偷偷扔掉，装作什么也没发生。 所谓走出伤痛，会不会就是它再也引不起任何人兴趣的那一刻？","zh-Hant":"作為創作題材，　傷痛的壽命我覺得早就到頭了。 當然，那是你真實的聲音，對你自己的衝擊也最強。 可如今它就是老套，只能趕緊吐出來，偷偷丟掉，裝作什麼也沒發生。 所謂走出傷痛，會不會就是它再也引不起任何人興趣的那一刻？"},
     lines: [
-      {"x": 27.62, "y": 61.38, "width": 403, "size": 24, "en": "Wounds as material for art? I think\nthey wore out their welcome ages ago.", "ja": "創作の題材としての傷は、\nとっくの昔に寿命が尽きた気がする。", "zh-Hans": "伤痛作为创作题材，\n我觉得寿命早就到头了。", "zh-Hant": "傷痛作為創作題材，\n我覺得壽命早就到頭了。"},
+      {"x": 27.62, "y": 61.38, "width": 403, "size": 24, "en": "As material for art,　wounds wore out\ntheir welcome ages ago, I think.", "ja": "創作の題材としての　傷は、\nとっくの昔に寿命が尽きた気がする。", "zh-Hans": "作为创作题材，　伤痛的寿命\n我觉得早就到头了。", "zh-Hant": "作為創作題材，　傷痛的壽命\n我覺得早就到頭了。"},
       {"x": 465.75, "y": 60.38, "width": 403, "size": 23, "en": "Sure, it's your own true voice,\nand it hits you harder than anything.", "ja": "もちろんそれは自分の本当の声で、\n自分にはいちばん強く響くんだろうけど。", "zh-Hans": "当然，那是你真实的声音，\n对你自己的冲击也最强。", "zh-Hant": "當然，那是你真實的聲音，\n對你自己的衝擊也最強。"},
-      {"x": 27.62, "y": 371.0, "width": 403, "size": 23, "en": "Still, it's stale. Spit it out, ditch it\nquietly, and act like it never happened.", "ja": "でも今じゃもう陳腐で、さっさと吐き出して\n何もなかったふりでこっそり捨てるしかない。", "zh-Hans": "可如今它就是老套，只能赶紧吐出来，\n偷偷扔掉，装作什么也没发生。", "zh-Hant": "可如今它就是老套，只能趕緊吐出來，\n偷偷丟掉，裝作什麼也沒發生。"},
+      {"x": 27.62, "y": 371.0, "width": 403, "size": 23, "en": "Now it’s so stale you have to spit it out fast,\nquietly ditch it and act like it never happened.", "ja": "でも今じゃもう陳腐で、さっさと吐き出して\n何もなかったふりでこっそり捨てるしかない。", "zh-Hans": "可如今它就是老套，只能赶紧吐出来，\n偷偷扔掉，装作什么也没发生。", "zh-Hant": "可如今它就是老套，只能趕緊吐出來，\n偷偷丟掉，裝作什麼也沒發生。"},
       {"x": 465.75, "y": 371.0, "width": 403, "size": 24, "en": "Maybe you only get over a wound\nwhen nobody finds it interesting anymore.", "ja": "傷を乗り越えるのって、もう誰の興味も\n引かなくなったときじゃないだろうか。", "zh-Hans": "所谓走出伤痛，会不会就是它再也\n引不起任何人兴趣的那一刻？", "zh-Hant": "所謂走出傷痛，會不會就是它再也\n引不起任何人興趣的那一刻？"}
     ]
   },
@@ -4153,10 +4158,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1130.png",
     original: "주변 사람들이 자꾸 저한테 넌 스스로에게 좀 더 관대할 필요가 있는 거 같다고 하는데 넌 그 정도는 아니라는 말인가요? 와 너 진짜 너무 삐뚤었다... 너무 삐뚤어서 360도를 돌아버렸잖아 어이어이 숨 쉴 틈 좀 달라고? ㅋㅋ",
+    transcript: {"ko":"주변 사람들이 자꾸 저한테 넌 스스로에게 좀 더 관대할 필요가 있는 거 같다고 하는데 넌 그 정도는 아니라는 말인가요? 와 너 진짜 너무 삐뚤었다... 너무 삐뚤어서 360도를 돌아버렸잖아 어이어이 숨 쉴 틈 좀 달라고? ㅋㅋ","en":"People keep telling me I should go a little easier on myself. Do they mean I’m not THAT great? Wow, you’re so twisted… So twisted you did a 360. Hey, hey, let me breathe, will you? Haha.","ja":"周りの人に、自分にもう少し優しくしたほうがいいよってよく言われるんですけど、 私なんてその程度でもないってことですか？ うわ、ひねくれすぎて…一周しちゃったよ、360度。 おいおい、ちょっとは息つかせてよ（笑）","zh-Hans":"身边的人老跟我说，我应该对自己宽容一点。 意思是我根本没那么了不起吗？ 哇，你想得也太歪了……歪得都转了整整360度了。 喂喂，给我喘口气行不行？哈哈。","zh-Hant":"身邊的人老跟我說，我應該對自己寬容一點。 意思是我根本沒那麼了不起嗎？ 哇，你想得也太歪了……歪得都轉了整整360度了。 喂喂，讓我喘口氣行不行？哈哈。"},
     lines: [
       {"x": 27.0, "y": 180.17, "width": 403, "size": 23, "en": "People keep telling me I should\ngo a little easier on myself.", "ja": "周りの人に、自分にもう少し優しく\nしたほうがいいよってよく言われるんですけど、", "zh-Hans": "身边的人老跟我说，\n我应该对自己宽容一点。", "zh-Hant": "身邊的人老跟我說，\n我應該對自己寬容一點。"},
       {"x": 465.33, "y": 180.17, "width": 403, "size": 23, "en": "Do they mean I’m not THAT great?", "ja": "私なんてその程度でもないってことですか？", "zh-Hans": "意思是我根本没那么了不起吗？", "zh-Hant": "意思是我根本沒那麼了不起嗎？"},
-      {"x": 27.0, "y": 491.0, "width": 403, "size": 23, "en": "Wow, you’re really twisted… So twisted\nyou’ve come a full 360 degrees.", "ja": "うわ、ほんとひねくれてるね…\nひねくれすぎて360度回っちゃったよ。", "zh-Hans": "哇，你想得也太歪了……\n歪得都转了整整360度了。", "zh-Hant": "哇，你想得也太歪了……\n歪得都轉了整整360度了。"},
+      {"x": 27.0, "y": 491.0, "width": 227, "size": 23, "en": "Wow, you’re so twisted…\nSo twisted you did a 360.", "ja": "うわ、ひねくれすぎて…\n一周しちゃったよ、360度。", "zh-Hans": "哇，你想得也太歪了……\n歪得都转了整整360度了。", "zh-Hant": "哇，你想得也太歪了……\n歪得都轉了整整360度了。"},
       {"x": 875.33, "y": 491.0, "width": 395, "size": 23, "align": "end", "en": "Hey, hey, let me breathe, will you? Haha.", "ja": "おいおい、ちょっとは息つかせてよ（笑）", "zh-Hans": "喂喂，给我喘口气行不行？哈哈。", "zh-Hant": "喂喂，讓我喘口氣行不行？哈哈。"}
     ]
   },
@@ -4178,9 +4184,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1152.png",
     original: "그런데 천재는 밑에 깔려있는 범재의 작업물들과의 대비를 통해서만 천재일 수 있기 때문에 범재에 예속되어 있다 반면 범재는 그냥 좆밥이다 나는 내 발로 직접 땅을 디디고 서있기 때문에 나 자신의 독자성을 경험하 변증법적 반전은 일어나지 않는다",
+    transcript: {"ko":"그런데 천재는 밑에 깔려있는 범재의 작업물들과의 대비를 통해서만 천재일 수 있기 때문에 범재에 예속되어 있다 반면 범재는 그냥 좆밥이다 나는 내 발로 직접 땅을 디디고 서있기 때문에 나 자신의 독자성을 경험하 변증법적 반전은 일어나지 않는다","en":"A genius is only a genius by contrast with the work of the mediocrities below, and is thus dependent on them. And the mediocrity? Just a fucking nobody. My own feet stand on the ground, so I experience my own independen— There is no dialectical reversal.","ja":"天才は、その下にいる凡才たちの作品と対比されて初めて天才たりうる。ゆえに天才は凡才に従属している。 一方、凡才は ただのクソザコだ。 この足で直接地面に立つからこそ、私自身の独自性を経験し… 弁証法的な逆転は起こらない。","zh-Hans":"然而，天才只有与底下那些庸才的作品相对照，才成其为天才。因此天才从属于庸才。 而庸才呢， 就是个菜逼。 我用自己的双脚站在地上，因此我体验到自身的独立性—— 辩证法的逆转并未发生。","zh-Hant":"然而，天才只有與底下那些庸才的作品相對照，才成其為天才。因此天才從屬於庸才。 而庸才呢， 就是個廢咖。 我用自己的雙腳站在地上，因此我體驗到自身的獨立性—— 辯證法的逆轉並未發生。"},
     lines: [
       {"x": 27.0, "y": 176.0, "width": 403, "size": 23, "en": "A genius is only a genius by contrast\nwith the work of the mediocrities below,\nand is thus dependent on them.", "ja": "天才は、その下にいる凡才たちの作品と\n対比されて初めて天才たりうる。\nゆえに天才は凡才に従属している。", "zh-Hans": "然而，天才只有与底下那些庸才的作品\n相对照，才成其为天才。\n因此天才从属于庸才。", "zh-Hant": "然而，天才只有與底下那些庸才的作品\n相對照，才成其為天才。\n因此天才從屬於庸才。"},
-      {"x": 465.33, "y": 176.0, "width": 403, "size": 23, "en": "And the mediocrity?", "ja": "一方、凡才は", "zh-Hans": "而庸才呢，", "zh-Hant": "而庸才呢，"},
+      {"x": 465.33, "y": 176.0, "width": 142, "size": 23, "en": "And the\nmediocrity?", "ja": "一方、凡才は", "zh-Hans": "而庸才呢，", "zh-Hant": "而庸才呢，"},
       {"x": 26.0, "y": 486.83, "width": 145, "size": 19, "en": "Just a fucking\nnobody.", "ja": "ただのクソザコだ。", "zh-Hans": "就是个菜逼。", "zh-Hant": "就是個廢咖。"},
       {"x": 183.0, "y": 492.83, "width": 253, "size": 19, "en": "My own feet stand on the\nground, so I experience\nmy own independen—", "ja": "この足で直接地面に立つ\nからこそ、私自身の\n独自性を経験し…", "zh-Hans": "我用自己的双脚站在地上，\n因此我体验到自身的\n独立性——", "zh-Hant": "我用自己的雙腳站在地上，\n因此我體驗到自身的\n獨立性——"},
       {"x": 465.33, "y": 486.83, "width": 402, "size": 23, "en": "There is no dialectical reversal.", "ja": "弁証法的な逆転は起こらない。", "zh-Hans": "辩证法的逆转并未发生。", "zh-Hant": "辯證法的逆轉並未發生。"}
@@ -4389,12 +4396,13 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0512.png",
     original: "작업을 하는 것은 마치 내 새끼를 낳아 세상 밖으로 내놓는 거와 같아 오랜 시간 공들여 마음에 품고 눈코입 하나하나 만들어가니까 아유 내 새끼... 저를 왜 낳으셨어요... 널 세상으로 내보내서 미안해!!! 낳지 말았어야 했는데!!!!",
+    transcript: {"ko":"작업을 하는 것은 마치 내 새끼를 낳아 세상 밖으로 내놓는 거와 같아 오랜 시간 공들여 마음에 품고 눈코입 하나하나 만들어가니까 아유 내 새끼... 저를 왜 낳으셨어요... 널 세상으로 내보내서 미안해!!! 낳지 말았어야 했는데!!!!","en":"Making art is like giving birth to my baby and sending it out into the world. I carry it in my heart for ages, shaping its eyes, its nose, its mouth… Aw, my baby… Why did you give birth to me…? I’m sorry I sent you out into the world!!! I should never have given birth to you!!!!","ja":"作品を作るって、自分の子を産んで世に送り出すようなものなんだ。 長いこと大事に胸に抱いて、目も鼻も口も、一つずつ作っていくから。 ああ、うちの子… どうして私を産んだの…？ 世に送り出してごめんね！！！産まなきゃよかったのに！！！！","zh-Hans":"创作就像生下自己的孩子，再把它送到这个世界上。 我把它揣在心里好久，花了多少心思，才一点点做出它的眼睛、鼻子和嘴巴。 哎哟，我的宝贝…… 你为什么要生下我…… 对不起，我把你送到世上来了！！！我就不该生下你！！！！","zh-Hant":"創作就像生下自己的孩子，再把它送到這個世界上。 我把它揣在心裡好久，花了多少心思，才一點一點做出它的眼睛、鼻子和嘴巴。 哎唷，我的寶貝…… 你為什麼要生下我…… 對不起，我把你送到世上來了！！！我就不該生下你！！！！"},
     lines: [
       {"x": 27.0, "y": 176.12, "width": 403, "size": 23, "en": "Making art is like giving birth to my baby\nand sending it out into the world.", "ja": "作品を作るって、自分の子を産んで\n世に送り出すようなものなんだ。", "zh-Hans": "创作就像生下自己的孩子，\n再把它送到这个世界上。", "zh-Hant": "創作就像生下自己的孩子，\n再把它送到這個世界上。"},
       {"x": 465.75, "y": 176.12, "width": 403, "size": 23, "en": "I carry it in my heart for ages,\nshaping its eyes, its nose, its mouth…", "ja": "長いこと大事に胸に抱いて、\n目も鼻も口も、一つずつ作っていくから。", "zh-Hans": "我把它揣在心里好久，花了多少心思，\n才一点点做出它的眼睛、鼻子和嘴巴。", "zh-Hant": "我把它揣在心裡好久，花了多少心思，\n才一點一點做出它的眼睛、鼻子和嘴巴。"},
       {"x": 707.75, "y": 308.12, "width": 156, "size": 21, "en": "Aw, my\nbaby…", "ja": "ああ、\nうちの子…", "zh-Hans": "哎哟，\n我的宝贝……", "zh-Hant": "哎唷，\n我的寶貝……"},
       {"x": 27.0, "y": 486.75, "width": 403, "size": 23, "en": "Why did you give birth to me…?", "ja": "どうして私を産んだの…？", "zh-Hans": "你为什么要生下我……", "zh-Hant": "你為什麼要生下我……"},
-      {"x": 466.75, "y": 486.75, "width": 405, "size": 23, "en": "I’m sorry I sent you out into the world!!!\nI should never have given birth to you!!!!", "ja": "世に送り出してごめんね！！！\n産まなきゃよかったのに！！！！", "zh-Hans": "对不起，我不该把你带到这世上！！！\n早知道就不该把你生下来！！！！", "zh-Hant": "對不起，我不該把你帶到這世上！！！\n早知道就不該把你生下來！！！！"}
+      {"x": 466.75, "y": 486.75, "width": 405, "size": 23, "en": "I’m sorry I sent you out into the world!!!\nI should never have given birth to you!!!!", "ja": "世に送り出してごめんね！！！\n産まなきゃよかったのに！！！！", "zh-Hans": "对不起，我把你送到世上来了！！！\n我就不该生下你！！！！", "zh-Hant": "對不起，我把你送到世上來了！！！\n我就不該生下你！！！！"}
     ]
   },
   "1160": {
