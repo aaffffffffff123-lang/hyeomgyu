@@ -2649,12 +2649,13 @@ Object.assign(comicPages, {
   "1177": {
     height: 900.0,
     mask: "masks/1177.png",
-    original: "팩폭, 팩트폭력이란 말 진짜 너무너무 싫어했는데 이제 그냥 내 만화의 정체성으로 받아들이기로 했다 앞으로는 캐릭터도 팩트폭행하는 쪽은 주먹 개크게 그리고 맞는 쪽은 얼굴을 개크게 그릴 거다 팩트로 때리는 말 맞을 준비",
+    original: "팩폭, 팩트폭력이란 말 진짜 너무너무 싫어했는데 이제 그냥 내 만화의 정체성으로 받아들이기로 했다 앞으로는 캐릭터도 팩트폭행하는 쪽은 주먹 개크게 그리고 맞는 쪽은 얼굴을 개크게 그릴 거다 (팩트로 때리는 말) (맞을 준비)",
+    transcript: {"ko":"팩폭, 팩트폭력이란 말 진짜 너무너무 싫어했는데 이제 그냥 내 만화의 정체성으로 받아들이기로 했다 앞으로는 캐릭터도 팩트폭행하는 쪽은 주먹 개크게 그리고 맞는 쪽은 얼굴을 개크게 그릴 거다 (팩트로 때리는 말) (맞을 준비)","en":"I really, really hated the term “fact slap,” as in getting smacked with facts. Now I’ve decided to embrace it as my comics’ identity. From now on, whoever punches with facts gets huge fucking fists. The one getting hit gets a huge fucking face. (a verbal fact slap) (ready to get hit)","ja":"「事実パンチ」とか「事実で殴る」とか大っ嫌いだったけど、もう自分の漫画の持ち味として受け入れることにした。 これからは事実で殴る側のキャラは拳をクソでかく描いて、 殴られる側は顔をクソでかく描く。 （事実で殴るひと言） （殴られる準備）","zh-Hans":"我以前特别特别讨厌“事实暴击”、“事实暴力”这种说法。现在干脆认了，这就是我漫画的特色。 今后，负责用事实揍人的角色，我要把拳头画得大到他妈的离谱， 挨揍的呢，脸也画得大到他妈的离谱。 （用事实揍人的话） （准备挨揍）","zh-Hant":"我以前超級討厭「事實暴擊」、「事實暴力」這種說法。現在乾脆認了，這就是我漫畫的特色。 以後，負責用事實揍人的角色，我會把拳頭畫得超他媽大， 挨揍的呢，臉畫得超他媽大。 （用事實揍人的話） （準備挨揍）"},
     lines: [
-      {"x": 27.0, "y": 178.67, "width": 403, "size": 24, "en": "I hated the phrase “getting hit with\nfacts.” Really hated it. Now I’ve\ndecided that’s what my comics are.", "ja": "「事実で殴る」って言葉が本当に大嫌い\nだったけど、もう自分の漫画の持ち味\nとして受け入れることにした。", "zh-Hans": "我以前特别特别讨厌“事实暴击”这个词，\n现在决定接受了：\n这就是我漫画的特色。", "zh-Hant": "我以前特別特別討厭「事實暴擊」這個詞，\n現在決定接受了：\n這就是我漫畫的特色。"},
-      {"x": 465.33, "y": 177.67, "width": 403, "size": 24, "en": "From now on, whoever punches with facts\ngets huge fucking fists.", "ja": "これからは事実で殴る側のキャラは\n拳をクソでかく描いて、", "zh-Hans": "今后，负责用事实揍人的角色，\n我会把拳头画得贼大，", "zh-Hant": "以後，負責用事實揍人的角色，\n我會把拳頭畫得超他媽大，"},
-      {"x": 27.0, "y": 488.5, "width": 403, "size": 24, "en": "The one getting hit gets a huge fucking face.", "ja": "殴られる側は顔をクソでかく描く。", "zh-Hans": "挨揍的呢，脸画得贼大。", "zh-Hant": "挨揍的呢，臉畫得超他媽大。"},
-      {"x": 465.33, "y": 490.5, "width": 209, "size": 21, "en": "(words that hit with facts)", "ja": "（事実で殴るひと言）", "zh-Hans": "（用事实揍人的话）", "zh-Hant": "（用事實揍人的話）"},
+      {"x": 27.0, "y": 178.67, "width": 403, "size": 24, "en": "I really, really hated the term “fact slap,”\nas in getting smacked with facts. Now I’ve\ndecided to embrace it as my comics’ identity.", "ja": "「事実パンチ」とか「事実で殴る」とか\n大っ嫌いだったけど、もう自分の漫画の\n持ち味として受け入れることにした。", "zh-Hans": "我以前特别特别讨厌“事实暴击”、\n“事实暴力”这种说法。现在干脆认了，\n这就是我漫画的特色。", "zh-Hant": "我以前超級討厭「事實暴擊」、\n「事實暴力」這種說法。現在乾脆認了，\n這就是我漫畫的特色。"},
+      {"x": 465.33, "y": 177.67, "width": 403, "size": 24, "en": "From now on, whoever punches with facts\ngets huge fucking fists.", "ja": "これからは事実で殴る側のキャラは\n拳をクソでかく描いて、", "zh-Hans": "今后，负责用事实揍人的角色，\n我要把拳头画得大到他妈的离谱，", "zh-Hant": "以後，負責用事實揍人的角色，\n我會把拳頭畫得超他媽大，"},
+      {"x": 27.0, "y": 488.5, "width": 403, "size": 24, "en": "The one getting hit gets a huge fucking face.", "ja": "殴られる側は顔をクソでかく描く。", "zh-Hans": "挨揍的呢，脸也画得大到他妈的离谱。", "zh-Hant": "挨揍的呢，臉畫得超他媽大。"},
+      {"x": 465.33, "y": 490.5, "width": 209, "size": 21, "en": "(a verbal fact slap)", "ja": "（事実で殴るひと言）", "zh-Hans": "（用事实揍人的话）", "zh-Hant": "（用事實揍人的話）"},
       {"x": 864.33, "y": 681.5, "width": 156, "size": 20, "align": "end", "en": "(ready to get hit)", "ja": "（殴られる準備）", "zh-Hans": "（准备挨揍）", "zh-Hant": "（準備挨揍）"}
     ]
   },
@@ -2662,11 +2663,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1187.png",
     original: "라이온킹을 통해서 디즈니가 사회에 던지는 메시지 기득권은 세습되는 것이 자연의 섭리(circle of life)다 만약 그것이 방해 받으면 구성원들은 제도적 차원에서 화를 입을 것이다 하지만 지배계급과 피지배계급은 친구다 평등은 환상이 아니다 계급이 환상이다",
+    transcript: {"ko":"라이온킹을 통해서 디즈니가 사회에 던지는 메시지 기득권은 세습되는 것이 자연의 섭리(circle of life)다 만약 그것이 방해 받으면 구성원들은 제도적 차원에서 화를 입을 것이다 하지만 지배계급과 피지배계급은 친구다 평등은 환상이 아니다 계급이 환상이다","en":"Disney’s message to society in The Lion King: Privilege is inherited. It’s the law of nature (the circle of life). Interfere with that and the whole system makes its members suffer. But the ruling class and the ruled are friends. Equality isn’t the illusion. Class is.","ja":"『ライオン・キング』でディズニーが社会に送る言葉 特権の世襲は自然の摂理（circle of life）だ。 それを妨げれば、社会の仕組みそのものが人々に災いをもたらす。 でも支配階級と被支配階級は友達だ。平等が幻想なのではない。階級こそが幻想だ。","zh-Hans":"迪士尼通过《狮子王》给社会的信息 特权世袭是自然规律（circle of life）。 要是干扰了这个过程，社会成员就会在制度层面遭殃。 但统治阶级和被统治阶级是朋友。平等不是幻觉，阶级才是。","zh-Hant":"迪士尼透過《獅子王》給社會的訊息 特權世襲是自然法則（circle of life）。 要是干擾了這個過程，社會成員就會在制度層面遭殃。 但統治階級和被統治階級是朋友。平等不是幻覺，階級才是。"},
     lines: [
-      {"x": 27.0, "y": 176.0, "width": 403, "size": 24, "en": "Disney’s message to society\nin The Lion King:", "ja": "『ライオン・キング』を通して\nディズニーが社会に伝えること。", "zh-Hans": "迪士尼通过《狮子王》\n向社会传达的信息：", "zh-Hant": "迪士尼透過《獅子王》\n向社會傳達的訊息："},
-      {"x": 465.33, "y": 176.0, "width": 403, "size": 24, "en": "Passing privilege down is nature’s way.\nThe circle of life.", "ja": "特権の世襲は自然の摂理。\nサークル・オブ・ライフだ。", "zh-Hans": "特权世袭是自然规律，\n即生命的循环。", "zh-Hant": "特權世襲是自然法則，\n即生命的循環。"},
+      {"x": 27.0, "y": 176.0, "width": 403, "size": 24, "en": "Disney’s message to society\nin The Lion King:", "ja": "『ライオン・キング』でディズニーが\n社会に送る言葉", "zh-Hans": "迪士尼通过《狮子王》\n给社会的信息", "zh-Hant": "迪士尼透過《獅子王》\n給社會的訊息"},
+      {"x": 465.33, "y": 176.0, "width": 403, "size": 24, "en": "Privilege is inherited. It’s the law of nature\n(the circle of life).", "ja": "特権の世襲は自然の摂理\n（circle of life）だ。", "zh-Hans": "特权世袭是自然规律\n（circle of life）。", "zh-Hant": "特權世襲是自然法則\n（circle of life）。"},
       {"x": 27.0, "y": 486.83, "width": 403, "size": 24, "en": "Interfere with that and the whole\nsystem makes its members suffer.", "ja": "それを妨げれば、社会の仕組みそのものが\n人々に災いをもたらす。", "zh-Hans": "要是干扰了这个过程，社会成员\n就会在制度层面遭殃。", "zh-Hant": "要是干擾了這個過程，社會成員\n就會在制度層面遭殃。"},
-      {"x": 465.33, "y": 484.83, "width": 403, "size": 22, "en": "But rulers and ruled are friends.\nEquality isn’t the illusion.\nClass is.", "ja": "でも支配階級と被支配階級は友達だ。\n平等が幻想なのではない。\n階級こそが幻想だ。", "zh-Hans": "但统治阶级和被统治阶级是朋友。\n平等不是幻觉，\n阶级才是。", "zh-Hant": "但統治階級和被統治階級是朋友。\n平等不是幻覺，\n階級才是。"}
+      {"x": 465.33, "y": 484.83, "width": 403, "size": 22, "en": "But the ruling class and the ruled are friends.\nEquality isn’t the illusion.\nClass is.", "ja": "でも支配階級と被支配階級は友達だ。\n平等が幻想なのではない。\n階級こそが幻想だ。", "zh-Hans": "但统治阶级和被统治阶级是朋友。\n平等不是幻觉，\n阶级才是。", "zh-Hant": "但統治階級和被統治階級是朋友。\n平等不是幻覺，\n階級才是。"}
     ]
   },
   "1191": {
@@ -2697,11 +2699,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1198.png",
     original: "우리가 역사를 배워야 하는 이유 민족의식을 고취시킴으로써 민족주의를 강화하고 계급 간 충돌이 아닌 문명 간 충돌 분위기를 조성하여 전세계적으로는 계급재생산을 지속해나가는 세계체제(world-system)의 안정을 위해",
+    transcript: {"ko":"우리가 역사를 배워야 하는 이유 민족의식을 고취시킴으로써 민족주의를 강화하고 계급 간 충돌이 아닌 문명 간 충돌 분위기를 조성하여 전세계적으로는 계급재생산을 지속해나가는 세계체제(world-system)의 안정을 위해","en":"Why we need to study history To stir up national consciousness and strengthen nationalism, to set the scene for a clash of civilizations instead of classes, to stabilize the world-system that keeps reproducing class divisions worldwide.","ja":"なぜ歴史を学ぶ必要があるのか。 民族意識を高揚させてナショナリズムを強め、 階級間の衝突ではなく、文明間の衝突の気運をつくり、 世界中で階級を再生産し続ける世界システム（world-system）の安定を図るため。","zh-Hans":"我们为什么要学历史 为了唤起民族意识，强化民族主义， 把冲突的矛头从阶级转向文明，营造文明对抗的氛围， 以维持在全球不断再生产阶级关系的世界体系（world-system）的稳定。","zh-Hant":"我們為什麼要學歷史 為了喚起民族意識，強化民族主義， 把衝突的矛頭從階級轉向文明，營造文明對抗的氛圍， 以維持在全球不斷再生產階級關係的世界體系（world-system）的穩定。"},
     lines: [
       {"x": 27.0, "y": 179.33, "width": 403, "size": 24, "en": "Why we need to study history", "ja": "なぜ歴史を学ぶ必要があるのか。", "zh-Hans": "我们为什么要学历史", "zh-Hant": "我們為什麼要學歷史"},
       {"x": 465.33, "y": 179.33, "width": 403, "size": 24, "en": "To stir up national consciousness\nand strengthen nationalism,", "ja": "民族意識を高揚させて\nナショナリズムを強め、", "zh-Hans": "为了唤起民族意识，\n强化民族主义，", "zh-Hant": "為了喚起民族意識，\n強化民族主義，"},
       {"x": 27.0, "y": 490.17, "width": 403, "size": 24, "en": "to set the scene for a clash\nof civilizations instead of classes,", "ja": "階級間の衝突ではなく、\n文明間の衝突の気運をつくり、", "zh-Hans": "把冲突的矛头从阶级转向文明，\n营造文明对抗的氛围，", "zh-Hant": "把衝突的矛頭從階級轉向文明，\n營造文明對抗的氛圍，"},
-      {"x": 465.33, "y": 489.17, "width": 403, "size": 23, "en": "and so keep stable the world-system\nthat reproduces class divisions\nacross the globe.", "ja": "世界規模で階級を再生産し続ける\n世界システムを\n安定させるため。", "zh-Hans": "以维持世界体系的稳定，\n让它在全球不断\n再生产阶级关系。", "zh-Hant": "以維持世界體系的穩定，\n讓它在全球不斷\n再生產階級關係。"}
+      {"x": 465.33, "y": 489.17, "width": 403, "size": 23, "en": "to stabilize the world-system that keeps\nreproducing class divisions worldwide.", "ja": "世界中で階級を再生産し続ける\n世界システム（world-system）の\n安定を図るため。", "zh-Hans": "以维持在全球不断再生产阶级关系的\n世界体系（world-system）的稳定。", "zh-Hant": "以維持在全球不斷再生產階級關係的\n世界體系（world-system）的穩定。"}
     ]
   },
   "1201": {
@@ -2720,10 +2723,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1203.png",
     original: "다른 사람들이 궁금하던 시절이 있었다 아주 깊은 곳에서는 모두 연결되어있을 것만 같았다 지금은 그냥 무섭다 왜 이제 궁금하지 않을까 나이를 먹어서 그런가 이런 안 궁금함이 세상을 병들게 하는 거일 텐데 인간은 다 똑같다는 생각",
+    transcript: {"ko":"다른 사람들이 궁금하던 시절이 있었다 아주 깊은 곳에서는 모두 연결되어있을 것만 같았다 지금은 그냥 무섭다 왜 이제 궁금하지 않을까 나이를 먹어서 그런가 이런 안 궁금함이 세상을 병들게 하는 거일 텐데 인간은 다 똑같다는 생각","en":"I used to be curious about people. Somewhere deep down, I thought we must all be connected. Now I’m just scared. Where did my curiosity go? Is it age? This lack of curiosity must be what’s making the world sick. The idea that people are all the same.","ja":"人に興味があった頃がある。ずっと深いところでは、みんなつながっている気がしていた。 今はただ怖い。なぜもう気にならないんだろう。 歳のせいかな。こういう無関心が世界を病ませていくんだろうに。 人間なんてみんな同じだという考え。","zh-Hans":"我也有过对别人好奇的时候。总觉得在很深很深的地方，大家都是相连的。 现在我只觉得害怕。我怎么就不好奇了呢？ 是年纪大了吗？这种对人毫无好奇心的状态，恐怕正是让世界生病的原因吧。 觉得人都一样的那种想法。","zh-Hant":"我也有過對別人好奇的時候。總覺得在很深很深的地方，大家都是相連的。 現在我只覺得害怕。我怎麼就不好奇了呢？ 是年紀大了嗎？這種對人毫無好奇心的狀態，恐怕正是讓世界生病的原因吧。 覺得人都一樣的那種想法。"},
     lines: [
       {"x": 27.0, "y": 180.33, "width": 403, "size": 24, "en": "I used to be curious about people.\nSomewhere deep down, I thought\nwe must all be connected.", "ja": "人に興味があった頃がある。\nずっと深いところでは、みんな\nつながっている気がしていた。", "zh-Hans": "我也有过对别人好奇的时候。\n总觉得在很深很深的地方，\n大家都是相连的。", "zh-Hant": "我也有過對別人好奇的時候。\n總覺得在很深很深的地方，\n大家都是相連的。"},
-      {"x": 466.17, "y": 179.33, "width": 403, "size": 24, "en": "Now people just scare me.\nWhy am I not curious anymore?", "ja": "今はただ怖い。\nどうしてもう知りたくないんだろう。", "zh-Hans": "现在我只觉得害怕。\n我怎么就不好奇了呢？", "zh-Hant": "現在我只覺得害怕。\n我怎麼就不好奇了呢？"},
-      {"x": 27.0, "y": 490.17, "width": 403, "size": 24, "en": "Is it age? This lack of curiosity\nmust be what’s making the world sick.", "ja": "歳のせいかな。こういう無関心が\n世界を病ませていくんだろうに。", "zh-Hans": "是因为年纪大了吗？这种冷漠，\n恐怕就是让世界生病的原因吧。", "zh-Hant": "是因為年紀大了嗎？這種冷漠，\n恐怕就是讓世界生病的原因吧。"},
+      {"x": 466.17, "y": 179.33, "width": 403, "size": 24, "en": "Now I’m just scared.\nWhere did my curiosity go?", "ja": "今はただ怖い。\nなぜもう気にならないんだろう。", "zh-Hans": "现在我只觉得害怕。\n我怎么就不好奇了呢？", "zh-Hant": "現在我只覺得害怕。\n我怎麼就不好奇了呢？"},
+      {"x": 27.0, "y": 490.17, "width": 403, "size": 24, "en": "Is it age? This lack of curiosity\nmust be what’s making the world sick.", "ja": "歳のせいかな。こういう無関心が\n世界を病ませていくんだろうに。", "zh-Hans": "是年纪大了吗？这种对人毫无好奇心的状态，\n恐怕正是让世界生病的原因吧。", "zh-Hant": "是年紀大了嗎？這種對人毫無好奇心的狀態，\n恐怕正是讓世界生病的原因吧。"},
       {"x": 466.17, "y": 490.17, "width": 403, "size": 24, "en": "The idea that people are all the same.", "ja": "人間なんてみんな同じだという考え。", "zh-Hans": "觉得人都一样的那种想法。", "zh-Hant": "覺得人都一樣的那種想法。"}
     ]
   },
@@ -2743,11 +2747,12 @@ Object.assign(comicPages, {
   "1207": {
     height: 900.0,
     mask: "masks/1207.png",
-    original: "사람들이 뒤상의 삶에 환호하는 이유는 마치 자신도 이 기성사회라는 맥락에서 빠져나온다면 막 예술적 가치를 부여받을 수 있을 거 같은 그런 환상을 심어주기 때문입니다 즉, 그것은 위로의 예술이기 때문입니다 넌 특별해 (누군지 구별은 안 가도)",
+    original: "사람들이 뒤상의 샘에 환호하는 이유는 마치 자신도 이 기성사회라는 맥락에서 빠져나온다면 막 예술적 가치를 부여받을 수 있을 거 같은 그런 환상을 심어주기 때문입니다 즉, 그것은 위로의 예술이기 때문입니다 넌 특별해 (누군지 구별은 안 가도)",
+    transcript: {"ko":"사람들이 뒤상의 샘에 환호하는 이유는 마치 자신도 이 기성사회라는 맥락에서 빠져나온다면 막 예술적 가치를 부여받을 수 있을 거 같은 그런 환상을 심어주기 때문입니다 즉, 그것은 위로의 예술이기 때문입니다 넌 특별해 (누군지 구별은 안 가도)","en":"Why do people cheer for Duchamp’s Fountain? It gives them the illusion that if they too were taken out of their usual context, out of established society, they might suddenly be endowed with artistic value. In other words, it’s art that comforts. You’re special (can’t tell which one you are)","ja":"なぜ人々はデュシャンの『泉』に喝采を送るのか。 自分もこの既成の社会という文脈から抜け出せば、 たちまち芸術的な価値を与えてもらえそうだと錯覚させてくれるから。 つまり、慰めの芸術だからです。 君は特別だ（どれが君かはわからないけど）","zh-Hans":"人们为什么会为杜尚的《泉》喝彩？ 因为这让人幻想，仿佛自己只要脱离现有的社会语境， 就也能一下子被赋予艺术价值。 也就是说，因为这是一种给人安慰的艺术。 你很特别（虽然分不清哪个是你）","zh-Hant":"人們為什麼會為杜象的《泉》喝采？ 因為這讓人幻想，彷彿自己只要脫離現有的社會脈絡， 就也能一下子被賦予藝術價值。 也就是說，因為這是一種給人安慰的藝術。 你很特別（雖然分不清哪個是你）"},
     lines: [
-      {"x": 27.0, "y": 180.17, "width": 403, "size": 24, "en": "Why do people cheer\nfor the life Duchamp led?", "ja": "なぜ人々はデュシャンの生き方に\n喝采を送るのか。", "zh-Hans": "人们为什么会为杜尚的活法喝彩？", "zh-Hant": "人們為什麼會為杜象的活法喝采？"},
-      {"x": 465.33, "y": 180.17, "width": 403, "size": 24, "en": "Because it lets them imagine\nthat if they, too, left the context", "ja": "自分もこの既成の社会という文脈から\n抜け出せば、", "zh-Hans": "因为这让人幻想，\n仿佛自己只要脱离现有的社会语境，", "zh-Hant": "因為這讓人幻想，\n彷彿自己只要脫離現有的社會脈絡，"},
-      {"x": 27.0, "y": 489.0, "width": 403, "size": 22, "en": "of established society, they might\nsuddenly acquire artistic value.", "ja": "たちまち芸術的な価値を与えて\nもらえそうだと錯覚させてくれるから。", "zh-Hans": "就也能一下子被赋予\n艺术价值。", "zh-Hant": "就也能一下子被賦予\n藝術價值。"},
+      {"x": 27.0, "y": 180.17, "width": 403, "size": 24, "en": "Why do people cheer for Duchamp’s\nFountain?", "ja": "なぜ人々はデュシャンの『泉』に\n喝采を送るのか。", "zh-Hans": "人们为什么会为杜尚的《泉》喝彩？", "zh-Hant": "人們為什麼會為杜象的《泉》喝采？"},
+      {"x": 465.33, "y": 180.17, "width": 403, "size": 24, "en": "It gives them the illusion that if they too\nwere taken out of their usual context,", "ja": "自分もこの既成の社会という文脈から\n抜け出せば、", "zh-Hans": "因为这让人幻想，\n仿佛自己只要脱离现有的社会语境，", "zh-Hant": "因為這讓人幻想，\n彷彿自己只要脫離現有的社會脈絡，"},
+      {"x": 27.0, "y": 489.0, "width": 403, "size": 22, "en": "out of established society, they might\nsuddenly be endowed with artistic value.", "ja": "たちまち芸術的な価値を与えて\nもらえそうだと錯覚させてくれるから。", "zh-Hans": "就也能一下子被赋予\n艺术价值。", "zh-Hant": "就也能一下子被賦予\n藝術價值。"},
       {"x": 465.33, "y": 491.0, "width": 403, "size": 23, "en": "In other words, it’s art that comforts.", "ja": "つまり、慰めの芸術だからです。", "zh-Hans": "也就是说，因为这是一种给人安慰的艺术。", "zh-Hant": "也就是說，因為這是一種給人安慰的藝術。"},
       {"x": 752.33, "y": 639.0, "width": 118, "size": 20, "en": "You’re\nspecial\n(can’t tell\nwhich one\nyou are)", "ja": "君は特別だ\n（どれが\n君かは\nわからない\nけど）", "zh-Hans": "你很特别\n（虽然分\n不清哪个\n是你）", "zh-Hant": "你很特別\n（雖然分\n不清哪個\n是你）"}
     ]
@@ -2756,11 +2761,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1208.png",
     original: "가끔씩은 예술 작품을 통해 잠시 현실에서 도피해도 된단다 현실에 짓눌려 꼼짝도 못 하는 사람들을 외면하고서 말이야 만 명이 백 원씩만 모으면 백만 원이나 되지만 백만 원을 만 명이서 나누면 백 원뿐인 것처럼 그냥 조용히 사라질 시간들",
+    transcript: {"ko":"가끔씩은 예술 작품을 통해 잠시 현실에서 도피해도 된단다 현실에 짓눌려 꼼짝도 못 하는 사람들을 외면하고서 말이야 만 명이 백 원씩만 모으면 백만 원이나 되지만 백만 원을 만 명이서 나누면 백 원뿐인 것처럼 그냥 조용히 사라질 시간들","en":"Sometimes it’s OK to escape reality for a bit through a work of art. Just look away from those crushed by reality, unable to move. 100 won each from 10,000 makes a million. But split a million 10,000 ways and it’s just 100 won each. Time that’ll just quietly slip away.","ja":"たまには芸術作品を通して、少しの間、現実から逃げてもいいんだよ。 現実に押しつぶされて動けない人たちから目をそらしてね。 １万人が100ウォンずつ出せば100万ウォン。でも100万ウォンを１万人で分ければ、たったの100ウォン。 ただ静かに消えていく時間。","zh-Hans":"偶尔也可以借一件艺术作品，暂时逃离现实。 只要别去看那些被现实压得动弹不得的人就行了。 一万人每人凑一百韩元，就有一百万。可一百万韩元分给一万人，每人也就一百韩元。 就这样悄悄消失的时光。","zh-Hant":"偶爾也可以藉一件藝術作品，暫時逃離現實。 只要別去看那些被現實壓得動彈不得的人就行了。 一萬人每人湊一百韓元，就有一百萬。可一百萬韓元分給一萬人，每人也就一百韓元。 就這樣悄悄消失的時光。"},
     lines: [
       {"x": 27.0, "y": 190.17, "width": 403, "size": 24, "en": "Sometimes it’s OK to escape reality\nfor a bit through a work of art.", "ja": "たまには芸術作品を通して、\n少しの間、現実から逃げてもいいんだよ。", "zh-Hans": "偶尔也可以借一件艺术作品，\n暂时逃离现实。", "zh-Hant": "偶爾也可以藉一件藝術作品，\n暫時逃離現實。"},
-      {"x": 465.33, "y": 190.17, "width": 403, "size": 24, "en": "Just look away from those pinned down\nby reality, unable to move.", "ja": "現実に押しつぶされ、身動きも取れない\n人たちから目をそらしてね。", "zh-Hans": "只要别去看那些被现实压得\n动弹不得的人就行了。", "zh-Hant": "只要別去看那些被現實壓得\n動彈不得的人就行了。"},
-      {"x": 27.0, "y": 500.0, "width": 403, "size": 23, "en": "100 won each from 10,000 people\nmakes a million. Split it 10,000 ways\nand you get just 100 won.", "ja": "１万人が100ウォンずつ出せば100万ウォン。\nでも100万ウォンを１万人で分ければ、\nたったの100ウォン。", "zh-Hans": "一万人每人凑一百韩元，就有一百万。\n可一百万韩元分给一万人，\n每人也就一百韩元。", "zh-Hant": "一萬人每人湊一百韓元，就有一百萬。\n可一百萬韓元分給一萬人，\n每人也就一百韓元。"},
-      {"x": 465.33, "y": 501.0, "width": 403, "size": 24, "en": "Hours that will quietly disappear.", "ja": "ただ静かに消えていく時間。", "zh-Hans": "就这样悄悄消失的时光。", "zh-Hant": "就這樣悄悄消失的時光。"}
+      {"x": 465.33, "y": 190.17, "width": 403, "size": 24, "en": "Just look away from those crushed\nby reality, unable to move.", "ja": "現実に押しつぶされて動けない\n人たちから目をそらしてね。", "zh-Hans": "只要别去看那些被现实压得\n动弹不得的人就行了。", "zh-Hant": "只要別去看那些被現實壓得\n動彈不得的人就行了。"},
+      {"x": 27.0, "y": 500.0, "width": 403, "size": 23, "en": "100 won each from 10,000 makes a million.\nBut split a million 10,000 ways and it’s\njust 100 won each.", "ja": "１万人が100ウォンずつ出せば100万ウォン。\nでも100万ウォンを１万人で分ければ、\nたったの100ウォン。", "zh-Hans": "一万人每人凑一百韩元，就有一百万。\n可一百万韩元分给一万人，\n每人也就一百韩元。", "zh-Hant": "一萬人每人湊一百韓元，就有一百萬。\n可一百萬韓元分給一萬人，\n每人也就一百韓元。"},
+      {"x": 465.33, "y": 501.0, "width": 403, "size": 24, "en": "Time that’ll just quietly slip away.", "ja": "ただ静かに消えていく時間。", "zh-Hans": "就这样悄悄消失的时光。", "zh-Hant": "就這樣悄悄消失的時光。"}
     ]
   },
   "0102": {
@@ -3005,10 +3011,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1231.png",
     original: "인간으로서 인간은 소중하다고 주장할 수 있는 유일한 근거는 바로 스스로를 사랑하는 것에 있다 그러므로 스스로를 사랑하지 않는 것은 사실상 인권의 존립 자체를 위험하게 만드는 반인권적 범죄이고 그 죗값은 오로지 목숨으로만 치를 수 있을 것이다",
+    transcript: {"ko":"인간으로서 인간은 소중하다고 주장할 수 있는 유일한 근거는 바로 스스로를 사랑하는 것에 있다 그러므로 스스로를 사랑하지 않는 것은 사실상 인권의 존립 자체를 위험하게 만드는 반인권적 범죄이고 그 죗값은 오로지 목숨으로만 치를 수 있을 것이다","en":"As humans, the only grounds we have for claiming that people are precious are that we love ourselves. So failing to love yourself is effectively a crime against human rights, threatening their very existence. A crime you can only pay for with your life.","ja":"人間である私たちが、人間は尊いと主張できる唯一の根拠は、 自分自身を愛することにある。 ゆえに自分を愛さないことは、人権の存立そのものを危うくする反人権的な犯罪であり、 その罪は命でしか償えないだろう。","zh-Hans":"身为人类，我们说人是宝贵的，唯一的依据 就是我们爱自己。 所以，不爱自己实际上是危及人权本身存续的反人权罪行。 而这笔罪债，唯有拿命来偿。","zh-Hant":"身為人類，我們說人是寶貴的，唯一的依據 就是我們愛自己。 所以，不愛自己實際上是危及人權本身存續的反人權罪行。 而這筆罪債，唯有拿命來償。"},
     lines: [
-      {"x": 27.0, "y": 175.17, "width": 400, "size": 23, "en": "As humans, the only grounds we have\nfor saying human life is precious", "ja": "人間である私たちが、人間は尊いと\n主張できる唯一の根拠は、", "zh-Hans": "身为人类，我们说人是宝贵的，\n唯一的依据", "zh-Hant": "身為人類，我們說人是寶貴的，\n唯一的依據"},
+      {"x": 27.0, "y": 175.17, "width": 400, "size": 23, "en": "As humans, the only grounds we have\nfor claiming that people are precious", "ja": "人間である私たちが、人間は尊いと\n主張できる唯一の根拠は、", "zh-Hans": "身为人类，我们说人是宝贵的，\n唯一的依据", "zh-Hant": "身為人類，我們說人是寶貴的，\n唯一的依據"},
       {"x": 465.33, "y": 175.17, "width": 400, "size": 23, "en": "are that we love ourselves.", "ja": "自分自身を愛することにある。", "zh-Hans": "就是我们爱自己。", "zh-Hant": "就是我們愛自己。"},
-      {"x": 27.0, "y": 486.0, "width": 400, "size": 23, "en": "So failing to love yourself is, in effect,\na crime against human rights. It puts\ntheir very existence in jeopardy.", "ja": "ゆえに自分を愛さないことは、\n人権の存立そのものを危うくする\n反人権的な犯罪であり、", "zh-Hans": "所以，不爱自己实际上是\n危及人权本身存续的\n反人权罪行。", "zh-Hant": "所以，不愛自己實際上是\n危及人權本身存續的\n反人權罪行。"},
+      {"x": 27.0, "y": 486.0, "width": 400, "size": 23, "en": "So failing to love yourself is effectively\na crime against human rights, threatening\ntheir very existence.", "ja": "ゆえに自分を愛さないことは、\n人権の存立そのものを危うくする\n反人権的な犯罪であり、", "zh-Hans": "所以，不爱自己实际上是\n危及人权本身存续的\n反人权罪行。", "zh-Hant": "所以，不愛自己實際上是\n危及人權本身存續的\n反人權罪行。"},
       {"x": 465.33, "y": 486.0, "width": 400, "size": 23, "en": "A crime you can only pay for\nwith your life.", "ja": "その罪は命でしか\n償えないだろう。", "zh-Hans": "而这笔罪债，\n唯有拿命来偿。", "zh-Hant": "而這筆罪債，\n唯有拿命來償。"}
     ]
   },
@@ -4197,11 +4204,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1153.png",
     original: "인간이 아직 신비(神祕)라는 걸 믿고 있었던 시절에 사방에 흩뿌려진 감정의 파편들을 별자리처럼 상상의 선으로 연결해서 그걸 이야기라고 부르고 그 환상으로 자아를 지탱했다고 하더라고 나중엔 사회가 발전해서 소설가들을 다 죽였대",
+    transcript: {"ko":"인간이 아직 신비(神祕)라는 걸 믿고 있었던 시절에 사방에 흩뿌려진 감정의 파편들을 별자리처럼 상상의 선으로 연결해서 그걸 이야기라고 부르고 그 환상으로 자아를 지탱했다고 하더라고 나중엔 사회가 발전해서 소설가들을 다 죽였대","en":"Back when people still believed in mystery, they’d join scattered bits of feeling with imaginary lines, like constellations, and call them stories. They say this fiction kept the self intact. Then society progressed and killed all the novelists.","ja":"人がまだ神秘というものを信じていた頃、 散らばった感情のかけらを星座のように想像の線でつないで、それを物語と呼んで、 その幻想で自我を支えていたんだって。 その後、社会が進歩して小説家は皆殺しだって。","zh-Hans":"在人类还相信世间有神秘可言的年代， 人们用想象的线，把四下散落的情感碎片像星座一样连起来，管它叫故事， 听说，他们就靠这种幻想撑起自我。 听说后来社会进步了，就把小说家全杀了。","zh-Hant":"在人類還相信世間有神祕可言的年代， 人們用想像的線，把四下散落的情感碎片像星座一樣連起來，管它叫故事， 聽說，他們就靠這種幻想撐起自我。 聽說後來社會進步了，就把小說家全殺了。"},
     lines: [
-      {"x": 27.0, "y": 191.83, "width": 403, "size": 23, "en": "Back when people still believed\nin mysteries,", "ja": "人間がまだ神秘というものを\n信じていた頃、", "zh-Hans": "在人类还相信世间有神秘可言的年代，", "zh-Hant": "在人類還相信世間有神祕可言的年代，"},
+      {"x": 27.0, "y": 191.83, "width": 403, "size": 23, "en": "Back when people still believed\nin mystery,", "ja": "人がまだ神秘というものを\n信じていた頃、", "zh-Hans": "在人类还相信世间有神秘可言的年代，", "zh-Hant": "在人類還相信世間有神祕可言的年代，"},
       {"x": 465.33, "y": 191.83, "width": 403, "size": 23, "en": "they’d join scattered bits of feeling\nwith imaginary lines, like constellations,\nand call them stories.", "ja": "散らばった感情のかけらを星座のように\n想像の線でつないで、\nそれを物語と呼んで、", "zh-Hans": "人们用想象的线，把四下散落的情感碎片\n像星座一样连起来，管它叫故事，", "zh-Hant": "人們用想像的線，把四下散落的情感碎片\n像星座一樣連起來，管它叫故事，"},
       {"x": 27.0, "y": 502.67, "width": 403, "size": 23, "en": "They say this fiction kept the self\nintact.", "ja": "その幻想で自我を支えていたんだって。", "zh-Hans": "听说，他们就靠这种幻想撑起自我。", "zh-Hant": "聽說，他們就靠這種幻想撐起自我。"},
-      {"x": 465.33, "y": 502.67, "width": 403, "size": 23, "en": "Then society progressed. The novelists?\nAll killed, I hear.", "ja": "その後、社会が発展して、\n小説家はみんな殺したんだって。", "zh-Hans": "据说后来社会进步了，\n就把小说家全杀了。", "zh-Hant": "據說後來社會進步了，\n就把小說家全殺了。"}
+      {"x": 465.33, "y": 500, "width": 403, "size": 21, "en": "Then society progressed and killed all the novelists.", "ja": "その後、社会が進歩して小説家は皆殺しだって。", "zh-Hans": "听说后来社会进步了，就把小说家全杀了。", "zh-Hant": "聽說後來社會進步了，就把小說家全殺了。"}
     ]
   },
   "1211": {
