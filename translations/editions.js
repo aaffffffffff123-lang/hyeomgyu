@@ -185,11 +185,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0080.png",
     original: "친구들이 나 <어쩌구저쩌구> 놀려ㅠㅠ 친구들이 왜 그랬을까? 모를까봐 알려주려고 그런 건 아니었을까? 스스로에게 물어보자 혹시 내가 안 그런 척을 하지는 않았나?",
+    transcript: {"ko":"친구들이 나 <어쩌구저쩌구> 놀려ㅠㅠ 친구들이 왜 그랬을까? 모를까봐 알려주려고 그런 건 아니었을까? 스스로에게 물어보자 혹시 내가 안 그런 척을 하지는 않았나?","en":"My friends tease me about “blah blah blah” :( Why do you think they did that? Maybe they thought you didn’t know. Ask yourself this. Am I pretending I’m not like that?","ja":"友達に「なんたらかんたら」ってからかわれるの（泣） なんでだろうね？ 自分では知らないかもって、教えてくれたんじゃない？ 自分に聞いてみよう。 自分はそうじゃないってフリ、してなかったかな？","zh-Hans":"朋友们老拿「什么什么」来笑我呜呜。 他们为什么这样说？说不定是怕你不知道，才提醒你呢？ 问问你自己。 我是不是一直在装，假装自己不是那样的人？","zh-Hant":"朋友老拿「什麼什麼」來笑我嗚嗚。 他們為什麼這樣說？說不定是怕你不知道，才提醒你呢？ 問問你自己。 我是不是一直在裝，假裝自己不是那樣的人？"},
     lines: [
-      {"x": 28.76, "y": 180.8, "width": 406.38, "size": 29.79, "en": "My friends call me “blah blah blah.”\nThey’re so mean :(", "ja": "友達に「なんたらかんたら」って\nからかわれるの（泣）", "zh-Hans": "朋友们老拿「什么什么」\n来笑我呜呜。", "zh-Hant": "朋友老拿「什麼什麼」\n來笑我嗚嗚。"},
-      {"x": 466.89, "y": 180.8, "width": 406.38, "size": 27.66, "en": "Why would they say that? Maybe\nthey thought you ought to know.", "ja": "なんでだろうね？ 自分では知らないかも\nって、教えてくれたんじゃない？", "zh-Hans": "他们为什么这样说？\n说不定是怕你不知道，才提醒你呢？", "zh-Hant": "他們為什麼這樣說？\n說不定是怕你不知道，才提醒你呢？"},
+      {"x": 28.76, "y": 180.8, "width": 406.38, "size": 29.79, "en": "My friends tease me about\n“blah blah blah” :(", "ja": "友達に「なんたらかんたら」って\nからかわれるの（泣）", "zh-Hans": "朋友们老拿「什么什么」\n来笑我呜呜。", "zh-Hant": "朋友老拿「什麼什麼」\n來笑我嗚嗚。"},
+      {"x": 466.89, "y": 180.8, "width": 406.38, "size": 27.66, "en": "Why do you think they did that?\nMaybe they thought you didn’t know.", "ja": "なんでだろうね？ 自分では知らないかも\nって、教えてくれたんじゃない？", "zh-Hans": "他们为什么这样说？\n说不定是怕你不知道，才提醒你呢？", "zh-Hant": "他們為什麼這樣說？\n說不定是怕你不知道，才提醒你呢？"},
       {"x": 28.76, "y": 491.42, "width": 406.38, "size": 29.79, "en": "Ask yourself this.", "ja": "自分に聞いてみよう。", "zh-Hans": "问问你自己。", "zh-Hant": "問問你自己。"},
-      {"x": 466.89, "y": 491.42, "width": 406.38, "size": 28.72, "en": "Have I been pretending\nI’m not like that?", "ja": "自分はそうじゃないってフリ、\nしてなかったかな？", "zh-Hans": "我是不是一直在装，\n假装自己不是那样的人？", "zh-Hant": "我是不是一直在裝，\n假裝自己不是那樣的人？"}
+      {"x": 466.89, "y": 491.42, "width": 406.38, "size": 28.72, "en": "Am I pretending I’m not like that?", "ja": "自分はそうじゃないってフリ、\nしてなかったかな？", "zh-Hans": "我是不是一直在装，\n假装自己不是那样的人？", "zh-Hant": "我是不是一直在裝，\n假裝自己不是那樣的人？"}
     ]
   },
   "0086": {
@@ -240,6 +241,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0134.png",
     original: "내 주제를 너무 잘 아는 게 고통이야 그냥 암것도 모르고 싶어 그래야 행복할 수 있을 거 같아 그럼 주위 사람이 불편하잖아 그게 왜 불편한데...? 봐, 벌써.",
+    transcript: {"ko":"내 주제를 너무 잘 아는 게 고통이야 그냥 암것도 모르고 싶어 그래야 행복할 수 있을 거 같아 그럼 주위 사람이 불편하잖아 그게 왜 불편한데...? 봐, 벌써.","en":"Knowing my place so well hurts. I wish I didn’t know a thing. Then maybe I could be happy. But that makes things awkward for the people around you. Why would that be awkward…? See? Already.","ja":"身の程がわかりすぎてつらい。いっそ何も知らずにいたい。そうすれば幸せになれそう。 そしたら周りが困るじゃん。 なんで困るの…？ ほら、もう。","zh-Hans":"太清楚自己几斤几两，真痛苦。我宁愿什么都不知道，那样也许能幸福。 那旁边的人多难受啊。 有什么好难受的……？ 你看，这就开始了。","zh-Hant":"太清楚自己幾斤幾兩，真痛苦。我寧願什麼都不知道，那樣也許能幸福。 那旁邊的人多難受啊。 有什麼好難受的……？ 你看，這就開始了。"},
     lines: [
       {"x": 28.76, "y": 189.04, "width": 406.38, "size": 26.6, "en": "Knowing my place so well hurts.\nI wish I didn’t know a thing.\nThen maybe I could be happy.", "ja": "身の程がわかりすぎてつらい。\nいっそ何も知らずにいたい。\nそうすれば幸せになれそう。", "zh-Hans": "太清楚自己几斤几两，真痛苦。\n我宁愿什么都不知道，\n那样也许能幸福。", "zh-Hant": "太清楚自己幾斤幾兩，真痛苦。\n我寧願什麼都不知道，\n那樣也許能幸福。"},
       {"x": 875.4, "y": 189.04, "width": 408.51, "size": 27.66, "align": "end", "en": "But that makes things awkward\nfor the people around you.", "ja": "そしたら周りが困るじゃん。", "zh-Hans": "那旁边的人多难受啊。", "zh-Hant": "那旁邊的人多難受啊。"},
@@ -432,6 +434,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0191.png",
     original: "기댈 곳이 없다면 휘청거릴 때 걸리적거릴 것도 없어야지 난 친구가 거의 없다는 게 가끔 위안이 된다 날 지켜본 사람이 없다는 것 그래서 아는 척할 사람도 없다는 것",
+    transcript: {"ko":"기댈 곳이 없다면 휘청거릴 때 걸리적거릴 것도 없어야지 난 친구가 거의 없다는 게 가끔 위안이 된다 날 지켜본 사람이 없다는 것 그래서 아는 척할 사람도 없다는 것","en":"Nothing to lean on? Then when I stumble, there should be nothing to trip over either. Sometimes it comforts me that I hardly have any friends. No one was there to see me. So no one gets to act like they know me.","ja":"支えがないなら、よろけたときに引っかかるものもないはずだろ 友達がほとんどいないことにときどきほっとする 私を見てきた人がいないこと。 だから知った顔をする人もいないこと。","zh-Hans":"既然没东西可依靠，踉跄的时候也该没东西绊脚才是。 我有时候会庆幸，自己几乎没朋友。 没人一路看着我走过来。 所以也没人能装作了解我。","zh-Hant":"既然沒東西可依靠，踉蹌的時候也該沒東西絆腳才是。 我有時候會慶幸，自己幾乎沒朋友。 沒人一路看著我走過來。 所以也沒人能裝作了解我。"},
     lines: [
       {"x": 27.62, "y": 179.38, "width": 403, "size": 24, "en": "Nothing to lean on? Then when I stumble,\nthere should be nothing to trip over either.", "ja": "支えがないなら、よろけたときに\n引っかかるものもないはずだろ", "zh-Hans": "既然没东西可依靠，踉跄的时候\n也该没东西绊脚才是。", "zh-Hant": "既然沒東西可依靠，踉蹌的時候\n也該沒東西絆腳才是。"},
       {"x": 465.75, "y": 179.38, "width": 403, "size": 26, "en": "Sometimes it comforts me\nthat I hardly have any friends.", "ja": "友達がほとんどいないことに\nときどきほっとする", "zh-Hans": "我有时候会庆幸，\n自己几乎没朋友。", "zh-Hant": "我有時候會慶幸，\n自己幾乎沒朋友。"},
@@ -1896,6 +1899,7 @@ Object.assign(comicPages, {
     height: 659.178,
     mask: "masks/0298.png",
     original: "먼지는 아무리 쌓여도 먼지야 두껍게 쌓이면 닦여질 뿐 아무 특별함도 갖지 못한단다 왜 그간의 노력에 아무 보상도 받지 못하는가 불평하지 마렴 너는 왜 먼지만 쌓았니",
+    transcript: {"ko":"먼지는 아무리 쌓여도 먼지야 두껍게 쌓이면 닦여질 뿐 아무 특별함도 갖지 못한단다 왜 그간의 노력에 아무 보상도 받지 못하는가 불평하지 마렴 너는 왜 먼지만 쌓았니","en":"Dust is dust, however high it piles up. A thick layer just gets wiped away. It doesn't become anything special. Don't complain that all your effort has brought you no reward. Why did you only pile up dust?","ja":"いくら積もっても、ほこりはほこり。 厚く積もれば拭かれるだけ。特別なものになんてならないよ。 今までの努力が少しも報われないって、ぼやくのはおよし。 なぜ、ほこりばかり積もらせたの？","zh-Hans":"灰尘堆得再高，也还是灰尘。 积得厚了，只会被擦掉。它并不会变得有什么特别。 别抱怨自己努力了这么久，怎么一点回报都没有。 你怎么光顾着积灰了呢？","zh-Hant":"灰塵堆得再高，也還是灰塵。 積得厚了，只會被擦掉。它並不會變得有什麼特別。 別抱怨自己努力了這麼久，怎麼一點回報都沒有。 你怎麼光顧著積灰了呢？"},
     lines: [
       {"x": 432.44, "y": 51.66, "width": 403, "size": 24, "align": "end", "en": "Dust is dust, however high it piles up.", "ja": "いくら積もっても、ほこりはほこり。", "zh-Hans": "灰尘堆得再高，也还是灰尘。", "zh-Hant": "灰塵堆得再高，也還是灰塵。"},
       {"x": 874.81, "y": 51.66, "width": 361, "size": 23, "align": "end", "en": "A thick layer just gets wiped away.\nIt doesn't become anything special.", "ja": "厚く積もれば拭かれるだけ。\n特別なものになんてならないよ。", "zh-Hans": "积得厚了，只会被擦掉。\n它并不会变得有什么特别。", "zh-Hant": "積得厚了，只會被擦掉。\n它並不會變得有什麼特別。"},
@@ -3575,11 +3579,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1417.png",
     original: "가짜 배고픔 부조리한 현실을 웃음으로 승화하여 고통과 갈등을 극복하듯이 거스를 수 없는 존재 자체의 부조리를 단순한 생리적 결핍으로 승화 가짜 배고픔은 해학이다",
+    transcript: {"ko":"가짜 배고픔 부조리한 현실을 웃음으로 승화하여 고통과 갈등을 극복하듯이 거스를 수 없는 존재 자체의 부조리를 단순한 생리적 결핍으로 승화 가짜 배고픔은 해학이다","en":"False hunger We turn an absurd reality into laughter to get through the pain and conflict. Likewise, we turn the inescapable absurdity of existence into a simple bodily need. False hunger is humor.","ja":"偽物の空腹 不条理な現実を笑いに昇華して、苦しみや葛藤を乗り越えるように、 逃れようのない存在そのものの不条理を、ただの生理的な欠乏に昇華する。 偽物の空腹はユーモアだ。","zh-Hans":"假性饥饿 正如我们把荒诞的现实化为笑声，借此熬过痛苦和冲突， 把无法抗拒的、存在本身的荒诞，化成一种单纯的生理需求。 假性饥饿是一种幽默。","zh-Hant":"假性飢餓 正如我們把荒誕的現實化為笑聲，藉此熬過痛苦和衝突， 把無法抗拒的、存在本身的荒誕，化成一種單純的生理需求。 假性飢餓是一種幽默。"},
     lines: [
       {"x": 35.12, "y": 178.5, "width": 400, "size": 23, "en": "False hunger", "ja": "偽物の空腹", "zh-Hans": "假性饥饿", "zh-Hant": "假性飢餓"},
       {"x": 464.5, "y": 178.5, "width": 401, "size": 21, "en": "We turn an absurd reality into laughter\nto get through the pain and conflict.", "ja": "不条理な現実を笑いに昇華して、\n苦しみや葛藤を乗り越えるように、", "zh-Hans": "正如我们把荒诞的现实化为笑声，\n借此熬过痛苦和冲突，", "zh-Hant": "正如我們把荒誕的現實化為笑聲，\n藉此熬過痛苦和衝突，"},
       {"x": 35.12, "y": 482.88, "width": 402, "size": 21, "en": "Likewise, we turn the inescapable absurdity\nof existence into a simple bodily need.", "ja": "逃れようのない存在そのものの不条理を、\nただの生理的な欠乏に昇華する。", "zh-Hans": "把无法抗拒的、存在本身的荒诞，\n化成一种单纯的生理需求。", "zh-Hant": "把無法抗拒的、存在本身的荒誕，\n化成一種單純的生理需求。"},
-      {"x": 464.5, "y": 482.88, "width": 400, "size": 23, "en": "False hunger is a form of comedy.", "ja": "偽物の空腹はユーモアだ。", "zh-Hans": "假性饥饿是一种幽默。", "zh-Hant": "假性飢餓是一種幽默。"}
+      {"x": 464.5, "y": 482.88, "width": 400, "size": 23, "en": "False hunger is humor.", "ja": "偽物の空腹はユーモアだ。", "zh-Hans": "假性饥饿是一种幽默。", "zh-Hant": "假性飢餓是一種幽默。"}
     ]
   },
   "1418": {
@@ -3761,10 +3766,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1455.png",
     original: "사람의 뇌는 부정의 개념을 이해 못 해 증명해볼게 코끼리는 생각하지 마 앍 코끼리가 머릿속에서 떠나질 않아! 자 그럼 이제, 사회적 약자는 생각하지 마 너무 쉬워",
+    transcript: {"ko":"사람의 뇌는 부정의 개념을 이해 못 해 증명해볼게 코끼리는 생각하지 마 앍 코끼리가 머릿속에서 떠나질 않아! 자 그럼 이제, 사회적 약자는 생각하지 마 너무 쉬워","en":"The brain can’t handle a negative. Watch. Don’t think of an elephant. Argh! I can’t get that elephant out of my head! Okay, now don’t think about the disadvantaged. Too easy.","ja":"人間の脳は否定を理解できない。証明するよ。ゾウのことは考えないで。 ああっ、ゾウが頭から離れない！ じゃあ今度は、社会的弱者のことは考えないで。 簡単すぎ。","zh-Hans":"人脑理解不了否定。我证明给你看。别想大象。 啊！大象在我脑子里挥之不去！ 好，那现在，别想社会上的弱势群体。 太容易了。","zh-Hant":"人腦理解不了否定。我證明給你看。別想大象。 啊！大象在我腦子裡揮之不去！ 好，那現在，別想社會上的弱勢群體。 太容易了。"},
     lines: [
       {"x": 35.12, "y": 186.88, "width": 400, "size": 21, "en": "The brain can’t handle a negative. Watch.\nDon’t think of an elephant.", "ja": "人間の脳は否定を理解できない。証明するよ。\nゾウのことは考えないで。", "zh-Hans": "人脑理解不了否定。我证明给你看。\n别想大象。", "zh-Hant": "人腦理解不了否定。我證明給你看。\n別想大象。"},
       {"x": 464.5, "y": 187.88, "width": 400, "size": 21, "en": "Argh! I can’t get that elephant out of my head!", "ja": "ああっ、ゾウが頭から離れない！", "zh-Hans": "啊！大象在我脑子里挥之不去！", "zh-Hant": "啊！大象在我腦子裡揮之不去！"},
-      {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "Okay, now don’t think about the least\npowerful people in society.", "ja": "じゃあ今度は、社会的弱者のことは\n考えないで。", "zh-Hans": "好，那现在，别想社会上的弱势群体。", "zh-Hant": "好，那現在，別想社會上的弱勢群體。"},
+      {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "Okay, now don’t think about\nthe disadvantaged.", "ja": "じゃあ今度は、社会的弱者のことは\n考えないで。", "zh-Hans": "好，那现在，别想社会上的弱势群体。", "zh-Hant": "好，那現在，別想社會上的弱勢群體。"},
       {"x": 759.5, "y": 514.25, "width": 156, "size": 23, "align": "middle", "en": "Too easy.", "ja": "簡単すぎ。", "zh-Hans": "太容易了。", "zh-Hant": "太容易了。"}
     ]
   },
@@ -3909,10 +3915,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1471.png",
     original: "돌이켜보면 세월만 보내는 것도 빡세 못 다 먹고 남긴 시간 썩어서 냄새 날까 걱정 이 정도 세월은 큰맘 먹어야 지나는 건 줄 알았음 아직 아무 맘도 안 먹었는데",
+    transcript: {"ko":"돌이켜보면 세월만 보내는 것도 빡세 못 다 먹고 남긴 시간 썩어서 냄새 날까 걱정 이 정도 세월은 큰맘 먹어야 지나는 건 줄 알았음 아직 아무 맘도 안 먹었는데","en":"Looking back, just killing time is damn hard. I worry the time I couldn’t finish eating will rot and stink. I thought you had to make up your mind to let this many years go by. I haven’t made up my mind about a thing yet.","ja":"思えば、ただ年月をやり過ごすのもしんどい。 食べきれずに残した時間が腐って臭わないか心配。 これだけの年月が過ぎるには、よほど腹をくくらなきゃいけないと思ってた。 まだ何ひとつ決めてないのに。","zh-Hans":"回头一想，光是把日子熬过去都够累。 吃不完剩下的那些时间，我怕它们会烂掉发臭。 我以为非得下很大决心，才能过得去这么多年。 可我什么决心都还没下呢。","zh-Hant":"回頭一想，光是把日子熬過去都夠累。 吃不完剩下的那些時間，我怕它們會爛掉發臭。 我以為非得下很大決心，才能過得去這麼多年。 可我什麼決心都還沒下呢。"},
     lines: [
-      {"x": 35.12, "y": 180.62, "width": 398, "size": 21, "en": "Looking back, just passing the years is hard work.", "ja": "思えば、ただ年月をやり過ごすのもしんどい。", "zh-Hans": "回头一想，光是把日子熬过去都够累。", "zh-Hant": "回頭一想，光是把日子熬過去都夠累。"},
+      {"x": 35.12, "y": 180.62, "width": 398, "size": 21, "en": "Looking back, just killing time is damn hard.", "ja": "思えば、ただ年月をやり過ごすのもしんどい。", "zh-Hans": "回头一想，光是把日子熬过去都够累。", "zh-Hant": "回頭一想，光是把日子熬過去都夠累。"},
       {"x": 464.5, "y": 181.62, "width": 400, "size": 23, "en": "I worry the time I couldn’t finish eating\nwill rot and stink.", "ja": "食べきれずに残した時間が\n腐って臭わないか心配。", "zh-Hans": "吃不完剩下的那些时间，\n我怕它们会烂掉发臭。", "zh-Hant": "吃不完剩下的那些時間，\n我怕它們會爛掉發臭。"},
-      {"x": 35.12, "y": 486.0, "width": 400, "size": 23, "en": "I thought it took some resolve\nto let this many years go by.", "ja": "これだけの年月が過ぎるには、\nよほど腹をくくらなきゃいけないと思ってた。", "zh-Hans": "我以为非得下很大决心，\n才能过得去这么多年。", "zh-Hant": "我以為非得下很大決心，\n才能過得去這麼多年。"},
+      {"x": 35.12, "y": 486.0, "width": 400, "size": 23, "en": "I thought you had to make up your mind\nto let this many years go by.", "ja": "これだけの年月が過ぎるには、\nよほど腹をくくらなきゃいけないと思ってた。", "zh-Hans": "我以为非得下很大决心，\n才能过得去这么多年。", "zh-Hant": "我以為非得下很大決心，\n才能過得去這麼多年。"},
       {"x": 464.5, "y": 486.0, "width": 400, "size": 23, "en": "I haven’t made up my mind about a thing yet.", "ja": "まだ何ひとつ決めてないのに。", "zh-Hans": "可我什么决心都还没下呢。", "zh-Hant": "可我什麼決心都還沒下呢。"}
     ]
   },
@@ -4055,13 +4062,14 @@ Object.assign(comicPages, {
   "1126": {
     height: 900.0,
     mask: "masks/1126.png",
-    original: "야 그래도 나보단 낫네 난 니가 부럽다야 난 니가 더 부러운뎅? 아니거든 니가 더 부럽거든? 씨발아 니가 더 부럽다고! 뭐 씨발 좆까지만 니가 더 부러워!!!!",
+    original: "야 그래도 나보단 낫네 난 니가 부럽다야 난 니가 더 부러운뎅? 아니거든 니가 더 부럽거든? 씨발아 니가 더 부럽다고! 뭐 씨발 좆까지마 니가 더 부러워!!!!",
+    transcript: {"ko":"야 그래도 나보단 낫네 난 니가 부럽다야 난 니가 더 부러운뎅? 아니거든 니가 더 부럽거든? 씨발아 니가 더 부럽다고! 뭐 씨발 좆까지마 니가 더 부러워!!!!","en":"Hey, you’re still better off than me. I envy you. I envy you more, though? Nuh-uh! I envy YOU more! I envy YOU more, asshole! The fuck? Bullshit! I envy YOU more!!!!","ja":"でもさ、お前のほうがまだマシだよ。うらやましいなあ。 えー、むしろお前のほうがうらやましいけど？ ちがうし！ こっちのほうがうらやましいし！ 私のほうがだよ、クソが！ はあ？ ふざけんな、私のほうがだよ!!!!","zh-Hans":"哎，你怎么也比我强。我羡慕你啊。 可我更羡慕你诶？ 才不是！我才更羡慕你！ 我他妈才更羡慕你！ 放你妈的屁！我才更羡慕你！！！！","zh-Hant":"欸，你怎麼也比我強。我羨慕你啊。 可是我更羨慕你耶？ 才不是！我才更羨慕你！ 我他媽才更羨慕你！ 放你媽的屁！我才更羨慕你！！！！"},
     lines: [
       {"x": 27.0, "y": 176.0, "width": 403, "size": 23, "en": "Hey, you’re still better off than me.\nI envy you.", "ja": "でもさ、お前のほうがまだマシだよ。\nうらやましいなあ。", "zh-Hans": "哎，你怎么也比我强。我羡慕你啊。", "zh-Hant": "欸，你怎麼也比我強。我羨慕你啊。"},
       {"x": 465.33, "y": 176.0, "width": 403, "size": 23, "en": "I envy you more, though?", "ja": "えー、むしろお前のほうがうらやましいけど？", "zh-Hans": "可我更羡慕你诶？", "zh-Hant": "可是我更羨慕你耶？"},
       {"x": 438.0, "y": 486.83, "width": 366, "size": 23, "align": "end", "en": "Nuh-uh! I envy YOU more!", "ja": "ちがうし！ こっちのほうがうらやましいし！", "zh-Hans": "才不是！我才更羡慕你！", "zh-Hant": "才不是！我才更羨慕你！"},
       {"x": 465.33, "y": 485.83, "width": 167, "size": 21, "en": "I envy YOU more,\nasshole!", "ja": "私のほうがだよ、\nクソが！", "zh-Hans": "我他妈才\n更羡慕你！", "zh-Hant": "我他媽才\n更羨慕你！"},
-      {"x": 877.33, "y": 485.83, "width": 204, "size": 21, "align": "end", "en": "Oh, fuck off! I envy\nYOU more!!!!", "ja": "はあ？ ふざけんな、\n私のほうがだよ!!!!", "zh-Hans": "放你妈的屁！我才\n更羡慕你！！！！", "zh-Hant": "放你媽的屁！我才\n更羨慕你！！！！"}
+      {"x": 877.33, "y": 485.83, "width": 204, "size": 21, "align": "end", "en": "The fuck? Bullshit!\nI envy YOU more!!!!", "ja": "はあ？ ふざけんな、\n私のほうがだよ!!!!", "zh-Hans": "放你妈的屁！我才\n更羡慕你！！！！", "zh-Hant": "放你媽的屁！我才\n更羨慕你！！！！"}
     ]
   },
   "1130": {
