@@ -866,7 +866,7 @@ Object.assign(comicPages, {
       {"x": 27.0, "y": 173.0, "width": 403, "size": 25, "en": "All those people who keep my feet dry.", "ja": "私の足をぬらさずにいてくれる\n人たち。", "zh-Hans": "这么多人，让我不用湿脚。", "zh-Hant": "這麼多人，讓我不用濕腳。"},
       {"x": 465.75, "y": 175.0, "width": 403, "size": 26, "en": "Every human being matters.", "ja": "人は誰だって大切だ。", "zh-Hans": "每个人都很重要。", "zh-Hant": "每個人都很重要。"},
       {"x": 27.0, "y": 485.62, "width": 403, "size": 26, "en": "I’d be inconvenienced without them.", "ja": "いないと私が困るから。", "zh-Hans": "少了他们，我就不方便了。", "zh-Hant": "少了他們，我就不方便了。"},
-      {"x": 465.75, "y": 485.62, "width": 403, "size": 26, "en": "Really, everyone matters.\nI could spare a few, though.", "ja": "本当に、誰だって大切だ。\nまあ、何人かならいなくても。", "zh-Hans": "真的，每个人都很重要。\n不过少几个也没关系。", "zh-Hant": "真的，每個人都很重要。\n不過少幾個也沒關係。"}
+      {"x": 465.75, "y": 485.62, "width": 403, "size": 26, "en": "Really, everyone matters.\nI could do without a few, though.", "ja": "本当に、誰だって大切だ。\nまあ、何人かならいなくても。", "zh-Hans": "真的，每个人都很重要。\n不过少几个也没关系。", "zh-Hant": "真的，每個人都很重要。\n不過少幾個也沒關係。"}
     ]
   },
   "0389": {
@@ -1760,7 +1760,7 @@ Object.assign(comicPages, {
     original: "나는 할 수 없다는 생각도 그렇지만 내가 뭘 할 수 있다는 생각도 안 하고 싶다 과거의 경험이 아무 의미도 가지지 않았으면 난 아무것도 모르고 그냥",
     lines: [
       {"x": 27.0, "y": 175.62, "width": 403, "size": 25, "en": "I don't want to think “I can't.”", "ja": "「できない」とも思いたくないけど、", "zh-Hans": "我不想觉得自己什么都做不到，", "zh-Hant": "我不想覺得自己什麼都做不到，"},
-      {"x": 465.75, "y": 173.62, "width": 403, "size": 25, "en": "I don't want to think I can do anything,\neither.", "ja": "何かができるとも\n思いたくない。", "zh-Hans": "也不想觉得\n自己能做点什么。", "zh-Hant": "也不想覺得\n自己能做點什麼。"},
+      {"x": 465.75, "y": 173.62, "width": 403, "size": 25, "en": "I don't want to think I can do anything,\neither.", "ja": "何かができるとも思いたくない。", "zh-Hans": "也不想觉得自己能做点什么。", "zh-Hant": "也不想覺得自己能做點什麼。"},
       {"x": 27.0, "y": 484.25, "width": 403, "size": 25, "en": "I wish my past experience\ndidn't mean a thing.", "ja": "今まで経験したことに\n何の意味もなければいい。", "zh-Hans": "真希望以前的经历\n什么意义都没有。", "zh-Hant": "真希望以前的經歷\n什麼意義都沒有。"},
       {"x": 465.75, "y": 486.25, "width": 403, "size": 26, "en": "I don't know anything. I just", "ja": "何も知らずに、ただ", "zh-Hans": "我什么都不知道，只是", "zh-Hant": "我什麼都不知道，只是"}
     ]
@@ -2819,7 +2819,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.62, "y": 168.5, "width": 403, "size": 24, "en": "Why do you only ever make dark stuff?", "ja": "なんでいつも暗い作品ばかり作るの？", "zh-Hans": "你怎么老做这么阴暗的作品？", "zh-Hant": "你怎麼老做這麼陰暗的作品？"},
       {"x": 465.75, "y": 168.5, "width": 403, "size": 24, "en": "I want to comfort people…", "ja": "人を慰めたくて……", "zh-Hans": "我想给人一点安慰……", "zh-Hant": "我想給人一點安慰……"},
-      {"x": 27.62, "y": 479.12, "width": 403, "size": 24, "en": "People feel better when they see\nreally shitty work?", "ja": "クソみたいな作品を見ると\n人って慰められるの？", "zh-Hans": "看了烂得要死的作品，\n大家就能得到安慰？", "zh-Hant": "看了爛得要死的作品，\n大家就能得到安慰？"},
+      {"x": 27.62, "y": 479.12, "width": 403, "size": 24, "en": "Seeing such shitty work\ncomforts people?", "ja": "クソみたいな作品を見て\n慰めになるの？", "zh-Hans": "看了烂成屎的作品，\n就能得到安慰？", "zh-Hant": "看了爛得像屎的作品，\n就能得到安慰？"},
       {"x": 481.75, "y": 486.12, "width": 80, "size": 26, "en": "Yep.", "ja": "うん。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"},
       {"x": 669.75, "y": 732.12, "width": 400, "size": 23, "align": "middle", "en": "@ Rooting for all creators @", "ja": "＠すべての創作者を応援しています＠", "zh-Hans": "＠支持每一位创作者＠", "zh-Hant": "＠支持每一位創作者＠"}
     ]
@@ -3208,7 +3208,7 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 179.12, "width": 400, "size": 23, "en": "Dependent origination", "ja": "縁起", "zh-Hans": "缘起", "zh-Hant": "緣起"},
       {"x": 464.5, "y": 179.12, "width": 400, "size": 23, "en": "Somebody has to live that life.", "ja": "誰かがそういう人生を生きなきゃならない。", "zh-Hans": "总得有人过那样的日子。", "zh-Hant": "總得有人過那樣的日子。"},
       {"x": 35.12, "y": 482.88, "width": 400, "size": 23, "en": "They got stuck with the dirty work too.", "ja": "その人も厄介事を押しつけられたんだ。", "zh-Hans": "那人也是被甩了一手烂活。", "zh-Hant": "那人也是被丟了一手爛差事。"},
-      {"x": 464.5, "y": 482.88, "width": 400, "size": 21, "en": "Thank you for your service\n(Thanks for taking our shit off our hands.)", "ja": "Thank you for your service\n（面倒事を引き受けてくださり感謝します）", "zh-Hans": "Thank you for your service\n（感谢您替我们收拾烂摊子。）", "zh-Hant": "Thank you for your service\n（感謝您替我們收拾爛攤子。）"}
+      {"x": 464.5, "y": 482.88, "width": 328, "size": 21, "en": "Thank you for your service\n(Thanks for taking our shit.)", "ja": "Thank you for your service\n（尻ぬぐいに感謝します）", "zh-Hans": "Thank you for your service\n（感谢您替我们收拾烂摊子。）", "zh-Hant": "Thank you for your service\n（感謝您替我們收拾爛攤子。）"}
     ]
   },
   "1350": {
@@ -3616,7 +3616,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 35.12, "y": 182.88, "width": 400, "size": 23, "en": "What people who say “I’m hardly rich”\nare really thinking", "ja": "「自分なんて金持ちのうちに入らない」と言う\n人たちの本音", "zh-Hans": "那些说“我这哪算有钱”的人，\n心里真正想的是什么", "zh-Hant": "那些說「我這哪算有錢」的人，\n心裡真正想的是什麼"},
       {"x": 383.12, "y": 258.88, "width": 90, "size": 19, "align": "middle", "en": "Aren’t you\npretty\nwell off?", "ja": "結構\n裕福な\nほうじゃ？", "zh-Hans": "你过得\n挺阔的\n吧？", "zh-Hant": "你過得\n挺闊的\n吧？"},
-      {"x": 296.12, "y": 425.88, "width": 140, "size": 22, "align": "middle", "en": "waves it off", "ja": "手を振って否定", "zh-Hans": "连连摆手", "zh-Hant": "連連擺手"},
+      {"x": 320, "y": 425.88, "width": 133, "size": 22, "align": "middle", "en": "waves it off", "ja": "手を振って否定", "zh-Hans": "连连摆手", "zh-Hant": "連連擺手"},
       {"x": 101.12, "y": 623.25, "width": 80, "size": 18, "align": "middle", "angle": -12, "en": "shiver", "ja": "ぶるぶる", "zh-Hans": "哆哆嗦嗦", "zh-Hant": "哆哆嗦嗦"},
       {"x": 279.12, "y": 698.25, "width": 80, "size": 18, "align": "middle", "angle": 11, "en": "shiver", "ja": "ぶるぶる", "zh-Hans": "哆哆嗦嗦", "zh-Hant": "哆哆嗦嗦"},
       {"x": 531.5, "y": 525.25, "width": 132, "size": 30, "align": "middle", "angle": -16, "weight": 900, "en": "SHAKE", "ja": "ガタガタ", "zh-Hans": "瑟瑟发抖", "zh-Hant": "瑟瑟發抖"},
@@ -3941,7 +3941,7 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 183.5, "width": 400, "size": 23, "en": "Someone who understands and accepts\nthe absurdity of life.", "ja": "人生の不条理を理解して、\n受け入れてる人。", "zh-Hans": "那种理解并接受人生荒诞的人。", "zh-Hant": "那種理解並接受人生荒誕的人。"},
       {"x": 464.5, "y": 182.5, "width": 398, "size": 21, "en": "Like some fucking psycho killer.", "ja": "まるでイカれたクソサイコ殺人鬼。", "zh-Hans": "跟个他妈的变态杀人狂似的。", "zh-Hant": "跟個他媽的變態殺人狂似的。"},
       {"x": 35.12, "y": 487.88, "width": 400, "size": 23, "en": "While everybody else is fighting that absurdity.", "ja": "みんながその不条理と闘ってるってのに。", "zh-Hans": "别人都还在跟这荒诞较劲呢。", "zh-Hant": "別人都還在跟這荒誕較勁呢。"},
-      {"x": 464.5, "y": 487.88, "width": 400, "size": 23, "en": "Like some sociopathic piece of shit\nriding without paying.", "ja": "平気でタダ乗りするソシオパスの\nクソ犯罪者みたいに。", "zh-Hans": "跟个逃票白坐车的反社会混账罪犯似的。", "zh-Hant": "跟個逃票白坐車的反社會混帳罪犯似的。"}
+      {"x": 464.5, "y": 487.88, "width": 400, "size": 23, "en": "Like some fucking fare-dodging sociopath.", "ja": "タダ乗りしやがるソシオパスのクソ犯罪者みたいに。", "zh-Hans": "跟个他妈逃票的反社会混账罪犯似的。", "zh-Hant": "跟個他媽逃票的反社會混帳罪犯似的。"}
     ]
   },
   "1478": {
