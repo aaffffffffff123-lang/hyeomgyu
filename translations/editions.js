@@ -616,6 +616,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0249.png",
     original: "곧 볼 텐데 가끔 영영 보지 못할 거 같은 기분에 울고 싶어진다 나 혼자 여기 버려진 기분 내가 원래 살아야 되는 곳에 언제 벗어났던 적도 없는 것처럼",
+    transcript: {"ko":"곧 볼 텐데 가끔 영영 보지 못할 거 같은 기분에 울고 싶어진다 나 혼자 여기 버려진 기분 내가 원래 살아야 되는 곳에 언제 벗어났던 적도 없는 것처럼","en":"I’ll see you soon, but sometimes I could cry, as if I never will again. Feels like I’ve been left here alone. In the place I was always meant to live. As if I’d never once gotten out.","ja":"もうすぐ会えるのに、時々もう二度と会えない気がして泣きたくなる。 ここに一人だけ置いていかれた気分。 もともと私が生きるはずだった場所に。 一度も抜け出せずにいたみたいに。","zh-Hans":"明明很快就会再见，有时却觉得再也见不到了，想哭。 像是只把我一个人丢在了这里。 丢在我本来就该生活的地方。 好像我从来就没离开过。","zh-Hant":"明明很快就會再見，有時卻覺得再也見不到了，好想哭。 像是只把我一個人丟在了這裡。 丟在我本來就該生活的地方。 好像我從來就沒離開過。"},
     lines: [
       {"x": 27.0, "y": 175.62, "width": 403, "size": 26, "en": "I’ll see you soon, but sometimes\nI could cry, as if I never will again.", "ja": "もうすぐ会えるのに、時々もう二度と\n会えない気がして泣きたくなる。", "zh-Hans": "明明很快就会再见，有时却觉得\n再也见不到了，想哭。", "zh-Hant": "明明很快就會再見，有時卻覺得\n再也見不到了，好想哭。"},
       {"x": 465.75, "y": 175.62, "width": 403, "size": 26, "en": "Feels like I’ve been left here alone.", "ja": "ここに一人だけ置いていかれた気分。", "zh-Hans": "像是只把我一个人丢在了这里。", "zh-Hant": "像是只把我一個人丟在了這裡。"},
@@ -1002,6 +1003,7 @@ Object.assign(comicPages, {
     height: 705.0,
     mask: "masks/0455.png",
     original: "열 명이 이만큼을 나눠먹는데 양이 두 배가 되면 열 명이 두배를 먹을 수 있을까요? 아뇨 다른 열 명이 더 와서 먹습니다 있던 자리마저 뺏기지 않기를",
+    transcript: {"ko":"열 명이 이만큼을 나눠먹는데 양이 두 배가 되면 열 명이 두배를 먹을 수 있을까요? 아뇨 다른 열 명이 더 와서 먹습니다 있던 자리마저 뺏기지 않기를","en":"Ten people share this much food. If there’s twice as much, will the ten get to eat twice as much? No. Ten more people come to eat. Let’s hope you can keep your place.","ja":"十人でこれだけを分けて食べます。 量が倍になれば、その十人は倍食べられるでしょうか？ いいえ。別の十人が食べに来ます。 今いる場所まで奪われませんように。","zh-Hans":"十个人分这么多吃的。 要是食物多了一倍，这十个人就能吃到两倍吗？ 不会。还会再来十个人吃。 但愿你原来的位置还能保住。","zh-Hant":"十個人分這麼多吃的。 要是食物多了一倍，這十個人就能吃到兩倍嗎？ 不會。還會再來十個人吃。 但願你原來的位置還能保住。"},
     lines: [
       {"x": 27.0, "y": 85.0, "width": 403, "size": 26, "en": "Ten people share this much food.", "ja": "十人でこれだけを分けて食べます。", "zh-Hans": "十个人分这么多吃的。", "zh-Hant": "十個人分這麼多吃的。"},
       {"x": 465.75, "y": 85.0, "width": 403, "size": 25, "en": "If there’s twice as much,\nwill the ten get to eat twice as much?", "ja": "量が倍になれば、その十人は\n倍食べられるでしょうか？", "zh-Hans": "要是食物多了一倍，\n这十个人就能吃到两倍吗？", "zh-Hant": "要是食物多了一倍，\n這十個人就能吃到兩倍嗎？"},
@@ -1437,6 +1439,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0017.png",
     original: "사람들이 날 보고 웃는 거 같은 느낌 든 적 자주 있지? 왜 그럴까? 니가 만만하기 때문이야 그럴 땐 누구도 함부로 널 비웃지 못하도록 본때를 보여줘",
+    transcript: {"ko":"사람들이 날 보고 웃는 거 같은 느낌 든 적 자주 있지? 왜 그럴까? 니가 만만하기 때문이야 그럴 땐 누구도 함부로 널 비웃지 못하도록 본때를 보여줘","en":"Ever feel like people are laughing at you? Happens a lot, right? Know why? You're an easy target. Teach them a lesson so nobody dares laugh at you again.","ja":"みんなが自分を見て笑ってる気がする。よくあるよね？ なんでだと思う？ なめられてるからだよ。 そういう時は見せしめにしてやれ。二度と笑われないように。","zh-Hans":"老觉得别人在看着你笑，对吧？ 知道为什么吗？ 因为你好欺负。 那就给他们点教训，让谁都不敢再笑你。","zh-Hant":"常覺得別人在看著你笑，對吧？ 知道為什麼嗎？ 因為你好欺負。 那就給他們點教訓，讓誰都不敢再笑你。"},
     lines: [
       {"x": 27.0, "y": 180.33, "width": 403, "size": 24, "en": "Ever feel like people are laughing\nat you? Happens a lot, right?", "ja": "みんなが自分を見て笑ってる気がする。\nよくあるよね？", "zh-Hans": "老觉得别人在看着你笑，\n对吧？", "zh-Hant": "常覺得別人在看著你笑，\n對吧？"},
       {"x": 465.33, "y": 183.33, "width": 403, "size": 26, "en": "Know why?", "ja": "なんでだと思う？", "zh-Hans": "知道为什么吗？", "zh-Hant": "知道為什麼嗎？"},
@@ -1593,12 +1596,13 @@ Object.assign(comicPages, {
   "0124": {
     height: 900.0,
     mask: "masks/0124.png",
-    original: "자존감이 높은 사람들은 사실상 자존감이 낮은 사람들에게 빚을 지고 있는 것이다 왜냐면 그냥 보고 있으면 존나 빡치기 때문이다 깝치지 마라 씹쉐리들아ㅋ",
+    original: "자존감이 높은 사람들은 사실상 자존감이 낮은 사람들에게 빚을 지고 있는 것이다 왜냐면 그냥 보고 있으면 존나 빡치기 때문이다 깝치지 마라 씹-쉐리들아ㅋ",
+    transcript: {"ko":"자존감이 높은 사람들은 사실상 자존감이 낮은 사람들에게 빚을 지고 있는 것이다 왜냐면 그냥 보고 있으면 존나 빡치기 때문이다 깝치지 마라 씹-쉐리들아ㅋ","en":"People with high self-esteem are actually in debt to people with low self-esteem. Because just looking at them pisses me the fuck off. Quit showing off, you fuck-wits lol","ja":"自己肯定感が高い人は、 実は自己肯定感が低い人に借りがある。 なぜなら、ただ見てるだけでクソ腹が立つからだ。 調子に乗んな、クッソ野郎どもｗ","zh-Hans":"自尊心强的人， 其实欠着自尊心低的人一笔债。 因为光是看着他们，我他妈就来气。 少嘚瑟了，傻—逼们，哈。","zh-Hant":"自尊心強的人， 其實欠著自尊心低的人一筆債。 因為光是看著他們，我他媽就火大。 少在那邊臭屁了，混—帳東西，哈。"},
     lines: [
       {"x": 27.62, "y": 175.0, "width": 403, "size": 26, "en": "People with high self-esteem", "ja": "自己肯定感が高い人は、", "zh-Hans": "自尊心强的人，", "zh-Hant": "自尊心強的人，"},
       {"x": 465.75, "y": 173.0, "width": 403, "size": 25, "en": "are actually in debt to people\nwith low self-esteem.", "ja": "実は自己肯定感が低い人に\n借りがある。", "zh-Hans": "其实欠着自尊心低的人\n一笔债。", "zh-Hant": "其實欠著自尊心低的人\n一筆債。"},
       {"x": 27.62, "y": 483.62, "width": 403, "size": 25, "en": "Because just looking at them\npisses me the fuck off.", "ja": "なぜなら、ただ見てるだけで\nクソ腹が立つからだ。", "zh-Hans": "因为光是看着他们，\n我他妈就来气。", "zh-Hant": "因為光是看著他們，\n我他媽就火大。"},
-      {"x": 465.75, "y": 485.62, "width": 403, "size": 25, "en": "Quit showing off, you fuckers. lol", "ja": "調子に乗んな、クソどもｗ", "zh-Hans": "少嘚瑟了，傻逼们，哈。", "zh-Hant": "少在那邊臭屁了，混帳東西，哈。"}
+      {"x": 465.75, "y": 485.62, "width": 403, "size": 25, "en": "Quit showing off, you fuck-wits lol", "ja": "調子に乗んな、クッソ野郎どもｗ", "zh-Hans": "少嘚瑟了，傻—逼们，哈。", "zh-Hant": "少在那邊臭屁了，混—帳東西，哈。"}
     ]
   },
   "0250": {
@@ -1638,11 +1642,12 @@ Object.assign(comicPages, {
     height: 725.625,
     mask: "masks/0280.png",
     original: "내 문제는 그거였다. 잠깐 앉아 쉬어가라고 있는 벤치에 너무 오래 앉아있는 것이다. 난 항상 그런 식이었다. 누가 쫓아내기 전까지는 일어날 줄을 몰랐다",
+    transcript: {"ko":"내 문제는 그거였다. 잠깐 앉아 쉬어가라고 있는 벤치에 너무 오래 앉아있는 것이다. 난 항상 그런 식이었다. 누가 쫓아내기 전까지는 일어날 줄을 몰랐다","en":"That was my problem. I'd sit too long on a bench meant for a moment's rest. I'd always been like that. I’d never get up till someone chased me off.","ja":"私の問題はそこだった。 ちょっと腰を下ろして休むためのベンチに、いつまでも座っていることだった。 私はいつもそうだった。 追い出されるまで腰を上げなかった。","zh-Hans":"这就是我的毛病。 明明是让人稍坐一会儿的长椅，我却总坐得太久。 我一直都是这样。 没人赶我走，我就不知道该起身。","zh-Hant":"這就是我的毛病。 明明是讓人稍坐一會兒的長椅，我卻總坐得太久。 我一直都是這樣。 沒人趕我走，我就不知道該起身。"},
     lines: [
       {"x": 27.0, "y": 83.75, "width": 403, "size": 26, "en": "That was my problem.", "ja": "私の問題はそこだった。", "zh-Hans": "这就是我的毛病。", "zh-Hant": "這就是我的毛病。"},
       {"x": 465.75, "y": 81.75, "width": 403, "size": 24, "en": "I'd sit too long on a bench meant\nfor a moment's rest.", "ja": "ちょっと腰を下ろして休むためのベンチに、\nいつまでも座っていることだった。", "zh-Hans": "明明是让人稍坐一会儿的长椅，\n我却总坐得太久。", "zh-Hant": "明明是讓人稍坐一會兒的長椅，\n我卻總坐得太久。"},
       {"x": 27.0, "y": 395.0, "width": 403, "size": 26, "en": "I'd always been like that.", "ja": "私はいつもそうだった。", "zh-Hans": "我一直都是这样。", "zh-Hant": "我一直都是這樣。"},
-      {"x": 465.75, "y": 394.0, "width": 403, "size": 24, "en": "I never knew when to get up\nuntil someone chased me off.", "ja": "誰かに追い出されるまで、\n立ち上がろうともしなかった。", "zh-Hans": "没人赶我走，\n我就不知道该起身。", "zh-Hant": "沒人趕我走，\n我就不知道該起身。"}
+      {"x": 465.75, "y": 392, "width": 403, "size": 24, "en": "I’d never get up till someone chased me off.", "ja": "追い出されるまで腰を上げなかった。", "zh-Hans": "没人赶我走，\n我就不知道该起身。", "zh-Hant": "沒人趕我走，\n我就不知道該起身。"}
     ]
   },
   "0488": {
@@ -1891,6 +1896,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0302.png",
     original: "이유없는 불안에 시도때도없이 시달리는 나... 자존감이 낮다 못해 구덩이가 패인 나... 주변에 아무도 없는 외톨이인 나... 불쌍한 나... 죽어!",
+    transcript: {"ko":"이유없는 불안에 시도때도없이 시달리는 나... 자존감이 낮다 못해 구덩이가 패인 나... 주변에 아무도 없는 외톨이인 나... 불쌍한 나... 죽어!","en":"Me, plagued by anxiety out of nowhere, at any hour... Me, with self-esteem so low it's worn a hole in the ground... Me, all alone, with nobody around... Poor me... Die!","ja":"わけもなく、のべつまくなしに不安に襲われる私…… 自己肯定感が低いどころか、地面に穴まで開いてる私…… そばに誰もいない、ひとりぼっちの私……かわいそうな私…… 死ね！","zh-Hans":"无缘无故，动不动就焦虑不安的我…… 自尊心低到地底下，都陷出个坑来的我…… 身边一个人也没有，孤零零的我……可怜的我…… 去死！","zh-Hant":"無緣無故，動不動就焦慮不安的我…… 自尊心低到地底下，都陷出個坑來的我…… 身邊一個人也沒有，孤零零的我……可憐的我…… 去死！"},
     lines: [
       {"x": 27.0, "y": 173.75, "width": 403, "size": 25, "en": "Me, plagued by anxiety out of nowhere,\nat any hour...", "ja": "わけもなく、のべつまくなしに\n不安に襲われる私……", "zh-Hans": "无缘无故，动不动就\n焦虑不安的我……", "zh-Hant": "無緣無故，動不動就\n焦慮不安的我……"},
       {"x": 465.75, "y": 173.75, "width": 403, "size": 25, "en": "Me, with self-esteem so low\nit's worn a hole in the ground...", "ja": "自己肯定感が低いどころか、\n地面に穴まで開いてる私……", "zh-Hans": "自尊心低到地底下，\n都陷出个坑来的我……", "zh-Hant": "自尊心低到地底下，\n都陷出個坑來的我……"},
@@ -2869,10 +2875,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1129.png",
     original: "나 자신부터 사랑할 수 있어야 남을 사랑할 수 있는 거야 아 그럼 너는 상대는 원래 개좆창놈인데 억지로 사랑해왔다 뭐 이런 말이냐? 큭... 들켜버렸군?",
+    transcript: {"ko":"나 자신부터 사랑할 수 있어야 남을 사랑할 수 있는 거야 아 그럼 너는 상대는 원래 개좆창놈인데 억지로 사랑해왔다 뭐 이런 말이냐? 큭... 들켜버렸군?","en":"You have to be able to love yourself before you can love someone else. Oh, so the other person was a total piece of shit and you had to force yourself to love them? That it? Heh… You got me, huh?","ja":"自分を愛せて初めて、人を愛せるんだよ。 じゃあ相手はもともととんでもないクズで、お前は無理して愛してきたって、そういう話？ くっ……バレたか？","zh-Hans":"先得能爱自己，才能爱别人。 哦，所以对方本来就是个大烂人，你是硬逼着自己去爱的？你是这意思？ 啧……被你发现了？","zh-Hant":"先得能愛自己，才能愛別人。 喔，所以對方本來就是個大爛人，你是硬逼著自己去愛的？你是這意思？ 嘖……被你發現了？"},
     lines: [
       {"x": 27.0, "y": 182.67, "width": 403, "size": 24, "en": "You have to be able to love yourself\nbefore you can love someone else.", "ja": "自分を愛せて初めて、\n人を愛せるんだよ。", "zh-Hans": "先得能爱自己，\n才能爱别人。", "zh-Hant": "先得能愛自己，\n才能愛別人。"},
       {"x": 465.33, "y": 182.67, "width": 403, "size": 23, "en": "Oh, so the other person was a total\npiece of shit and you had to force\nyourself to love them? That it?", "ja": "じゃあ相手はもともととんでもないクズで、\nお前は無理して愛してきたって、\nそういう話？", "zh-Hans": "哦，所以对方本来就是个大烂人，\n你是硬逼着自己去爱的？\n你是这意思？", "zh-Hant": "喔，所以對方本來就是個大爛人，\n你是硬逼著自己去愛的？\n你是這意思？"},
-      {"x": 465.33, "y": 493.5, "width": 403, "size": 24, "en": "Heh… You got me.", "ja": "くっ……バレたか。", "zh-Hans": "呵……被你发现了。", "zh-Hant": "呵……被你發現了。"}
+      {"x": 465.33, "y": 493.5, "width": 403, "size": 24, "en": "Heh… You got me, huh?", "ja": "くっ……バレたか？", "zh-Hans": "啧……被你发现了？", "zh-Hant": "嘖……被你發現了？"}
     ]
   },
   "1217": {
@@ -2970,6 +2977,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1242.png",
     original: "현재를 살아라 거시적 관점에서 사회를 바라보지 말라는 말이죠 이 착취적 사회구조를 조망하지 말라는 말이죠 역사의 흐름은 지배계급의 전유물이라는 말이죠",
+    transcript: {"ko":"현재를 살아라 거시적 관점에서 사회를 바라보지 말라는 말이죠 이 착취적 사회구조를 조망하지 말라는 말이죠 역사의 흐름은 지배계급의 전유물이라는 말이죠","en":"Live in the moment. That means don’t look at the big picture of society. It means don’t take in the full extent of this system of exploitation. It means the course of history belongs to the ruling class alone.","ja":"今を生きろ。 大きな視点で社会を見るな、ってことだ。 この搾取の構造を見渡すな、ってことだ。 歴史の流れは支配階級だけのものだ、ってことだ。","zh-Hans":"活在当下。 也就是说，别从宏观的角度看社会。 也就是说，别去看清这个剥削人的社会结构。 也就是说，历史的走向专属于统治阶级。","zh-Hant":"活在當下。 也就是說，別從宏觀的角度看社會。 也就是說，別去看清這個剝削人的社會結構。 也就是說，歷史的走向專屬於統治階級。"},
     lines: [
       {"x": 35.12, "y": 183.5, "width": 400, "size": 22, "en": "Live in the moment.", "ja": "今を生きろ。", "zh-Hans": "活在当下。", "zh-Hant": "活在當下。"},
       {"x": 464.5, "y": 183.5, "width": 400, "size": 22, "en": "That means don’t look at\nthe big picture of society.", "ja": "大きな視点で社会を見るな、\nってことだ。", "zh-Hans": "也就是说，别从宏观的角度\n看社会。", "zh-Hant": "也就是說，別從宏觀的角度\n看社會。"},
