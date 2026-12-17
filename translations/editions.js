@@ -196,9 +196,9 @@ Object.assign(comicPages, {
     original: "너의 의미는 니가 결정하는 거야 니 똥은 니가 닦아야지 그럼 난 최소한 내 주위 사람들에게만큼은 소중한 사람이야 내가 그렇게 정한거야 틀렸어",
     lines: [
       {"x": 28.76, "y": 188.92, "width": 406.38, "size": 28.72, "en": "You decide what you’re worth.", "ja": "自分の意味は自分で決めるんだ。", "zh-Hans": "你的意义，由你自己决定。", "zh-Hant": "你的意義，由你自己決定。"},
-      {"x": 873.27, "y": 188.92, "width": 406.38, "size": 28.72, "align": "end", "en": "Wipe your own ass.", "ja": "自分のケツは自分で拭かなきゃ。", "zh-Hans": "自己的屁股自己擦。", "zh-Hant": "自己的屁股自己擦。"},
-      {"x": 28.76, "y": 497.42, "width": 404.26, "size": 27.66, "en": "Then at least to the people\naround me, I’m someone precious.\nI’ve decided.", "ja": "じゃあ、少なくとも身近な人にとっては\n私は大切な人だ。\n私がそう決めた。", "zh-Hans": "那我至少对身边的人来说\n是个很珍贵的人。\n我决定了。", "zh-Hant": "那我至少對身邊的人來說\n是個很珍貴的人。\n我決定了。"},
-      {"x": 873.27, "y": 501.68, "width": 153.19, "size": 31.91, "align": "end", "en": "Wrong.", "ja": "不正解。", "zh-Hans": "错了。", "zh-Hant": "錯了。"}
+      {"x": 873.27, "y": 183, "width": 406.38, "size": 25, "align": "end", "en": "Wipe your own ass.", "ja": "自分のケツは自分で拭かなきゃ。", "zh-Hans": "自己的屁股自己擦。", "zh-Hant": "自己的屁股自己擦。"},
+      {"x": 28.76, "y": 497.42, "width": 404.26, "size": 27.66, "en": "Then at least I matter to the\npeople around me.\nI just decided I do.", "ja": "じゃあ、少なくとも身近な人にとっては\n私は大切な人だ。\n私がそう決めた。", "zh-Hans": "那我至少对身边的人来说\n是个很珍贵的人。\n我决定了。", "zh-Hant": "那我至少對身邊的人來說\n是個很珍貴的人。\n我決定了。"},
+      {"x": 873.27, "y": 496, "width": 153.19, "size": 28, "align": "end", "en": "Wrong.", "ja": "不正解。", "zh-Hans": "错了。", "zh-Hant": "錯了。"}
     ]
   },
   "0113": {
@@ -962,7 +962,7 @@ Object.assign(comicPages, {
     original: "우리의 타고난 수동성은 사실 신의 존재에 대한 결정적인 증거가 아닐까 무기력 속에서 허우적대는 사람들이야말로 진정한 저호바의 증인이 아닐까",
     lines: [
       {"x": 27.0, "y": 189.33, "width": 403, "size": 24, "en": "What if our inborn passivity", "ja": "私たちの生まれつきの受け身な性質は、", "zh-Hans": "我们与生俱来的被动，", "zh-Hant": "我們與生俱來的被動，"},
-      {"x": 465.33, "y": 190.33, "width": 403, "size": 24, "en": "is actually conclusive proof\nthat God exists?", "ja": "実は神の存在の\n決定的な証拠じゃないだろうか。", "zh-Hans": "会不会正是\n上帝存在的铁证？", "zh-Hant": "會不會正是\n上帝存在的鐵證？"},
+      {"x": 465.33, "y": 190.33, "width": 403, "size": 24, "en": "is actually conclusive proof\nthat God exists?", "ja": "実は神の存在の決定的な\n証拠じゃないだろうか。", "zh-Hans": "会不会正是\n上帝存在的铁证？", "zh-Hant": "會不會正是\n上帝存在的鐵證？"},
       {"x": 27.0, "y": 501.17, "width": 403, "size": 24, "en": "What if the people floundering\nin their own helplessness", "ja": "無気力の中でもがく人たちこそ、", "zh-Hans": "那些在无力感中挣扎的人，", "zh-Hant": "那些在無力感中掙扎的人，"},
       {"x": 465.33, "y": 502.17, "width": 403, "size": 24, "en": "are the true Jehovah’s Witnesses?", "ja": "真のエホバの証人じゃないだろうか。", "zh-Hans": "才是真正的耶和华见证人吧？", "zh-Hant": "才是真正的耶和華見證人吧？"}
     ]
@@ -1135,7 +1135,8 @@ Object.assign(comicPages, {
   "0541": {
     height: 900.0,
     mask: "masks/0541.png",
-    original: "지능 혹은 재능 대신 노력에 대한 칭찬을 받은 아이들은 자라서 깜지나 필사 같은 것들을 열심히 하게 됩니다 그리고 꾸준히 작업물을 만들게 됩니다",
+    original: "지능 혹은 재능 대신 노력에 대한 칭찬을 받은 아이들은 자라서 깜지나 필사 같은 것들을 열심히 하게 됩니다 노력 그리고 꾸준히 작업물을 만들게 됩니다",
+    transcript: {"ko":"지능 혹은 재능 대신 노력에 대한 칭찬을 받은 아이들은 자라서 깜지나 필사 같은 것들을 열심히 하게 됩니다 노력 그리고 꾸준히 작업물을 만들게 됩니다","en":"Kids praised for effort rather than brains or talent grow up to fill pages with the same words and diligently copy things out by hand. Effort And they keep turning out work.","ja":"頭のよさや才能よりも、努力を褒められた子は、 大きくなると、書き取りや書き写しにせっせと励むようになります。 努力 そしてこつこつと作品を作り続けます。","zh-Hans":"那些因为努力，而不是因为聪明或有天分受到表扬的孩子， 长大后就会认认真真地写满一页页重复的字，抄写文章。 努力 然后持续不断地做出作品。","zh-Hant":"那些因為努力，而不是因為聰明或有天分受到稱讚的孩子， 長大後就會認認真真地寫滿一頁頁重複的字，抄寫文章。 努力 然後持續不斷地做出作品。"},
     lines: [
       {"x": 27.0, "y": 184.38, "width": 403, "size": 25, "en": "Kids praised for effort\nrather than brains or talent", "ja": "頭のよさや才能よりも、\n努力を褒められた子は、", "zh-Hans": "那些因为努力，而不是因为\n聪明或有天分受到表扬的孩子，", "zh-Hant": "那些因為努力，而不是因為\n聰明或有天分受到稱讚的孩子，"},
       {"x": 465.75, "y": 184.38, "width": 403, "size": 25, "en": "grow up to fill pages with the same words\nand diligently copy things out by hand.", "ja": "大きくなると、書き取りや書き写しに\nせっせと励むようになります。", "zh-Hans": "长大后就会认认真真地\n写满一页页重复的字，抄写文章。", "zh-Hant": "長大後就會認認真真地\n寫滿一頁頁重複的字，抄寫文章。"},
@@ -1847,7 +1848,7 @@ Object.assign(comicPages, {
     mask: "masks/0278.png",
     original: "그거 알아? 삶에는 의미가 없지만 사실 그럼으로써 오히려 의미를 갖게 된다는 거? 삶의 의미는 내가 만들어가는 거야! 뭘로. 니 삶으로? 어",
     lines: [
-      {"x": 27.62, "y": 171.62, "width": 403, "size": 24, "en": "You know how life's meaningless,\nand that's actually what gives it\nmeaning?", "ja": "人生に意味はないけど、むしろ\nだからこそ意味が生まれるって、\n知ってた？", "zh-Hans": "你知道吗？人生没有意义，\n但恰恰因为这样，\n它反而有了意义。", "zh-Hant": "你知道嗎？人生沒有意義，\n但恰恰因為這樣，\n它反而有了意義。"},
+      {"x": 27.62, "y": 171.62, "width": 403, "size": 24, "en": "You know how life's meaningless,\nand that's actually what gives it\nmeaning?", "ja": "知ってた？ 人生に意味がないからこそ、\n逆に意味が生まれるんだって。", "zh-Hans": "你知道吗？人生没有意义，\n反而正因为这样才有了意义。", "zh-Hant": "你知道嗎？人生沒有意義，\n反而正因為這樣才有了意義。"},
       {"x": 465.75, "y": 172.62, "width": 403, "size": 25, "en": "I make my own meaning in life!", "ja": "生きる意味は自分で作るんだ！", "zh-Hans": "人生的意义，要靠我自己去创造！", "zh-Hant": "人生的意義，要靠我自己去創造！"},
       {"x": 436.62, "y": 484.25, "width": 223, "size": 24, "align": "end", "en": "With what? Your life?", "ja": "何で？ お前の人生で？", "zh-Hans": "拿什么？拿你的人生？", "zh-Hant": "拿什麼？拿你的人生？"},
       {"x": 465.75, "y": 486.25, "width": 403, "size": 26, "en": "Yeah.", "ja": "うん。", "zh-Hans": "嗯。", "zh-Hant": "嗯。"}
@@ -3334,10 +3335,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1372.png",
     original: "왜 사는지 모르겠는데 굳이 살기 누구처럼 얍삽하게 의미 안 찾고 진짜 삶을 직접 삶 얍삽이 관성으로도 살지 않음 걍 공허함에서 헤엄침",
+    transcript: {"ko":"왜 사는지 모르겠는데 굳이 살기 누구처럼 얍삽하게 의미 안 찾고 진짜 삶을 직접 삶 얍삽이 관성으로도 살지 않음 걍 공허함에서 헤엄침","en":"No idea why I’m alive. Living anyway. I don’t cheat and find meaning like some people. I actually live. Cheater! I don’t coast on inertia either. Just swimming in the void.","ja":"なんで生きてるか知らんけど、あえて生きる。 誰かさんみたいに意味を探してズルせず、自分で人生を生きる ズルい奴 惰性で生きてもいない。 ただ虚無の中を泳いでる。","zh-Hans":"不知道为什么活着，偏要活。 才不像某些人，靠找意义这种损招。亲自过我的人生。 耍赖鬼 我也不是靠惯性活着。 就在虚无里游泳。","zh-Hant":"不知道為什麼活著，偏要活。 才不像某些人，靠找意義這種賤招。親自過我的人生。 耍賴鬼 我也不是靠慣性活著。 就在虛無裡游泳。"},
     lines: [
       {"x": 35.12, "y": 177.88, "width": 400, "size": 23, "en": "No idea why I’m alive. Living anyway.", "ja": "なんで生きてるか知らんけど、あえて生きる。", "zh-Hans": "不知道为什么活着，偏要活。", "zh-Hant": "不知道為什麼活著，偏要活。"},
-      {"x": 464.5, "y": 177.88, "width": 399, "size": 21, "en": "I don’t pull that cheap “find meaning” trick\nlike some people. I live it.", "ja": "誰かさんみたいに意味を見つけてズルせず、\n本物の人生を自分で生きる。", "zh-Hans": "才不像某些人，靠找意义这种损招。\n我亲自过真正的人生。", "zh-Hant": "才不像某些人，靠找意義這種賤招。\n我親自過真正的人生。"},
-      {"x": 705.5, "y": 324.88, "width": 71, "size": 17, "align": "middle", "en": "Cheap!", "ja": "せこっ。", "zh-Hans": "真赖。", "zh-Hant": "好賤。"},
+      {"x": 464.5, "y": 177.88, "width": 399, "size": 21, "en": "I don’t cheat and find meaning like some people.\nI actually live.", "ja": "誰かさんみたいに意味を探してズルせず、\n自分で人生を生きる", "zh-Hans": "才不像某些人，靠找意义这种损招。\n亲自过我的人生。", "zh-Hant": "才不像某些人，靠找意義這種賤招。\n親自過我的人生。"},
+      {"x": 709, "y": 324.88, "width": 62, "size": 17, "align": "middle", "en": "Cheater!", "ja": "ズルい奴", "zh-Hans": "耍赖鬼", "zh-Hant": "耍賴鬼"},
       {"x": 35.12, "y": 482.25, "width": 400, "size": 23, "en": "I don’t coast on inertia either.", "ja": "惰性で生きてもいない。", "zh-Hans": "我也不是靠惯性活着。", "zh-Hant": "我也不是靠慣性活著。"},
       {"x": 464.5, "y": 482.25, "width": 400, "size": 23, "en": "Just swimming in the void.", "ja": "ただ虚無の中を泳いでる。", "zh-Hans": "就在虚无里游泳。", "zh-Hant": "就在虛無裡游泳。"}
     ]
@@ -3361,7 +3363,7 @@ Object.assign(comicPages, {
       {"x": 35.12, "y": 188.5, "width": 400, "size": 23, "en": "Capitalist realism", "ja": "資本主義リアリズム（Capitalist realism）", "zh-Hans": "资本主义现实主义（Capitalist realism）", "zh-Hant": "資本主義現實主義（Capitalist realism）"},
       {"x": 464.5, "y": 188.5, "width": 400, "size": 23, "en": "Poverty, seen from one step away.", "ja": "一歩引いたところから眺める貧困。", "zh-Hans": "隔着一步看贫穷。", "zh-Hant": "隔著一步看貧窮。"},
       {"x": 35.12, "y": 492.25, "width": 400, "size": 23, "en": "Portraying jobs you yourself will never do\nand the like,", "ja": "自分は絶対に就かない仕事なんかを描きながら、", "zh-Hans": "描绘着自己绝不会干的工作之类的，", "zh-Hant": "描繪著自己絕不會幹的工作之類的，"},
-      {"x": 464.5, "y": 492.25, "width": 400, "size": 23, "en": "feeling sorry for yourself.", "ja": "自分を憐れむ。", "zh-Hans": "可怜自己。", "zh-Hant": "可憐自己。"}
+      {"x": 464.5, "y": 492.25, "width": 164, "size": 23, "en": "pitying yourself.", "ja": "自分を憐れむ。", "zh-Hans": "可怜自己。", "zh-Hant": "可憐自己。"}
     ]
   },
   "1383": {
@@ -3533,12 +3535,12 @@ Object.assign(comicPages, {
   "1416": {
     height: 900.0,
     mask: "masks/1416.png",
-    original: "잊어버릴까봐 기록한다 그 담에 맘편하게 잊어버림 그러다가 이제 그나마의 연속성도 상실해버리고 자아가 없어짐 어차피 자아는 허구였기 때문에",
+    original: "잊어버릴까봐 기록한다 그담에 맘편하게 잊어버림 그러다가 이제 그나마의 연속성도 상실해버리고 자아가 없어짐 어차피 자아는 허구였기 때문에",
     lines: [
       {"x": 35.12, "y": 183.5, "width": 400, "size": 23, "en": "I write it down in case I forget.", "ja": "忘れそうだから書き留める。", "zh-Hans": "我怕自己忘了，就记下来。", "zh-Hant": "我怕自己忘了，就記下來。"},
       {"x": 464.5, "y": 183.5, "width": 400, "size": 23, "en": "Then I can forget it in peace.", "ja": "そしたら安心して忘れる。", "zh-Hans": "然后就能放心地忘了。", "zh-Hant": "然後就能放心地忘了。"},
       {"x": 35.12, "y": 487.88, "width": 400, "size": 23, "en": "And there goes what little continuity I had.", "ja": "そうやって、わずかに残ってたつながりまで\n失くして、", "zh-Hans": "就这样，连仅剩的一点连续性也没了。", "zh-Hant": "就這樣，連僅剩的一點連續性也沒了。"},
-      {"x": 464.5, "y": 487.88, "width": 400, "size": 23, "en": "And my sense of self is gone. It was fiction anyway.", "ja": "自我が消える。どうせ自我なんて\n作り話だったから。", "zh-Hans": "自我也没了。反正自我本来就是虚构的。", "zh-Hant": "自我也沒了。反正自我本來就是虛構的。"}
+      {"x": 464.5, "y": 487.88, "width": 400, "size": 23, "en": "And there goes the self.\nIt was fiction anyway.", "ja": "自我が消える。どうせ自我なんて\n作り話だったから。", "zh-Hans": "自我也没了。反正自我本来就是虚构的。", "zh-Hant": "自我也沒了。反正自我本來就是虛構的。"}
     ]
   },
   "1417": {
@@ -3575,7 +3577,8 @@ Object.assign(comicPages, {
   "1421": {
     height: 900.0,
     mask: "masks/1421.png",
-    original: "문득 이제 출근 준비하는데 죽고 싶은 맘이 안 생김을 깨달음 미래가 조금 밝게 느껴짐 (남아있는 다음 차력쇼 백만 개) 다시 죽고 싶어짐",
+    original: "문득 이제 출근 준비하는데 죽고 싶은 맘이 안 생김을 깨달음 ! 미래가 조금 밝게 느껴짐 (남아있는 다음 차력쇼 백 만 개) 다시 죽고 싶어짐",
+    transcript: {"ko":"문득 이제 출근 준비하는데 죽고 싶은 맘이 안 생김을 깨달음 ! 미래가 조금 밝게 느껴짐 (남아있는 다음 차력쇼 백 만 개) 다시 죽고 싶어짐","en":"Getting ready for work, it suddenly hits me. I don’t feel like dying anymore. ! The future looks a little brighter. (A million feats of strength still to go) I want to die again.","ja":"ふと気づいた。今、出勤の支度をしてて、死にたいって気持ちが湧いてこない。 ! 未来が少し明るく見える。 （この先に控える力自慢ショー、あと百万回） また死にたくなった。","zh-Hans":"准备上班时突然发现，我居然没有冒出想死的念头。 ! 未来好像亮了一点。 （接下来还有一百万场大力士表演） 我又想死了。","zh-Hant":"準備上班時突然發現，我居然沒有冒出想死的念頭。 ! 未來好像亮了一點。 （接下來還有一百萬場大力士表演） 我又想死了。"},
     lines: [
       {"x": 35.12, "y": 186.88, "width": 402, "size": 21, "en": "Getting ready for work, it suddenly hits me.\nI don’t feel like dying anymore.", "ja": "ふと気づいた。今、出勤の支度をしてて、\n死にたいって気持ちが湧いてこない。", "zh-Hans": "准备上班时突然发现，\n我居然没有冒出想死的念头。", "zh-Hant": "準備上班時突然發現，\n我居然沒有冒出想死的念頭。"},
       {"x": 464.5, "y": 187.88, "width": 400, "size": 23, "en": "The future looks a little brighter.", "ja": "未来が少し明るく見える。", "zh-Hans": "未来好像亮了一点。", "zh-Hant": "未來好像亮了一點。"},
