@@ -4,11 +4,12 @@ Object.assign(comicPages, {
     height: 716.25,
     mask: "masks/0003.png",
     original: "전부 내 망상이라는 걸 깨닫는 순간을 견딜 수가 없다 나를 믿을 수 없다는 생각이 아무데나 기대게 해 무너져내리지 않으려고 억지로 부들부들 떨며 버티지만 차라리 그냥 누군가 빨리 나를 넘어트리고 짓밟아주기를",
+    transcript: {"ko":"전부 내 망상이라는 걸 깨닫는 순간을 견딜 수가 없다 나를 믿을 수 없다는 생각이 아무데나 기대게 해 무너져내리지 않으려고 억지로 부들부들 떨며 버티지만 차라리 그냥 누군가 빨리 나를 넘어트리고 짓밟아주기를","en":"I can’t bear the moment I realize it was all in my head. When I can’t trust myself, I lean on anything. I tremble and strain to keep from falling apart. If only someone would hurry up, knock me over and trample me…","ja":"全部私の妄想だったと気づくあの瞬間に耐えられない。 自分が信じられなくて、何にでも寄りかかる。 崩れまいと、ぶるぶる震えて必死に踏ん張るけど いっそ誰か、早く私を倒して踏みつけてくれたら。","zh-Hans":"我受不了发现这一切都是自己妄想的那一刻。 我信不过自己，只好见什么就靠什么。 我浑身发抖，拼命撑着，不让自己垮掉。 倒不如有个人快点过来，把我推倒，踩在脚下。","zh-Hant":"我受不了發現這一切都是自己妄想的那一刻。 我信不過自己，只好見什麼就靠什麼。 我渾身發抖，拚命撐著，不讓自己垮掉。 倒不如有個人快點過來，把我推倒，踩在腳下。"},
     lines: [
       {"x": 28.21, "y": 95.55, "width": 401.57, "size": 26.23, "en": "I can’t bear the moment I realize\nit was all in my head.", "ja": "全部私の妄想だったと気づく\nあの瞬間に耐えられない。", "zh-Hans": "我受不了发现这一切\n都是自己妄想的那一刻。", "zh-Hant": "我受不了發現這一切\n都是自己妄想的那一刻。"},
       {"x": 466.34, "y": 95.55, "width": 395.52, "size": 26.23, "en": "When I can’t trust myself,\nI lean on anything.", "ja": "自分が信じられなくて、\n何にでも寄りかかる。", "zh-Hans": "我信不过自己，\n只好见什么就靠什么。", "zh-Hant": "我信不過自己，\n只好見什麼就靠什麼。"},
       {"x": 28.21, "y": 406.18, "width": 399.55, "size": 26.23, "en": "I tremble and strain\nto keep from falling apart.", "ja": "崩れまいと、ぶるぶる震えて\n必死に踏ん張るけど", "zh-Hans": "我浑身发抖，拼命撑着，\n不让自己垮掉。", "zh-Hant": "我渾身發抖，拚命撐著，\n不讓自己垮掉。"},
-      {"x": 466.34, "y": 406.18, "width": 401.57, "size": 26.23, "en": "If only someone would hurry up,\nknock me down and trample me.", "ja": "いっそ誰か、早く私を\n倒して踏みつけてくれたら。", "zh-Hans": "倒不如有个人快点过来，\n把我推倒，踩在脚下。", "zh-Hant": "倒不如有個人快點過來，\n把我推倒，踩在腳下。"}
+      {"x": 466.34, "y": 402, "width": 401.57, "size": 23, "en": "If only someone would hurry up,\nknock me over and trample me…", "ja": "いっそ誰か、早く私を\n倒して踏みつけてくれたら。", "zh-Hans": "倒不如有个人快点过来，\n把我推倒，踩在脚下。", "zh-Hant": "倒不如有個人快點過來，\n把我推倒，踩在腳下。"}
     ]
   },
   "0009": {
@@ -761,10 +762,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0340.png",
     original: "부족한 점이 많은 것이 아니라 좋아질 점이 많은 것입니다 가난한 것이 아니라 벌어야 할 돈이 많은 것입니다 우울한 게 아니라 행복할 점이 많은 것입니다 변명이 많은 게 아니라 인생에 이야기가 많은 것입니다",
+    transcript: {"ko":"부족한 점이 많은 것이 아니라 좋아질 점이 많은 것입니다 가난한 것이 아니라 벌어야 할 돈이 많은 것입니다 우울한 게 아니라 행복할 점이 많은 것입니다 변명이 많은 게 아니라 인생에 이야기가 많은 것입니다","en":"You don’t have a lot of flaws. You have lots of room to improve. You’re not poor. You have lots of money left to earn. You’re not depressed. You have lots of reasons to be happy. You don’t have a lot of excuses. Your life has a lot of stories.","ja":"欠点が多いのではありません。伸びしろが多いのです。 貧しいのではありません。これから稼ぐべきお金が多いのです。 憂うつなのではありません。幸せになれるところが多いのです。 言い訳が多いのではありません。人生に物語が多いのです。","zh-Hans":"你缺点不多，只是可以进步的地方多。 你不穷，只是要赚的钱多。 你不抑郁，只是能变得开心的地方多。 你不是借口多，而是人生故事多。","zh-Hant":"你缺點不多，只是可以進步的地方多。 你不窮，只是要賺的錢多。 你不憂鬱，只是能變得開心的地方多。 你不是藉口多，而是人生故事多。"},
     lines: [
       {"x": 27.62, "y": 176.12, "width": 403, "size": 26, "en": "You don’t have a lot of flaws.\nYou have lots of room to improve.", "ja": "欠点が多いのではありません。\n伸びしろが多いのです。", "zh-Hans": "你缺点不多，\n只是可以进步的地方多。", "zh-Hant": "你缺點不多，\n只是可以進步的地方多。"},
       {"x": 465.75, "y": 176.12, "width": 403, "size": 26, "en": "You’re not poor.\nYou have lots of money left to earn.", "ja": "貧しいのではありません。\nこれから稼ぐべきお金が多いのです。", "zh-Hans": "你不穷，\n只是要赚的钱多。", "zh-Hant": "你不窮，\n只是要賺的錢多。"},
-      {"x": 27.62, "y": 486.75, "width": 403, "size": 26, "en": "You’re not depressed.\nYou have lots of things to be happy about.", "ja": "憂うつなのではありません。\n幸せになれるところが多いのです。", "zh-Hans": "你不抑郁，\n只是能变得开心的地方多。", "zh-Hant": "你不憂鬱，\n只是能變得開心的地方多。"},
+      {"x": 27.62, "y": 486.75, "width": 403, "size": 26, "en": "You’re not depressed.\nYou have lots of reasons to be happy.", "ja": "憂うつなのではありません。\n幸せになれるところが多いのです。", "zh-Hans": "你不抑郁，\n只是能变得开心的地方多。", "zh-Hant": "你不憂鬱，\n只是能變得開心的地方多。"},
       {"x": 465.75, "y": 486.75, "width": 403, "size": 26, "en": "You don’t have a lot of excuses.\nYour life has a lot of stories.", "ja": "言い訳が多いのではありません。\n人生に物語が多いのです。", "zh-Hans": "你不是借口多，\n而是人生故事多。", "zh-Hant": "你不是藉口多，\n而是人生故事多。"}
     ]
   },
@@ -828,11 +830,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0368.png",
     original: "삶에 제일 비관적인 사람들은, 그냥 묵묵하게 열심히 사는 사람들 아닐까 사실 궁시렁대는 것조차 너무 희망적이니까 어쩌면 작은 신음도 지금 당장은 최선을 다해 발버둥치는 것 말고는 아무것도 소용없다고 그냥",
+    transcript: {"ko":"삶에 제일 비관적인 사람들은, 그냥 묵묵하게 열심히 사는 사람들 아닐까 사실 궁시렁대는 것조차 너무 희망적이니까 어쩌면 작은 신음도 지금 당장은 최선을 다해 발버둥치는 것 말고는 아무것도 소용없다고 그냥","en":"Maybe the biggest pessimists are the ones who just quietly work hard at living. Even grumbling takes too much hope. Maybe even a little groan. Right now, nothing helps but struggling with everything you’ve got. Just…","ja":"いちばん悲観的なのは、ただ黙々と懸命に生きてる人たちかも。 愚痴さえ、まだ希望に満ちすぎてる。 小さなうめき声さえ、ひょっとして。 今はもう、必死にもがくほか何をしたって無駄だって、ただ。","zh-Hans":"最悲观的人，也许就是那些只管埋头认真过日子的人。 毕竟连发牢骚都嫌太乐观。 也许连轻轻哼一声都是。 眼下除了拼命挣扎，做什么都没用，就只是……","zh-Hant":"最悲觀的人，也許就是那些只管埋頭認真過日子的人。 畢竟連發牢騷都嫌太樂觀。 也許連輕輕哼一聲都是。 眼下除了拚命掙扎，做什麼都沒用，就只是……"},
     lines: [
-      {"x": 27.62, "y": 173.62, "width": 403, "size": 22, "en": "Maybe the real pessimists are the ones\nwho just quietly get on with life.", "ja": "いちばん悲観的なのは、ただ黙々と\n懸命に生きてる人たちかも。", "zh-Hans": "最悲观的人，也许就是那些\n只管埋头认真过日子的人。", "zh-Hant": "最悲觀的人，也許就是那些\n只管埋頭認真過日子的人。"},
+      {"x": 27.62, "y": 173.62, "width": 403, "size": 22, "en": "Maybe the biggest pessimists are the ones\nwho just quietly work hard at living.", "ja": "いちばん悲観的なのは、ただ黙々と\n懸命に生きてる人たちかも。", "zh-Hans": "最悲观的人，也许就是那些\n只管埋头认真过日子的人。", "zh-Hant": "最悲觀的人，也許就是那些\n只管埋頭認真過日子的人。"},
       {"x": 465.75, "y": 173.62, "width": 403, "size": 23, "en": "Even grumbling takes too much hope.", "ja": "愚痴さえ、まだ希望に満ちすぎてる。", "zh-Hans": "毕竟连发牢骚都嫌太乐观。", "zh-Hant": "畢竟連發牢騷都嫌太樂觀。"},
       {"x": 27.62, "y": 485.25, "width": 403, "size": 24, "en": "Maybe even a little groan.", "ja": "小さなうめき声さえ、ひょっとして。", "zh-Hans": "也许连轻轻哼一声都是。", "zh-Hant": "也許連輕輕哼一聲都是。"},
-      {"x": 465.75, "y": 485.25, "width": 403, "size": 23, "en": "Right now all you can do is struggle\nwith everything you’ve got. Just…", "ja": "今はもう、必死にもがくほか\n何をしたって無駄だって、ただ。", "zh-Hans": "眼下除了拼命挣扎，\n做什么都没用，就只是……", "zh-Hant": "眼下除了拚命掙扎，\n做什麼都沒用，就只是……"}
+      {"x": 465.75, "y": 485.25, "width": 403, "size": 23, "en": "Right now, nothing helps but struggling\nwith everything you’ve got. Just…", "ja": "今はもう、必死にもがくほか\n何をしたって無駄だって、ただ。", "zh-Hans": "眼下除了拼命挣扎，\n做什么都没用，就只是……", "zh-Hant": "眼下除了拚命掙扎，\n做什麼都沒用，就只是……"}
     ]
   },
   "0370": {
@@ -1295,11 +1298,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0612.png",
     original: "개미 한 마리는 어딜 가는지 알 수가 없지만 한 마리씩 내보내다보면 그것들이 어디를 향하는지 보이겠지 몇 마리는 헤매고 있어도 마침내 그 행렬이 향하는 곳을 알게 되면 그땐 너무 늦었고 돌이킬 수 없겠지만",
+    transcript: {"ko":"개미 한 마리는 어딜 가는지 알 수가 없지만 한 마리씩 내보내다보면 그것들이 어디를 향하는지 보이겠지 몇 마리는 헤매고 있어도 마침내 그 행렬이 향하는 곳을 알게 되면 그땐 너무 늦었고 돌이킬 수 없겠지만","en":"You can’t tell where a single ant is headed. But send them out one by one and you’ll see where they’re going. A few may wander. But when you finally see where the line is heading, it’ll be too late to turn back.","ja":"アリ一匹では、どこへ行くのかわからないけど、 一匹ずつ送り出せば、行き先も見えてくるだろう。 何匹かは迷っても、ようやく行列の行き先がわかる頃には、 もう遅くて、後戻りはできないけど。","zh-Hans":"光看一只蚂蚁，你猜不出它要去哪儿。 可一只只放出去，就能看出它们往哪儿走了吧。 就算有几只迷了路，等你终于看清整支队伍要去哪儿， 那时候也太迟了，已经回不了头。","zh-Hant":"光看一隻螞蟻，你猜不出牠要去哪裡。 可一隻隻放出去，就能看出牠們往哪裡走了吧。 就算有幾隻迷了路，等你終於看清整支隊伍要去哪裡， 那時候也太遲了，已經回不了頭。"},
     lines: [
       {"x": 27.62, "y": 173.5, "width": 403, "size": 24, "en": "You can’t tell where a single ant is headed.", "ja": "アリ一匹では、\nどこへ行くのかわからないけど、", "zh-Hans": "光看一只蚂蚁，\n你猜不出它要去哪儿。", "zh-Hant": "光看一隻螞蟻，\n你猜不出牠要去哪裡。"},
-      {"x": 465.75, "y": 173.5, "width": 403, "size": 24, "en": "But if you let them out one by one,\nyou’ll see which way they’re going.", "ja": "一匹ずつ送り出せば、\n行き先も見えてくるだろう。", "zh-Hans": "可一只只放出去，\n就能看出它们往哪儿走了吧。", "zh-Hant": "可一隻隻放出去，\n就能看出牠們往哪裡走了吧。"},
+      {"x": 465.75, "y": 171, "width": 403, "size": 21, "en": "But send them out one by one\nand you’ll see where they’re going.", "ja": "一匹ずつ送り出せば、\n行き先も見えてくるだろう。", "zh-Hans": "可一只只放出去，\n就能看出它们往哪儿走了吧。", "zh-Hant": "可一隻隻放出去，\n就能看出牠們往哪裡走了吧。"},
       {"x": 27.62, "y": 484.12, "width": 403, "size": 24, "en": "A few may wander. But when you finally\nsee where the line is heading,", "ja": "何匹かは迷っても、ようやく\n行列の行き先がわかる頃には、", "zh-Hans": "就算有几只迷了路，等你终于\n看清整支队伍要去哪儿，", "zh-Hant": "就算有幾隻迷了路，等你終於\n看清整支隊伍要去哪裡，"},
-      {"x": 465.75, "y": 484.12, "width": 403, "size": 24, "en": "it’ll be too late to turn any of it back.", "ja": "もう遅くて、後戻りはできないけど。", "zh-Hans": "那时候也太迟了，已经回不了头。", "zh-Hant": "那時候也太遲了，已經回不了頭。"}
+      {"x": 465.75, "y": 484.12, "width": 403, "size": 24, "en": "it’ll be too late to turn back.", "ja": "もう遅くて、後戻りはできないけど。", "zh-Hans": "那时候也太迟了，已经回不了头。", "zh-Hant": "那時候也太遲了，已經回不了頭。"}
     ]
   },
   "0655": {
@@ -3352,11 +3356,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1368.png",
     original: "사람은 주변에서 소소한 행복들을 집어먹으며 묵묵하게 삶을 살아내는 것이 미덕이지만 어떤 생명은 그렇게 묵묵하게 살아내면 혐오스러워지는 것처럼 사라져 특정 집단들에게만 허락된 가치 그런 게 바로 허상이다",
+    transcript: {"ko":"사람은 주변에서 소소한 행복들을 집어먹으며 묵묵하게 삶을 살아내는 것이 미덕이지만 어떤 생명은 그렇게 묵묵하게 살아내면 혐오스러워지는 것처럼 사라져 특정 집단들에게만 허락된 가치 그런 게 바로 허상이다","en":"For people, it’s a virtue to pick up life’s little joys, nibble on them, and quietly carry on. Yet some creatures are deemed disgusting for quietly doing just that. Get lost. A value only certain groups are allowed to have. That’s what an illusion is.","ja":"人間なら、身の回りの小さな幸せをつまんで食べながら、黙々と生き抜くのは美徳とされるけれど、 まったく同じように黙々と生きて、気味悪がられる生き物もいる。 消えろ。 一部の集団だけに許された価値。 そういうものこそが幻だ。","zh-Hans":"对于人来说，捡起身边的小确幸，一口口吃下去，默默地过日子，是一种美德。 可有些生物同样默默地过日子，却只会惹人嫌恶。 滚开。 只有某些群体才配享有的价值。 这就是幻象。","zh-Hant":"對人來說，撿起身邊的小確幸，一口口吃下去，默默地過日子，是一種美德。 可有些生物同樣默默地過日子，卻只會惹人嫌惡。 滾開。 只有某些群體才配享有的價值。 這就是幻象。"},
     lines: [
       {"x": 35.12, "y": 180.38, "width": 400, "size": 22, "en": "For people, it’s a virtue to pick up\nlife’s little joys, nibble on them,\nand quietly carry on.", "ja": "人間なら、身の回りの小さな幸せを\nつまんで食べながら、黙々と生き抜くのは\n美徳とされるけれど、", "zh-Hans": "对于人来说，捡起身边的小确幸，\n一口口吃下去，默默地过日子，\n是一种美德。", "zh-Hant": "對人來說，撿起身邊的小確幸，\n一口口吃下去，默默地過日子，\n是一種美德。"},
-      {"x": 464.5, "y": 180.38, "width": 400, "size": 22, "en": "Some creatures quietly do the very same\nthing and are found repulsive.", "ja": "まったく同じように黙々と生きて、\n気味悪がられる生き物もいる。", "zh-Hans": "可有些生物同样默默地过日子，\n却只会惹人嫌恶。", "zh-Hant": "可有些生物同樣默默地過日子，\n卻只會惹人嫌惡。"},
+      {"x": 464.5, "y": 180.38, "width": 400, "size": 22, "en": "Yet some creatures are deemed disgusting\nfor quietly doing just that.", "ja": "まったく同じように黙々と生きて、\n気味悪がられる生き物もいる。", "zh-Hans": "可有些生物同样默默地过日子，\n却只会惹人嫌恶。", "zh-Hant": "可有些生物同樣默默地過日子，\n卻只會惹人嫌惡。"},
       {"x": 711.5, "y": 270.38, "width": 80, "size": 21, "align": "middle", "en": "Get lost.", "ja": "消えろ。", "zh-Hans": "滚开。", "zh-Hant": "滾開。"},
-      {"x": 35.12, "y": 484.75, "width": 400, "size": 21, "en": "A value only certain groups are allowed to have.", "ja": "一部の集団だけに許された価値。", "zh-Hans": "只对某些群体开放的价值。", "zh-Hant": "只對某些群體開放的價值。"},
+      {"x": 35.12, "y": 484.75, "width": 400, "size": 21, "en": "A value only certain groups are allowed to have.", "ja": "一部の集団だけに許された価値。", "zh-Hans": "只有某些群体才配享有的价值。", "zh-Hant": "只有某些群體才配享有的價值。"},
       {"x": 464.5, "y": 484.75, "width": 400, "size": 23, "en": "That’s what an illusion is.", "ja": "そういうものこそが幻だ。", "zh-Hans": "这就是幻象。", "zh-Hant": "這就是幻象。"}
     ]
   },
@@ -3799,9 +3804,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1454.png",
     original: "오늘 하루가 의미 없이 지나갈까 하는 개좆밥 불안에 간지럽던 때 지금은 하루가 너무 빨라 의미 없이 지나가도 아무도 몰라 하루가 있나? 하루가 없어 그냥 지나가고 갈려버린 왜 이렇게 너무 많은 세월만 있어",
+    transcript: {"ko":"오늘 하루가 의미 없이 지나갈까 하는 개좆밥 불안에 간지럽던 때 지금은 하루가 너무 빨라 의미 없이 지나가도 아무도 몰라 하루가 있나? 하루가 없어 그냥 지나가고 갈려버린 왜 이렇게 너무 많은 세월만 있어","en":"Back when that petty fucking fear tickled me, the fear I’d let today go by for nothing. Now a day goes by so fast nobody notices if it means nothing. Is there even such a thing as a day? There are no days. Just the years that went by, ground to bits. Why are there so many?","ja":"今日が無意味に過ぎたらどうしよう、なんてクソしょぼい不安がくすぐったかった頃。 今は一日が速すぎて、無意味に過ぎても誰も気づかない。 一日なんてある？ 一日なんてない。ただ過ぎ去って、すり潰された歳月ばかり。なんでこんなにたくさん。","zh-Hans":"那时候，怕一天白过的那点屁大不安，挠得心里发痒。 现在一天快得，就算白过了也没人知道。 还有所谓的“一天”吗？ 没有什么一天。只有那些过去了、被碾碎了的岁月。怎么会有这么多。","zh-Hant":"那時候，怕一天白過的那點屁大不安，撓得心裡發癢。 現在一天快得，就算白過了也沒人知道。 還有所謂的「一天」嗎？ 沒有什麼一天。只有那些過去了、被碾碎了的歲月。怎麼會有這麼多。"},
     lines: [
-      {"x": 35.12, "y": 180.62, "width": 401, "size": 21, "en": "Back when it tickled, that pissant worry\nthat today might go by without meaning a thing.", "ja": "今日が無意味に過ぎたらどうしよう、なんて\nクソしょぼい不安がくすぐったかった頃。", "zh-Hans": "那时候，怕一天白过的那点屁大不安，\n挠得心里发痒。", "zh-Hant": "那時候，怕一天白過的那點屁大不安，\n撓得心裡發癢。"},
-      {"x": 464.5, "y": 181.62, "width": 402, "size": 21, "en": "Now a day goes by so fast nobody notices\nif it didn’t mean a thing.", "ja": "今は一日が速すぎて、無意味に過ぎても\n誰も気づかない。", "zh-Hans": "现在一天快得，就算白过了\n也没人知道。", "zh-Hant": "現在一天快得，就算白過了\n也沒人知道。"},
+      {"x": 35.12, "y": 180.62, "width": 401, "size": 21, "en": "Back when that petty fucking fear tickled me,\nthe fear I’d let today go by for nothing.", "ja": "今日が無意味に過ぎたらどうしよう、なんて\nクソしょぼい不安がくすぐったかった頃。", "zh-Hans": "那时候，怕一天白过的那点屁大不安，\n挠得心里发痒。", "zh-Hant": "那時候，怕一天白過的那點屁大不安，\n撓得心裡發癢。"},
+      {"x": 464.5, "y": 178, "width": 402, "size": 20, "en": "Now a day goes by so fast nobody notices\nif it means nothing.", "ja": "今は一日が速すぎて、無意味に過ぎても\n誰も気づかない。", "zh-Hans": "现在一天快得，就算白过了\n也没人知道。", "zh-Hant": "現在一天快得，就算白過了\n也沒人知道。"},
       {"x": 35.12, "y": 486.0, "width": 400, "size": 23, "en": "Is there even such a thing as a day?", "ja": "一日なんてある？", "zh-Hans": "还有所谓的“一天”吗？", "zh-Hant": "還有所謂的「一天」嗎？"},
       {"x": 464.5, "y": 486.0, "width": 400, "size": 21, "en": "There are no days. Just the years that went by,\nground to bits. Why are there so many?", "ja": "一日なんてない。ただ過ぎ去って、すり潰された\n歳月ばかり。なんでこんなにたくさん。", "zh-Hans": "没有什么一天。只有那些过去了、被碾碎了的岁月。\n怎么会有这么多。", "zh-Hant": "沒有什麼一天。只有那些過去了、被碾碎了的歲月。\n怎麼會有這麼多。"}
     ]
@@ -4228,11 +4234,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1249.png",
     original: "가끔 비둘기를 볼 때 느끼는 우울함은 우리처럼 집을 짓고 새끼도 낳고 가정을 꾸리는 존재들이 우리 옆에서 거리에 함부로 버려진 쓰레기처럼 초라하게 살아가는데 그것이 그냥 내가 포함된 풍경이라는 사실 때문일까",
+    transcript: {"ko":"가끔 비둘기를 볼 때 느끼는 우울함은 우리처럼 집을 짓고 새끼도 낳고 가정을 꾸리는 존재들이 우리 옆에서 거리에 함부로 버려진 쓰레기처럼 초라하게 살아가는데 그것이 그냥 내가 포함된 풍경이라는 사실 때문일까","en":"That sadness I sometimes feel when I see pigeons… They build homes, have young, raise families just like us, yet right beside us they eke out a life like trash tossed onto the street. Is it because that’s just part of the scenery, and so am I?","ja":"鳩を見ると時々感じる、あの憂うつは、 私たちと同じように家を作り、子を産んで家庭を築く生き物が、 すぐそばで、道端に投げ捨てられたゴミのように、みすぼらしく生きている。 それがただの風景で、そこに私も含まれているからだろうか。","zh-Hans":"有时看见鸽子，心里会涌起一阵忧郁。 它们也像我们一样筑巢、生儿育女、有自己的家， 却就在我们身边，像随手丢在街上的垃圾一样，活得那么寒酸。 是因为这一切只是街景，而我也在这幅景里吗？","zh-Hant":"有時看見鴿子，心裡會湧起一陣憂鬱。 牠們也像我們一樣築巢、生兒育女、有自己的家， 卻就在我們身邊，像隨手丟在街上的垃圾一樣，活得那麼寒酸。 是因為這一切只是街景，而我也在這幅景裡嗎？"},
     lines: [
       {"x": 35.12, "y": 186.0, "width": 403, "size": 23, "en": "That sadness I sometimes feel\nwhen I see pigeons…", "ja": "鳩を見ると時々感じる、あの憂うつは、", "zh-Hans": "有时看见鸽子，心里会涌起一阵忧郁。", "zh-Hant": "有時看見鴿子，心裡會湧起一陣憂鬱。"},
       {"x": 464.5, "y": 186.0, "width": 403, "size": 23, "en": "They build homes, have young,\nraise families just like us,", "ja": "私たちと同じように家を作り、\n子を産んで家庭を築く生き物が、", "zh-Hans": "它们也像我们一样筑巢、生儿育女、\n有自己的家，", "zh-Hant": "牠們也像我們一樣築巢、生兒育女、\n有自己的家，"},
       {"x": 35.12, "y": 489.75, "width": 403, "size": 23, "en": "yet right beside us they eke out a life\nlike trash tossed onto the street.", "ja": "すぐそばで、道端に投げ捨てられたゴミの\nように、みすぼらしく生きている。", "zh-Hans": "却就在我们身边，像随手丢在街上的\n垃圾一样，活得那么寒酸。", "zh-Hant": "卻就在我們身邊，像隨手丟在街上的\n垃圾一樣，活得那麼寒酸。"},
-      {"x": 464.5, "y": 489.75, "width": 403, "size": 23, "en": "Is it because that’s simply the scenery,\nand I’m part of it too?", "ja": "それがただの風景で、そこに私も\n含まれているからだろうか。", "zh-Hans": "是因为这一切只是街景，\n而我也在这幅景里吗？", "zh-Hant": "是因為這一切只是街景，\n而我也在這幅景裡嗎？"}
+      {"x": 464.5, "y": 489.75, "width": 403, "size": 23, "en": "Is it because that’s just part of the scenery,\nand so am I?", "ja": "それがただの風景で、そこに私も\n含まれているからだろうか。", "zh-Hans": "是因为这一切只是街景，\n而我也在这幅景里吗？", "zh-Hant": "是因為這一切只是街景，\n而我也在這幅景裡嗎？"}
     ]
   },
   "1252": {
@@ -4394,11 +4401,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1334.png",
     original: "우주 앞의 나의 고민이란 어찌나 티끌처럼 작고 사소한지 꼬마의 손끝에서 짓이겨지는 개미처럼 그래서 개미가 자신의 죽음을 티끌 날리듯 관조하고 아무도 개미가 자신의 죽음을 관조를 하든 말든 관심 없는 것처럼",
+    transcript: {"ko":"우주 앞의 나의 고민이란 어찌나 티끌처럼 작고 사소한지 꼬마의 손끝에서 짓이겨지는 개미처럼 그래서 개미가 자신의 죽음을 티끌 날리듯 관조하고 아무도 개미가 자신의 죽음을 관조를 하든 말든 관심 없는 것처럼","en":"Before the universe, how tiny my worries are, how insignificant, like a speck of dust. Like an ant crushed under a child’s fingertip. So the ant watches its own death like a speck of dust drifting by, and just as nobody cares whether the ant contemplates its death or not…","ja":"宇宙の前では、私の悩みなんてなんてちっぽけな塵みたいなものだろう。 子どもの指先で押し潰されるアリのように。 それでアリは、塵が舞うのを眺めるように自分の死を眺める。 そのアリが自分の死を眺めようが眺めまいが、誰も気にしないように。","zh-Hans":"在宇宙面前，我的烦恼多么渺小，小得就像一粒尘埃。 就像被小孩用指尖碾死的蚂蚁。 于是蚂蚁静观自己的死亡，如同看一粒尘埃飘过， 就像谁也不在乎那只蚂蚁究竟有没有静观自己的死亡。","zh-Hant":"在宇宙面前，我的煩惱多麼渺小，小得就像一粒塵埃。 就像被小孩用指尖碾死的螞蟻。 於是螞蟻靜觀自己的死亡，如同看一粒塵埃飄過， 就像誰也不在乎那隻螞蟻究竟有沒有靜觀自己的死亡。"},
     lines: [
       {"x": 35.12, "y": 179.88, "width": 403, "size": 23, "en": "Before the universe, how tiny my worries are,\nhow insignificant, like a speck of dust.", "ja": "宇宙の前では、私の悩みなんて\nなんてちっぽけな塵みたいなものだろう。", "zh-Hans": "在宇宙面前，我的烦恼多么渺小，\n小得就像一粒尘埃。", "zh-Hant": "在宇宙面前，我的煩惱多麼渺小，\n小得就像一粒塵埃。"},
       {"x": 464.5, "y": 179.88, "width": 403, "size": 23, "en": "Like an ant crushed under\na child’s fingertip.", "ja": "子どもの指先で押し潰されるアリのように。", "zh-Hans": "就像被小孩用指尖碾死的蚂蚁。", "zh-Hant": "就像被小孩用指尖碾死的螞蟻。"},
-      {"x": 35.12, "y": 484.25, "width": 403, "size": 23, "en": "So the ant regards its own death\nas it would a mote of dust drifting by,", "ja": "それでアリは、塵が舞うのを眺めるように\n自分の死を眺める。", "zh-Hans": "于是，蚂蚁静观自己的死亡，\n就像看着一粒尘埃飘过，", "zh-Hant": "於是，螞蟻靜觀自己的死亡，\n就像看著一粒塵埃飄過，"},
-      {"x": 464.5, "y": 484.25, "width": 403, "size": 23, "en": "and who cares whether the ant\ncontemplates its death or not?", "ja": "そのアリが自分の死を眺めようが\n眺めまいが、誰も気にしないように。", "zh-Hans": "就像谁也不在乎那只蚂蚁\n究竟有没有静观自己的死亡。", "zh-Hant": "就像誰也不在乎那隻螞蟻\n究竟有沒有靜觀自己的死亡。"}
+      {"x": 35.12, "y": 480, "width": 403, "size": 21, "en": "So the ant watches its own death\nlike a speck of dust drifting by,", "ja": "それでアリは、塵が舞うのを眺めるように\n自分の死を眺める。", "zh-Hans": "于是蚂蚁静观自己的死亡，\n如同看一粒尘埃飘过，", "zh-Hant": "於是螞蟻靜觀自己的死亡，\n如同看一粒塵埃飄過，"},
+      {"x": 464.5, "y": 484.25, "width": 403, "size": 23, "en": "and just as nobody cares whether\nthe ant contemplates its death or not…", "ja": "そのアリが自分の死を眺めようが\n眺めまいが、誰も気にしないように。", "zh-Hans": "就像谁也不在乎那只蚂蚁\n究竟有没有静观自己的死亡。", "zh-Hant": "就像誰也不在乎那隻螞蟻\n究竟有沒有靜觀自己的死亡。"}
     ]
   },
   "1377": {
