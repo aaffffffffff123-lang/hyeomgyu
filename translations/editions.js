@@ -571,9 +571,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0225.png",
     original: "머릿속에서 모든 게 뒤섞인 가운데 각자의 인력으로 뭉쳐 하나의 형태를 지니게 된 생각들도 존재의 고통을 가지고 있을까 우리가 어쩔 수 없이 새끼를 쳐 고통을 증식시키는 것처럼 그것들도 울면서 다른 머릿속에 새끼를 치고",
+    transcript: {"ko":"머릿속에서 모든 게 뒤섞인 가운데 각자의 인력으로 뭉쳐 하나의 형태를 지니게 된 생각들도 존재의 고통을 가지고 있을까 우리가 어쩔 수 없이 새끼를 쳐 고통을 증식시키는 것처럼 그것들도 울면서 다른 머릿속에 새끼를 치고","en":"In the jumble of everything in my head, do the thoughts that clump together under their own gravity and take shape feel the pain of existing, too? Like us, who can’t help breeding and multiplying the pain, they breed in other heads, crying all the while.","ja":"頭の中ですべてが混ざり合う中で それぞれの引力で集まり、ひとつの形になった考えにも、存在する苦しみがあるのかな 私たちがどうしようもなく子を産んで苦しみを増やすように そいつらも泣きながらほかの頭の中で子を産んで","zh-Hans":"脑子里的一切混作一团。 那些靠各自的引力聚在一起、有了形状的念头，也会为自己的存在而痛苦吗？ 就像我们忍不住繁衍，让痛苦也跟着繁衍， 它们也一边哭，一边在别人的脑子里繁殖。","zh-Hant":"腦子裡的一切混成一團。 那些靠各自的引力聚在一起、有了形狀的念頭，也會為自己的存在而痛苦嗎？ 就像我們忍不住繁衍，讓痛苦也跟著繁衍， 它們也一邊哭，一邊在別人的腦子裡繁殖。"},
     lines: [
-      {"x": 27.0, "y": 186.25, "width": 403, "size": 24, "en": "Everything in my head gets jumbled up.", "ja": "頭の中ですべてが混ざり合う中で", "zh-Hans": "脑子里的一切混作一团。", "zh-Hant": "腦子裡的一切混成一團。"},
-      {"x": 465.75, "y": 181.25, "width": 403, "size": 24, "en": "When thoughts pull together\nunder their own gravity and take shape,\ndoes it hurt them to exist, too?", "ja": "それぞれの引力で集まり、\nひとつの形になった考えにも、\n存在する苦しみがあるのかな", "zh-Hans": "那些靠各自的引力聚在一起、\n有了形状的念头，也会为\n自己的存在而痛苦吗？", "zh-Hant": "那些靠各自的引力聚在一起、\n有了形狀的念頭，也會為\n自己的存在而痛苦嗎？"},
+      {"x": 27.0, "y": 186.25, "width": 403, "size": 24, "en": "In the jumble of everything in my head,", "ja": "頭の中ですべてが混ざり合う中で", "zh-Hans": "脑子里的一切混作一团。", "zh-Hant": "腦子裡的一切混成一團。"},
+      {"x": 465.75, "y": 181.25, "width": 403, "size": 24, "en": "do the thoughts that clump together\nunder their own gravity and take shape\nfeel the pain of existing, too?", "ja": "それぞれの引力で集まり、\nひとつの形になった考えにも、\n存在する苦しみがあるのかな", "zh-Hans": "那些靠各自的引力聚在一起、\n有了形状的念头，也会为\n自己的存在而痛苦吗？", "zh-Hant": "那些靠各自的引力聚在一起、\n有了形狀的念頭，也會為\n自己的存在而痛苦嗎？"},
       {"x": 27.0, "y": 496.88, "width": 403, "size": 24, "en": "Like us, who can’t help breeding\nand multiplying the pain,", "ja": "私たちがどうしようもなく子を産んで\n苦しみを増やすように", "zh-Hans": "就像我们忍不住繁衍，\n让痛苦也跟着繁衍，", "zh-Hant": "就像我們忍不住繁衍，\n讓痛苦也跟著繁衍，"},
       {"x": 465.75, "y": 496.88, "width": 403, "size": 24, "en": "they breed in other heads,\ncrying all the while.", "ja": "そいつらも泣きながら\nほかの頭の中で子を産んで", "zh-Hans": "它们也一边哭，\n一边在别人的脑子里繁殖。", "zh-Hant": "它們也一邊哭，\n一邊在別人的腦子裡繁殖。"}
     ]
@@ -797,11 +798,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0353.png",
     original: "내일은 오늘 이 태양이 또 뜬다 먼저 핀 꽃은 먼저 지고 늦게 핀 꽃은 철이 지났다 어리석은 자는 멀리서 행복을 찾고, 현명한 자는 그냥 안 찾는다 모든 인생은 실험이다. 더 많이 실험할수록 더 많이 늦었다.",
+    transcript: {"ko":"내일은 오늘 이 태양이 또 뜬다 먼저 핀 꽃은 먼저 지고 늦게 핀 꽃은 철이 지났다 어리석은 자는 멀리서 행복을 찾고, 현명한 자는 그냥 안 찾는다 모든 인생은 실험이다. 더 많이 실험할수록 더 많이 늦었다.","en":"Tomorrow, this same sun comes up again. Early blooms fade first. Late blooms are out of season. Fools seek happiness far away. The wise just don’t look. All life is an experiment. The more you experiment, the further behind you fall.","ja":"明日も今日と同じ太陽が昇る。 先に咲く花は先に散り、遅く咲く花はもう季節外れだ。 愚者は遠くに幸せを探し、賢者はそもそも探さない。 人生はすべて実験だ。実験を重ねるほど、ますます手遅れだ。","zh-Hans":"明天升起的还是今天这颗太阳。 早开的花先谢，晚开的花已经过季。 愚者到远处寻找幸福，智者干脆不找。 人生都是实验。实验做得越多，就越迟了。","zh-Hant":"明天升起的還是今天這顆太陽。 早開的花先謝，晚開的花已經過季。 愚者到遠處尋找幸福，智者乾脆不找。 人生都是實驗。實驗做得越多，就越遲了。"},
     lines: [
       {"x": 27.62, "y": 171.88, "width": 403, "size": 25, "en": "Tomorrow, this same sun comes up again.", "ja": "明日も今日と同じ太陽が昇る。", "zh-Hans": "明天升起的还是今天这颗太阳。", "zh-Hant": "明天升起的還是今天這顆太陽。"},
       {"x": 465.75, "y": 171.88, "width": 403, "size": 25, "en": "Early blooms fade first.\nLate blooms are out of season.", "ja": "先に咲く花は先に散り、\n遅く咲く花はもう季節外れだ。", "zh-Hans": "早开的花先谢，\n晚开的花已经过季。", "zh-Hant": "早開的花先謝，\n晚開的花已經過季。"},
       {"x": 27.62, "y": 482.5, "width": 403, "size": 25, "en": "Fools seek happiness far away.\nThe wise just don’t look.", "ja": "愚者は遠くに幸せを探し、\n賢者はそもそも探さない。", "zh-Hans": "愚者到远处寻找幸福，\n智者干脆不找。", "zh-Hant": "愚者到遠處尋找幸福，\n智者乾脆不找。"},
-      {"x": 465.75, "y": 482.5, "width": 403, "size": 25, "en": "All life is an experiment. The more\nyou experiment, the later you are.", "ja": "人生はすべて実験だ。\n実験を重ねるほど、ますます手遅れだ。", "zh-Hans": "人生都是实验。\n实验做得越多，就越迟了。", "zh-Hant": "人生都是實驗。\n實驗做得越多，就越遲了。"}
+      {"x": 465.75, "y": 482.5, "width": 403, "size": 25, "en": "All life is an experiment. The more\nyou experiment, the further behind you fall.", "ja": "人生はすべて実験だ。\n実験を重ねるほど、ますます手遅れだ。", "zh-Hans": "人生都是实验。\n实验做得越多，就越迟了。", "zh-Hant": "人生都是實驗。\n實驗做得越多，就越遲了。"}
     ]
   },
   "0357": {
@@ -2141,12 +2143,13 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1073.png",
     original: "3권을 만들며... 제 책을 돈 주고 사서 보시는 분들은 돈까지 내고 제 자아를 지탱해주는 셈 나는 나의 이 희미함과 위태로움을 불특정 다수에게 외주 맡기는 삶을 만들어가는 중인 것이죠 아 인생 별거 없두라",
+    transcript: {"ko":"3권을 만들며... 제 책을 돈 주고 사서 보시는 분들은 돈까지 내고 제 자아를 지탱해주는 셈 나는 나의 이 희미함과 위태로움을 불특정 다수에게 외주 맡기는 삶을 만들어가는 중인 것이죠 아 인생 별거 없두라","en":"Putting together Volume 3… Those of you who buy my books to read… You’re paying out of your own pocket to prop up my ego. I'm building a life where I outsource this faint, fragile sense of who I am to a bunch of strangers. Huh. Life’s no biggie.","ja":"第3巻を作りながら… お金を出して私の本を読んでくれる方は、 お金まで払って私の自我を支えてくれる。 このぼんやりした危うい自分を不特定多数に外注する。そういう人生を作ってるところなんです。 なーんだ、人生ってこんなもんか。","zh-Hans":"在编第3卷时…… 各位掏钱买我的书看， 等于是自己掏腰包撑着我的自我。 我正在把日子过成这样：把这个模糊又摇摇欲坠的自己外包给一群素不相识的人。 嗐，人生也就这么回事嘛。","zh-Hant":"在編第3集時…… 各位掏錢買我的書看， 等於是自己掏腰包撐著我的自我。 我正在把日子過成這樣：把這個模糊又搖搖欲墜的自己外包給一群素不相識的人。 嗐，人生也就這麼回事嘛。"},
     lines: [
       {"x": 21.0, "y": 139.83, "width": 840, "size": 32, "en": "Putting together Volume 3…", "ja": "第3巻を作りながら…", "zh-Hans": "在编第3卷时……", "zh-Hant": "在編第3集時……"},
       {"x": 27.0, "y": 184.5, "width": 403, "size": 24, "en": "Those of you who buy my books to read…", "ja": "お金を出して私の本を読んでくれる方は、", "zh-Hans": "各位掏钱买我的书看，", "zh-Hant": "各位掏錢買我的書看，"},
-      {"x": 465.33, "y": 184.5, "width": 403, "size": 24, "en": "You actually pay to prop\nmy ego up.", "ja": "お金まで払って私の自我を\n支えてくれる。", "zh-Hans": "等于是自己掏腰包撑着\n我的自我。", "zh-Hant": "等於是自己掏腰包撐著\n我的自我。"},
+      {"x": 465.33, "y": 184.5, "width": 403, "size": 24, "en": "You’re paying out of your own pocket\nto prop up my ego.", "ja": "お金まで払って私の自我を\n支えてくれる。", "zh-Hans": "等于是自己掏腰包撑着\n我的自我。", "zh-Hant": "等於是自己掏腰包撐著\n我的自我。"},
       {"x": 27.0, "y": 493.33, "width": 403, "size": 22, "en": "I'm building a life where I outsource\nthis faint, fragile sense of who I am\nto a bunch of strangers.", "ja": "このぼんやりした危うい自分を\n不特定多数に外注する。そういう\n人生を作ってるところなんです。", "zh-Hans": "我正在把日子过成这样：\n把这个模糊又摇摇欲坠的自己\n外包给一群素不相识的人。", "zh-Hant": "我正在把日子過成這樣：\n把這個模糊又搖搖欲墜的自己\n外包給一群素不相識的人。"},
-      {"x": 465.33, "y": 495.33, "width": 403, "size": 23, "en": "Huh. Life's no big deal.", "ja": "なーんだ、人生ってこんなもんか。", "zh-Hans": "嗐，人生也就这么回事嘛。", "zh-Hant": "嗐，人生也就這麼回事嘛。"}
+      {"x": 465.33, "y": 495.33, "width": 221, "size": 23, "en": "Huh. Life’s no biggie.", "ja": "なーんだ、人生ってこんなもんか。", "zh-Hans": "嗐，人生也就这么回事嘛。", "zh-Hant": "嗐，人生也就這麼回事嘛。"}
     ]
   },
   "1083": {
@@ -2187,13 +2190,14 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1107.png",
     original: "내 만화의 줄거리는 외톨이가 외톨이 만화를 그려서 사람들의 공감과 관심을 받게 되고 그렇게 외톨이에서 벗어나 행복하게 살게 되는 결국 외톨이 후지다는 인간극복스토리 외톨이는 외톨이다 부럽냐 이 왕따 놈들아~",
+    transcript: {"ko":"내 만화의 줄거리는 외톨이가 외톨이 만화를 그려서 사람들의 공감과 관심을 받게 되고 그렇게 외톨이에서 벗어나 행복하게 살게 되는 결국 외톨이 후지다는 인간극복스토리 외톨이는 외톨이다 부럽냐 이 왕따 놈들아~","en":"The plot of my comic goes like this. A loner draws comics about loners. People relate and start paying attention. And so the loner stops being alone and lives happily ever after. An inspiring tale of how being a loner sucks. A Loner Is a Loner Jealous, you losers~?","ja":"私の漫画のあらすじ。 ひとりぼっちがぼっち漫画を描いて、みんなの共感と関心を集める。 そうしてぼっちを卒業して、幸せに暮らしましたとさ。 要は「ぼっちはダサい」って感動の克服物語。 ぼっちはぼっち 羨ましい？ぼっちども～","zh-Hans":"我的漫画讲的是这么个故事。 一个孤零零的人画了孤独漫画，引来大家的共鸣和关注。 于是不再孤零零一个人，从此过上了幸福的生活。 说到底，是个「当孤家寡人真逊」的励志故事。 孤家寡人就是孤家寡人 眼红吧，你们这群没人理的～","zh-Hant":"我的漫畫講的是這麼個故事。 一個孤零零的人畫了孤獨漫畫，引來大家的共鳴和關注。 於是不再孤零零一個人，從此過上了幸福的生活。 說到底，是個「當孤家寡人真遜」的勵志故事。 孤家寡人就是孤家寡人 眼紅吧，你們這群沒人理的～"},
     lines: [
       {"x": 27.0, "y": 179.12, "width": 403, "size": 23, "en": "The plot of my comic goes like this.", "ja": "私の漫画のあらすじ。", "zh-Hans": "我的漫画讲的是这么个故事。", "zh-Hant": "我的漫畫講的是這麼個故事。"},
-      {"x": 465.75, "y": 179.12, "width": 403, "size": 23, "en": "A loner draws comics about being alone.\nPeople relate and start paying attention.", "ja": "ひとりぼっちがぼっち漫画を描いて、\nみんなの共感と関心を集める。", "zh-Hans": "一个孤零零的人画了孤独漫画，\n引来大家的共鸣和关注。", "zh-Hant": "一個孤零零的人畫了孤獨漫畫，\n引來大家的共鳴和關注。"},
+      {"x": 465.75, "y": 179.12, "width": 403, "size": 23, "en": "A loner draws comics about loners.\nPeople relate and start paying attention.", "ja": "ひとりぼっちがぼっち漫画を描いて、\nみんなの共感と関心を集める。", "zh-Hans": "一个孤零零的人画了孤独漫画，\n引来大家的共鸣和关注。", "zh-Hant": "一個孤零零的人畫了孤獨漫畫，\n引來大家的共鳴和關注。"},
       {"x": 27.0, "y": 489.75, "width": 403, "size": 23, "en": "And so the loner stops being alone\nand lives happily ever after.", "ja": "そうしてぼっちを卒業して、\n幸せに暮らしましたとさ。", "zh-Hans": "于是不再孤零零一个人，\n从此过上了幸福的生活。", "zh-Hant": "於是不再孤零零一個人，\n從此過上了幸福的生活。"},
       {"x": 465.75, "y": 488.75, "width": 403, "size": 22, "en": "An inspiring tale of how being a loner sucks.", "ja": "要は「ぼっちはダサい」って感動の克服物語。", "zh-Hans": "说到底，是个「当孤家寡人真逊」的励志故事。", "zh-Hant": "說到底，是個「當孤家寡人真遜」的勵志故事。"},
       {"x": 566.75, "y": 551.75, "width": 205, "size": 22, "en": "A Loner Is a Loner", "ja": "ぼっちはぼっち", "zh-Hans": "孤家寡人就是孤家寡人", "zh-Hant": "孤家寡人就是孤家寡人"},
-      {"x": 592.75, "y": 642.75, "width": 90, "size": 20, "en": "Jealous,\nrejects?", "ja": "羨ましい？\nぼっち\nども～", "zh-Hans": "眼红吧，\n你们这群\n没人理的～", "zh-Hant": "眼紅吧，\n你們這群\n沒人理的～"}
+      {"x": 568, "y": 642.75, "width": 90, "size": 20, "en": "Jealous,\nyou losers~?", "ja": "羨ましい？\nぼっち\nども～", "zh-Hans": "眼红吧，\n你们这群\n没人理的～", "zh-Hant": "眼紅吧，\n你們這群\n沒人理的～"}
     ]
   },
   "1108": {
@@ -2262,11 +2266,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1127.png",
     original: "나이 먹고 직장을 다니다가 힘들었는데 어쩌구저쩌구 빵집에 들러서 빵을 사서 가족을 쩜쩜쩜 그제서야 알겠더군요 제가 어릴 적 아버지가 아무말없이 아이스크림과 과자를 사오신 이유 존나 걍 자기위로용이었다는 것을...",
+    transcript: {"ko":"나이 먹고 직장을 다니다가 힘들었는데 어쩌구저쩌구 빵집에 들러서 빵을 사서 가족을 쩜쩜쩜 그제서야 알겠더군요 제가 어릴 적 아버지가 아무말없이 아이스크림과 과자를 사오신 이유 존나 걍 자기위로용이었다는 것을...","en":"So I'm grown, working a tough job, blah blah, stopped at a bakery, bought some bread, my family, dot dot dot… That's when I finally got it. Why Dad used to bring home ice cream and snacks without a word when I was a kid. It was just to make himself feel fucking better…","ja":"大人になって仕事でしんどくて、なんやかんやでパン屋に寄ってパンを買って、家族を、てんてんてん… それでようやくわかったんです。 子どもの頃、父が何も言わずにアイスやお菓子を買ってきた理由が。 クソ、ただ自分を慰めるためだったんだ…","zh-Hans":"长大上班了，干得很累，诸如此类，路过面包店买了面包，然后家人，省略号省略号…… 我这才终于明白了。 小时候，爸为什么总是一声不吭地买冰淇淋和零食回家。 他妈的，纯粹就是为了哄他自己……","zh-Hant":"長大上班了，工作很累，諸如此類，路過麵包店買了麵包，然後家人，刪節號刪節號…… 我這才終於明白了。 小時候，爸為什麼總是一聲不吭地買冰淇淋和零食回家。 媽的，根本就只是為了哄他自己……"},
     lines: [
       {"x": 27.0, "y": 181.0, "width": 403, "size": 23, "en": "So I'm grown, working a tough job,\nblah blah, stopped at a bakery,\nbought some bread, my family, dot dot dot…", "ja": "大人になって仕事でしんどくて、\nなんやかんやでパン屋に寄って\nパンを買って、家族を、てんてんてん…", "zh-Hans": "长大上班了，干得很累，诸如此类，\n路过面包店买了面包，然后家人，\n省略号省略号……", "zh-Hant": "長大上班了，工作很累，諸如此類，\n路過麵包店買了麵包，然後家人，\n刪節號刪節號……"},
       {"x": 465.33, "y": 182.0, "width": 403, "size": 24, "en": "That's when I finally got it.", "ja": "それでようやくわかったんです。", "zh-Hans": "我这才终于明白了。", "zh-Hant": "我這才終於明白了。"},
-      {"x": 27.0, "y": 492.83, "width": 403, "size": 24, "en": "Why Dad used to bring home ice cream\nand snacks without saying a word.", "ja": "子どもの頃、父が何も言わずにアイスや\nお菓子を買ってきた理由が。", "zh-Hans": "小时候，爸为什么总是一声不吭地\n买冰淇淋和零食回家。", "zh-Hant": "小時候，爸為什麼總是一聲不吭地\n買冰淇淋和零食回家。"},
-      {"x": 465.33, "y": 492.83, "width": 403, "size": 23, "en": "Just to make his own damn self feel better…", "ja": "クソ、ただ自分を慰めるためだったんだ…", "zh-Hans": "他妈的，纯粹就是为了哄他自己……", "zh-Hant": "媽的，根本就只是為了哄他自己……"}
+      {"x": 27.0, "y": 492.83, "width": 403, "size": 24, "en": "Why Dad used to bring home ice cream\nand snacks without a word when I was a kid.", "ja": "子どもの頃、父が何も言わずにアイスや\nお菓子を買ってきた理由が。", "zh-Hans": "小时候，爸为什么总是一声不吭地\n买冰淇淋和零食回家。", "zh-Hant": "小時候，爸為什麼總是一聲不吭地\n買冰淇淋和零食回家。"},
+      {"x": 465.33, "y": 492.83, "width": 403, "size": 23, "en": "It was just to make himself feel fucking better…", "ja": "クソ、ただ自分を慰めるためだったんだ…", "zh-Hans": "他妈的，纯粹就是为了哄他自己……", "zh-Hant": "媽的，根本就只是為了哄他自己……"}
     ]
   },
   "1128": {
@@ -2535,9 +2540,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0577.png",
     original: "글을 쓰는 건 문자의 범위 안에 존재하는 나를 드러내는 것? 많은 사람들이 그 한계를 자꾸 넓혀갔지만 주위의 뿌연 먼지들을 다 날려보내고 앙상한 뼈대만 남기는 일 와 넌 이 정도까지 생각을 하는구나.. 겨우...",
+    transcript: {"ko":"글을 쓰는 건 문자의 범위 안에 존재하는 나를 드러내는 것? 많은 사람들이 그 한계를 자꾸 넓혀갔지만 주위의 뿌연 먼지들을 다 날려보내고 앙상한 뼈대만 남기는 일 와 넌 이 정도까지 생각을 하는구나.. 겨우...","en":"Is writing a way to reveal the part of me that exists within the limits of words? So many people have pushed those limits further and further, but… It’s blowing away all the dust hanging in the air, leaving only the bare bones. Wow, you've thought this far into it… Only this far…","ja":"書くって、文字の範囲に収まる自分をさらけ出すことなのかな？いろんな人がその限界を広げてきたけど。 あたりのぼやけた埃をみんな吹き飛ばし、むき出しの骨組みだけを残す作業。 わあ、そこまで考えてるんだね… たった、ここまで…","zh-Hans":"写作，就是显露那个存在于文字范围之内的我？许多人不断把这个界限往外推，不过…… 吹散四周迷蒙的尘埃，只留下光秃秃的骨架。 哇，你都想到这一步了…… 才这点……","zh-Hant":"寫作，就是顯露那個存在於文字範圍之內的我？許多人不斷把這個界限往外推，不過…… 吹散四周迷濛的塵埃，只留下光禿禿的骨架。 哇，你都想到這一步了…… 才這點……"},
     lines: [
-      {"x": 27.0, "y": 167.38, "width": 403, "size": 24, "en": "Writing reveals the me that fits\nwithin the bounds of letters, maybe?\nPeople keep pushing at those bounds,\nbut…", "ja": "書くって、文字の範囲に収まる自分を\nさらけ出すことなのかな？\nいろんな人がその限界を\n広げてきたけど。", "zh-Hans": "写作，就是显露那个存在于\n文字范围之内的我？\n许多人不断把这个界限往外推，\n不过……", "zh-Hant": "寫作，就是顯露那個存在於\n文字範圍之內的我？\n許多人不斷把這個界限往外推，\n不過……"},
-      {"x": 465.75, "y": 165.38, "width": 403, "size": 23, "en": "Blow away all that haze of dust\nand leave nothing but the bare\nbones.", "ja": "あたりのぼやけた埃をみんな吹き飛ばし、\nむき出しの骨組みだけを\n残す作業。", "zh-Hans": "吹散四周迷蒙的尘埃，\n只留下光秃秃的\n骨架。", "zh-Hant": "吹散四周迷濛的塵埃，\n只留下光禿禿的\n骨架。"},
+      {"x": 27.0, "y": 167.38, "width": 403, "size": 24, "en": "Is writing a way to reveal the part of me\nthat exists within the limits of words?\nSo many people have pushed those limits\nfurther and further, but…", "ja": "書くって、文字の範囲に収まる自分を\nさらけ出すことなのかな？\nいろんな人がその限界を\n広げてきたけど。", "zh-Hans": "写作，就是显露那个存在于\n文字范围之内的我？\n许多人不断把这个界限往外推，\n不过……", "zh-Hant": "寫作，就是顯露那個存在於\n文字範圍之內的我？\n許多人不斷把這個界限往外推，\n不過……"},
+      {"x": 465.75, "y": 165.38, "width": 403, "size": 23, "en": "It’s blowing away all the dust hanging\nin the air, leaving only the bare bones.", "ja": "あたりのぼやけた埃をみんな吹き飛ばし、\nむき出しの骨組みだけを\n残す作業。", "zh-Hans": "吹散四周迷蒙的尘埃，\n只留下光秃秃的\n骨架。", "zh-Hant": "吹散四周迷濛的塵埃，\n只留下光禿禿的\n骨架。"},
       {"x": 27.0, "y": 477.62, "width": 403, "size": 24, "en": "Wow, you've thought\nthis far into it…", "ja": "わあ、そこまで\n考えてるんだね…", "zh-Hans": "哇，你都\n想到这一步了……", "zh-Hant": "哇，你都\n想到這一步了……"},
       {"x": 465.75, "y": 480.62, "width": 403, "size": 26, "en": "Only this far…", "ja": "たった、ここまで…", "zh-Hans": "才这点……", "zh-Hant": "才這點……"}
     ]
@@ -2660,12 +2666,13 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1197.png",
     original: "예술이란, 안전한 길을 거부하고 헤매며 자신의 길을 만드는 사람이 바로 그 연약함 가운데 하는 것입니다 안전한 길에 서본 적도 없는 사람은 그냥 그게 삶이라 아무 의미도 없고요 민정시찰 같은 거죠 나왔습니다",
+    transcript: {"ko":"예술이란, 안전한 길을 거부하고 헤매며 자신의 길을 만드는 사람이 바로 그 연약함 가운데 하는 것입니다 안전한 길에 서본 적도 없는 사람은 그냥 그게 삶이라 아무 의미도 없고요 민정시찰 같은 거죠 나왔습니다","en":"Art is what people make when they shun the safe path and wander, forging their own, in that very state of vulnerability. If you’ve never had a safe road to take, that’s just your life. It doesn’t mean a thing. Like an official out inspecting how folks live. Here for my visit.","ja":"芸術とは、安全な道を拒み、迷いながら自分の道を切り開く人が、 まさにその心細さの中でするものです。 一度も安全な道に立てなかった人は、それがただの日常なので、何の意味もありません。 お偉いさんの民情視察みたいなものです。 視察に来ました。","zh-Hans":"艺术，是那些拒绝走安稳路、一路摸索着走出自己的路的人， 恰恰是在那份脆弱之中做出来的。 从没走过安稳路的人，那不过是他们的日子，没什么意义。 就像官员下基层体察民情。 我来视察了。","zh-Hant":"藝術，是那些拒絕走安穩路、一路摸索著走出自己的路的人， 恰恰是在那份脆弱之中做出來的。 從沒走過安穩路的人，那不過是他們的日子，沒什麼意義。 就像官員下鄉體察民情。 我來視察了。"},
     lines: [
-      {"x": 27.0, "y": 175.17, "width": 403, "size": 24, "en": "Art is what you make when you reject\nthe safe road and wander to find your own,", "ja": "芸術とは、安全な道を拒み、\n迷いながら自分の道を切り開く人が、", "zh-Hans": "艺术，是那些拒绝走安稳路、\n一路摸索着走出自己的路的人，", "zh-Hant": "藝術，是那些拒絕走安穩路、\n一路摸索著走出自己的路的人，"},
+      {"x": 27.0, "y": 175.17, "width": 403, "size": 24, "en": "Art is what people make when they shun\nthe safe path and wander, forging their own,", "ja": "芸術とは、安全な道を拒み、\n迷いながら自分の道を切り開く人が、", "zh-Hans": "艺术，是那些拒绝走安稳路、\n一路摸索着走出自己的路的人，", "zh-Hant": "藝術，是那些拒絕走安穩路、\n一路摸索著走出自己的路的人，"},
       {"x": 465.33, "y": 175.17, "width": 403, "size": 24, "en": "in that very state of vulnerability.", "ja": "まさにその心細さの中でするものです。", "zh-Hans": "恰恰是在那份脆弱之中做出来的。", "zh-Hant": "恰恰是在那份脆弱之中做出來的。"},
       {"x": 27.0, "y": 486.0, "width": 403, "size": 23, "en": "If you’ve never had a safe road to take,\nthat’s just your life.\nIt doesn’t mean a thing.", "ja": "一度も安全な道に立てなかった人は、\nそれがただの日常なので、\n何の意味もありません。", "zh-Hans": "从没走过安稳路的人，\n那不过是他们的日子，\n没什么意义。", "zh-Hant": "從沒走過安穩路的人，\n那不過是他們的日子，\n沒什麼意義。"},
-      {"x": 465.33, "y": 486.0, "width": 403, "size": 24, "en": "Like an official out visiting the people.", "ja": "お偉いさんの民情視察みたいなものです。", "zh-Hans": "就像官员下基层体察民情。", "zh-Hant": "就像官員下鄉體察民情。"},
-      {"x": 652.33, "y": 719.0, "width": 211, "size": 21, "en": "Here I am.", "ja": "視察に来ました。", "zh-Hans": "我来视察了。", "zh-Hant": "我來視察了。"}
+      {"x": 465.33, "y": 486.0, "width": 403, "size": 24, "en": "Like an official out inspecting how folks live.", "ja": "お偉いさんの民情視察みたいなものです。", "zh-Hans": "就像官员下基层体察民情。", "zh-Hant": "就像官員下鄉體察民情。"},
+      {"x": 652.33, "y": 719.0, "width": 211, "size": 21, "en": "Here for my visit.", "ja": "視察に来ました。", "zh-Hans": "我来视察了。", "zh-Hant": "我來視察了。"}
     ]
   },
   "1198": {
@@ -2870,11 +2877,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0552.png",
     original: "전 그냥 관심종자라서 작업을 하는 거예요 솔직히ㅋㅋ 다들 그러지 않나? 뭐라 꾸며대면서 변명들 하지만 사실 궁극적으로~ 그럼 사람들이 작품 보고 좋아하면 막 흐뭇하고 그래요? 노출 많이 될수록 뿌듯하고? 네 웩",
+    transcript: {"ko":"전 그냥 관심종자라서 작업을 하는 거예요 솔직히ㅋㅋ 다들 그러지 않나? 뭐라 꾸며대면서 변명들 하지만 사실 궁극적으로~ 그럼 사람들이 작품 보고 좋아하면 막 흐뭇하고 그래요? 노출 많이 될수록 뿌듯하고? 네 웩","en":"Honestly, I make art ’cause I’m an attention whore, haha. Isn’t everyone? People dress it up with all sorts of excuses, but in the end… So it feels good when people see it and like it? The more exposure, the prouder you feel? Yep. Blaargh!","ja":"正直、かまってほしくて作ってるんです。みんなそうじゃない？（笑）もっともらしい言い訳はするけど、結局はね～ じゃあ作品を見た人が喜ぶとご満悦？人目に触れれば触れるほど誇らしくなるの？ はい。 おえっ。","zh-Hans":"说实话，我搞创作就是为了博关注，哈哈。大家不都这样吗？嘴上找些好听的借口，其实说到底嘛～ 所以别人看到作品、说喜欢，你就特满足？曝光越多，你就越得意？ 对。 呕。","zh-Hant":"說實話，我搞創作就是為了博關注，哈哈。大家不都這樣嗎？嘴上找些好聽的藉口，其實說到底嘛～ 所以別人看到作品、說喜歡，你就特滿足？曝光越多，你就越得意？ 對。 嘔。"},
     lines: [
-      {"x": 27.0, "y": 174.33, "width": 403, "size": 23, "en": "Honestly, I make art because I want\nattention. Haha. Doesn’t everyone?\nPeople dress it up with excuses,\nbut ultimately～", "ja": "正直、かまってほしくて作ってるんです。\nみんなそうじゃない？（笑）\nもっともらしい言い訳はするけど、\n結局はね～", "zh-Hans": "说实话，我搞创作就是为了博关注，\n哈哈。大家不都这样吗？\n嘴上找些好听的借口，\n其实说到底嘛～", "zh-Hant": "說實話，我搞創作就是為了博關注，\n哈哈。大家不都這樣嗎？\n嘴上找些好聽的藉口，\n其實說到底嘛～"},
+      {"x": 27.0, "y": 174.33, "width": 403, "size": 23, "en": "Honestly, I make art ’cause I’m an\nattention whore, haha. Isn’t everyone?\nPeople dress it up with all sorts of excuses,\nbut in the end…", "ja": "正直、かまってほしくて作ってるんです。\nみんなそうじゃない？（笑）\nもっともらしい言い訳はするけど、\n結局はね～", "zh-Hans": "说实话，我搞创作就是为了博关注，\n哈哈。大家不都这样吗？\n嘴上找些好听的借口，\n其实说到底嘛～", "zh-Hant": "說實話，我搞創作就是為了博關注，\n哈哈。大家不都這樣嗎？\n嘴上找些好聽的藉口，\n其實說到底嘛～"},
       {"x": 465.33, "y": 175.33, "width": 403, "size": 24, "en": "So it feels good when people see it\nand like it? The more exposure,\nthe prouder you feel?", "ja": "じゃあ作品を見た人が喜ぶとご満悦？\n人目に触れれば触れるほど\n誇らしくなるの？", "zh-Hans": "所以别人看到作品、说喜欢，\n你就特满足？\n曝光越多，你就越得意？", "zh-Hant": "所以別人看到作品、說喜歡，\n你就特滿足？\n曝光越多，你就越得意？"},
       {"x": 27.0, "y": 485.17, "width": 78, "size": 24, "en": "Yep.", "ja": "はい。", "zh-Hans": "对。", "zh-Hant": "對。"},
-      {"x": 436.0, "y": 486.17, "width": 90, "size": 25, "align": "end", "en": "Blech.", "ja": "おえっ。", "zh-Hans": "呕。", "zh-Hant": "嘔。"}
+      {"x": 436.0, "y": 486.17, "width": 90, "size": 25, "align": "end", "en": "Blaargh!", "ja": "おえっ。", "zh-Hans": "呕。", "zh-Hant": "嘔。"}
     ]
   },
   "0622": {
