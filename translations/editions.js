@@ -2065,6 +2065,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0703.png",
     original: "나조차도 나를 사랑하지 못하는데 누가 날 사랑해주겠는가~ (니가 사랑 받지 못하는 건 니 책임~) 나조차도 나를 사랑하지 못하는데~ 누가 날 사랑해주겠는가~ (니가 사랑 받지 못하는 건 니 책임~)",
+    transcript: {"ko":"나조차도 나를 사랑하지 못하는데 누가 날 사랑해주겠는가~ (니가 사랑 받지 못하는 건 니 책임~) 나조차도 나를 사랑하지 못하는데~ 누가 날 사랑해주겠는가~ (니가 사랑 받지 못하는 건 니 책임~)","en":"If even I can't love myself, who's going to love me? ♪ (It's your fault no one loves you ♪) If even I can't love myself... ♪ Who's going to love me? ♪ (It's your fault no one loves you ♪)","ja":"私でさえ私を愛せないのに、誰が私を愛してくれるの～♪ (愛されないのは君のせい～♪) 私でさえ私を愛せないのに～♪ 誰が私を愛してくれるの～♪(愛されないのは君のせい～♪)","zh-Hans":"连我都没法爱自己，还有谁会爱我呀～ （没人爱你，是你自己的错～） 连我都没法爱自己～ 还有谁会爱我呀～（没人爱你，是你自己的错～）","zh-Hant":"連我都沒法愛自己，還有誰會愛我呀～ （沒人愛你，是你自己的錯～） 連我都沒法愛自己～ 還有誰會愛我呀～（沒人愛你，是你自己的錯～）"},
     lines: [
       {"x": 27.0, "y": 173.12, "width": 403, "size": 25, "en": "If even I can't love myself,\nwho's going to love me? ♪", "ja": "私でさえ私を愛せないのに、\n誰が私を愛してくれるの～♪", "zh-Hans": "连我都没法爱自己，\n还有谁会爱我呀～", "zh-Hant": "連我都沒法愛自己，\n還有誰會愛我呀～"},
       {"x": 465.75, "y": 173.12, "width": 403, "size": 25, "en": "(It's your fault no one loves you ♪)", "ja": "(愛されないのは君のせい～♪)", "zh-Hans": "（没人爱你，是你自己的错～）", "zh-Hant": "（沒人愛你，是你自己的錯～）"},
@@ -2368,9 +2369,10 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0374.png",
     original: "지나치게 낮은 자존감을 보상받기 위해 자신이 우월해야만 한다는 집착을 가지는 이유 : 겸손(謙遜) Humility 우월해야만 자존감이 높을 자격을 가지니까 좁밥들이 가진 자존감은 자존감이 아니니까...",
+    transcript: {"ko":"지나치게 낮은 자존감을 보상받기 위해 자신이 우월해야만 한다는 집착을 가지는 이유 : 겸손(謙遜) Humility 우월해야만 자존감이 높을 자격을 가지니까 좁밥들이 가진 자존감은 자존감이 아니니까...","en":"Why the obsession with being better than everyone else to make up for rock-bottom self-esteem? : Humility Only superior people deserve to think highly of themselves. If you're a loser, your self-esteem doesn't count as self-esteem…","ja":"低すぎる自尊心の埋め合わせに、人より優れてなきゃいけないとこだわるのはなぜか。 ：謙遜Humility 優れてこそ、高い自尊心を持つ資格があるから。 ザコの自尊心なんて自尊心とは言わないから…","zh-Hans":"一个人为什么会为了弥补低到谷底的自尊，非得比别人强不可？ ：谦逊Humility 只有比别人强，才有资格对自己评价高。 废物的自尊心不算自尊心……","zh-Hant":"一個人為什麼會為了彌補低到谷底的自尊，非得比別人強不可？ ：謙遜Humility 只有比別人強，才有資格對自己評價高。 廢物的自尊心不算自尊心……"},
     lines: [
-      {"x": 27.0, "y": 175.17, "width": 403, "size": 23, "en": "Why would someone with rock-bottom\nself-esteem be obsessed with proving\nthey're better than everyone else?", "ja": "低すぎる自尊心の埋め合わせに、\n人より優れてなきゃいけないと\nこだわるのはなぜか。", "zh-Hans": "一个人为什么会为了弥补\n低到谷底的自尊，\n非得比别人强不可？", "zh-Hant": "一個人為什麼會為了彌補\n低到谷底的自尊，\n非得比別人強不可？"},
-      {"x": 472.33, "y": 224.17, "width": 392, "size": 68, "en": "Humility", "ja": "謙遜\nHumility", "zh-Hans": "谦逊\nHumility", "zh-Hant": "謙遜\nHumility"},
+      {"x": 27.0, "y": 175.17, "width": 403, "size": 23, "en": "Why the obsession with being better\nthan everyone else to make up for\nrock-bottom self-esteem?", "ja": "低すぎる自尊心の埋め合わせに、\n人より優れてなきゃいけないと\nこだわるのはなぜか。", "zh-Hans": "一个人为什么会为了弥补\n低到谷底的自尊，\n非得比别人强不可？", "zh-Hant": "一個人為什麼會為了彌補\n低到谷底的自尊，\n非得比別人強不可？"},
+      {"x": 472.33, "y": 224.17, "width": 392, "size": 68, "en": ": Humility", "ja": "：謙遜\nHumility", "zh-Hans": "：谦逊\nHumility", "zh-Hant": "：謙遜\nHumility"},
       {"x": 27.0, "y": 487.0, "width": 403, "size": 24, "en": "Only superior people deserve\nto think highly of themselves.", "ja": "優れてこそ、高い自尊心を\n持つ資格があるから。", "zh-Hans": "只有比别人强，才有资格\n对自己评价高。", "zh-Hant": "只有比別人強，才有資格\n對自己評價高。"},
       {"x": 465.33, "y": 487.0, "width": 403, "size": 24, "en": "If you're a loser, your self-esteem\ndoesn't count as self-esteem…", "ja": "ザコの自尊心なんて\n自尊心とは言わないから…", "zh-Hans": "废物的自尊心\n不算自尊心……", "zh-Hant": "廢物的自尊心\n不算自尊心……"}
     ]
@@ -2436,21 +2438,23 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0454.png",
     original: "태어나지 않은 죄 태어나서 돈 벌고 부모 부양을 하지 않은 죄 여러분 부모님은 지금 이 정도 먹고 살아도 괜찮겠다 생각하고 여러분과 형제들을 낳으신 거예요 그분들의 판단이 틀렸다고 하실 작정이십니까!!",
+    transcript: {"ko":"태어나지 않은 죄 태어나서 돈 벌고 부모 부양을 하지 않은 죄 여러분 부모님은 지금 이 정도 먹고 살아도 괜찮겠다 생각하고 여러분과 형제들을 낳으신 거예요 그분들의 판단이 틀렸다고 하실 작정이십니까!!","en":"The sin of never being born. The sin of being born and failing to earn money to support your parents. Your parents had you and your siblings because they figured they could feed a family on what they had. Are you saying they were wrong?!!","ja":"生まれてこなかった罪。 生まれたのにお金を稼いで親を養わなかった罪。 あなたの親は、この稼ぎでもやっていけるだろうと考えて、あなたたちきょうだいを産んだのです。 その判断が間違いだったとおっしゃるんですか！！","zh-Hans":"没有出生的罪。 出生了，却没有挣钱养父母的罪。 你父母当年觉得，靠这点收入也够一家人过日子，才生了你和你的兄弟姐妹。 你是说，他们当初判断错了？！","zh-Hant":"沒有出生的罪。 出生了，卻沒有賺錢養父母的罪。 你父母當年覺得，靠這點收入也夠一家人過日子，才生了你和你的兄弟姊妹。 你是說，他們當初判斷錯了？！"},
     lines: [
       {"x": 27.0, "y": 168.83, "width": 403, "size": 25, "en": "The sin of never being born.", "ja": "生まれてこなかった罪。", "zh-Hans": "没有出生的罪。", "zh-Hant": "沒有出生的罪。"},
       {"x": 466.17, "y": 167.83, "width": 403, "size": 24, "en": "The sin of being born and failing to earn\nmoney to support your parents.", "ja": "生まれたのにお金を稼いで\n親を養わなかった罪。", "zh-Hans": "出生了，却没有挣钱\n养父母的罪。", "zh-Hant": "出生了，卻沒有賺錢\n養父母的罪。"},
       {"x": 27.0, "y": 478.67, "width": 403, "size": 24, "en": "Your parents had you and your siblings\nbecause they figured they could feed\na family on what they had.", "ja": "あなたの親は、この稼ぎでも\nやっていけるだろうと考えて、\nあなたたちきょうだいを産んだのです。", "zh-Hans": "你父母当年觉得，靠这点收入\n也够一家人过日子，\n才生了你和你的兄弟姐妹。", "zh-Hant": "你父母當年覺得，靠這點收入\n也夠一家人過日子，\n才生了你和你的兄弟姊妹。"},
-      {"x": 466.17, "y": 478.67, "width": 403, "size": 23, "en": "Are you saying their judgment\nwas wrong?!!", "ja": "その方々の判断が間違っていたと\nおっしゃるんですか！！", "zh-Hans": "你是想说，他们当初\n判断错了吗！！", "zh-Hant": "你是想說，他們當初\n判斷錯了嗎！！"}
+      {"x": 525, "y": 478.67, "width": 348, "size": 23, "en": "Are you saying they were wrong?!!", "ja": "その判断が間違いだったと\nおっしゃるんですか！！", "zh-Hans": "你是说，他们当初\n判断错了？！", "zh-Hant": "你是說，他們當初\n判斷錯了？！"}
     ]
   },
   "0466": {
     height: 900.0,
     mask: "masks/0466.png",
-    original: "내 우울이 내 탓이 아니라 이 사회구조 탓이라면 내가 할 수 있는 일은 없다는 말인가요 내가 바뀌어도 소용이 없다는 말인가요? 뒤에 올 세대는 당신을 딛고 일어설 수 있다는 뜻입니다 후후... 신난다...",
+    original: "내 우울이 내 탓이 아니라 이 사회구조 탓이라면 내가 할 수 있는 일은 없다는 말인가요 내가 바뀌어도 소용이 없다는 말인가요? 뒤에 올 세대는 당신을 딛고 일어설 수 있다는 뜻입니다  후후... 신난다...",
+    transcript: {"ko":"내 우울이 내 탓이 아니라 이 사회구조 탓이라면 내가 할 수 있는 일은 없다는 말인가요 내가 바뀌어도 소용이 없다는 말인가요? 뒤에 올 세대는 당신을 딛고 일어설 수 있다는 뜻입니다  후후... 신난다...","en":"If it's society's structure that's to blame for my depression, not me, does that mean there's nothing I can do? That changing myself is no use? It means the next generation can step on you to rise up. Heh heh… How exciting…","ja":"私の憂うつが私のせいじゃなくて社会の構造のせいなら、私にできることは何もないんですか。私が変わっても無駄なんですか？ 次の世代はあなたを踏み台にして立ち上がれる、という意味です。 ふふ…楽しみだな…","zh-Hans":"如果我的抑郁该怪的是社会结构，不是我自己，那是不是说我什么也做不了？就算我变了也没用？ 意思是，后面的一代人可以踩着你站起来。 嘿嘿……真期待啊……","zh-Hant":"如果我的憂鬱該怪的是社會結構，不是我自己，那是不是說我什麼也做不了？就算我變了也沒用？ 意思是，後面的一代人可以踩著你站起來。 嘿嘿……好期待啊……"},
     lines: [
       {"x": 27.0, "y": 181.83, "width": 403, "size": 23, "en": "If it's society's structure that's\nto blame for my depression, not me,\ndoes that mean there's nothing I can\ndo? That changing myself is no use?", "ja": "私の憂うつが私のせいじゃなくて\n社会の構造のせいなら、\n私にできることは何もないんですか。\n私が変わっても無駄なんですか？", "zh-Hans": "如果我的抑郁该怪的是社会结构，\n不是我自己，那是不是说\n我什么也做不了？\n就算我变了也没用？", "zh-Hant": "如果我的憂鬱該怪的是社會結構，\n不是我自己，那是不是說\n我什麼也做不了？\n就算我變了也沒用？"},
-      {"x": 483.17, "y": 181.83, "width": 391, "size": 23, "en": "It means the next generation\ncan stand on you to get up.", "ja": "次の世代はあなたを踏み台にして\n立ち上がれる、という意味です。", "zh-Hans": "意思是，后面的一代人\n可以踩着你站起来。", "zh-Hant": "意思是，後面的一代人\n可以踩著你站起來。"},
-      {"x": 466.17, "y": 492.67, "width": 403, "size": 24, "en": "Heh heh. Can't wait…", "ja": "ふふ…楽しみだな…", "zh-Hans": "嘿嘿……真期待啊……", "zh-Hant": "嘿嘿……好期待啊……"}
+      {"x": 483.17, "y": 181.83, "width": 391, "size": 23, "en": "It means the next generation\ncan step on you to rise up.", "ja": "次の世代はあなたを踏み台にして\n立ち上がれる、という意味です。", "zh-Hans": "意思是，后面的一代人\n可以踩着你站起来。", "zh-Hant": "意思是，後面的一代人\n可以踩著你站起來。"},
+      {"x": 466.17, "y": 488, "width": 403, "size": 21, "en": "Heh heh… How exciting…", "ja": "ふふ…楽しみだな…", "zh-Hans": "嘿嘿……真期待啊……", "zh-Hant": "嘿嘿……好期待啊……"}
     ]
   },
   "0478": {
@@ -2698,12 +2702,13 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1204.png",
     original: "사람은 존재 자체로 사랑 받을 수 있다. 정확히 무슨 뜻인가요 여기 당신의 몫으로 1억이 있습니다 뭐야 빨리 줘요 없는데요 이제 당신은 평생 분노와 박탈감 속에서 내 1억을 찾아 헤매야 되는 것입니다",
+    transcript: {"ko":"사람은 존재 자체로 사랑 받을 수 있다. 정확히 무슨 뜻인가요 여기 당신의 몫으로 1억이 있습니다 뭐야 빨리 줘요 없는데요 이제 당신은 평생 분노와 박탈감 속에서 내 1억을 찾아 헤매야 되는 것입니다","en":"“People can be loved just for existing.” What exactly does that mean? There’s 100 million won here for you. What? Hand it over! There’s no money. Now you’ll spend your whole life furious and feeling cheated, looking for “my 100 million won.”","ja":"「人は存在するだけで愛されうる」って、具体的にどういう意味ですか？ あなたに１億ウォン用意してあります。 えっ、早くくださいよ。 ないですけど。 これであなたは一生、怒りと剥奪感を抱えながら「自分の１億ウォン」を探し回ることになるんです。","zh-Hans":"“人光凭存在本身就可以被爱。”这到底是什么意思？ 这里有一亿韩元，是你的。 啥？快给我呀！ 没有啊。 现在你就得一辈子怀着愤怒和被剥夺感，到处寻找“我的一亿韩元”了。","zh-Hant":"「人光憑存在本身就可以被愛。」這到底是什麼意思？ 這裡有一億韓元，是你的。 啥？快給我啊！ 沒有啊。 現在你就得一輩子懷著憤怒和被剝奪感，到處尋找「我的一億韓元」了。"},
     lines: [
       {"x": 27.0, "y": 182.67, "width": 403, "size": 24, "en": "“People can be loved just for existing.”\nWhat exactly does that mean?", "ja": "「人は存在するだけで愛されうる」\nって、具体的にどういう意味ですか？", "zh-Hans": "“人光凭存在本身就可以被爱。”\n这到底是什么意思？", "zh-Hant": "「人光憑存在本身就可以被愛。」\n這到底是什麼意思？"},
       {"x": 465.33, "y": 182.67, "width": 403, "size": 24, "en": "There’s 100 million won here for you.", "ja": "あなたに１億ウォン用意してあります。", "zh-Hans": "这里有一亿韩元，是你的。", "zh-Hant": "這裡有一億韓元，是你的。"},
       {"x": 874.33, "y": 441.67, "width": 210, "size": 22, "align": "end", "en": "What? Hand it over!", "ja": "えっ、早くくださいよ。", "zh-Hans": "啥？快给我呀！", "zh-Hant": "啥？快給我啊！"},
       {"x": 27.0, "y": 493.5, "width": 403, "size": 24, "en": "There’s no money.", "ja": "ないですけど。", "zh-Hans": "没有啊。", "zh-Hant": "沒有啊。"},
-      {"x": 465.33, "y": 491.5, "width": 403, "size": 22, "en": "Now you’ll spend your whole life\nfurious and feeling cheated,\nlooking for “my 100 million won.”", "ja": "これであなたは一生、怒りと喪失感を\n抱えながら「自分の１億ウォン」を\n探し回ることになるんです。", "zh-Hans": "现在你就得一辈子怀着愤怒和被剥夺感，\n到处寻找\n“我的一亿韩元”了。", "zh-Hant": "現在你就得一輩子懷著憤怒和被剝奪感，\n到處尋找\n「我的一億韓元」了。"}
+      {"x": 465.33, "y": 491.5, "width": 403, "size": 22, "en": "Now you’ll spend your whole life\nfurious and feeling cheated,\nlooking for “my 100 million won.”", "ja": "これであなたは一生、怒りと剥奪感を\n抱えながら「自分の１億ウォン」を\n探し回ることになるんです。", "zh-Hans": "现在你就得一辈子怀着愤怒和被剥夺感，\n到处寻找“我的一亿韩元”了。", "zh-Hant": "現在你就得一輩子懷著憤怒和被剝奪感，\n到處尋找「我的一億韓元」了。"}
     ]
   },
   "1207": {
@@ -3966,11 +3971,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1472.png",
     original: "모두가 똑같은 삶을 사는 게 아니라 규격화된 사회 시스템(가족, 법률, 도덕)의 편리함을 누리는 거지 컨베이어 벨트가 아니고 일종의 대중교통 너 지금까지 지하철 노선을 두 발로 걸어온 거야 빙빙 돌아서",
+    transcript: {"ko":"모두가 똑같은 삶을 사는 게 아니라 규격화된 사회 시스템(가족, 법률, 도덕)의 편리함을 누리는 거지 컨베이어 벨트가 아니고 일종의 대중교통 너 지금까지 지하철 노선을 두 발로 걸어온 거야 빙빙 돌아서","en":"It’s not that everybody lives the same life. They enjoy the convenience of standardized social systems: family, law, morality. Less a conveyor belt, more a kind of public transit. You’ve been following the subway line on foot all this time. Every twist and turn.","ja":"みんなが同じ人生を歩んでるんじゃなくて、 規格化された社会の仕組み（家族、法律、道徳）の便利さを享受してるんだ。 ベルトコンベヤーじゃなくて、一種の公共交通。 君は今まで、地下鉄の路線を自分の足で歩いてきたんだよ。ぐるぐる遠回りして。","zh-Hans":"不是所有人都过着一模一样的生活， 只是大家都享受着标准化的社会制度（家庭、法律、道德）带来的便利。 不是传送带，更像是一种公共交通。 你到现在都是用两条腿在走地铁线啊，绕了一圈又一圈。","zh-Hant":"不是所有人都過著一模一樣的生活， 只是大家都享受著標準化的社會制度（家庭、法律、道德）帶來的便利。 不是輸送帶，更像是一種大眾運輸。 你到現在都是用兩條腿在走捷運路線啊，繞了一圈又一圈。"},
     lines: [
       {"x": 35.12, "y": 178.75, "width": 400, "size": 21, "en": "It’s not that everybody lives the same life.", "ja": "みんなが同じ人生を歩んでるんじゃなくて、", "zh-Hans": "不是所有人都过着一模一样的生活，", "zh-Hant": "不是所有人都過著一模一樣的生活，"},
       {"x": 464.5, "y": 178.75, "width": 401, "size": 21, "en": "They enjoy the convenience of standardized\nsocial systems: family, law, morality.", "ja": "規格化された社会の仕組み（家族、法律、道徳）の\n便利さを享受してるんだ。", "zh-Hans": "只是大家都享受着标准化的社会制度\n（家庭、法律、道德）带来的便利。", "zh-Hant": "只是大家都享受著標準化的社會制度\n（家庭、法律、道德）帶來的便利。"},
       {"x": 35.12, "y": 483.12, "width": 400, "size": 21, "en": "Less a conveyor belt, more a kind of public transit.", "ja": "ベルトコンベヤーじゃなくて、一種の公共交通。", "zh-Hans": "不是传送带，更像是一种公共交通。", "zh-Hant": "不是輸送帶，更像是一種大眾運輸。"},
-      {"x": 464.5, "y": 484.12, "width": 400, "size": 23, "en": "You’ve been walking the subway route on foot\nthis whole time. Taking every bend.", "ja": "君は今まで、地下鉄の路線を自分の足で\n歩いてきたんだよ。ぐるぐる遠回りして。", "zh-Hans": "你到现在都是用两条腿在走地铁线啊，\n绕了一圈又一圈。", "zh-Hant": "你到現在都是用兩條腿在走捷運路線啊，\n繞了一圈又一圈。"}
+      {"x": 464.5, "y": 484.12, "width": 400, "size": 23, "en": "You’ve been following the subway line\non foot all this time. Every twist and turn.", "ja": "君は今まで、地下鉄の路線を自分の足で\n歩いてきたんだよ。ぐるぐる遠回りして。", "zh-Hans": "你到现在都是用两条腿在走地铁线啊，\n绕了一圈又一圈。", "zh-Hant": "你到現在都是用兩條腿在走捷運路線啊，\n繞了一圈又一圈。"}
     ]
   },
   "1474": {
@@ -4166,11 +4172,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1211.png",
     original: "긴 세월 수많은 희생을 통해 얻어진 인간의 자생력을 얘기하며 의미 없는 죽음은 없다는 말을 할 때 그건 그저 그들은 죽었고 우리는 죽지 않았기 때문이라는 것을 생각하면 사실 죽음이란 얼마나 의미가 없는지",
+    transcript: {"ko":"긴 세월 수많은 희생을 통해 얻어진 인간의 자생력을 얘기하며 의미 없는 죽음은 없다는 말을 할 때 그건 그저 그들은 죽었고 우리는 죽지 않았기 때문이라는 것을 생각하면 사실 죽음이란 얼마나 의미가 없는지","en":"When we speak of humanity’s resilience, won through ages of sacrifice, and say that no death is meaningless, I remember we only say that because they died and we didn’t. How little death really means.","ja":"長い歳月と数々の犠牲を経て得た人間の自ら立ち直る力を語り、 無意味な死はないと言うとき、 そう言うのはただ、彼らは死んで私たちは死ななかったからだと思うと、 死とは実のところ、なんと意味のないものか。","zh-Hans":"当我们谈起人类历经漫长岁月、付出无数牺牲才获得的自生之力， 说没有哪一场死亡毫无意义， 可一想到我们之所以这么说，只因为他们死了，而我们没死， 死亡其实是多么没有意义啊。","zh-Hant":"當我們談起人類歷經漫長歲月、付出無數犧牲才獲得的自生之力， 說沒有哪一場死亡毫無意義， 可一想到我們之所以這麼說，只因為他們死了，而我們沒死， 死亡其實是多麼沒有意義啊。"},
     lines: [
       {"x": 26.0, "y": 176.33, "width": 401, "size": 20, "en": "When we speak of humanity’s resilience,\nwon through ages of sacrifice,", "ja": "長い歳月と数々の犠牲を経て得た\n人間の自ら立ち直る力を語り、", "zh-Hans": "当我们谈起人类历经漫长岁月、\n付出无数牺牲才获得的自生之力，", "zh-Hant": "當我們談起人類歷經漫長歲月、\n付出無數犧牲才獲得的自生之力，"},
       {"x": 465.33, "y": 179.33, "width": 403, "size": 23, "en": "and say that no death is meaningless,", "ja": "無意味な死はないと言うとき、", "zh-Hans": "说没有哪一场死亡毫无意义，", "zh-Hant": "說沒有哪一場死亡毫無意義，"},
-      {"x": 26.0, "y": 489.17, "width": 404, "size": 22, "en": "when I think we only say it because\nthey died and we didn’t,", "ja": "そう言うのはただ、彼らは死んで\n私たちは死ななかったからだと思うと、", "zh-Hans": "可一想到我们之所以这么说，\n只因为他们死了，而我们没死，", "zh-Hant": "可一想到我們之所以這麼說，\n只因為他們死了，而我們沒死，"},
-      {"x": 465.33, "y": 490.17, "width": 403, "size": 23, "en": "how little meaning death really has.", "ja": "死とは実のところ、なんと意味のないものか。", "zh-Hans": "死亡其实是多么没有意义啊。", "zh-Hant": "死亡其實是多麼沒有意義啊。"}
+      {"x": 26.0, "y": 489.17, "width": 404, "size": 22, "en": "I remember we only say that because\nthey died and we didn’t.", "ja": "そう言うのはただ、彼らは死んで\n私たちは死ななかったからだと思うと、", "zh-Hans": "可一想到我们之所以这么说，\n只因为他们死了，而我们没死，", "zh-Hant": "可一想到我們之所以這麼說，\n只因為他們死了，而我們沒死，"},
+      {"x": 465.33, "y": 490.17, "width": 403, "size": 23, "en": "How little death really means.", "ja": "死とは実のところ、なんと意味のないものか。", "zh-Hans": "死亡其实是多么没有意义啊。", "zh-Hant": "死亡其實是多麼沒有意義啊。"}
     ]
   },
   "1212": {
@@ -4363,11 +4370,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1160.png",
     original: "이루고 싶은 꿈이 있나요? 그럼 일단 일을 하세요 자신의 의지력을 믿지 마세요 사회의 컨베이어에 몸을 싣고 그것이 주는 관성을 감사히 사용하세요 호흡을 위해 수면 위로 고개를 내미는 순간 그 잠깐 동안",
+    transcript: {"ko":"이루고 싶은 꿈이 있나요? 그럼 일단 일을 하세요 자신의 의지력을 믿지 마세요 사회의 컨베이어에 몸을 싣고 그것이 주는 관성을 감사히 사용하세요 호흡을 위해 수면 위로 고개를 내미는 순간 그 잠깐 동안","en":"Do you have a dream you want to fulfill? Then get a job first. Don’t count on your willpower. Let society’s conveyor belt carry you. Be grateful for that momentum. Put it to use. In that brief moment when you come up for air","ja":"叶えたい夢はありますか？ ならまず働きましょう。自分の意志の力を当てにしないで。 社会のベルトコンベアに身を任せて、その惰性をありがたく利用しましょう。 息継ぎに水面から顔を出す、そのほんのひとときに","zh-Hans":"你有什么想实现的梦想吗？ 那就先找份工作吧。别指望自己的意志力。 让自己搭上社会的传送带，心怀感激地利用它给你的惯性。 当你把头探出水面换气的那短短一瞬间","zh-Hant":"你有什麼想實現的夢想嗎？ 那就先找份工作吧。別指望自己的意志力。 讓自己搭上社會的輸送帶，心懷感激地利用它給你的慣性。 當你把頭探出水面換氣的那短短一瞬間"},
     lines: [
       {"x": 27.0, "y": 178.83, "width": 403, "size": 23, "en": "Do you have a dream you want to fulfill?", "ja": "叶えたい夢はありますか？", "zh-Hans": "你有什么想实现的梦想吗？", "zh-Hant": "你有什麼想實現的夢想嗎？"},
       {"x": 465.33, "y": 178.83, "width": 403, "size": 23, "en": "Then get a job first.\nDon’t count on your willpower.", "ja": "ならまず働きましょう。\n自分の意志の力を当てにしないで。", "zh-Hans": "那就先找份工作吧。\n别指望自己的意志力。", "zh-Hant": "那就先找份工作吧。\n別指望自己的意志力。"},
       {"x": 27.0, "y": 489.67, "width": 403, "size": 23, "en": "Let society’s conveyor belt carry you.\nBe grateful for that momentum. Put it to use.", "ja": "社会のベルトコンベアに身を任せて、\nその惰性をありがたく利用しましょう。", "zh-Hans": "让自己搭上社会的传送带，\n心怀感激地利用它给你的惯性。", "zh-Hant": "讓自己搭上社會的輸送帶，\n心懷感激地利用它給你的慣性。"},
-      {"x": 465.33, "y": 489.67, "width": 403, "size": 23, "en": "In that brief moment when you lift\nyour head above water for air", "ja": "息をするために水面から顔を出す、\nそのほんのひとときに", "zh-Hans": "当你把头探出水面换气的\n那短短一瞬间", "zh-Hant": "當你把頭探出水面換氣的\n那短短一瞬間"}
+      {"x": 465.33, "y": 489.67, "width": 403, "size": 23, "en": "In that brief moment when you\ncome up for air", "ja": "息継ぎに水面から顔を出す、\nそのほんのひとときに", "zh-Hans": "当你把头探出水面换气的\n那短短一瞬间", "zh-Hant": "當你把頭探出水面換氣的\n那短短一瞬間"}
     ]
   },
   "1230": {
