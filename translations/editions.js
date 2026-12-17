@@ -295,9 +295,10 @@ Object.assign(comicPages, {
     height: 831.781,
     mask: "masks/0164.png",
     original: "아 존나 힘들다 나 잘하고 있는 거 맞나 나 너무 못하는 거 같다... 야 너는 거기서 버티고 있는 것만으로도 엄청 대단한 거야... 정말? 응 그러니까 걍 다른 거 해. 겨우 버티는 수준인데 잘하겠냐",
+    transcript: {"ko":"아 존나 힘들다 나 잘하고 있는 거 맞나 나 너무 못하는 거 같다... 야 너는 거기서 버티고 있는 것만으로도 엄청 대단한 거야... 정말? 응 그러니까 걍 다른 거 해. 겨우 버티는 수준인데 잘하겠냐","en":"I’m so fucking tired. Am I doing okay? I think I suck at this… Hey, just hanging in there is amazing in itself… Really? Yeah. So do something else. Barely hanging on. How good can you be?","ja":"くっそしんどい。ちゃんとやれてる？自分じゃ全然だめな気がして… お前、そこで踏ん張ってるだけでもう十分すごいよ… ほんと？ うん。だから他のことしな。 耐えるのがやっとで、うまいわけないじゃん。","zh-Hans":"我他妈累死了。我做得还行吗？我觉得自己烂透了…… 哎，你光是能在那里撑下去就已经很了不起了…… 真的？ 对啊，所以换个事做吧。 你也就勉强撑着，能做得多好？","zh-Hant":"我他媽累死了。我做得還行嗎？我覺得自己爛透了…… 欸，你光是能在那裡撐下去就已經很了不起了…… 真的？ 對啊，所以換件事做吧。 你也就勉強撐著，能做得多好？"},
     lines: [
       {"x": 23.44, "y": 142.6, "width": 403, "size": 23, "en": "I’m so fucking tired. Am I doing\nokay? I think I suck at this…", "ja": "くっそしんどい。ちゃんとやれてる？\n自分じゃ全然だめな気がして…", "zh-Hans": "我他妈累死了。我做得还行吗？\n我觉得自己烂透了……", "zh-Hant": "我他媽累死了。我做得還行嗎？\n我覺得自己爛透了……"},
-      {"x": 464.81, "y": 142.6, "width": 403, "size": 23, "en": "Hey, just hanging in there\nis amazing in itself…", "ja": "お前、そこで踏ん張ってるだけで\nめちゃくちゃすごいよ…", "zh-Hans": "哎，你光是能在那里撑下去\n就已经很了不起了……", "zh-Hant": "欸，你光是能在那裡撐下去\n就已經很了不起了……"},
+      {"x": 464.81, "y": 140, "width": 403, "size": 21, "en": "Hey, just hanging in there\nis amazing in itself…", "ja": "お前、そこで踏ん張ってるだけで\nもう十分すごいよ…", "zh-Hans": "哎，你光是能在那里撑下去\n就已经很了不起了……", "zh-Hant": "欸，你光是能在那裡撐下去\n就已經很了不起了……"},
       {"x": 23.44, "y": 463.75, "width": 112, "size": 34, "en": "Really?", "ja": "ほんと？", "zh-Hans": "真的？", "zh-Hant": "真的？"},
       {"x": 464.81, "y": 455.75, "width": 403, "size": 25, "en": "Yeah. So do something else.", "ja": "うん。だから他のことしな。", "zh-Hans": "对啊，所以换个事做吧。", "zh-Hant": "對啊，所以換件事做吧。"},
       {"x": 871.81, "y": 706.75, "width": 389, "size": 22, "align": "end", "en": "Barely hanging on. How good can you be?", "ja": "耐えるのがやっとで、うまいわけないじゃん。", "zh-Hans": "你也就勉强撑着，能做得多好？", "zh-Hant": "你也就勉強撐著，能做得多好？"}
@@ -1025,11 +1026,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0456.png",
     original: "니가 재능이 없다고 곧 무가치하다는 뜻이 아냐 그냥 재능 있는 사람한테 더 관심이 갈 뿐이지 니가 가진 소소한 다른 많은 면들을 보여줘봐 그걸 다 볼 때까지 참고 기다려줄 만큼 외로운 사람들에게",
+    transcript: {"ko":"니가 재능이 없다고 곧 무가치하다는 뜻이 아냐 그냥 재능 있는 사람한테 더 관심이 갈 뿐이지 니가 가진 소소한 다른 많은 면들을 보여줘봐 그걸 다 볼 때까지 참고 기다려줄 만큼 외로운 사람들에게","en":"You’re not worthless just because you lack talent. Talented people just get more of my attention. Show off all those other little sides of you. To people lonely enough to wait patiently until they’ve seen them all.","ja":"才能がないからって、無価値じゃないよ。 ただ、才能のある人のほうに興味がいくってだけ。 君のほかの小さな一面もいろいろ見せてみなよ。 全部見るまで辛抱強く待ってくれるほど寂しい人たちに。","zh-Hans":"你没有才华，不代表你一文不值。 只是有才华的人更能吸引我罢了。 把你其他那些不起眼的地方也展现出来吧。 给那些寂寞到愿意耐着性子，等着看完的人。","zh-Hant":"你沒有才華，不代表你一文不值。 只是有才華的人更能吸引我罷了。 把你其他那些不起眼的地方也展現出來吧。 給那些寂寞到願意耐著性子，等著看完的人。"},
     lines: [
-      {"x": 27.0, "y": 175.38, "width": 403, "size": 23, "en": "Having no talent doesn’t mean\nyou’re worthless.", "ja": "才能がないからって、\n無価値ってわけじゃない。", "zh-Hans": "你没有才华，\n不代表你一文不值。", "zh-Hant": "你沒有才華，\n不代表你一文不值。"},
+      {"x": 27.0, "y": 173, "width": 403, "size": 20, "en": "You’re not worthless just because you lack talent.", "ja": "才能がないからって、無価値じゃないよ。", "zh-Hans": "你没有才华，不代表你一文不值。", "zh-Hant": "你沒有才華，不代表你一文不值。"},
       {"x": 465.75, "y": 174.38, "width": 403, "size": 23, "en": "Talented people just get more\nof my attention.", "ja": "ただ、才能のある人のほうに\n興味がいくってだけ。", "zh-Hans": "只是有才华的人\n更能吸引我罢了。", "zh-Hant": "只是有才華的人\n更能吸引我罷了。"},
-      {"x": 27.0, "y": 485.0, "width": 403, "size": 23, "en": "Show someone all those other little\nthings that make you who you are.", "ja": "君のほかのささやかでいろんな一面を\n見せてあげなよ。", "zh-Hans": "把你那些不起眼的、\n不一样的地方都展现出来吧。", "zh-Hant": "把你那些不起眼的、\n不一樣的地方都展現出來吧。"},
-      {"x": 465.75, "y": 485.0, "width": 403, "size": 23, "en": "Someone lonely enough to wait around\nlong enough to see them all.", "ja": "全部見るまで辛抱強く待ってくれるほど\n寂しい人たちに。", "zh-Hans": "给那些寂寞到愿意耐着性子，\n等着看完的人。", "zh-Hant": "給那些寂寞到願意耐著性子，\n等著看完的人。"}
+      {"x": 27.0, "y": 485.0, "width": 403, "size": 21, "en": "Show off all those other little sides of you.", "ja": "君のほかの小さな一面もいろいろ見せてみなよ。", "zh-Hans": "把你其他那些不起眼的地方也展现出来吧。", "zh-Hant": "把你其他那些不起眼的地方也展現出來吧。"},
+      {"x": 465.75, "y": 485.0, "width": 403, "size": 23, "en": "To people lonely enough to wait\npatiently until they’ve seen them all.", "ja": "全部見るまで辛抱強く待ってくれるほど\n寂しい人たちに。", "zh-Hans": "给那些寂寞到愿意耐着性子，\n等着看完的人。", "zh-Hant": "給那些寂寞到願意耐著性子，\n等著看完的人。"}
     ]
   },
   "0462": {
@@ -1258,11 +1260,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0594.png",
     original: "내가 하는 게 다 병 속에 바람을 담으려는 짓인 거 알아 의미는 두고 싶지 않다 결국 병만 남는. 생산이라기보단 소비행위 몰래 끊어쉬는 한숨 같은 것들 그렇다고 대놓고 몰아쉰다고 달라질 것도 없는",
+    transcript: {"ko":"내가 하는 게 다 병 속에 바람을 담으려는 짓인 거 알아 의미는 두고 싶지 않다 결국 병만 남는. 생산이라기보단 소비행위 몰래 끊어쉬는 한숨 같은 것들 그렇다고 대놓고 몰아쉰다고 달라질 것도 없는","en":"I know all I do is try to bottle the wind. I don’t want to give it meaning. Only the bottles remain. More an act of consumption than production. Like sighs let out secretly, a bit at a time. Though even if I gasped for breath in plain sight, what would change?","ja":"やってることは全部、風を瓶に詰めるようなものだよ。意味は持たせたくない。 結局、瓶だけが残る。生産というより消費行為。 こっそり、途切れ途切れにつくため息。 かといって人前で思いきりあえいでも、何が変わるわけでもない。","zh-Hans":"我知道我做的事都像是把风装进瓶子。我不想给它什么意义。 最后只剩下瓶子。与其说是生产，不如说是消费。 像是偷偷分几口叹出来的气。 可就算当着人的面大口喘气，又有什么两样。","zh-Hant":"我知道我做的事都像是把風裝進瓶子。我不想給它什麼意義。 最後只剩下瓶子。與其說是生產，不如說是消費。 像是偷偷分幾口嘆出來的氣。 可就算當著人的面大口喘氣，又有什麼兩樣。"},
     lines: [
       {"x": 25.12, "y": 172.5, "width": 403, "size": 24, "en": "I know all I do is try to bottle the wind.\nI don’t want to give it meaning.", "ja": "やってることは全部、風を瓶に詰めるような\nものだよ。意味は持たせたくない。", "zh-Hans": "我知道我做的事都像是把风装进瓶子。\n我不想给它什么意义。", "zh-Hant": "我知道我做的事都像是把風裝進瓶子。\n我不想給它什麼意義。"},
       {"x": 462.62, "y": 173.5, "width": 403, "size": 24, "en": "Only the bottles remain. More an act\nof consumption than production.", "ja": "結局、瓶だけが残る。\n生産というより消費行為。", "zh-Hans": "最后只剩下瓶子。\n与其说是生产，不如说是消费。", "zh-Hant": "最後只剩下瓶子。\n與其說是生產，不如說是消費。"},
       {"x": 25.12, "y": 486.12, "width": 403, "size": 25, "en": "Like sighs let out secretly, a bit at a time.", "ja": "こっそり、途切れ途切れにつくため息。", "zh-Hans": "像是偷偷分几口叹出来的气。", "zh-Hant": "像是偷偷分幾口嘆出來的氣。"},
-      {"x": 462.62, "y": 484.12, "width": 403, "size": 24, "en": "As if taking great gulps of air out loud\nwould change anything.", "ja": "かといって堂々と大きく息をしたところで、\n何が変わるわけでもない。", "zh-Hans": "可就算当着人的面大口喘气，\n又有什么两样。", "zh-Hant": "可就算當著人的面大口喘氣，\n又有什麼兩樣。"}
+      {"x": 462.62, "y": 482, "width": 403, "size": 22, "en": "Though even if I gasped for breath\nin plain sight, what would change?", "ja": "かといって人前で思いきりあえいでも、\n何が変わるわけでもない。", "zh-Hans": "可就算当着人的面大口喘气，\n又有什么两样。", "zh-Hant": "可就算當著人的面大口喘氣，\n又有什麼兩樣。"}
     ]
   },
   "0596": {
@@ -2073,11 +2076,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1064.png",
     original: "난 어릴 때 사랑은 못 받고 자랐는데 스스로 위로하면서 극복하려고 노력해왔어 다른 방법이 없으니까 와 대단하네 야 얘는 사랑을 못 받고 자랐대 자기 입으로? 피해의식 개쩌네 ㅇㅇ 그니까 어쩐지..",
+    transcript: {"ko":"난 어릴 때 사랑은 못 받고 자랐는데 스스로 위로하면서 극복하려고 노력해왔어 다른 방법이 없으니까 와 대단하네 야 얘는 사랑을 못 받고 자랐대 자기 입으로? 피해의식 개쩌네 ㅇㅇ 그니까 어쩐지..","en":"I grew up without much love. I've tried to get through it by comforting myself. What else could I do? Wow. Impressive. Hey, they said nobody loved them growing up. Their own words? Hell of a victim complex. Yeah. Figures…","ja":"子どもの頃、愛されなかったけど、自分で自分を慰めて乗り越えようとしてきたんだ。他に手もないし。 へえ、すごいね。 あの子、愛されずに育ったって。 自分で言ったの？ 被害者意識やば。 うんうん、どうりで…","zh-Hans":"我小时候没得到什么爱，就一直试着自己安慰自己，慢慢熬过来。也没别的办法嘛。 哇，真厉害。 哎，这人说自己从小就没人爱。 自己说的？也太把自己当受害者了吧。 对啊，难怪……","zh-Hant":"我小時候沒得到什麼愛，就一直試著自己安慰自己，慢慢熬過來。也沒別的辦法嘛。 哇，真厲害。 欸，這人說自己從小就沒人愛。 自己說的？也太把自己當受害者了吧。 對啊，難怪……"},
     lines: [
       {"x": 27.0, "y": 181.83, "width": 403, "size": 23, "en": "I grew up without much love. I've\ntried to get through it by comforting\nmyself. What else could I do?", "ja": "子どもの頃、愛されなかったけど、\n自分で自分を慰めて乗り越えようと\nしてきたんだ。他に手もないし。", "zh-Hans": "我小时候没得到什么爱，就一直\n试着自己安慰自己，慢慢熬过来。\n也没别的办法嘛。", "zh-Hant": "我小時候沒得到什麼愛，就一直\n試著自己安慰自己，慢慢熬過來。\n也沒別的辦法嘛。"},
       {"x": 436.0, "y": 436.83, "width": 170, "size": 23, "align": "end", "en": "Wow. Impressive.", "ja": "へえ、すごいね。", "zh-Hans": "哇，真厉害。", "zh-Hant": "哇，真厲害。"},
-      {"x": 875.17, "y": 181.83, "width": 340, "size": 23, "align": "end", "en": "Hey, this one grew up unloved.", "ja": "あの子、愛されずに育ったって。", "zh-Hans": "哎，这人从小就没人爱。", "zh-Hant": "欸，這人從小就沒人愛。"},
-      {"x": 436.0, "y": 491.67, "width": 340, "size": 22, "align": "end", "en": "They said that? Such a victim.", "ja": "自分で言ったの？ 被害者意識やば。", "zh-Hans": "自己说的？也太把自己当受害者了吧。", "zh-Hant": "自己說的？也太把自己當受害者了吧。"},
+      {"x": 875.17, "y": 181.83, "width": 397, "size": 23, "align": "end", "en": "Hey, they said nobody loved them growing up.", "ja": "あの子、愛されずに育ったって。", "zh-Hans": "哎，这人说自己从小就没人爱。", "zh-Hant": "欸，這人說自己從小就沒人愛。"},
+      {"x": 436.0, "y": 491.67, "width": 402, "size": 22, "align": "end", "en": "Their own words? Hell of a victim complex.", "ja": "自分で言ったの？ 被害者意識やば。", "zh-Hans": "自己说的？也太把自己当受害者了吧。", "zh-Hant": "自己說的？也太把自己當受害者了吧。"},
       {"x": 875.17, "y": 492.67, "width": 222, "size": 22, "align": "end", "en": "Yeah. Figures…", "ja": "うんうん、どうりで…", "zh-Hans": "对啊，难怪……", "zh-Hant": "對啊，難怪……"}
     ]
   },
@@ -2509,9 +2513,10 @@ Object.assign(comicPages, {
     height: 706.25,
     mask: "masks/0548.png",
     original: "이런 거 이제 그만 그리고 싶은데 관심 받아야 돼서 못 그만둔다 관심 중독은 끊을 수가 없다... 후... 너는 이런 거 하지 마라 (씁쓸한 미소) 나 혼자 관심 많이 받아야 되니까 씹새야",
+    transcript: {"ko":"이런 거 이제 그만 그리고 싶은데 관심 받아야 돼서 못 그만둔다 관심 중독은 끊을 수가 없다... 후... 너는 이런 거 하지 마라 (씁쓸한 미소) 나 혼자 관심 많이 받아야 되니까 씹새야","en":"I want to stop drawing stuff like this. But I need the attention, so I can't. Once you’re hooked on attention, you can’t quit… Sigh… Don't you go doing this. (bitter smile) I need all that attention to myself, you fucker.","ja":"もうこういうの描くのやめたいけど、注目されたいからやめられない。 注目されるのって、やみつきになるとやめられないんだよな… はあ…お前はこんなことするなよ。 (苦笑い) 注目は全部こっちに欲しいんだよ、 クソ野郎。","zh-Hans":"我早就不想画这种东西了，可我得有人关注，停不了。 对关注上了瘾，戒不掉…… 唉……你可别干这种事。 （苦笑） 关注都得留给我一个人， 你个狗东西。","zh-Hant":"我早就不想畫這種東西了，可我得有人關注，停不了。 對關注上了癮，戒不掉…… 唉……你可別做這種事。 （苦笑） 關注都得留給我一個人， 你這個王八蛋。"},
     lines: [
       {"x": 27.0, "y": 78.25, "width": 403, "size": 24, "en": "I want to stop drawing stuff like this.\nBut I need the attention, so I can't.", "ja": "もうこういうの描くのやめたいけど、\n注目されたいからやめられない。", "zh-Hans": "我早就不想画这种东西了，\n可我得有人关注，停不了。", "zh-Hant": "我早就不想畫這種東西了，\n可我得有人關注，停不了。"},
-      {"x": 874.75, "y": 81.25, "width": 382, "size": 24, "align": "end", "en": "Can't kick an attention habit…", "ja": "注目されるのってやめられない…", "zh-Hans": "对关注上了瘾，戒不掉……", "zh-Hant": "對關注上了癮，戒不掉……"},
+      {"x": 874.75, "y": 81.25, "width": 382, "size": 24, "align": "end", "en": "Once you’re hooked on attention,\nyou can’t quit…", "ja": "注目されるのって、やみつきになると\nやめられないんだよな…", "zh-Hans": "对关注上了瘾，戒不掉……", "zh-Hant": "對關注上了癮，戒不掉……"},
       {"x": 56.0, "y": 390.88, "width": 371, "size": 24, "en": "Sigh… Don't you go doing this.", "ja": "はあ…お前はこんなことするなよ。", "zh-Hans": "唉……你可别干这种事。", "zh-Hant": "唉……你可別做這種事。"},
       {"x": 398.0, "y": 457.88, "width": 190, "size": 23, "align": "end", "en": "(bitter smile)", "ja": "(苦笑い)", "zh-Hans": "（苦笑）", "zh-Hant": "（苦笑）"},
       {"x": 465.75, "y": 388.88, "width": 403, "size": 24, "en": "I need all that attention to myself,", "ja": "注目は全部こっちに欲しいんだよ、", "zh-Hans": "关注都得留给我一个人，", "zh-Hant": "關注都得留給我一個人，"},
@@ -2752,6 +2757,7 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0123.png",
     original: "난 내향인이라 사람들이랑 있으면 금방 에너지가 고갈돼. 그래서 자주 혼자 시간을 보내면서 에너지를 충전해야 돼 그러다보니 저절로 혼자 있는 시간이 많아지고 사람들과 있는 걸 피하게 되더라구 고마워",
+    transcript: {"ko":"난 내향인이라 사람들이랑 있으면 금방 에너지가 고갈돼. 그래서 자주 혼자 시간을 보내면서 에너지를 충전해야 돼 그러다보니 저절로 혼자 있는 시간이 많아지고 사람들과 있는 걸 피하게 되더라구 고마워","en":"I’m an introvert. Being around people drains me pretty fast, so I need to spend time alone pretty often to recharge. So I’ve ended up spending more time on my own and avoiding other people. Thanks.","ja":"内向的だから、人といるとすぐに電池が切れるんだ。だから、こまめにひとりになって充電しないと。 そうしてるうちに、ひとりの時間が増えて、人といるのを避けるようになったんだ。 ありがと。","zh-Hans":"我性格内向，跟人待在一起很快就没电了。所以我得常常一个人待着，给自己充充电。 这么一来，独处的时间越来越多，我也渐渐开始躲着人了。 谢了。","zh-Hant":"我個性內向，跟人待在一起很快就沒電了。所以我得常常一個人待著，給自己充充電。 這麼一來，獨處的時間越來越多，我也漸漸開始躲著人了。 謝了。"},
     lines: [
       {"x": 27.0, "y": 176.0, "width": 403, "size": 23, "en": "I’m an introvert. Being around people\ndrains me pretty fast, so I need\nto spend time alone pretty often\nto recharge.", "ja": "内向的だから、人といると\nすぐに電池が切れるんだ。\nだから、こまめにひとりになって\n充電しないと。", "zh-Hans": "我性格内向，跟人待在一起\n很快就没电了。\n所以我得常常一个人待着，\n给自己充充电。", "zh-Hant": "我個性內向，跟人待在一起\n很快就沒電了。\n所以我得常常一個人待著，\n給自己充充電。"},
       {"x": 465.75, "y": 177.0, "width": 403, "size": 24, "en": "So I’ve ended up spending more time\non my own and avoiding\nother people.", "ja": "そうしてるうちに、ひとりの時間が増えて、\n人といるのを避けるようになったんだ。", "zh-Hans": "这么一来，独处的时间越来越多，\n我也渐渐开始躲着人了。", "zh-Hant": "這麼一來，獨處的時間越來越多，\n我也漸漸開始躲著人了。"},
@@ -2831,6 +2837,7 @@ Object.assign(comicPages, {
     height: 773.425,
     mask: "masks/0290.png",
     original: "출처를 알 수 없는 분노 그건 사실 밑에 파묻어놓은 좆같은 기억들이 썩어서 올라오는 냄새였지 배출구는 없다 시간이 지나서 더 깊이 파묻히길 기다리거나 냄새 안 맡게 나에게 집중하지 않으면 됨 흑흑",
+    transcript: {"ko":"출처를 알 수 없는 분노 그건 사실 밑에 파묻어놓은 좆같은 기억들이 썩어서 올라오는 냄새였지 배출구는 없다 시간이 지나서 더 깊이 파묻히길 기다리거나 냄새 안 맡게 나에게 집중하지 않으면 됨 흑흑","en":"An anger I couldn’t place. Turns out it was the stench of shitty memories rotting where I’d buried them. There’s no vent. Wait for time to bury them deeper, or quit paying attention to myself so I won’t smell it. sob sob","ja":"出どころのわからない怒り。 底に埋めたクソみたいな記憶が腐って、その臭いが上がってきてたんだ。 はけ口はない。時が経ってもっと深く埋まるのを待つか、臭いに気づかないように自分に意識を向けずにいればいい。 ぐすっ","zh-Hans":"一股不知从哪儿来的怒火。 原来是埋在底下的操蛋回忆烂掉了，臭味从下面泛了上来。 没有排气口。要么等时间把它们埋得更深，要么别老留意自己，就闻不见了。 呜呜","zh-Hant":"一股不知從哪裡來的怒火。 原來是埋在底下的狗屁回憶爛掉了，臭味從底下冒了上來。 沒有排氣口。要嘛等時間把它們埋得更深，要嘛別老留意自己，就聞不到了。 嗚嗚"},
     lines: [
       {"x": 23.44, "y": 101.68, "width": 403, "size": 27, "en": "An anger I couldn’t place.", "ja": "出どころのわからない怒り。", "zh-Hans": "一股不知从哪儿来的怒火。", "zh-Hant": "一股不知從哪裡來的怒火。"},
       {"x": 464.81, "y": 96.68, "width": 403, "size": 24, "en": "Turns out it was the stench of shitty\nmemories rotting where I’d buried them.", "ja": "底に埋めたクソみたいな記憶が腐って、\nその臭いが上がってきてたんだ。", "zh-Hans": "原来是埋在底下的操蛋回忆烂掉了，\n臭味从下面泛了上来。", "zh-Hant": "原來是埋在底下的狗屁回憶爛掉了，\n臭味從底下冒了上來。"},
@@ -3970,10 +3977,11 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/1474.png",
     original: "사회 구조적 부조리 속에서 자기계발은 개인이 스스로를 방어하기 위해 택하는 최소한의 호신술입니다 남들보다 조금 더 나아짐으로써 우위를 점하는 바로 그 구조적인 방식을 통해서 사회의 몽둥이",
+    transcript: {"ko":"사회 구조적 부조리 속에서 자기계발은 개인이 스스로를 방어하기 위해 택하는 최소한의 호신술입니다 남들보다 조금 더 나아짐으로써 우위를 점하는 바로 그 구조적인 방식을 통해서 사회의 몽둥이","en":"Self-improvement in a structurally unjust society is the most basic form of self-defense a person can choose. You get ahead by being a bit better than others, using the very mechanism the system runs on. Society’s club","ja":"構造的に不条理な社会で、自己啓発とは 個人が身を守るために選ぶ最低限の護身術です。 他人より少しだけ優れていれば優位に立てる、 まさにその構造のやり方を通じて。 社会のこん棒","zh-Hans":"在一个制度本身就不公的社会里，自我提升 是一个人为了保护自己所能选择的最起码的防身术。 只要比别人强那么一点，就能占上风， 用的恰恰就是这个体制的那套办法。 社会的棍棒","zh-Hant":"在一個制度本身就不公的社會裡，自我提升 是一個人為了保護自己所能選擇的最起碼的防身術。 只要比別人強那麼一點，就能佔上風， 用的恰恰就是這個體制的那套辦法。 社會的棍棒"},
     lines: [
       {"x": 35.12, "y": 178.12, "width": 400, "size": 21, "en": "Self-improvement in a structurally unjust society", "ja": "構造的に不条理な社会で、自己啓発とは", "zh-Hans": "在一个制度本身就不公的社会里，自我提升", "zh-Hant": "在一個制度本身就不公的社會裡，自我提升"},
-      {"x": 464.5, "y": 179.12, "width": 400, "size": 23, "en": "is the bare minimum of self-defense\na person can choose.", "ja": "個人が身を守るために選ぶ\n最低限の護身術です。", "zh-Hans": "是一个人为了保护自己\n所能选择的最起码的防身术。", "zh-Hant": "是一個人為了保護自己\n所能選擇的最起碼的防身術。"},
-      {"x": 35.12, "y": 483.5, "width": 400, "size": 23, "en": "You get the upper hand by being\njust a little better than others,", "ja": "他人よりわずかに上達して\n優位に立つという、", "zh-Hans": "靠着比别人强那么一点，\n就能占上风，", "zh-Hant": "靠著比別人強那麼一點，\n就能佔上風，"},
+      {"x": 464.5, "y": 179.12, "width": 400, "size": 23, "en": "is the most basic form of self-defense\na person can choose.", "ja": "個人が身を守るために選ぶ\n最低限の護身術です。", "zh-Hans": "是一个人为了保护自己\n所能选择的最起码的防身术。", "zh-Hant": "是一個人為了保護自己\n所能選擇的最起碼的防身術。"},
+      {"x": 35.12, "y": 481, "width": 400, "size": 20, "en": "You get ahead by being a bit better than others,", "ja": "他人より少しだけ優れていれば優位に立てる、", "zh-Hans": "只要比别人强那么一点，就能占上风，", "zh-Hant": "只要比別人強那麼一點，就能佔上風，"},
       {"x": 464.5, "y": 482.5, "width": 399, "size": 21, "en": "using the very mechanism the system runs on.", "ja": "まさにその構造のやり方を通じて。", "zh-Hans": "用的恰恰就是这个体制的那套办法。", "zh-Hant": "用的恰恰就是這個體制的那套辦法。"},
       {"x": 632.5, "y": 592.5, "width": 66, "size": 18, "align": "middle", "en": "Society’s\nclub", "ja": "社会の\nこん棒", "zh-Hans": "社会的\n棍棒", "zh-Hant": "社會的\n棍棒"}
     ]
