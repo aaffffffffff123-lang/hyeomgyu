@@ -639,7 +639,7 @@ Object.assign(comicPages, {
     mask: "masks/0252.png",
     original: "삶이 지치고 힘들어 고통스러울 때면 몇 년 뒤의 나를 상상해봐 현재를 이겨내고 결국 고통에 익숙해져 꾸역꾸역 걸어가고 있을",
     lines: [
-      {"x": 27.0, "y": 173.75, "width": 403, "size": 26, "en": "When life wears you down\nand everything hurts,", "ja": "生きるのに疲れて、\nしんどくて苦しい時は", "zh-Hans": "活得又累又苦、\n浑身都疼的时候，", "zh-Hant": "活得又累又苦、\n渾身都痛的時候，"},
+      {"x": 27.0, "y": 173.75, "width": 403, "size": 26, "en": "When life wears you down\nand everything hurts,", "ja": "生きるのに疲れて、\nしんどくて苦しい時は", "zh-Hans": "当生活让人疲惫不堪、\n痛苦难熬时，", "zh-Hant": "當生活讓人疲憊不堪、\n痛苦難熬時，"},
       {"x": 465.75, "y": 173.75, "width": 403, "size": 26, "en": "picture yourself a few years from now.", "ja": "何年か先の自分を想像してみて。", "zh-Hans": "想想几年后的自己。", "zh-Hant": "想想幾年後的自己。"},
       {"x": 27.0, "y": 485.0, "width": 403, "size": 26, "en": "You’ll have made it through today,", "ja": "今を乗り越えて、", "zh-Hans": "熬过了眼下这一关，", "zh-Hant": "熬過了眼下這一關，"},
       {"x": 465.75, "y": 485.0, "width": 403, "size": 26, "en": "and finally gotten used to the pain,\nstill dragging yourself along.", "ja": "とうとう苦しみに慣れて、\nどうにかこうにか歩き続けてる自分を。", "zh-Hans": "终于习惯了痛苦，\n还在硬撑着往前走。", "zh-Hant": "終於習慣了痛苦，\n還在硬撐著往前走。"}
