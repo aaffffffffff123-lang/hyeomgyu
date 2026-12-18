@@ -151,13 +151,18 @@ Object.assign(comicPages, {
   },
   "0051": {
     height: 900.0,
-    mask: "masks/0051.png",
+    masks: [
+      'M24 156H410V190H137V224H24Z',
+      'M462 156H880V190H593L579 183.3H551L549.5 187.7H462Z',
+      'M25 467H376V503H25Z',
+      'M462 467H862V503H586V540H462Z'
+    ],
     original: "내 자존감을 깎는 사람의 옆에서 떠나세요 직접 말로 하기 전에 알아서 눈치껏 서로 나쁜 사람 되지 말구요 적절한 눈치가 아름다운 세상을 만듭니다",
     lines: [
-      {"x": 28.76, "y": 187.42, "width": 406.38, "size": 27.66, "en": "Walk away from anyone\nwho chips at your self-esteem.", "ja": "あなたの自尊心を削る人からは\n離れましょう。", "zh-Hans": "离开那些\n打击你自尊心的人。", "zh-Hant": "離開那些\n打擊你自尊心的人。"},
-      {"x": 466.89, "y": 187.42, "width": 406.38, "size": 27.66, "en": "Take the hint before I have to say it.", "ja": "こっちが言う前に察してね。", "zh-Hans": "趁我还没明说，识趣点。", "zh-Hant": "趁我還沒明說，識相點。"},
-      {"x": 28.76, "y": 500.17, "width": 406.38, "size": 27.66, "en": "Let’s not make either of us the bad guy.", "ja": "お互い、悪者にならずに済むし。", "zh-Hans": "别弄得我们俩都像坏人。", "zh-Hant": "別弄得我們兩個都像壞人。"},
-      {"x": 466.89, "y": 498.05, "width": 406.38, "size": 27.66, "en": "A little tact makes the world\na beautiful place.", "ja": "ほどよく空気を読むことが\n美しい世界をつくります。", "zh-Hans": "懂一点眼色，\n世界更美好。", "zh-Hant": "懂得看臉色，\n世界更美好。"}
+      {"x": 28.76, "y": 184, "width": 406.38, "size": 27, "en": "Walk away from anyone\nwho erodes your self-esteem.", "ja": "あなたの自尊心を傷つける人からは\n離れましょう。", "zh-Hans": "请远离那些\n打击你自尊心的人。", "zh-Hant": "請遠離那些\n傷你自尊的人。"},
+      {"x": 466.89, "y": 181, "width": 406.38, "size": 26, "en": "Take the hint before they tell you to.", "ja": "相手に言われる前に察してね。", "zh-Hans": "识趣点，别等人家明说。", "zh-Hant": "識相點，別等人家明講。"},
+      {"x": 28.76, "y": 500.17, "width": 406.38, "size": 27.66, "en": "That way, neither of you\nhas to be the bad guy.", "ja": "お互い悪者にならずに済みますよ。", "zh-Hans": "这样谁也不用当坏人。", "zh-Hant": "這樣誰也不用當壞人。"},
+      {"x": 466.89, "y": 498.05, "width": 406.38, "size": 27.66, "en": "Knowing when to take a hint\nmakes the world a better place.", "ja": "ほどよく空気を読むことが\n美しい世界をつくります。", "zh-Hans": "有点眼力见儿，\n世界更美好。", "zh-Hant": "懂得看臉色，\n世界更美好。"}
     ]
   },
   "0060": {
@@ -597,8 +602,8 @@ Object.assign(comicPages, {
     original: "지금 내가 가는 길에 회의감이 들 때면 눈을 감고 내가 왜 이 길을 선택했었는지를 처음 이 길로 들어섰던 그때의 꿈 많고 순수했던 나를 떠올려봐 그리고 존나 패 이 씹새끼",
     lines: [
       {"x": 27.62, "y": 172.5, "width": 403, "size": 26, "en": "When you doubt the path you’re on,", "ja": "今歩いてる道に疑問を感じたら", "zh-Hans": "当你开始怀疑自己走的这条路，", "zh-Hant": "當你開始懷疑自己走的這條路，"},
-      {"x": 465.75, "y": 172.5, "width": 403, "size": 25, "en": "close your eyes. Remember\nwhy you chose it.", "ja": "目を閉じて、どうして\nこの道を選んだのか思い出して", "zh-Hans": "闭上眼，想想当初\n为什么选了这条路。", "zh-Hant": "閉上眼，想想當初\n為什麼選了這條路。"},
-      {"x": 27.62, "y": 483.12, "width": 403, "size": 26, "en": "Picture yourself starting out,\nso innocent, so full of dreams.", "ja": "初めてこの道に踏み出した頃の、\n夢いっぱいで純粋だった自分を思い出して", "zh-Hans": "再想想刚走上这条路时的自己，\n多么天真，满怀梦想。", "zh-Hant": "再想想剛走上這條路時的自己，\n多麼天真，滿懷夢想。"},
+      {"x": 465.75, "y": 168.5, "width": 403, "size": 24, "en": "close your eyes. Remember\nwhy you chose it.", "ja": "目を閉じて、なぜこの道を\n選んだのか思い出して", "zh-Hans": "闭上眼，想想当初\n为什么选了这条路。", "zh-Hant": "閉上眼，想想當初\n為什麼選了這條路。"},
+      {"x": 27.62, "y": 483.12, "width": 403, "size": 26, "en": "Picture yourself starting out,\nso innocent, so full of dreams.", "ja": "初めてこの道に踏み出した頃の、\n夢いっぱいで純粋だった自分を。", "zh-Hans": "再想想刚走上这条路时的自己，\n多么天真，满怀梦想。", "zh-Hant": "再想想剛走上這條路時的自己，\n多麼天真，滿懷夢想。"},
       {"x": 465.75, "y": 483.12, "width": 403, "size": 26, "en": "Then beat the shit out of that fucker.", "ja": "そのクソ野郎をボコボコにしろ。", "zh-Hans": "然后往死里揍那个狗东西。", "zh-Hant": "然後狠狠痛揍那個王八蛋。"}
     ]
   },
@@ -641,8 +646,8 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.0, "y": 173.75, "width": 403, "size": 26, "en": "When life wears you down\nand everything hurts,", "ja": "生きるのに疲れて、\nしんどくて苦しい時は", "zh-Hans": "当生活让人疲惫不堪、\n痛苦难熬时，", "zh-Hant": "當生活讓人疲憊不堪、\n痛苦難熬時，"},
       {"x": 465.75, "y": 173.75, "width": 403, "size": 26, "en": "picture yourself a few years from now.", "ja": "何年か先の自分を想像してみて。", "zh-Hans": "想想几年后的自己。", "zh-Hant": "想想幾年後的自己。"},
-      {"x": 27.0, "y": 485.0, "width": 403, "size": 26, "en": "You’ll have made it through today,", "ja": "今を乗り越えて、", "zh-Hans": "熬过了眼下这一关，", "zh-Hant": "熬過了眼下這一關，"},
-      {"x": 465.75, "y": 485.0, "width": 403, "size": 26, "en": "and finally gotten used to the pain,\nstill dragging yourself along.", "ja": "とうとう苦しみに慣れて、\nどうにかこうにか歩き続けてる自分を。", "zh-Hans": "终于习惯了痛苦，\n还在硬撑着往前走。", "zh-Hant": "終於習慣了痛苦，\n還在硬撐著往前走。"}
+      {"x": 27.0, "y": 485.0, "width": 403, "size": 26, "en": "Having made it through all this,", "ja": "今を乗り越えて、", "zh-Hans": "熬过了眼下这一关，", "zh-Hant": "熬過了眼下這一關，"},
+      {"x": 465.75, "y": 485.0, "width": 403, "size": 26, "en": "finally used to the pain,\nstill dragging yourself along…", "ja": "とうとう苦しみに慣れて、\nどうにかこうにか歩き続けてる自分を…", "zh-Hans": "终于习惯了痛苦，\n还在硬撑着往前走……", "zh-Hant": "終於習慣了痛苦，\n還在硬撐著往前走……"}
     ]
   },
   "0253": {
