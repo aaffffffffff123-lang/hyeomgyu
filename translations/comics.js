@@ -3084,7 +3084,7 @@ const comicPages = {
       {"x":806,"y":977,"width":169,"size":23,"align":"middle","weight":700,"en":"CLAP CLAP CLAP CLAP","ja":"パチパチパチパチ","zh-Hans":"啪啪啪啪","zh-Hant":"啪啪啪啪"}
   ]},
   "0301": {"height":934.375,"mask":"masks/0301.png","original":"나는 삶의 의미를 모르겠다 하시는 분 계시나요? 그럼 죽어! 탕탕탕 탕탕 ㅋㅋ 농담입니다 그런 건 없구요 아무나 죽인 거였습니다~~^^ ㅋ ㄲ ㅋ ㄱ ㅋ ㄱ ㅋ ㄲ ㄱ ㄱ ㅋ ㄱ ㄱ ㅋ ㅋ ㅋ ㄱ ㅋ ㄱ ㅋ ㅋ ㅣ ㅣ ㅣ ㅋ ㄱ ㅋ ㄱ ㅋ ㄱ ㄱ ㄱ ㄱ ㄱ ㄱ ㅋ ㅋ ㄱ ㄱ ㄱ ㄱ ㄱ ㄱ ㅋ ㄱ","lines":[
-      {"x":28,"y":41,"width":410,"size":26,"en":"Anyone here thinking, “I don’t know\nwhat the meaning of life is”?","ja":"「生きる意味がわからない」\nという方、いらっしゃいますか？","zh-Hans":"在座有没有哪位觉得\n“我不懂人生的意义”？","zh-Hant":"在座有沒有哪位覺得\n「我不懂人生的意義」？"},
+      {"x":28,"y":41,"width":410,"size":26,"en":"Anyone here thinking, “I don’t know\nwhat the meaning of life is”?","ja":"「生きる意味がわからない」\nという方、いらっしゃいますか？","zh-Hans":"请问，在座有哪位觉得\n自己不懂人生的意义？","zh-Hant":"在座有沒有哪位覺得\n「我不懂人生的意義」？"},
       {"x":30,"y":353,"width":265,"size":28,"en":"Then die!","ja":"じゃあ死ね！","zh-Hans":"那就去死吧！","zh-Hant":"那就去死吧！"},
       {"x":30,"y":442,"width":207,"size":26,"en":"BANG BANG BANG\nBANG BANG","ja":"パンパンパン\nパンパン","zh-Hans":"砰砰砰\n砰砰","zh-Hant":"砰砰砰\n砰砰"},
       {"x":29,"y":655,"width":408,"size":23,"en":"Haha, just kidding. There’s no meaning.\nI just killed a few people at random~~^^","ja":"へへ、冗談です。意味なんてないですよ\n適当に何人か殺しただけです～～^^","zh-Hans":"哈哈，开玩笑的，哪有什么意义啊\n我就是随便杀了几个人而已～～^^","zh-Hant":"哈哈，開玩笑的，哪有什麼意義啊\n我只是隨便殺了幾個人而已～～^^"},
