@@ -283,7 +283,7 @@ const comicPages = {
     {"x":466,"y":190,"width":408,"size":25,"en":"Hey, you’re still way better than me.","ja":"でもさ、俺よりずっと上手いじゃん","zh-Hans":"哎，你还是比我强多了啊","zh-Hant":"欸，你還是比我強多了啊"},
     {"x":26,"y":498,"width":410,"size":25,"en":"Don’t try to cheer me up by stating the\nfucking obvious unless you wanna die.","ja":"クソ当たり前のことで慰めんなよ。\n死にたくなきゃな","zh-Hans":"不想死就别他妈拿这种\n废话安慰我","zh-Hant":"不想死就別他媽拿這種\n廢話安慰我"},
     {"x":466,"y":498,"width":405,"size":25,"en":"You make it sound like being better than\nyou is some big fucking achievement,\nasshole.","ja":"お前より俺のほうが上手いのが\nさもすごいことみたいに\n言いやがってクソが","zh-Hans":"你他妈说得好像比你强\n是什么了不起的事似的，\n傻逼","zh-Hant":"你他媽講得好像比你強\n是什麼了不起的事一樣，\n白痴"},
-    {"x":466,"y":713,"width":174,"size":23,"en":"Spare me the pep talk,\nloser. Now fuck off.","ja":"雑魚の慰めはいいよ\n消えてくれる？","zh-Hans":"我不需要菜鸡安慰，\n你能滚吗？","zh-Hant":"我不需要廢咖安慰，\n可以滾嗎？"}
+    {"x":466,"y":713,"width":174,"size":23,"en":"No pep talks, loser.\nCould you fuck off?","ja":"雑魚の慰めはいいよ\n消えてくれる？","zh-Hans":"我不需要菜鸡安慰，\n你能滚吗？","zh-Hant":"我不需要廢咖安慰，\n可以滾嗎？"}
   ]},
   "1095": {height:900,mask:"masks/1095.png",
     original:"뭔가가 침식해들어간다기보단 나를 설득할 변명거리가 떨어진 거 같은데 변명하기 싫다거나 그래서 하지 않는다거나 콩 가끔 도대체 저 사람의 변명은 뭘까 싶으니까 스스로에게 더 이상 할 말이 없으면 안 되나",

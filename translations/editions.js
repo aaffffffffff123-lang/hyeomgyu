@@ -72,7 +72,7 @@ Object.assign(comicPages, {
     original: "그 동안 불필요한 인간관계에 집착했던 게 후회되네 참... 그러게 그래도 뭐 그 사람들은 집착을 안 해줬잖아 절반의 성공 절반의 실패야 ㅋㅋㅋ 리얼",
     lines: [
       {"x": 28.97, "y": 174.88, "width": 406.38, "size": 27.66, "en": "All that time clinging to people\nI didn’t need. What a waste…", "ja": "いらない人間関係にしがみついて、\n今さら後悔してるよ…", "zh-Hans": "以前总抓着没必要的关系不放，\n现在真后悔……", "zh-Hant": "以前總抓著沒必要的關係不放，\n現在真後悔……"},
-      {"x": 467.3, "y": 174.88, "width": 406.38, "size": 26.6, "en": "Yeah, but they didn’t cling\nto you, did they? Half a win,\nhalf a loss.", "ja": "まあ、向こうは君に執着して\nくれなかったし。半分成功、\n半分失敗だね。", "zh-Hans": "是啊，好在他们没缠着你。\n算一半成功，\n一半失败吧。", "zh-Hant": "對啊，好在他們沒纏著你。\n算一半成功，\n一半失敗吧。"},
+      {"x": 467.3, "y": 174.88, "width": 406.38, "size": 26.6, "en": "Well, at least they didn’t\nreturn the favor. Half a win,\nhalf a loss.", "ja": "まあ、向こうは君に執着して\nくれなかったし。半分成功、\n半分失敗だね。", "zh-Hans": "不过好在人家没跟你礼尚往来。\n算一半成功，\n一半失败吧。", "zh-Hant": "不過好在人家沒跟你禮尚往來。\n算一半成功，\n一半失敗吧。"},
       {"x": 28.97, "y": 487.84, "width": 172.34, "size": 27.66, "en": "lol true", "ja": "まじそれw", "zh-Hans": "哈哈，确实。", "zh-Hant": "哈哈，真的。"}
     ]
   },
@@ -499,7 +499,7 @@ Object.assign(comicPages, {
     lines: [
       {"x": 27.62, "y": 175.62, "width": 403, "size": 25, "en": "Groans no one listens to\nsoon grow quieter.", "ja": "誰も聞いてくれないうめき声は\nじきに減っていく", "zh-Hans": "呻吟声没人听，\n渐渐也就少了。", "zh-Hant": "呻吟聲沒人聽，\n漸漸也就少了。"},
       {"x": 27.62, "y": 488.25, "width": 403, "size": 27, "en": "Just keep walking.", "ja": "ただ歩いていく", "zh-Hans": "就这么走下去", "zh-Hant": "就這麼走下去"},
-      {"x": 465.75, "y": 486.25, "width": 403, "size": 26, "en": "With a straight back no one sees.", "ja": "誰も見てないのに、背筋を伸ばして", "zh-Hans": "挺直腰板，也没人看。", "zh-Hant": "挺直腰桿，也沒人看。"}
+      {"x": 465.75, "y": 486.25, "width": 403, "size": 26, "en": "With a straight back no one sees.", "ja": "誰も見てくれない背筋を伸ばして", "zh-Hans": "挺直腰板，也没人看。", "zh-Hant": "挺直腰桿，也沒人看。"}
     ]
   },
   "0217": {
