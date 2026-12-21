@@ -6018,7 +6018,7 @@ Object.assign(comicPages, {
       {"x": 28.62, "y": 173.88, "width": 264, "size": 22, "en": "It’s been hard, hasn’t it?", "ja": "ずっとつらかったんだよね？", "zh-Hans": "这阵子很难熬吧？", "zh-Hant": "這陣子很難熬吧？"},
       {"x": 436.62, "y": 172.88, "width": 100, "size": 22, "align": "end", "en": "Mm-hm. :’(", "ja": "うん…（泣）", "zh-Hans": "嗯，呜……", "zh-Hant": "嗯，嗚……"},
       {"x": 466.75, "y": 173.88, "width": 407, "size": 22, "en": "Just like it has for so many people around you.", "ja": "君のまわりの大勢の人たちと同じように。", "zh-Hans": "跟你身边好多人一样。", "zh-Hant": "跟你身邊好多人一樣。"},
-      {"x": 26.62, "y": 483.5, "width": 409, "size": 21, "en": "You’ve had a hard time, but it seemed like\neveryone else had it just as hard,\nso you couldn’t say anything, could you?", "ja": "つらかったけど、ほかのみんなも\n同じくらいつらいみたいで、\n何も言えずにいたんだよね？", "zh-Hans": "你很难受，可你觉得别人也\n都一样难受，所以才一直\n什么都没说，对吧？", "zh-Hant": "你很難受，可是你覺得別人也\n都一樣難受，所以才一直\n什麼都沒說，對吧？"},
+      {"x": 26.62, "y": 483.5, "width": 409, "size": 21, "en": "You’ve had a hard time, but it seemed like\neveryone else had it just as hard,\nso you couldn’t say anything, could you?", "ja": "つらかったけど、ほかのみんなも\n同じくらいつらいみたいで、\n何も言えずにいたんだよね？", "zh-Hans": "你很难受，可你觉得别人也\n都一样难受，所以才一直\n开不了口，对吧？", "zh-Hant": "你很難受，可是你覺得別人也\n都一樣難受，所以才一直\n開不了口，對吧？"},
       {"x": 314.62, "y": 559.5, "width": 86, "size": 21, "align": "middle", "en": "Mm-hm. :’(", "ja": "うん…（泣）", "zh-Hans": "嗯，呜……", "zh-Hant": "嗯，嗚……"},
       {"x": 466.75, "y": 484.5, "width": 260, "size": 23, "en": "Just as hard.", "ja": "みんな同じくらい。", "zh-Hans": "都一样。", "zh-Hant": "都一樣。"}
     ]
