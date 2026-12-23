@@ -39,8 +39,8 @@ Object.assign(comicPages, {
     original: "새로 사귄 친구는 나를 설레게 하지만 오래된 친구처럼 내 아프고 쓰린 눈물을 닦아줄 수는 없을 것이다",
     lines: [
       {"x": 28.76, "y": 188.3, "width": 404.26, "size": 27.66, "en": "New friends give me butterflies.", "ja": "新しい友達には胸が躍る。\nだけど", "zh-Hans": "新交的朋友让我心头一动，\n可是……", "zh-Hant": "新交的朋友讓我心頭一動，\n可是……"},
-      {"x": 466.89, "y": 188.3, "width": 406.38, "size": 27.66, "en": "But my bitter, stinging tears?", "ja": "古い友達みたいに、私の\nひりひりと苦い涙を", "zh-Hans": "那些辛酸刺痛的眼泪，\n老朋友会替我擦。", "zh-Hant": "那些辛酸刺痛的眼淚，\n老朋友會替我擦。"},
-      {"x": 28.76, "y": 498.92, "width": 402.13, "size": 27.66, "en": "Only an old friend could wipe them away.", "ja": "ぬぐってはくれないだろう。", "zh-Hans": "新朋友恐怕擦不了。", "zh-Hant": "新朋友恐怕擦不了。"}
+      {"x": 466.89, "y": 188.3, "width": 406.38, "size": 27.66, "en": "But my bitter, stinging tears?", "ja": "古い友達みたいに、私の\nひりひりと苦い涙を", "zh-Hans": "我那些辛酸刺痛的眼泪，\n他们恐怕没法像老朋友那样", "zh-Hant": "我那些辛酸刺痛的眼淚，\n他們恐怕沒法像老朋友那樣"},
+      {"x": 28.76, "y": 498.92, "width": 402.13, "size": 27.66, "en": "Only an old friend could wipe them away.", "ja": "ぬぐってはくれないだろう。", "zh-Hans": "替我擦去。", "zh-Hant": "替我擦去。"}
     ]
   },
   "0014": {
