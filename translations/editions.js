@@ -5841,7 +5841,7 @@ Object.assign(comicPages, {
       {"x": 28.62, "y": 104.88, "width": 409, "size": 20, "en": "If you’re willing to learn,\neveryone’s a teacher.", "ja": "学ぶ気さえあれば、誰もが先生だ。", "zh-Hans": "只要你肯学，谁都能当你的老师。", "zh-Hant": "只要你肯學，誰都能當你的老師。"},
       {"x": 468.75, "y": 102.88, "width": 406, "size": 20, "en": "But there are no students, motherfucker.\nDon’t go teaching people unless you wanna die.", "ja": "でもな、クソ野郎、弟子は一人もいねえんだよ。\n死にたくなきゃ人に教えようとすんな。", "zh-Hans": "可是，你个王八蛋，学生一个都没有。\n别想着教别人，除非你想死。", "zh-Hant": "可是，你這個王八蛋，學生一個都沒有。\n別想著教別人，除非你想死。"},
       {"x": 28.62, "y": 415.5, "width": 320, "size": 23, "en": "I said just learn.", "ja": "学ぶだけにしろって。", "zh-Hans": "叫你只管学。", "zh-Hant": "叫你只管學。"},
-      {"x": 467.75, "y": 416.5, "width": 398, "size": 25, "en": "Shut your mouth, motherfucker.", "ja": "口閉じてろ、クソ野郎。", "zh-Hans": "闭着嘴学，你个王八蛋。", "zh-Hant": "閉著嘴學，你這個王八蛋。"}
+      {"x": 467.75, "y": 416.5, "width": 398, "size": 25, "en": "Shut your mouth, motherfucker.", "ja": "口閉じてろ、クソ野郎。", "zh-Hans": "闭着嘴学，你个王八蛋", "zh-Hant": "閉著嘴學，你這個王八蛋"}
     ]
   },
   "0099": {
