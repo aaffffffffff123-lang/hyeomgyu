@@ -49,7 +49,10 @@ const ComicLettering = (() => {
     } else {
       svg.append(element('path', {d:data.masks.join(' '), fill:'#fff'}));
     }
-    for (const line of data.lines) {
+    for (const source of data.lines) {
+      // Some translations need a different text box to keep the artwork visible.
+      const layout = source.layout?.[lang];
+      const line = layout ? {...source, ...layout} : source;
       // An overlapping balloon can hide part of a line while the transcript stays whole.
       let clipId;
       if (line.clip) {

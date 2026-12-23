@@ -420,7 +420,7 @@ const comicPages = {
     {"x":26,"y":176,"width":408,"size":26,"en":"It’s hard to let yourself be loved. You know\nhow someone pays you a compliment and\nall these rebuttals pop into your head?","ja":"愛されるのを受け入れるってすごく難しいよね。\n褒められると頭の中に次々と\n反論が浮かんでくるじゃん","zh-Hans":"接受别人的爱很难吧。有人夸你的时候，\n心里不是会冒出一大堆\n反驳的话吗","zh-Hant":"接受別人的愛很難吧。有人誇你的時候，\n心裡不是會冒出一大堆\n反駁的話嗎"},
     {"x":466,"y":176,"width":410,"size":26,"en":"Uh, no… I’m actually more like…\nNo, that was just luck…","ja":"え、違うんだけど…本当の僕はこうで…\nそうじゃなくて運がよかっただけで…","zh-Hans":"呃，不是的……其实我这人……\n不是那样，我就是运气好……","zh-Hant":"呃，沒有啦……其實我這個人……\n不是那樣，我只是運氣好……"},
     {"x":30,"y":489,"width":406,"size":25,"en":"Just say “Thanks.” End of story.\nNo need to explain yourself.","ja":"「ありがとう」で終わりにしなよ。\n言い訳なんてしなくていいんだよ","zh-Hans":"说句“谢谢”就完了。\n不用解释","zh-Hant":"說聲「謝謝」就好了。\n不用解釋"},
-    {"x":467,"y":488,"width":407,"size":25,"en":"Funny how that’s the one time you turn into\na debate champ.","ja":"そういう時だけ無駄に論破王に\nならないでさ","zh-Hans":"别偏偏这时候才突然变成\n辩论冠军啊","zh-Hant":"別偏偏這時候才突然變成\n辯論冠軍啊"}
+    {"x":467,"y":488,"width":407,"size":25,"en":"Or pick that one moment\nto turn into a debate champ.","ja":"そういう時だけ無駄に論破王に\nならないでさ","zh-Hans":"别偏偏这时候才突然变成\n辩论冠军啊","zh-Hant":"別偏偏這時候才突然變成\n辯論冠軍啊"}
   ]},
   "0082": {height:900,mask:"masks/0082.png",
     original:"세상엔 읽을 책 볼 영화 들을 음악 들이 너무 많고 뭐부터 시작해야 할지 모르겠죠 그럴 땐 자기 취향을 예쁘게 전시하는 사람을 하나 고르고 그 사람이 추천하는 것들을 전부 거릅니다 이걸 반복하세요 이것만으로 내 청춘의 절반은 지킬 수 있습니다 렬루",

@@ -551,9 +551,9 @@ Object.assign(comicPages, {
     original: "네 인생을 살아라 깝치지 말고 스스로 처리해라 아무데나 버리지 말고",
     lines: [
       {"x": 27.0, "y": 181.75, "width": 403, "size": 27, "en": "Live your own life.", "ja": "自分の人生を生きろ", "zh-Hans": "过你自己的人生。", "zh-Hant": "過你自己的人生。"},
-      {"x": 465.75, "y": 181.75, "width": 403, "size": 27, "en": "Quit acting hot shit.", "ja": "調子に乗るな", "zh-Hans": "少在那儿嘚瑟。", "zh-Hant": "少在那裡囂張。"},
+      {"x": 465.75, "y": 181.75, "width": 403, "size": 27, "en": "Quit acting hot shit.", "ja": "調子に乗らずに", "zh-Hans": "少在那儿嘚瑟。", "zh-Hant": "少在那裡囂張。"},
       {"x": 27.0, "y": 492.38, "width": 403, "size": 27, "en": "Clean it up yourself.", "ja": "自分で始末しろ", "zh-Hans": "自己收拾干净。", "zh-Hant": "自己收拾乾淨。"},
-      {"x": 465.75, "y": 491.38, "width": 403, "size": 26, "en": "Don’t just dump it anywhere.", "ja": "そこらに捨てるな", "zh-Hans": "别到处乱扔。", "zh-Hant": "別到處亂丟。"}
+      {"x": 465.75, "y": 491.38, "width": 403, "size": 26, "en": "Don’t just dump it anywhere.", "ja": "そこらに捨てずに", "zh-Hans": "别到处乱扔。", "zh-Hant": "別到處亂丟。"}
     ]
   },
   "0216": {
@@ -5841,7 +5841,7 @@ Object.assign(comicPages, {
       {"x": 28.62, "y": 104.88, "width": 409, "size": 20, "en": "If you’re willing to learn,\neveryone’s a teacher.", "ja": "学ぶ気さえあれば、誰もが先生だ。", "zh-Hans": "只要你肯学，谁都能当你的老师。", "zh-Hant": "只要你肯學，誰都能當你的老師。"},
       {"x": 468.75, "y": 102.88, "width": 406, "size": 20, "en": "But there are no students, motherfucker.\nDon’t go teaching people unless you wanna die.", "ja": "でもな、クソ野郎、弟子は一人もいねえんだよ。\n死にたくなきゃ人に教えようとすんな。", "zh-Hans": "可是，你个王八蛋，学生一个都没有。\n别想着教别人，除非你想死。", "zh-Hant": "可是，你這個王八蛋，學生一個都沒有。\n別想著教別人，除非你想死。"},
       {"x": 28.62, "y": 415.5, "width": 320, "size": 23, "en": "I said just learn.", "ja": "学ぶだけにしろって。", "zh-Hans": "叫你只管学。", "zh-Hant": "叫你只管學。"},
-      {"x": 467.75, "y": 416.5, "width": 398, "size": 25, "en": "Shut your mouth, motherfucker.", "ja": "口閉じてろ、クソ野郎。", "zh-Hans": "闭着嘴学，你个王八蛋", "zh-Hant": "閉著嘴學，你這個王八蛋"}
+      {"x": 467.75, "y": 416.5, "width": 398, "size": 25, "layout": {"en": {"size": 21, "y": 413, "width": 268}, "ja": {"size": 22, "y": 413, "width": 268}}, "en": "With your mouth shut, motherfucker.", "ja": "口閉じたままな、クソ野郎", "zh-Hans": "闭着嘴学，你个王八蛋", "zh-Hant": "閉著嘴學，你這個王八蛋"}
     ]
   },
   "0099": {
