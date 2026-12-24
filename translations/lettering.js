@@ -28,9 +28,33 @@ const ComicLettering = (() => {
       if (text.getComputedTextLength() > width) text.setAttribute('textLength', width);
     }
   }
+  // Resampling a tight mask and the art separately can leave Korean outlines.
+  // Compose at original resolution, as the PNG exporter does, on opted-in pages.
+  async function paintBase(container, svg, mask) {
+    const art = container.querySelector('img');
+    const [, cover] = await Promise.all([art.decode(), image(mask.getAttribute('href'))]);
+    if (!svg.isConnected || svg.parentNode !== container) return;
+    const base = document.createElement('canvas');
+    base.width = art.naturalWidth;
+    base.height = art.naturalHeight;
+    const ctx = base.getContext('2d');
+    if (!ctx) return;
+    ctx.drawImage(art, 0, 0);
+    ctx.drawImage(cover, 0, 0, base.width, base.height);
+    // Let the browser downsample a regular image, preserving fine pencil lines.
+    const layer = await image(base.toDataURL('image/png'));
+    if (!svg.isConnected || svg.parentNode !== container) return;
+    layer.className = 'lettering-base';
+    layer.alt = '';
+    layer.draggable = false;
+    layer.setAttribute('aria-hidden', 'true');
+    container.insertBefore(layer, svg);
+    mask.style.display = 'none'; // Retain its URL for the existing PNG exporter.
+  }
   let clipSerial = 0;
   function paint(container, id, lang, onError) {
     container.querySelector('.lettering')?.remove();
+    container.querySelector('.lettering-base')?.remove();
     if (lang === 'ko' || !has(id, lang) || edition(id).wordless) return;
     const data = edition(id);
     const svg = element('svg', {viewBox:'0 0 900 ' + data.height, class:'lettering', 'aria-hidden':'true', lang});
@@ -38,7 +62,13 @@ const ComicLettering = (() => {
       svg.classList.add('masked-edition');
       svg.style.visibility = 'hidden';
       const mask = element('image', {x:0, y:0, width:900, height:data.height});
-      mask.addEventListener('load', () => { svg.style.visibility = ''; }, {once:true});
+      mask.addEventListener('load', async () => {
+        if (data.precompose && container.classList.contains('comic-page')) {
+          try { await paintBase(container, svg, mask); }
+          catch { /* Keep the SVG mask if native-resolution rendering fails. */ }
+        }
+        svg.style.visibility = '';
+      }, {once:true});
       mask.addEventListener('error', () => {
         if (!svg.isConnected) return;
         svg.remove();

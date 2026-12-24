@@ -1554,7 +1554,7 @@ const comicPages = {
     lines:[
     {"x":27,"y":177,"width":411,"size":24,"en":"Some people help others develop\na more discerning eye.","ja":"人の見る目を養ってくれる\n人たちがいる","zh-Hans":"有些人能帮别人提高鉴赏力","zh-Hant":"有些人能幫別人培養鑑賞力"},
     {"x":274,"y":390,"width":37,"size":11,"angle":12,"en":"Man\n…\nDies","ja":"人は\n…\n死ぬ","zh-Hans":"人\n…\n会死","zh-Hant":"人\n…\n會死"},
-    {"x":464,"y":175,"width":411,"size":24,"en":"Hey, good book you’ve got there!\nThe author won the Critics’\nChoice Award for that one.","ja":"おっ、いい本読んでるね〜\nその作家、それで批評家賞を\n取ったんだよね","zh-Hans":"哟，挺会挑书嘛～\n作者就是靠这本书拿的评论家奖","zh-Hant":"唷，很會挑書嘛～\n作者就是靠這本書拿到評論家獎的"},
+    {"x":464,"y":175,"width":411,"size":24,"en":"Hey, good book you’ve got there!\nThe author won a critics’ award for it.","ja":"おっ、いい本読んでるね〜\nその作家、それで批評家賞取ったよね","zh-Hans":"哟，挺会挑书嘛～\n作者就是靠这本书拿的评论家奖","zh-Hant":"唷，很會挑書嘛～\n作者就是靠這本書拿到評論家獎的"},
     {"x":26,"y":485,"width":414,"size":24,"en":"This one came out ten years later.\nGive it a read when you’re done\nwith that one. This one won\nan award too.","ja":"その十年後に出したのがこれ。\nそれ読み終わったらこっちも\n読んでみて。これも賞取ってるんだ","zh-Hans":"这本是十年后出的。那本看完了\n也看看这本吧，这本也拿过奖","zh-Hant":"這本是十年後出的。那本看完了\n也看看這本吧，這本也得過獎"},
     {"x":437,"y":740,"width":134,"size":23,"align":"end","en":"Oh~ uh-huh, heh","ja":"あ〜うんうんっ","zh-Hans":"啊～嗯嗯嘿嘿","zh-Hant":"啊～嗯嗯嘿嘿"}
   ]},

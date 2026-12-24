@@ -18,9 +18,9 @@ Object.assign(comicPages, {
     original: "난, 나를 믿어. 남들은 내가 못 해낼 거라고 하지만... 난 나를 믿어. 나도야! 너는 해낼 수 있다고 하지만. 난 내 안목을 믿어",
     lines: [
       {"x": 28.21, "y": 75.55, "width": 403.59, "size": 28.25, "en": "I believe in myself.", "ja": "私は、自分を信じてる。", "zh-Hans": "我相信我自己。", "zh-Hant": "我相信我自己。"},
-      {"x": 466.34, "y": 72.55, "width": 407.62, "size": 26.23, "en": "They say I can’t do it…\nI believe in myself.", "ja": "無理だって言われても…自分を信じる。", "zh-Hans": "大家都说我做不到……可我信我自己。", "zh-Hant": "大家都說我做不到……但我相信我自己。"},
+      {"x": 466.34, "y": 72.55, "width": 407.62, "size": 26.23, "layout": {"en": {"y": 68, "size": 23.5}}, "en": "They say I can’t do it…\nI believe\nin myself.", "ja": "無理だって言われても…自分を信じる。", "zh-Hans": "大家都说我做不到……可我信我自己。", "zh-Hant": "大家都說我做不到……但我相信我自己。"},
       {"x": 28.21, "y": 386.18, "width": 403.59, "size": 28.25, "en": "Me too!", "ja": "私も！", "zh-Hans": "我也是！", "zh-Hant": "我也是！"},
-      {"x": 466.34, "y": 386.18, "width": 401.57, "size": 26.23, "en": "You say you can.\nI believe in my own judgment.", "ja": "君はできるって言うけど。私は自分の見る目を信じてる。", "zh-Hans": "你说你能行。可我相信自己的眼光。", "zh-Hant": "你說你能行。可我相信自己的眼光。"}
+      {"x": 466.34, "y": 386.18, "width": 401.57, "size": 26.23, "layout": {"en": {"y": 378, "size": 22.5}}, "en": "You say you can.\nI believe in\nmy own\njudgment.", "ja": "君はできるって言うけど。私は自分の見る目を信じてる。", "zh-Hans": "你说你能行。可我相信自己的眼光。", "zh-Hant": "你說你能行。可我相信自己的眼光。"}
     ]
   },
   "0012": {
@@ -63,7 +63,7 @@ Object.assign(comicPages, {
       {"x": 28.97, "y": 186.17, "width": 406.38, "size": 27.66, "en": "What I want to share with you\nis loneliness.", "ja": "君と分け合いたいのは、孤独。", "zh-Hans": "我想与你分享的，是孤独。", "zh-Hant": "我想與你分享的，是孤獨。"},
       {"x": 467.3, "y": 186.17, "width": 406.38, "size": 27.66, "en": "From far apart,", "ja": "遠く離れて、", "zh-Hans": "远远地隔着，", "zh-Hant": "遠遠地隔著，"},
       {"x": 28.97, "y": 497.0, "width": 406.38, "size": 27.66, "en": "as the faintest glimmer,", "ja": "かすかなまたたきになって、", "zh-Hans": "化作一星微光，", "zh-Hant": "化作一星微光，"},
-      {"x": 467.3, "y": 497.0, "width": 406.38, "size": 27.66, "en": "by forgetting each other\nonce in a while.", "ja": "ときどき、お互いを忘れることで。", "zh-Hans": "偶尔忘了彼此。", "zh-Hant": "偶爾忘了彼此。"}
+      {"x": 467.3, "y": 497.0, "width": 406.38, "size": 27.66, "en": "by forgetting each other\nonce in a while.", "ja": "ときどき、お互いを忘れることで。", "zh-Hans": "以偶尔忘记彼此的方式。", "zh-Hant": "以偶爾忘記彼此的方式。"}
     ]
   },
   "0021": {
@@ -1538,10 +1538,10 @@ Object.assign(comicPages, {
     mask: "masks/0061.png",
     original: "무식하게 버티지 말고 힘들면 제발 도망치세요 길 막고 자리만 차지하지 말고요 당신의 짐은 당신만 지세요 나눠주지 마세요 죽여벌기 전에요",
     lines: [
-      {"x": 27.0, "y": 170.75, "width": 403, "size": 24, "en": "Please don't just grit your teeth.\nIf it's too hard, run away.", "ja": "無理に踏ん張らないで。\nつらいなら逃げて。", "zh-Hans": "别傻撑了。撑不住的话，\n求你快逃吧。", "zh-Hant": "別傻撐了。撐不住的話，\n拜託你快逃吧。"},
-      {"x": 465.75, "y": 173.75, "width": 403, "size": 25, "en": "Please stop blocking the way and taking up space.", "ja": "場所を取って道をふさがないで。", "zh-Hans": "别占着地方挡路。", "zh-Hant": "別占著位子擋路。"},
-      {"x": 27.0, "y": 484.38, "width": 403, "size": 26, "en": "Carry your own burdens.", "ja": "自分の荷物は自分で背負って。", "zh-Hans": "自己的包袱自己背。", "zh-Hant": "自己的包袱自己背。"},
-      {"x": 465.75, "y": 484.38, "width": 403, "size": 25, "en": "Please don’t share. Before I kill ya.", "ja": "おすそ分けはやめてね。ぶっ殺すよ。", "zh-Hans": "别分给我。趁我还没宰了你。", "zh-Hant": "別分給我。趁我還沒宰了你。"}
+      {"x": 27.0, "y": 170.75, "width": 403, "size": 24, "en": "Please don't just grit your teeth.\nIf it's too hard, run away.", "ja": "バカみたいに踏ん張らず、\nつらいならどうか\n逃げてください。", "zh-Hans": "别傻撑了。撑不住的话，\n求你快逃吧。", "zh-Hant": "別傻撐了。撐不住的話，\n拜託你快逃吧。"},
+      {"x": 465.75, "y": 173.75, "width": 403, "size": 25, "en": "Please stop blocking the way and taking up space.", "ja": "場所を取って道を\nふさがないでくださいね。", "zh-Hans": "别占着地方挡路。", "zh-Hant": "別占著位子擋路。"},
+      {"x": 27.0, "y": 484.38, "width": 403, "size": 26, "en": "Carry your own burdens.", "ja": "ご自分の荷物はご自分で\n背負ってください。", "zh-Hans": "自己的包袱自己背。", "zh-Hant": "自己的包袱自己背。"},
+      {"x": 465.75, "y": 484.38, "width": 403, "size": 25, "en": "Please don’t share. Before I kill ya.", "ja": "おすそ分けはやめてください。\nぶっ殺しちゃう前に、ですよ。", "zh-Hans": "别分给我。趁我还没宰了你。", "zh-Hant": "別分給我。趁我還沒宰了你。"}
     ]
   },
   "0062": {
@@ -6025,7 +6025,7 @@ Object.assign(comicPages, {
   },
   "0016": {
     height: 900.0,
-    mask: "masks/0016.png",
+    mask: "masks/0016.png", precompose: true,
     original: "여기서 벗어나려는 몸부림이 현재에 안주하지 말자 난 이딴 곳에 있을 사람이 아니야 여기 사는 사람들의 삶 자체에 대한 모욕이 될 수 있을까 야! 뭐",
     lines: [
       {"x": 28.0, "y": 175.75, "width": 398, "size": 21, "en": "Could my struggle to get out of here", "ja": "ここから抜け出そうともがくことは、", "zh-Hans": "我这么拼命地想逃离这里，", "zh-Hant": "我這麼拚命想逃離這裡，"},
@@ -6037,7 +6037,7 @@ Object.assign(comicPages, {
   },
   "0020": {
     height: 900.0,
-    mask: "masks/0020.png",
+    mask: "masks/0020.png", precompose: true,
     original: "난 남들에 비해 내가 너무 못난 거 같다는 생각 때문에 너무 힘들어 열등감과 무기력함에 아무것도 할 수가 없잖아 너는 남들이 너보다 잘난 것을 도저히 용납하지 못하겠다는 말이야? ...이런 악마 같은 새끼 슥-",
     lines: [
       {"x": 28.0, "y": 167.67, "width": 406, "size": 21, "en": "It’s hard, always thinking I’m so much worse\nthan everyone else.", "ja": "自分は人よりずっとダメだって思えて、\nすごくつらい。", "zh-Hans": "一想到自己比别人差那么多，\n我就特别难受。", "zh-Hant": "一想到自己比別人差那麼多，\n我就好難受。"},
