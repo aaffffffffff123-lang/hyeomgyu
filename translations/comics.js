@@ -414,7 +414,7 @@ const comicPages = {
     {"x":27,"y":481,"width":412,"size":25,"en":"If you cared even a little, you wouldn’t\nbe able to say a word.","ja":"少しでも関心があれば、何も\n言ってやれないよ","zh-Hans":"但凡你有一点在乎，\n就会一句话也说不出来","zh-Hant":"你只要有那麼一點在乎，\n就會一句話也說不出口"},
     {"x":466,"y":481,"width":410,"size":25,"en":"You’d know they’re so fucking fragile\none little nudge would break them.","ja":"ちょっとつついただけで崩れるくらい\nクソ雑魚だってわかるから","zh-Hans":"因为你就会知道这人有多他妈脆弱，\n轻轻一碰就垮了","zh-Hant":"因為你就會知道這人有多他媽脆弱，\n稍微碰一下就垮了"}
   ]},
-  "0073": {height:900,mask:"masks/0073.png",
+  "0073": {height:900,mask:"masks/0073.png",precompose:true,
     original:"사랑을 받아들이는 건 굉장히 힘들지. 칭찬을 들었을 때 맘속에 떠오르는 반박들이 있잖아 어 아닌데... 난 사실 이런데... 그게 아니고 운이 좋았던 건데... 그냥 고마워. 라고 하고 끝내 변명하지 않아도 돼 쓸데없이 그럴 때만 논리왕 되지 말고",
     lines:[
     {"x":26,"y":176,"width":408,"size":26,"en":"It’s hard to let yourself be loved. You know\nhow someone pays you a compliment and\nall these rebuttals pop into your head?","ja":"愛されるのを受け入れるってすごく難しいよね。\n褒められると頭の中に次々と\n反論が浮かんでくるじゃん","zh-Hans":"接受别人的爱很难吧。有人夸你的时候，\n心里不是会冒出一大堆\n反驳的话吗","zh-Hant":"接受別人的愛很難吧。有人誇你的時候，\n心裡不是會冒出一大堆\n反駁的話嗎"},
@@ -2292,7 +2292,7 @@ const comicPages = {
     {"x":26,"y":500,"width":408,"size":24,"en":"They just loved each other a little more…","ja":"ただ、もっと愛し合っただけ…","zh-Hans":"它们只是更加相爱了……","zh-Hant":"牠們只是更加相愛了……"},
     {"x":462,"y":498,"width":407,"size":23,"en":"But in the end, humans managed to wipe out\nthe fruits of that love.\nLove conquered all, but it was far,\nfar too weak to be a match for humankind.","ja":"でも人間はついに、その愛の結晶を\n根絶やしにすることに成功しました。\n愛はすべてに打ち勝ちましたが、\n人間と渡り合うにはあまりに、\nあまりにも弱かったのです。","zh-Hans":"可人类最终还是成功地把那些爱的结晶\n消灭得一干二净。\n爱战胜了一切，可要跟人类抗衡，\n爱实在是太、太脆弱了。","zh-Hant":"可是人類最後還是成功地把那些愛的結晶\n消滅得一乾二淨。\n愛戰勝了一切，可要跟人類抗衡，\n愛實在是太、太脆弱了。"}
   ]},
-  "0026": {height:900,mask:"masks/0026.png",
+  "0026": {height:900,mask:"masks/0026.png",precompose:true,
     original:"두꺼운 옷 속에서 모자 뒤집어쓰고 겨울은 달팽이처럼 내 방을 짊어지고 다닐 수 있으니까 좋아요 @ 직장에서 일하면서도 @ 자기만의 방을 유지하는 법 인사를 안 한다. 사람들이 말도 안 걸기 때문에 자연스레 사회적 내 방이 만들어집니다 이 방 안에서 저는 오롯이 혼자만의 시간을 보낼 수 있는 것이죠 이 방법으로 저는 책을 만들었습니다",
     lines:[
     {"x":27,"y":181,"width":408,"size":24,"en":"I like winter. I can bundle up, pull my hood\nup and carry my room around on my back\nlike a snail.","ja":"冬が好きです。厚着してフードをかぶれば、\nカタツムリみたいに自分の部屋を背負って\n歩けますから。","zh-Hans":"我喜欢冬天。穿上厚衣服，戴上兜帽，\n就能像蜗牛一样，背着自己的房间\n到处走了。","zh-Hant":"我喜歡冬天。裹上厚外套，拉起帽子，\n就能像蝸牛一樣，背著自己的房間\n到處走了。"},

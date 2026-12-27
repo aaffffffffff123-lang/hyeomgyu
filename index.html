@@ -296,10 +296,10 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 <div id="toast" role="status"></div>
 <canvas id="ants" aria-hidden="true"></canvas>
 
-<script src="translations/comics.js?v=df58acbdc0"></script>
-<script src="translations/editions.js?v=75f4a3baa0"></script>
+<script src="translations/comics.js?v=e6fce49e2e"></script>
+<script src="translations/editions.js?v=54f4e2e6bb"></script>
 <script src="translations/site-language.js?v=afdian-1"></script>
-<script src="translations/lettering.js?v=db83c82328"></script>
+<script src="translations/lettering.js?v=510deaf06d"></script>
 <script>
 (function(){
 'use strict';
@@ -437,7 +437,7 @@ function parseCSV(text){
   return rows;
 }
 async function load(){
-  const r=await fetch('list.csv?v=91d5228328');
+  const r=await fetch('list.csv?v=6bd63b27ce');
   if(!r.ok) throw new Error('list.csv '+r.status);
   const rows=parseCSV(await r.text());
   const h=rows[0].map(s=>s.trim());
@@ -538,7 +538,7 @@ function updateComicLanguage(){
     const pageLang=originalOnly?'ko':lang;
     im.alt=ComicLettering.transcript(id,pageLang)||tr('혐규만화');
     ComicLettering.paint(container,id,pageLang,()=>{
-      im.alt=tr('혐규만화');editionNotice.textContent=tr('한국어 원본');editionNotice.hidden=false;
+      im.alt=ComicLettering.transcript(id,'ko')||tr('혐규만화');editionNotice.textContent=tr('한국어 원본');editionNotice.hidden=false;
       toast('번역을 불러오지 못했어요');
     });
   }

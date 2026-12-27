@@ -15,6 +15,7 @@ Object.assign(comicPages, {
   "0009": {
     height: 683.12,
     mask: "masks/0009.png",
+    precompose: true,
     original: "난, 나를 믿어. 남들은 내가 못 해낼 거라고 하지만... 난 나를 믿어. 나도야! 너는 해낼 수 있다고 하지만. 난 내 안목을 믿어",
     lines: [
       {"x": 28.21, "y": 75.55, "width": 403.59, "size": 28.25, "en": "I believe in myself.", "ja": "私は、自分を信じてる。", "zh-Hans": "我相信我自己。", "zh-Hant": "我相信我自己。"},
@@ -79,10 +80,11 @@ Object.assign(comicPages, {
   "0023": {
     height: 900.0,
     mask: "masks/0023.png",
+    precompose: true,
     original: "남들은 느끼는 어떤 감정 을 못 느끼는 것 은 전혀 이상한 게 아니에요 그저 어울리기 싫은 것입니다",
     lines: [
       {"x": 28.76, "y": 179.8, "width": 406.38, "size": 31.91, "en": "That feeling everyone else has…", "ja": "みんなが感じているあの気持ちを", "zh-Hans": "别人都有的那种感觉，", "zh-Hant": "別人都有的那種感覺，"},
-      {"x": 469.02, "y": 179.8, "width": 404.26, "size": 31.91, "en": "if you don’t feel it,", "ja": "自分だけ感じられなくても、", "zh-Hans": "你却感觉不到，", "zh-Hant": "你卻感覺不到，"},
+      {"x": 469.02, "y": 179.8, "width": 404.26, "size": 31.91, "en": "if you can’t feel it,", "ja": "自分だけ感じられなくても、", "zh-Hans": "你却感觉不到，", "zh-Hant": "你卻感覺不到，"},
       {"x": 28.76, "y": 490.43, "width": 406.38, "size": 31.91, "en": "that’s perfectly normal.", "ja": "ちっとも変じゃありません。", "zh-Hans": "这一点都不奇怪。", "zh-Hant": "這一點都不奇怪。"},
       {"x": 466.89, "y": 490.43, "width": 406.38, "size": 31.91, "en": "You just don’t want to join in.", "ja": "ただ、交ざりたくないだけです。", "zh-Hans": "你只是不想合群罢了。", "zh-Hant": "你只是不想合群罷了。"}
     ]
@@ -90,10 +92,11 @@ Object.assign(comicPages, {
   "0025": {
     height: 900.0,
     mask: "masks/0025.png",
+    precompose: true,
     original: "우울의 전시 작고 귀여운 다이소 인테리어 코너의 우울 컬러링북 우울",
     lines: [
       {"x": 28.76, "y": 179.55, "width": 402.13, "size": 29.79, "en": "Depression on display.", "ja": "憂鬱の展示。", "zh-Hans": "展出的忧郁。", "zh-Hant": "展出的憂鬱。"},
-      {"x": 466.89, "y": 179.55, "width": 404.26, "size": 29.79, "en": "Small and cute.", "ja": "小さくて、かわいい。", "zh-Hans": "小小的，很可爱。", "zh-Hant": "小小的，很可愛。"},
+      {"x": 466.89, "y": 179.55, "width": 404.26, "size": 29.79, "en": "Cute little", "ja": "小さくて、かわいい", "zh-Hans": "小小的、可爱的", "zh-Hant": "小小的、可愛的"},
       {"x": 28.76, "y": 488.05, "width": 404.26, "size": 27.66, "en": "Daiso home décor depression.", "ja": "ダイソーのインテリア売り場の憂鬱。", "zh-Hans": "大创家居区的忧郁。", "zh-Hant": "大創家飾區的憂鬱。"},
       {"x": 466.89, "y": 488.05, "width": 404.26, "size": 27.66, "en": "Coloring-book depression.", "ja": "ぬり絵の憂鬱。", "zh-Hans": "涂色书里的忧郁。", "zh-Hant": "著色本裡的憂鬱。"}
     ]
@@ -101,12 +104,13 @@ Object.assign(comicPages, {
   "0027": {
     height: 900.0,
     mask: "masks/0027.png",
+    precompose: true,
     original: "항상 잘할 필요없어. 남한테 칭찬 받으려고 사는 거 아니잖아 근데 항상 잘하면 좋겠지 지금처럼 톡도 막 안 씹힐거고. 니가 친한 척할 때 기분 나쁘지도 않겠지",
-    transcript: {"ko":"항상 잘할 필요없어. 남한테 칭찬 받으려고 사는 거 아니잖아 근데 항상 잘하면 좋겠지 지금처럼 톡도 막 안 씹힐거고. 니가 친한 척할 때 기분 나쁘지도 않겠지","en":"You don’t always have to do well. You don’t live for praise. Still, it’d be nice if you did. People would stop ignoring your texts. And I wouldn’t mind you acting like we’re friends.","ja":"いつもうまくやらなくていいよ。褒められるために生きてないでしょ。 でも、いつもできたらいいよね。 今みたいに既読スルーもされないし。仲良しぶられても、嫌な気はしないだろうね。","zh-Hans":"不必事事都做得好。你又不是为了让人夸才活着。 不过，能一直做得好也不错。 也不会像现在这样没人回你消息。你跟我装熟的时候，我也不会烦。","zh-Hant":"不必事事都做得好。你又不是為了讓人誇才活著。 不過，能一直做得好也不錯。 也不會像現在這樣被已讀不回。你跟我裝熟的時候，我也不會煩。"},
+    transcript: {"ko":"항상 잘할 필요없어. 남한테 칭찬 받으려고 사는 거 아니잖아 근데 항상 잘하면 좋겠지 지금처럼 톡도 막 안 씹힐거고. 니가 친한 척할 때 기분 나쁘지도 않겠지","en":"You don’t always have to do well. You don’t live for praise. Still, it’d be nice to always do well. People would stop ignoring your texts. And I wouldn’t mind you acting like we’re friends.","ja":"いつもうまくやらなくていいよ。褒められるために生きてないでしょ。 でも、いつもできたらいいよね。 今みたいに既読スルーもされないし。仲良しぶられても、嫌な気はしないだろうね。","zh-Hans":"不必事事都做得好。你又不是为了让人夸才活着。 不过，能一直做得好也不错。 也不会像现在这样没人回你消息。你跟我装熟的时候，我也不会烦。","zh-Hant":"不必事事都做得好。你又不是為了讓人誇才活著。 不過，能一直做得好也不錯。 也不會像現在這樣被已讀不回。你跟我裝熟的時候，我也不會煩。"},
     lines: [
       {"x": 28.76, "y": 173.92, "width": 406.38, "size": 27.66, "en": "You don’t always have to do well.\nYou don’t live for praise.", "ja": "いつもうまくやらなくていいよ。\n褒められるために生きてないでしょ。", "zh-Hans": "不必事事都做得好。\n你又不是为了让人夸才活着。", "zh-Hant": "不必事事都做得好。\n你又不是為了讓人誇才活著。"},
-      {"x": 435.15, "y": 484.55, "width": 202.13, "size": 27.66, "align": "end", "en": "Still, it’d be nice\nif you did.", "ja": "でも、いつも\nできたらいいよね。", "zh-Hans": "不过，能一直\n做得好也不错。", "zh-Hant": "不過，能一直\n做得好也不錯。"},
-      {"x": 466.89, "y": 482.42, "width": 408.51, "size": 27.66, "en": "People would stop ignoring your texts.\nAnd I wouldn’t mind you acting\nlike we’re friends.", "ja": "今みたいに既読スルーもされないし。\n仲良しぶられても、\n嫌な気はしないだろうね。", "zh-Hans": "也不会像现在这样没人回你消息。\n你跟我装熟的时候，\n我也不会烦。", "zh-Hant": "也不會像現在這樣被已讀不回。\n你跟我裝熟的時候，\n我也不會煩。"}
+      {"x": 435.15, "y": 484.55, "width": 202.13, "size": 27.66, "align": "end", "layout": {"en": {"y": 482, "size": 25, "width": 222}}, "en": "Still, it’d be nice\nto always do well.", "ja": "でも、いつも\nできたらいいよね。", "zh-Hans": "不过，能一直\n做得好也不错。", "zh-Hant": "不過，能一直\n做得好也不錯。"},
+      {"x": 466.89, "y": 482.42, "width": 408.51, "size": 27.66, "layout": {"ja": {"y": 480, "size": 25}}, "en": "People would stop ignoring your texts.\nAnd I wouldn’t mind you acting\nlike we’re friends.", "ja": "今みたいに既読スルーもされないし。\n仲良しぶられても、嫌な気は\nしないだろうね。", "zh-Hans": "也不会像现在这样没人回你消息。\n你跟我装熟的时候，\n我也不会烦。", "zh-Hant": "也不會像現在這樣被已讀不回。\n你跟我裝熟的時候，\n我也不會煩。"}
     ]
   },
   "0035": {
@@ -550,10 +554,10 @@ Object.assign(comicPages, {
     mask: "masks/0312.png",
     original: "네 인생을 살아라 깝치지 말고 스스로 처리해라 아무데나 버리지 말고",
     lines: [
-      {"x": 27.0, "y": 181.75, "width": 403, "size": 27, "en": "Live your own life.", "ja": "自分の人生を生きろ", "zh-Hans": "过你自己的人生。", "zh-Hant": "過你自己的人生。"},
-      {"x": 465.75, "y": 181.75, "width": 403, "size": 27, "en": "Quit acting hot shit.", "ja": "調子に乗らずに", "zh-Hans": "少在那儿嘚瑟。", "zh-Hant": "少在那裡囂張。"},
-      {"x": 27.0, "y": 492.38, "width": 403, "size": 27, "en": "Clean it up yourself.", "ja": "自分で始末しろ", "zh-Hans": "自己收拾干净。", "zh-Hant": "自己收拾乾淨。"},
-      {"x": 465.75, "y": 491.38, "width": 403, "size": 26, "en": "Don’t just dump it anywhere.", "ja": "そこらに捨てずに", "zh-Hans": "别到处乱扔。", "zh-Hant": "別到處亂丟。"}
+      {"x": 27.0, "y": 181.75, "width": 403, "size": 27, "en": "Live your own life.", "ja": "自分の人生を生きろ", "zh-Hans": "过你自己的人生，", "zh-Hant": "過你自己的人生，"},
+      {"x": 465.75, "y": 181.75, "width": 403, "size": 27, "en": "Without acting like you’re hot shit.", "ja": "調子に乗らずに", "zh-Hans": "而不是在那儿嘚瑟。", "zh-Hant": "而不是在那裡囂張。"},
+      {"x": 27.0, "y": 492.38, "width": 403, "size": 27, "en": "Clean it up yourself.", "ja": "自分で始末しろ", "zh-Hans": "自己收拾干净，", "zh-Hant": "自己收拾乾淨，"},
+      {"x": 465.75, "y": 491.38, "width": 403, "size": 26, "en": "Without dumping it just anywhere.", "ja": "そこらに捨てずに", "zh-Hans": "而不是到处乱扔。", "zh-Hant": "而不是到處亂丟。"}
     ]
   },
   "0216": {
@@ -4143,12 +4147,12 @@ Object.assign(comicPages, {
     height: 900.0,
     mask: "masks/0031.png",
     original: "이렇게 못난 나를 도대체 왜 사랑하라고 하는 거지... 안 그럼 주변에 존나 애정 갈구하면서 좆같이 폐 끼치고 다니니까 잠깐... 남들에게 폐를 끼치면서도 스스로를 사랑하지 않는다는 것은 자기 밖에 모른다는 거고 그건 스스로를 사랑한다는 것이 아닌가.. 그럼 스스로를 ㅅ 안 돼!",
-    transcript: {"ko":"이렇게 못난 나를 도대체 왜 사랑하라고 하는 거지... 안 그럼 주변에 존나 애정 갈구하면서 좆같이 폐 끼치고 다니니까 잠깐... 남들에게 폐를 끼치면서도 스스로를 사랑하지 않는다는 것은 자기 밖에 모른다는 거고 그건 스스로를 사랑한다는 것이 아닌가.. 그럼 스스로를 ㅅ 안 돼!","en":"Why am I supposed to love myself when I’m such a loser…? Or you go begging for love like crazy and being a fucking pain in the ass. Wait… If I don’t love myself even when it’s a pain for everyone else, all I care about is me. Isn’t that loving myself…? Then I should l— Don’t!","ja":"こんなにダメな自分を、なんで愛せなんて言うんだろう… じゃなきゃ愛情をねだりまくって、周りにクソ迷惑かけるからだよ。 待てよ… 人に迷惑かけてまで自分を愛さないって、自分のことしか考えてないってことだ。ってことはもう自分を愛してるんじゃ…？ じゃあ自分を、あ… ダメ！","zh-Hans":"我这么没出息，凭什么还要我爱自己啊…… 不然你他妈成天到处讨爱，烦都烦死人了。 等等……宁肯给别人添麻烦也不爱自己，说明我光顾着自己。那不就已经是在爱自己了吗…… 那我就该对自己—— 不行！","zh-Hant":"我這麼沒出息，憑什麼還要我愛自己啊…… 不然你他媽成天到處討愛，煩都煩死人了。 等等……寧可給別人添麻煩也不愛自己，就表示我只顧著自己。那不就已經是在愛自己了嗎…… 那我就該對自己—— 不行！"},
+    transcript: {"ko":"이렇게 못난 나를 도대체 왜 사랑하라고 하는 거지... 안 그럼 주변에 존나 애정 갈구하면서 좆같이 폐 끼치고 다니니까 잠깐... 남들에게 폐를 끼치면서도 스스로를 사랑하지 않는다는 것은 자기 밖에 모른다는 거고 그건 스스로를 사랑한다는 것이 아닌가.. 그럼 스스로를 ㅅ 안 돼!","en":"Why am I supposed to love myself when I’m such a loser…? Or you go begging for love like crazy and being a fucking pain in the ass. Wait… If I don’t love myself even when it’s a pain for everyone else, all I care about is me. Isn’t that loving myself…? Then I should l— Don’t!","ja":"こんなにダメな自分を、なんで愛せなんて言うんだろう… じゃなきゃ愛情をねだりまくって、周りにクソ迷惑かけるからだよ。 待てよ… 人に迷惑かけてまで自分を愛さないって、自分のことしか考えてないってことだ。ってことはもう自分を愛してるんじゃ…？ じゃあ自分を、あ… ダメ！","zh-Hans":"我这么没出息，凭什么还要我爱自己啊…… 不然你他妈成天到处讨爱，烦都烦死人了。 等等……宁肯给别人添麻烦也不爱自己，说明我光顾着自己。那不就已经是在爱自己了吗…… 那我就该爱—— 不行！","zh-Hant":"我這麼沒出息，憑什麼還要我愛自己啊…… 不然你他媽成天到處討愛，煩都煩死人了。 等等……寧可給別人添麻煩也不愛自己，就表示我只顧著自己。那不就已經是在愛自己了嗎…… 那我就該愛—— 不行！"},
     lines: [
       {"x": 27.0, "y": 170.17, "width": 403, "size": 23, "en": "Why am I supposed to love myself\nwhen I’m such a loser…?", "ja": "こんなにダメな自分を、なんで\n愛せなんて言うんだろう…", "zh-Hans": "我这么没出息，凭什么还要我\n爱自己啊……", "zh-Hant": "我這麼沒出息，憑什麼還要我\n愛自己啊……"},
       {"x": 466.17, "y": 170.17, "width": 355, "size": 23, "en": "Or you go begging for love like crazy\nand being a fucking pain in the ass.", "ja": "じゃなきゃ愛情をねだりまくって、\n周りにクソ迷惑かけるからだよ。", "zh-Hans": "不然你他妈成天到处讨爱，\n烦都烦死人了。", "zh-Hant": "不然你他媽成天到處討愛，\n煩都煩死人了。"},
       {"x": 27.0, "y": 481.0, "width": 405, "size": 22, "en": "Wait… If I don’t love myself even when\nit’s a pain for everyone else, all I care\nabout is me. Isn’t that loving myself…?", "ja": "待てよ… 人に迷惑かけてまで自分を\n愛さないって、自分のことしか考えて\nないってことだ。ってことはもう\n自分を愛してるんじゃ…？", "zh-Hans": "等等……宁肯给别人添麻烦也不爱自己，\n说明我光顾着自己。\n那不就已经是在爱自己了吗……", "zh-Hant": "等等……寧可給別人添麻煩也不愛自己，\n就表示我只顧著自己。\n那不就已經是在愛自己了嗎……"},
-      {"x": 466.17, "y": 481.0, "width": 174, "size": 23, "en": "Then I should l—", "ja": "じゃあ自分を、あ…", "zh-Hans": "那我就该对自己——", "zh-Hant": "那我就該對自己——"},
+      {"x": 466.17, "y": 481.0, "width": 174, "size": 23, "en": "Then I should l—", "ja": "じゃあ自分を、あ…", "zh-Hans": "那我就该爱——", "zh-Hant": "那我就該愛——"},
       {"x": 650, "y": 481.0, "width": 57, "size": 20, "en": "Don’t!", "ja": "ダメ！", "zh-Hans": "不行！", "zh-Hant": "不行！"}
     ]
   },
@@ -6050,10 +6054,11 @@ Object.assign(comicPages, {
   "0034": {
     height: 900.0,
     mask: "masks/0034.png",
+    precompose: true,
     original: "\"잠깐!\" \"자존감 낮은 친구를 위로해주는 당신. 그 친구가 자신의 자존감이 낮은 바로 그 이유들로 상대방도 속으로 깎아내리며 자기 자존감을 채운다는 사실을 아시나요?\" \"자존감 낮은 사람을 죽여라\"",
     lines: [
       {"x": 466.33, "y": 169.83, "width": 159, "size": 25, "en": "“Hold it!”", "ja": "「ちょっと待って！」", "zh-Hans": "“且慢！”", "zh-Hant": "「等等！」"},
-      {"x": 27.0, "y": 476.67, "width": 406, "size": 21, "en": "“You there, comforting your friend with low\nself-esteem. Did you know they make themselves\nfeel better by secretly looking down on you\nfor the very things they dislike in themselves?”", "ja": "「自己肯定感の低い友達を慰めているあなた。\nその友達は、自分の自己肯定感が低いのと\nまさに同じ理由で、内心あなたのことも\n見下して、自尊心を満たしているって\nご存じでしたか？」", "zh-Hans": "“正在安慰自卑朋友的你，知道吗？\n你朋友嫌弃自己哪些地方，\n心里也会拿同样的理由看低你，\n好让自己觉得强一点。”", "zh-Hant": "「正在安慰自卑朋友的你，知道嗎？\n你朋友嫌棄自己哪些地方，\n心裡也會拿同樣的理由看低你，\n好讓自己覺得強一點。」"},
+      {"x": 27.0, "y": 476.67, "width": 406, "size": 21, "en": "“You there, comforting your friend with low\nself-esteem. Did you know they boost their own\nself-esteem by secretly looking down on you\nfor the very things they dislike in themselves?”", "ja": "「自己肯定感の低い友達を慰めているあなた。\nその友達は、自分の自己肯定感が低いのと\nまさに同じ理由で、内心あなたのことも\n見下して、自尊心を満たしているって\nご存じでしたか？」", "zh-Hans": "“正在安慰自卑朋友的你，知道吗？\n你朋友嫌弃自己哪些地方，\n心里也会拿同样的理由看低你，\n好让自己觉得强一点。”", "zh-Hant": "「正在安慰自卑朋友的你，知道嗎？\n你朋友嫌棄自己哪些地方，\n心裡也會拿同樣的理由看低你，\n好讓自己覺得強一點。」"},
       {"x": 466.33, "y": 481.67, "width": 408, "size": 24, "en": "“Kill people with low self-esteem.”", "ja": "「自己肯定感の低い人間を殺せ」", "zh-Hans": "“杀了那些自卑的人。”", "zh-Hant": "「殺了那些自卑的人。」"}
     ]
   },
@@ -7033,6 +7038,7 @@ Object.assign(comicPages, {
   "0024": {
     height: 900,
     mask: "masks/0024.png",
+    precompose: true,
     original: "세상은 아름답다는데 왜 내 눈엔 나쁜 면만 보이는 걸까 음 글쎄 화장실에선 거의 사람들 똥 싸고 오줌 싸는 것만 보이는 거랑 비슷한 거 아닐까 싸긴 해야 되잖아 근데 그러면 왜 하필 니쪽이 화장실일까",
     lines: [
       {"x": 27, "y": 168, "width": 410, "size": 24, "en": "They say the world’s beautiful.\nWhy do I only see the ugly side?", "ja": "世界は美しいっていうけど、\nなんで僕には嫌な面しか見えないんだろう", "zh-Hans": "都说世界很美，\n怎么我眼里就只有不好的一面呢", "zh-Hant": "都說世界很美，\n怎麼我眼裡就只有不好的一面呢"},

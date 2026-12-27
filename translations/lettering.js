@@ -19,6 +19,7 @@ const ComicLettering = (() => {
   }
   function transcript(id, lang) {
     const page = edition(id);
+    if (lang === 'ko') return page?.transcript?.ko?.trim() ? page.transcript.ko : page?.original || '';
     return page?.transcript?.[lang] || (page?.lines || []).map(line => line[lang] || '').join(' ');
   }
   function fit(svg) {
