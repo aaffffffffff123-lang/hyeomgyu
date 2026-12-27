@@ -116,6 +116,7 @@ Object.assign(comicPages, {
   "0035": {
     height: 900.0,
     mask: "masks/0035.png",
+    precompose: true,
     original: "집에서 밥만 축내는 게 나뿐만이 아니라는 사실이 날 밖으로 향하게 했다... 그것이 내가 걸을 때 땅만 보는 이유~♫",
     lines: [
       {"x": 28.97, "y": 182.38, "width": 408.51, "size": 27.66, "en": "Knowing I wasn’t the only\nfreeloader at home", "ja": "家でただ飯を食ってるのは\n自分だけじゃない。", "zh-Hans": "知道在家吃白饭的\n不只我一个，", "zh-Hant": "知道在家吃白飯的\n不只我一個，"},
