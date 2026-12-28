@@ -54,8 +54,9 @@ const comicPages = {
       { x:26, y:468, size:28, width:407, en:'amount to nothing.', ja:'明らかにするのが好きだ。', 'zh-Hans':'什么都不是。', 'zh-Hant':'什麼都不是。' }
     ]
   },
-  "0040": {height:900,mask:"masks/0040.png",
+  "0040": {height:900,mask:"masks/0040.png",precompose:true,
     original:"우산을 써 나쁜사람 나쁜사람 우산 나쁜사람",
+    transcript:{"en":"Use an umbrella. BAD GUY The Bad Guy Umbrella BAD GUY","ja":"傘をさしなよ 悪い人 悪い人の傘 悪い人","zh-Hans":"打把伞吧 坏人 坏人伞 坏人","zh-Hant":"撐把傘吧 壞人 壞人傘 壞人"},
     lines:[
     {"x":29,"y":185,"width":393,"size":29,"en":"Use an umbrella.","ja":"傘をさしなよ","zh-Hans":"打把伞吧","zh-Hant":"撐把傘吧"},
     {"x":224,"y":288,"width":121,"size":26,"align":"middle","weight":700,"angle":-3,"en":"BAD GUY","ja":"悪い人","zh-Hans":"坏人","zh-Hant":"壞人"},

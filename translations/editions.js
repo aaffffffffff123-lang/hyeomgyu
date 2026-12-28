@@ -130,7 +130,7 @@ Object.assign(comicPages, {
     original: "우와 네 감정은 정말 특별하구나 (왜냐면 내 감정은 훨씬 더 특별하거든)",
     lines: [
       {"x": 437.48, "y": 193.21, "width": 408.51, "size": 27.66, "align": "end", "en": "Wow, your feelings are so special.", "ja": "わあ、君の感情って本当に特別だね。", "zh-Hans": "哇，你的感受真特别。", "zh-Hant": "哇，你的感受真特別。"},
-      {"x": 467.3, "y": 193.21, "width": 408.51, "size": 26.6, "en": "(Mine are so much more special.)", "ja": "（だって私のはもっと特別だから）", "zh-Hans": "（因为我的比你的特别多了。）", "zh-Hant": "（因為我的比你的特別多了。）"}
+      {"x": 467.3, "y": 193.21, "width": 408.51, "size": 26.6, "en": "(Because mine are far more special.)", "ja": "（だって私のはもっと特別だから）", "zh-Hans": "（因为我的比你的特别多了。）", "zh-Hant": "（因為我的比你的特別多了。）"}
     ]
   },
   "0042": {
@@ -5506,7 +5506,7 @@ Object.assign(comicPages, {
       {"x": 437.62, "y": 168.75, "width": 405, "size": 23, "align": "end", "en": "Whatever you do,", "ja": "君が何をしたって、", "zh-Hans": "不管你做什么，", "zh-Hant": "不管你做什麼，"},
       {"x": 875.75, "y": 168.75, "width": 405, "size": 23, "align": "end", "en": "the people who are going to leave will leave.", "ja": "去る人は去るし、", "zh-Hans": "要走的人终究会走，", "zh-Hant": "要走的人終究會走，"},
       {"x": 437.62, "y": 479.38, "width": 405, "size": 23, "align": "end", "en": "and the ones who’ll stay by your side will stay.", "ja": "そばに残る人は残る。", "zh-Hans": "会留在你身边的人自然会留下。", "zh-Hant": "會留在你身邊的人自然會留下。"},
-      {"x": 875.75, "y": 479.38, "width": 405, "size": 23, "align": "end", "en": "Quit acting up.", "ja": "調子に乗るな。", "zh-Hans": "少出风头。", "zh-Hant": "少在那邊出風頭。"}
+      {"x": 875.75, "y": 479.38, "width": 405, "size": 23, "align": "end", "en": "Quit acting up.", "ja": "調子に乗るな。", "zh-Hans": "少瞎折腾。", "zh-Hant": "少在那邊瞎折騰。"}
     ]
   },
   "0052": {
