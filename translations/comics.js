@@ -1957,7 +1957,7 @@ const comicPages = {
     {"x":876,"y":389,"width":410,"size":24,"align":"end","en":"…and tell the world how you feel,\nwe usually call that “cringe.”","ja":"自分が今どんな気分かをそこら中に\n言いふらすことを、普通イタいと言います","zh-Hans":"还到处嚷嚷自己是什么感受，\n这一般就叫“尬”。","zh-Hant":"還到處嚷嚷自己是什麼感受，\n這通常就叫「尷尬」。"},
     {"x":878,"y":464,"width":184,"size":22,"align":"end","en":"Please marvel at\nmy special feelings,\nyou fuckers.","ja":"僕の特別な感情に\n感心してくださいよ\nクソ野郎ども","zh-Hans":"请各位欣赏一下\n我这特别的感情，\n你们这帮傻逼","zh-Hant":"請各位讚嘆一下\n我這特別的感情，\n你們這群混蛋"}
   ]},
-  "0045": {height:958.125,mask:"masks/0045.png",
+  "0045": {height:958.125,mask:"masks/0045.png",precompose:true,
     original:"고통 없이 죽었을까요? 원래 죽음엔 고통이 없소 고통이 아닌 달콤함이지 독약이나 상처로 생긴 고통은 삶의 잔여물인 거요 아 죄송합니다 제가 지금 당신의 그 좆 같은 인생철학에 대해 물었었나요? 뒤질 때 아팠겠냐고 안 아팠겠냐고 이 씨발로마 아 존나 빡치네 이런 새끼들 왜케 죽이고 싶지 삶의 잔여물 존나 남겨벌라 씨발",
     lines:[
     {"x":26,"y":52,"width":405,"size":25,"en":"Do you think it was painless?","ja":"苦しまずに死ねたんでしょうか？","zh-Hans":"死的时候没受苦吧？","zh-Hant":"死的時候沒受苦吧？"},

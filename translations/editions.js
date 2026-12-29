@@ -136,6 +136,7 @@ Object.assign(comicPages, {
   "0042": {
     height: 756.88,
     mask: "masks/0042.png",
+    precompose: true,
     original: "무심코 내뱉은 말에 상처 받지 마라 물론 그게 평소에 하던 말보다 더 진심에 가깝지만 아무튼 상처 받지 마라",
     lines: [
       {"x": 28.21, "y": 108.82, "width": 407.62, "size": 28.25, "en": "Don’t let an offhand remark hurt you.", "ja": "何気ない一言に傷つくな。", "zh-Hans": "别为一句无心的话受伤。", "zh-Hant": "別為一句無心的話受傷。"},
@@ -5841,6 +5842,7 @@ Object.assign(comicPages, {
   "0015": {
     height: 777.5,
     mask: "masks/0015.png",
+    precompose: true,
     original: "배우려는 자세만 있다면 모두가 스승이다 하지만 씨발롬아 제자는 없으니까 가르치려들지 마라 뒤지기 싫으면 배우기만 하라고 입닥치고 씨발롬아",
     lines: [
       {"x": 28.62, "y": 104.88, "width": 409, "size": 20, "en": "If you’re willing to learn,\neveryone’s a teacher.", "ja": "学ぶ気さえあれば、誰もが先生だ。", "zh-Hans": "只要你肯学，谁都能当你的老师。", "zh-Hant": "只要你肯學，誰都能當你的老師。"},
