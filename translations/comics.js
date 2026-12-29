@@ -794,9 +794,9 @@ const comicPages = {
   "0046": {height:900,mask:"masks/0046.png",
     original:"랜선관계에 집착하는 찌질함의 원인은 현실에서 건강한 관계를 형성하지 못함이고 그건 사회성의 결핍 때문이지 딸깍 사회성의 결핍은 제대로 양육을 받지 못했기 때문이므로 언팔을 당했을 때 분노해야 할 대상은 바로 자신의 부모이다 딸깍 딸깍 49 팔로잉 47 팔로워 딸깍 딸깍 딸깍 딸깍 딸깍 왜!!! 벌컥",
     lines:[
-    {"x":26,"y":184,"width":411,"size":22,"en":"Why are you so pathetically hung up on\nonline friendships? You can’t form healthy\nrelationships in real life. Why? You have\nno social skills.","ja":"ネットの付き合いに執着するという\nみっともなさは、現実で健全な関係を\n築けないことに起因する。その原因は\n社会性の欠如だ","zh-Hans":"之所以会这么窝囊，死抓着网上的\n人际关系不放，是因为在现实中\n没法建立健康的人际关系。究其原因，\n是缺乏社交能力","zh-Hant":"之所以會這麼窩囊，死抓著網路上的\n人際關係不放，是因為在現實中\n沒法建立健康的人際關係。究其原因，\n是缺乏社交能力"},
+    {"x":26,"y":184,"width":411,"size":22,"en":"The pathetic obsession with online\nrelationships stems from an inability to\nform healthy relationships in real life,\nwhich stems from a lack of social skills.","ja":"ネットの付き合いに執着するという\nみっともなさは、現実で健全な関係を\n築けないことに起因する。その原因は\n社会性の欠如だ","zh-Hans":"之所以会这么窝囊，死抓着网上的\n人际关系不放，是因为在现实中\n没法建立健康的人际关系。究其原因，\n是缺乏社交能力","zh-Hant":"之所以會這麼窩囊，死抓著網路上的\n人際關係不放，是因為在現實中\n沒法建立健康的人際關係。究其原因，\n是缺乏社交能力"},
     {"x":380,"y":420,"width":56,"size":19,"angle":8,"en":"click","ja":"カチッ","zh-Hans":"咔哒","zh-Hant":"喀噠"},
-    {"x":464,"y":184,"width":413,"size":22,"en":"And since a lack of social skills stems\nfrom a poor upbringing, when somebody\nunfollows you, the proper target of your\nrage is your parents.","ja":"社会性の欠如は、まともに育てて\nもらえなかったせいなので、フォローを\n外された時に怒りをぶつけるべき相手は\n自分の親である","zh-Hans":"而缺乏社交能力是因为从小没被教养好，\n所以被取关时，\n你该冲谁发火？当然是\n自己的父母","zh-Hant":"而缺乏社交能力是因為從小沒被教養好，\n所以被退追時，\n你該發火的對象正是\n自己的父母"},
+    {"x":464,"y":184,"width":413,"size":22,"en":"And since a lack of social skills stems\nfrom a poor upbringing, the proper target\nof rage at being unfollowed\nis one’s own parents.","ja":"社会性の欠如は、まともに育てて\nもらえなかったせいなので、フォローを\n外された時に怒りをぶつけるべき相手は\n自分の親である","zh-Hans":"而缺乏社交能力是因为从小没被教养好，\n所以被取关时，\n该把怒火对准的，\n正是自己的父母。","zh-Hant":"而缺乏社交能力是因為從小沒被教養好，\n所以被退追時，\n你該發火的對象正是\n自己的父母"},
     {"x":824,"y":397,"width":56,"size":19,"angle":8,"en":"click","ja":"カチッ","zh-Hans":"咔哒","zh-Hant":"喀噠"},
     {"x":817,"y":435,"width":56,"size":19,"angle":8,"en":"click","ja":"カチッ","zh-Hans":"咔哒","zh-Hant":"喀噠"},
     {"x":183,"y":570,"width":221,"size":21,"angle":12,"en":"49 Following   47 Followers","ja":"49 フォロー中　47 フォロワー","zh-Hans":"49 关注　 47 粉丝","zh-Hant":"49 追蹤中　 47 位跟隨者"},
