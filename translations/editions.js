@@ -139,7 +139,7 @@ Object.assign(comicPages, {
     original: "무심코 내뱉은 말에 상처 받지 마라 물론 그게 평소에 하던 말보다 더 진심에 가깝지만 아무튼 상처 받지 마라",
     lines: [
       {"x": 28.21, "y": 108.82, "width": 407.62, "size": 28.25, "en": "Don’t let an offhand remark hurt you.", "ja": "何気ない一言に傷つくな。", "zh-Hans": "别为一句无心的话受伤。", "zh-Hant": "別為一句無心的話受傷。"},
-      {"x": 466.34, "y": 108.82, "width": 407.62, "size": 27.24, "layout": {"en": {"y": 93, "size": 20.5}}, "en": "Of course, it’s closer to what I really\nmean than what I usually say, though.", "ja": "もちろん、普段言ってることより\n本音に近いけど。", "zh-Hans": "当然，那比我平时说的话\n更接近真心话。", "zh-Hant": "當然，那比我平常說的話\n更接近真心話。"},
+      {"x": 466.34, "y": 108.82, "width": 407.62, "size": 27.24, "layout": {"en": {"y": 92, "size": 19.5}}, "en": "Of course, it’s closer to what I really mean than\nwhat I usually say, though.", "ja": "もちろん、普段言ってることより\n本音に近いけど。", "zh-Hans": "当然，那比我平时说的话\n更接近真心话。", "zh-Hant": "當然，那比我平常說的話\n更接近真心話。"},
       {"x": 28.21, "y": 421.47, "width": 403.59, "size": 28.25, "en": "Anyway. Don’t let it hurt you.", "ja": "とにかく、傷つくな。", "zh-Hans": "总之，别受伤。", "zh-Hant": "總之，別受傷。"}
     ]
   },
