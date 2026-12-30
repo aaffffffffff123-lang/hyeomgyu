@@ -6091,6 +6091,7 @@ Object.assign(comicPages, {
   "0064": {
     height: 900.0,
     mask: "masks/0064.png",
+    precompose: true,
     original: "이새끼 또 찡찡대고 있네 시발 그만해! 니 눈에는 별거 아닌 거 같아도 얘에게는 가장 아픈 상처라는 거 모르니? 알아 그럼 그만 찡찡대 씹새야",
     lines: [
       {"x": 436.62, "y": 172.5, "width": 400, "size": 23, "align": "end", "en": "Fuck, this asshole’s whining again.", "ja": "こいつ、またグチグチ言ってやがる。クソ。", "zh-Hans": "操，这傻逼又在哼哼唧唧。", "zh-Hant": "幹，這混蛋又在那邊哭哭啼啼。"},
@@ -7064,6 +7065,7 @@ Object.assign(comicPages, {
   "0067": {
     height: 698.125,
     mask: "masks/0067.png",
+    precompose: true,
     original: "지옥은 어떤 곳이라고 생각하시나요? 이런 질문을 하는 사람의 머릿속 그곳이 바로 지옥이 아닐까요? 그렇다면 우리가 살고 있는 이곳이 바로 지ㅇ... 탕! 짠ㅡ 지옥을 하나 없앴습니다 짝짝짝",
     lines: [
       {"x": 231, "y": 100, "width": 399, "size": 46, "align": "middle", "en": "What do you\nthink hell\nis like?", "ja": "地獄って\nどんな所だと\n思いますか？", "zh-Hans": "您觉得\n地狱是什么\n样的地方？", "zh-Hant": "您覺得\n地獄是個\n什麼樣的地方？"},

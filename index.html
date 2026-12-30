@@ -296,8 +296,8 @@ body.support-on #bar #bBm{width:calc(clamp(35px,11.5vw,52px) + 10px)}
 <div id="toast" role="status"></div>
 <canvas id="ants" aria-hidden="true"></canvas>
 
-<script src="translations/comics.js?v=4063f0900c"></script>
-<script src="translations/editions.js?v=bd587c7375"></script>
+<script src="translations/comics.js?v=2e94f3f621"></script>
+<script src="translations/editions.js?v=6ec6305bd7"></script>
 <script src="translations/site-language.js?v=afdian-1"></script>
 <script src="translations/lettering.js?v=510deaf06d"></script>
 <script>
@@ -437,7 +437,7 @@ function parseCSV(text){
   return rows;
 }
 async function load(){
-  const r=await fetch('list.csv?v=643bf09789');
+  const r=await fetch('list.csv?v=f24be99872');
   if(!r.ok) throw new Error('list.csv '+r.status);
   const rows=parseCSV(await r.text());
   const h=rows[0].map(s=>s.trim());
